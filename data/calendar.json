@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-11-28T06:25:00+09:00",
- "raw_generated_at": "2026-11-28T04:01:24+09:00",
+ "generated_at": "2026-11-29T06:30:00+09:00",
+ "raw_generated_at": "2026-11-29T02:35:50+09:00",
  "window": {
-  "from": "2026-11-28",
-  "to": "2026-12-08"
+  "from": "2026-11-29",
+  "to": "2026-12-09"
  },
  "events": [
   {
    "date": "2026-11-29",
    "time": null,
    "region": "GLOBAL",
-   "category": "시장",
-   "title": "OPEC+ 장관급 회의(2027년 생산 체계)",
+   "category": "정책",
+   "title": "OPEC+ 장관급 회의(2027년 생산 기준선)",
    "importance": 4,
-   "why": "내년 산유량 기준을 정하는 회의로 유가 흐름에 직결",
+   "why": "2027년 산유 기준선을 정하는 회의, 유가 흐름에 직결",
    "consensus": null,
    "previous": null,
-   "source": "https://www.opec.org/pr-detail/2033620-1-november-2026.html",
+   "source": "https://www.opec.org",
    "verified": true,
-   "note": "시각 미확인. 11월 1일 OPEC+ 발표와 외신 보도에서 날짜 확인"
+   "note": "시각 미확인. 외신 보도 기준 날짜이며 회의 결과는 미정"
   },
   {
    "date": "2026-11-30",
@@ -27,12 +27,12 @@
    "category": "시장",
    "title": "MSCI 11월 정기 리뷰 반영(장 마감 기준)",
    "importance": 4,
-   "why": "국내 종목 편출입·비중 변동이 장 마감 매매로 몰린다",
+   "why": "국내 비중 변동분이 장 마감 매매로 몰린다",
    "consensus": null,
    "previous": null,
-   "source": "https://www.msci.com/downloads/web/msci-com/indexes/quarterly-index-review/insights-from-msci-november-2026-index-review.pdf",
+   "source": "https://www.msci.com/indexes/markets-in-motion/visualizations/november-2026-index-review",
    "verified": true,
-   "note": "MSCI는 11/30 장 마감 기준 반영, 자료에 따라 12/1 발효로 표기. 시각은 국내 장 마감 기준"
+   "note": "한국 스탠더드 지수 편입·편출은 없고 비중 변동 수급만. 12/1부터 적용, 시각은 국내 장 마감 기준"
   },
   {
    "date": "2026-12-01",
@@ -41,26 +41,12 @@
    "category": "기업 행사",
    "title": "AWS re:Invent 개막(라스베이거스, 12/4까지)",
    "importance": 3,
-   "why": "클라우드·AI 신제품 발표가 몰리는 AWS 연례 행사 기간",
+   "why": "클라우드·AI 신제품 발표가 몰리는 연례 행사",
    "consensus": null,
    "previous": null,
-   "source": "https://aws.amazon.com/blogs/apn/know-before-you-go-an-aws-partners-guide-to-reinvent-2026/",
+   "source": "https://www.aws.amazon.com/events/reinvent/",
    "verified": true,
-   "note": "현지 11/30 개막. 날짜는 한국 시간 기준 12/1"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "00:00",
-   "region": "US",
-   "category": "경제지표",
-   "title": "미국 11월 ISM 제조업 PMI",
-   "importance": 4,
-   "why": "미국 제조업 경기의 월간 체온계, 12월 첫 주 지표 시작",
-   "consensus": null,
-   "previous": null,
-   "source": "https://ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
-   "verified": true,
-   "note": "ISM 발표일표 기준 12/1 ET 10:00 = 한국 12/2 00:00"
+   "note": "현지 11/30 개막 기준이라 한국 날짜는 12/1"
   },
   {
    "date": "2026-12-02",
@@ -74,28 +60,42 @@
    "previous": null,
    "source": "https://fred.stlouisfed.org/release?rid=192",
    "verified": true,
-   "note": "FRED 공식 일정 기준 12/1 ET 10:00 = 한국 12/2 00:00"
+   "note": "미 동부 12/1 10:00 기준"
   },
   {
    "date": "2026-12-02",
    "time": "01:30",
    "region": "US",
    "category": "기업 행사",
-   "title": "AWS re:Invent 2026 CEO 키노트",
+   "title": "AWS 매트 가먼 CEO 기조연설",
    "importance": 4,
-   "why": "AWS 최고경영자의 기조연설로 클라우드·AI 신제품 발표 무대",
+   "why": "클라우드·AI 신제품 발표 무대, 에이전트 AI가 주제",
    "consensus": null,
    "previous": null,
    "source": "https://aws.amazon.com/blogs/apn/know-before-you-go-an-aws-partners-guide-to-reinvent-2026/",
    "verified": true,
-   "note": "현지 12/1 08:30 PT 기준 환산. 세부 발표 내용 미확인"
+   "note": "현지 12/1 08:30~10:30 PT 기준. 세부 발표 내용은 미확인"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "04:00",
+   "region": "US",
+   "category": "기업 행사",
+   "title": "엔비디아 GTC 워싱턴 DC 젠슨 황 기조연설",
+   "importance": 4,
+   "why": "AI 칩·데이터센터 로드맵이 공개되는 무대, 행사는 11/30~12/3",
+   "consensus": null,
+   "previous": null,
+   "source": "https://www.nvidia.com/en-us/gtc-dc/attend/",
+   "verified": true,
+   "note": "현지 12/1 14:00 ET 기준. 11/25 파이낸셜뉴스 등 보도와 일치"
   },
   {
    "date": "2026-12-02",
    "time": "06:30",
    "region": "US",
    "category": "실적",
-   "title": "마벨 3분기(FY27) 실적 발표",
+   "title": "마벨 3분기(FY27) 실적",
    "importance": 4,
    "why": "AI 데이터센터용 맞춤형 반도체 업체의 분기 실적",
    "consensus": null,
@@ -114,23 +114,9 @@
    "why": "사이버보안 소프트웨어 대표 기업의 분기 실적",
    "consensus": null,
    "previous": null,
-   "source": "https://ir.crowdstrike.com/events/event-details/crowdstrike-fiscal-third-quarter-2027-results-conference-call",
+   "source": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-announces-date-fiscal-third-quarter-2027-financial",
    "verified": true,
    "note": "회사 IR 공지(11/4) 기준 현지 12/1 14:00 PT 콘퍼런스콜"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "08:00",
-   "region": "KR",
-   "category": "경제지표",
-   "title": "11월 소비자물가동향(국가데이터처)",
-   "importance": 4,
-   "why": "국내 물가 흐름, 금리 전망과 원화 흐름을 가늠하는 지표",
-   "consensus": null,
-   "previous": null,
-   "source": "https://mods.go.kr/menu.es?mid=b70203020000",
-   "verified": true,
-   "note": "국가데이터처 공표일정 기준 12/2(수). 시각 08:00은 최근 발표 관행"
   },
   {
    "date": "2026-12-03",
@@ -139,12 +125,12 @@
    "category": "실적",
    "title": "세일즈포스 3분기(FY27) 실적",
    "importance": 3,
-   "why": "기업용 소프트웨어 대표주의 AI 수요 체크포인트",
+   "why": "기업용 AI 소프트웨어 수요를 보는 분기 실적",
    "consensus": null,
    "previous": null,
    "source": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
    "verified": true,
-   "note": "회사 발표(11/10) 기준 현지 12/2 14:00 PT 발표"
+   "note": "회사 공지(11/10) 기준 현지 12/2 장 마감 후 발표, 웹캐스트 14:00 PT"
   },
   {
    "date": "2026-12-03",
@@ -158,7 +144,7 @@
    "previous": null,
    "source": "https://fred.stlouisfed.org/release?rid=180",
    "verified": true,
-   "note": "FRED 공식 일정 기준 매주 목요일 ET 08:30"
+   "note": "미 동부 목요일 08:30 기준"
   },
   {
    "date": "2026-12-04",
@@ -170,22 +156,23 @@
    "why": "금리 경로를 좌우하는 월간 고용 지표",
    "consensus": null,
    "previous": null,
-   "source": "https://fred.stlouisfed.org/release?rid=50",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
    "verified": true,
-   "note": "FRED 공식 일정 기준 ET 08:30. 발표 전 BLS 일정표 재확인 권장"
+   "note": "미 동부 08:30 기준. BLS 2026 일정에서 12/4 확인"
   }
  ],
  "notes": [
-  "원자료 신선도 OK(2.3시간 전).",
-  "미확정으로 뺌: 12/1 산업통상부 11월 수출입동향 — 1개 매체만 날짜 명시, 정부 공표 페이지 미확인.",
-  "미확정으로 뺌: 11/30 금융위 긴급 점검회의(증안펀드·5대 금융지주) — 1개 매체만 '30일' 명시, 나머지 보도는 '다음 주'.",
-  "미확정으로 뺌: 11/30 국가데이터처 10월 산업활동동향 — 지역 공표 페이지 한 곳에서만 확인, 기관 일정과 대조 불가.",
-  "미확정으로 뺌: 12/3 ISM 서비스업 PMI(원자료 정기 일정)·12/3 Snowflake 실적·12/1 Philly Fed·중국 11월 PMI 등 — 발표 공지 확인 못 함.",
-  "미확정으로 뺌: 오라클 2분기 실적 — 12/10 또는 12/14 등 추정치만 있고 회사 공지 없음.",
-  "원자료 FRED '미국 GDP'(rid 397)는 카운티 GDP로 잘못 매핑돼 제외. 12/10 이후 일정(FOMC·CPI·브로드컴)은 창(12/8) 밖이라 제외.",
-  "12/5~12/8 구간은 4·5 등급 일정을 확인하지 못함(검색 공백). 다음 실행에서 재확인.",
-  "검색 대부분이 2024~2025년 자료를 돌려줌. 날짜 포함 검색(예: '2026년 12월 1일')이 그나마 낫다.",
-  "11/26 한국은행 금통위는 이미 열렸으므로 범위에서 제외."
+  "미확정으로 뺌: 11/30 금융위 긴급 점검회의 — '30일' 명시는 1개 매체뿐이고 확인 보도 없음.",
+  "미확정으로 뺌: 12/1 산업통상부 11월 수출입동향 — 2026년 공표일 확인 못 함(2025년 12/1 관행만).",
+  "미확정으로 뺌: 12/2 국가데이터처 11월 소비자물가 — 공식 공표일정 페이지를 열람하지 못함, 지역 미러만 확인.",
+  "미확정으로 뺌: 11/30 국가데이터처 10월 산업활동동향 — 확인 보도 없음.",
+  "미확정으로 뺌: 12/1 ISM 제조업 PMI — 공식 일정 확인 못 함. 12/2 ADP도 1개 매체뿐.",
+  "미확정으로 뺌: 11/30 중국 11월 제조업 PMI — 발표일 확인 못 함.",
+  "범위 밖으로 뺌: 브로드컴 실적(미 12/9 장 마감 후 = KST 12/10 새벽), FOMC 결정(KST 12/10 04:00), 미국 11월 CPI(KST 12/10).",
+  "FRED '미국 GDP'(rid 397)는 카운티 GDP로 잘못 매핑되어 제외.",
+  "12/5~12/9 구간은 4·5 등급 일정을 확인하지 못함(검색 공백).",
+  "검증된 일정이 11건뿐이라 하한 12건에 1건 모자람. 미확정 목록을 실으면 채워지지만 규칙상 뺌.",
+  "검색 대부분이 2024~2025년 자료. 2026 일정은 IR 보도자료·공식 페이지 검색이 가장 잘 나왔음."
  ],
- "searches": 35
+ "searches": 42
 }
