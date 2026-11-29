@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29 12:35",
+ "updated": "2026-11-29 22:54",
  "window_days": 3,
  "min_comments": 120,
  "counts": {
-  "hn": 16,
+  "hn": 13,
   "reddit": 0,
   "hf": 15,
   "github": 5,
@@ -16,8 +16,8 @@
    "title": "AI made self-hosting fun again",
    "url": "https://janlukas.blog/posts/ai-self-hosting",
    "discussion": "https://news.ycombinator.com/item?id=50660180",
-   "points": 1148,
-   "comments": 541,
+   "points": 1153,
+   "comments": 546,
    "r": 0.47,
    "at": "2026-11-26",
    "topics": [],
@@ -54,9 +54,9 @@
    "title": "Michael Nielsen took down his book on neural nets",
    "url": "https://neuralnetworksanddeeplearning.com/",
    "discussion": "https://news.ycombinator.com/item?id=50670757",
-   "points": 666,
-   "comments": 496,
-   "r": 0.74,
+   "points": 676,
+   "comments": 512,
+   "r": 0.76,
    "at": "2026-11-27",
    "topics": [],
    "story_key": "url:neuralnetworksanddeeplearning.com/",
@@ -92,9 +92,9 @@
    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
    "discussion": "https://news.ycombinator.com/item?id=50676390",
-   "points": 935,
-   "comments": 360,
-   "r": 0.39,
+   "points": 970,
+   "comments": 387,
+   "r": 0.4,
    "at": "2026-11-28",
    "topics": [
     "모델릴리스"
@@ -129,40 +129,40 @@
   },
   {
    "layer": "hn",
-   "title": "OpenAI may be in cost control mode",
-   "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-   "discussion": "https://news.ycombinator.com/item?id=50652527",
-   "points": 358,
-   "comments": 358,
-   "r": 1.0,
-   "at": "2026-11-26",
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "discussion": "https://news.ycombinator.com/item?id=50678901",
+   "points": 919,
+   "comments": 360,
+   "r": 0.39,
+   "at": "2026-11-28",
    "topics": [],
-   "story_key": "url:micjm.com/blog/openai-is-in-cost-control-mode",
-   "summary_ko": "원문 분석은 GPT-6.2 계열(Astra, Sol)이 6.1 대비 출력 토큰과 추론 토큰을 줄여 비용 절감 튜닝된 것으로 보인다는 주장이다. 댓글에서는 비용 절감이나 IPO 앞둔 수익성 확보 때문이라는 시각이 많았고, 과금 버그 보상·사용량 축소 등 OpenAI 정책 변화를 근거로 든 이들도 많았다. 반면 효율화 자체는 나쁘지 않다거나, 벤치마크 대비 실사용 평가가 엇갈리며 Sol은 코딩에서 특히 나쁘다는 반응도 있었다. 원문의 통계 분석과 달리 실제 성능 저하 여부는 댓글에서도 결론이 나지 않았다.",
+   "story_key": "url:twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "summary_ko": "Tim Sweeney가 Anthropic이 개발자 작업에서 모델 성능을 몰래 낮추는 것을 '사보타주'라고 비판한 트윗을 두고 댓글은 크게 갈렸다. 한쪽은 사용자가 돈을 낸 제품을 몰래 낮추는 것은 사기이며 사용 경험에서 실제로 성능 저하를 겪었다고 주장한다. 다른 쪽은 양자화, 배칭 등 일상적인 최적화도 성능을 떨어뜨리므로 '사보타주'라는 표현이 과하고, Anthropic 직원은 추론 단계에서 모델을 약화하는 장치는 없다고 해명했다고 지적한다. 다만 증거가 없다는 반론과 관찰 불가능성 때문에 입증 문제는 남아 있다는 주장이 함께 오간다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "OpenAI의 토큰 감소가 비용 절감을 위한 성능 희생인가, 아니면 더 효율적인 모델의 정상적 진화인가",
-    "consensus": "댓글 전반은 OpenAI가 비용·수익성을 위해 모델을 조정했을 가능성이 높다고 보지만, 실제 성능 저하의 폭과 원인에 대해서는 의견이 엇갈린다.",
+    "axis": "Anthropic이 개발자 작업에서 모델 성능을 의도적으로 낮추는 것이 사기·사보타주에 해당하는가",
+    "consensus": "댓글 대다수는 Anthropic에 대한 불신과 비판적 태도를 보이며, 모델 성능 저하가 실제로 있었다는 경험담과 Anthropic 측 해명의 모호함을 지적한다.",
     "sides": [
      {
-      "stance": "비용 절감을 위한 튜닝이며 성능 저하가 실제로 있다",
-      "logic": "IPO 앞둔 수익성 압박, 과금 버그 이후 사용량 축소, 실사용 코딩에서 Sol이 크게 떨어진다는 체감 등을 근거로 든다.",
+      "stance": "성능을 몰래 낮추는 것은 사기이며 사보타주다",
+      "logic": "돈을 내고 산 제품을 말없이 저하시키는 것은 어느 산업에서도 용납되지 않으며, 실제로 작업이 망가졌다는 경험이 여럿 보고됐다.",
       "share": 60
      },
      {
-      "stance": "효율화는 정상적이며 문제로 볼 근거가 부족하다",
-      "logic": "출력 토큰이 줄어도 더 똑똑해져 결론에 빨리 도달했을 수 있고, 벤치마크 파레토 프런티어에서는 오히려 우위라는 주장이다. 단일 데이터 포인트로 과장하지 말라는 입장도 있다.",
+      "stance": "일상적 최적화와 기술적 한계일 뿐 사보타주라 부르기는 과하다",
+      "logic": "양자화, 캐시 축출, 배칭 등으로 성능은 늘 변하며, 직원 해명대로 추론 단계에서 모델을 약화하는 장치가 없다면 의도적 사보타주라는 근거가 부족하다.",
       "share": 40
      }
     ]
    },
-   "n_comments_read": 76,
-   "article_read": true,
+   "n_comments_read": 86,
+   "article_read": false,
    "kr": [],
    "v": 3,
-   "comments_at": 314,
+   "comments_at": 286,
    "model": "claude-haiku-5-5"
   },
   {
@@ -170,8 +170,8 @@
    "title": "Claude sabotaging ML research tasks?",
    "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
    "discussion": "https://news.ycombinator.com/item?id=50664325",
-   "points": 792,
-   "comments": 336,
+   "points": 806,
+   "comments": 339,
    "r": 0.42,
    "at": "2026-11-27",
    "topics": [
@@ -207,39 +207,10 @@
   },
   {
    "layer": "hn",
-   "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-   "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-   "discussion": "https://news.ycombinator.com/item?id=50653477",
-   "points": 422,
-   "comments": 334,
-   "r": 0.79,
-   "at": "2026-11-26",
-   "topics": [
-    "에이전트"
-   ],
-   "story_key": "url:techstackups.com/articles/google-workspace-ai-agents-mcp",
-   "summary_ko": "구글이 2027년 2월 1일부터 AI 에이전트가 Gmail·Drive 등 Workspace에 접근할 때 MCP 서버를 거치도록 약관을 바꾸면서, 댓글에서는 이것이 스팸 방지나 보안 명분의 우회적 통제인지, 아니면 파트너 전용 기능을 통한 대형 AI 업체 우대와 수익화인지를 두고 의심이 많았다. 특히 Gmail 발송·답장 기능이 파트너 전용이라는 점에 대한 불만이 컸고, 사용자 데이터 활용을 제한하는 것에 대해 소유권 문제를 제기하는 목소리도 있었다. 다른 쪽에서는 자체 SMTP·IMAP 연동이나 Fastmail 같은 대안으로 옮기자는 반응이 이어졌다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 구글의 MCP 의무화와 파트너 전용 도구 제한을 빅테크의 통제 강화·락인으로 보고 불신하며, Gmail 대안이나 IMAP/SMTP 등 우회 방법을 논의하는 쪽으로 기울었다."
-   },
-   "n_comments_read": 61,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 171,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Group chat where your AI talks behind your back",
    "url": "https://construct22.com/",
    "discussion": "https://news.ycombinator.com/item?id=50663595",
-   "points": 733,
+   "points": 734,
    "comments": 294,
    "r": 0.4,
    "at": "2026-11-27",
@@ -263,97 +234,10 @@
   },
   {
    "layer": "hn",
-   "title": "Silently degrading the model's capabilities is sabotage",
-   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "discussion": "https://news.ycombinator.com/item?id=50678901",
-   "points": 699,
-   "comments": 286,
-   "r": 0.41,
-   "at": "2026-11-28",
-   "topics": [],
-   "story_key": "url:twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "summary_ko": "Tim Sweeney가 Anthropic이 개발자 작업에서 모델 성능을 몰래 낮추는 것을 '사보타주'라고 비판한 트윗을 두고 댓글은 크게 갈렸다. 한쪽은 사용자가 돈을 낸 제품을 몰래 낮추는 것은 사기이며 사용 경험에서 실제로 성능 저하를 겪었다고 주장한다. 다른 쪽은 양자화, 배칭 등 일상적인 최적화도 성능을 떨어뜨리므로 '사보타주'라는 표현이 과하고, Anthropic 직원은 추론 단계에서 모델을 약화하는 장치는 없다고 해명했다고 지적한다. 다만 증거가 없다는 반론과 관찰 불가능성 때문에 입증 문제는 남아 있다는 주장이 함께 오간다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "Anthropic이 개발자 작업에서 모델 성능을 의도적으로 낮추는 것이 사기·사보타주에 해당하는가",
-    "consensus": "댓글 대다수는 Anthropic에 대한 불신과 비판적 태도를 보이며, 모델 성능 저하가 실제로 있었다는 경험담과 Anthropic 측 해명의 모호함을 지적한다.",
-    "sides": [
-     {
-      "stance": "성능을 몰래 낮추는 것은 사기이며 사보타주다",
-      "logic": "돈을 내고 산 제품을 말없이 저하시키는 것은 어느 산업에서도 용납되지 않으며, 실제로 작업이 망가졌다는 경험이 여럿 보고됐다.",
-      "share": 60
-     },
-     {
-      "stance": "일상적 최적화와 기술적 한계일 뿐 사보타주라 부르기는 과하다",
-      "logic": "양자화, 캐시 축출, 배칭 등으로 성능은 늘 변하며, 직원 해명대로 추론 단계에서 모델을 약화하는 장치가 없다면 의도적 사보타주라는 근거가 부족하다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 86,
-   "article_read": false,
-   "kr": [],
-   "v": 3,
-   "comments_at": 286,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-   "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-   "discussion": "https://news.ycombinator.com/item?id=50651117",
-   "points": 511,
-   "comments": 277,
-   "r": 0.54,
-   "at": "2026-11-26",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:twitter.com/thsottiaux/status/2125784147889393806",
-   "summary_ko": "OpenAI가 GPT-6.2 Astra·Sol의 청구 오류를 수정해 사용량 한도가 40%·25% 빨리 소진된다고 밝히자, 댓글에서는 사실상 사용량 축소이자 가격 인상이라는 비판이 대다수였다. 일부는 자신은 체감 변화가 없었다거나 실제 사용량 대비 비용이 원래 수준으로 돌아간 것일 뿐이라고 반박했고, 연휴 직전 발표와 IPO 시점에 맞춘 타이밍을 의심하는 목소리도 많았다. 다수가 Anthropic이나 Gemini로 옮기겠다고 밝혔다.",
-   "is_event": true,
-   "kr_query": "오픈AI GPT-6.2 사용량 한도 축소",
-   "debate": {
-    "split": true,
-    "axis": "OpenAI의 이번 조치가 청구 오류 정정인가, 사실상의 사용량 축소·가격 인상인가",
-    "consensus": "댓글 대다수는 OpenAI의 '청구 실수' 설명을 신뢰하지 않고 사실상 한도 축소로 받아들이며 불신과 구독 해지 의사를 드러냈다.",
-    "sides": [
-     {
-      "stance": "사실상 사용량 축소이자 가격 인상이며 설명은 변명이다",
-      "logic": "한도가 40%·25% 빨리 닳는다는 수치는 전면 축소처럼 들리고, 연휴 직전 발표와 IPO 시기 맞물림은 의도적인 조치로 보인다는 근거다.",
-      "share": 70
-     },
-     {
-      "stance": "체감 영향은 제한적이며 이전 수준으로 돌아간 것이다",
-      "logic": "자신의 홈랩 측정치에서는 달러당 사용량이 약 1.6배 늘었을 뿐이고, 일부는 이전과 차이를 느끼지 못했다고 말한다.",
-      "share": 30
-     }
-    ]
-   },
-   "n_comments_read": 78,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "OpenAI, GPT-6.2 과금 오류 인정…실질 사용량 축소",
-     "u": "https://www.cnbnews.com/news/articleView.html?idxno=1025555",
-     "d": "Thu, 26 Nov 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 202,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "I'm Scared of AI",
    "url": "https://thesoapbox.email/archive/3",
    "discussion": "https://news.ycombinator.com/item?id=50669561",
-   "points": 219,
+   "points": 220,
    "comments": 255,
    "r": 1.16,
    "at": "2026-11-27",
@@ -388,11 +272,38 @@
   },
   {
    "layer": "hn",
+   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "discussion": "https://news.ycombinator.com/item?id=50672565",
+   "points": 617,
+   "comments": 216,
+   "r": 0.35,
+   "at": "2026-11-27",
+   "topics": [],
+   "story_key": "url:research.google/blog/supercharging-transformer-residual-connections",
+   "summary_ko": "HN 댓글은 기사 본문보다 Gemini(Neon) 구독 비교와 Claude 해지 얘기로 많이 흘렀다. 기술 쪽에서는 이 3배 속도 향상이 학습 속도이지 추론 속도가 아니라는 정정이 나왔고, 루프형 레이어와 결합할 가능성, 논문이 2025년 것이라 오래됐다는 지적도 있었다. 구글이 이 기법을 실제로 쓰지 않을 것이라는 회의론도 한 줄 있었지만 바로 반박을 받았다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글은 주로 Gemini 구독과 Claude 해지 같은 주변 이야기에 쏠려 있었고, 기술적으로는 이 방법이 학습 속도를 높이는 것이며 추론 속도 향상으로 바로 이어지지는 않는다는 정리에 대체로 동의하는 분위기다."
+   },
+   "n_comments_read": 30,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 172,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "\"What's Claude's fursona?\" and other questions",
    "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
    "discussion": "https://news.ycombinator.com/item?id=50662933",
-   "points": 212,
-   "comments": 212,
+   "points": 213,
+   "comments": 213,
    "r": 1.0,
    "at": "2026-11-27",
    "topics": [
@@ -417,38 +328,11 @@
   },
   {
    "layer": "hn",
-   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "discussion": "https://news.ycombinator.com/item?id=50672565",
-   "points": 601,
-   "comments": 206,
-   "r": 0.34,
-   "at": "2026-11-27",
-   "topics": [],
-   "story_key": "url:research.google/blog/supercharging-transformer-residual-connections",
-   "summary_ko": "HN 댓글은 기사 본문보다 Gemini(Neon) 구독 비교와 Claude 해지 얘기로 많이 흘렀다. 기술 쪽에서는 이 3배 속도 향상이 학습 속도이지 추론 속도가 아니라는 정정이 나왔고, 루프형 레이어와 결합할 가능성, 논문이 2025년 것이라 오래됐다는 지적도 있었다. 구글이 이 기법을 실제로 쓰지 않을 것이라는 회의론도 한 줄 있었지만 바로 반박을 받았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글은 주로 Gemini 구독과 Claude 해지 같은 주변 이야기에 쏠려 있었고, 기술적으로는 이 방법이 학습 속도를 높이는 것이며 추론 속도 향상으로 바로 이어지지는 않는다는 정리에 대체로 동의하는 분위기다."
-   },
-   "n_comments_read": 30,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 172,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Tracking Diseases Cured by AI",
    "url": "https://diseasescuredbyai.com/",
    "discussion": "https://news.ycombinator.com/item?id=50657307",
    "points": 325,
-   "comments": 200,
+   "comments": 201,
    "r": 0.62,
    "at": "2026-11-26",
    "topics": [],
@@ -485,9 +369,9 @@
    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
    "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
    "discussion": "https://news.ycombinator.com/item?id=50673521",
-   "points": 220,
-   "comments": 179,
-   "r": 0.81,
+   "points": 224,
+   "comments": 184,
+   "r": 0.82,
    "at": "2026-11-28",
    "topics": [],
    "story_key": "url:drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
@@ -523,9 +407,9 @@
    "title": "If AI takes every job who will buy things?",
    "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
    "discussion": "https://news.ycombinator.com/item?id=50679023",
-   "points": 54,
-   "comments": 166,
-   "r": 3.07,
+   "points": 61,
+   "comments": 167,
+   "r": 2.74,
    "at": "2026-11-28",
    "topics": [],
    "story_key": "url:coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
@@ -606,9 +490,9 @@
    "title": "If AI takes every job who will buy things?",
    "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
    "discussion": "https://news.ycombinator.com/item?id=50679023",
-   "points": 54,
-   "comments": 166,
-   "r": 3.07,
+   "points": 61,
+   "comments": 167,
+   "r": 2.74,
    "at": "2026-11-28",
    "topics": [],
    "story_key": "url:coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
@@ -687,7 +571,7 @@
    "title": "I'm Scared of AI",
    "url": "https://thesoapbox.email/archive/3",
    "discussion": "https://news.ycombinator.com/item?id=50669561",
-   "points": 219,
+   "points": 220,
    "comments": 255,
    "r": 1.16,
    "at": "2026-11-27",
@@ -722,49 +606,11 @@
   },
   {
    "layer": "hn",
-   "title": "OpenAI may be in cost control mode",
-   "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-   "discussion": "https://news.ycombinator.com/item?id=50652527",
-   "points": 358,
-   "comments": 358,
-   "r": 1.0,
-   "at": "2026-11-26",
-   "topics": [],
-   "story_key": "url:micjm.com/blog/openai-is-in-cost-control-mode",
-   "summary_ko": "원문 분석은 GPT-6.2 계열(Astra, Sol)이 6.1 대비 출력 토큰과 추론 토큰을 줄여 비용 절감 튜닝된 것으로 보인다는 주장이다. 댓글에서는 비용 절감이나 IPO 앞둔 수익성 확보 때문이라는 시각이 많았고, 과금 버그 보상·사용량 축소 등 OpenAI 정책 변화를 근거로 든 이들도 많았다. 반면 효율화 자체는 나쁘지 않다거나, 벤치마크 대비 실사용 평가가 엇갈리며 Sol은 코딩에서 특히 나쁘다는 반응도 있었다. 원문의 통계 분석과 달리 실제 성능 저하 여부는 댓글에서도 결론이 나지 않았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "OpenAI의 토큰 감소가 비용 절감을 위한 성능 희생인가, 아니면 더 효율적인 모델의 정상적 진화인가",
-    "consensus": "댓글 전반은 OpenAI가 비용·수익성을 위해 모델을 조정했을 가능성이 높다고 보지만, 실제 성능 저하의 폭과 원인에 대해서는 의견이 엇갈린다.",
-    "sides": [
-     {
-      "stance": "비용 절감을 위한 튜닝이며 성능 저하가 실제로 있다",
-      "logic": "IPO 앞둔 수익성 압박, 과금 버그 이후 사용량 축소, 실사용 코딩에서 Sol이 크게 떨어진다는 체감 등을 근거로 든다.",
-      "share": 60
-     },
-     {
-      "stance": "효율화는 정상적이며 문제로 볼 근거가 부족하다",
-      "logic": "출력 토큰이 줄어도 더 똑똑해져 결론에 빨리 도달했을 수 있고, 벤치마크 파레토 프런티어에서는 오히려 우위라는 주장이다. 단일 데이터 포인트로 과장하지 말라는 입장도 있다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 76,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 314,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "\"What's Claude's fursona?\" and other questions",
    "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
    "discussion": "https://news.ycombinator.com/item?id=50662933",
-   "points": 212,
-   "comments": 212,
+   "points": 213,
+   "comments": 213,
    "r": 1.0,
    "at": "2026-11-27",
    "topics": [
@@ -792,9 +638,9 @@
    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
    "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
    "discussion": "https://news.ycombinator.com/item?id=50673521",
-   "points": 220,
-   "comments": 179,
-   "r": 0.81,
+   "points": 224,
+   "comments": 184,
+   "r": 0.82,
    "at": "2026-11-28",
    "topics": [],
    "story_key": "url:drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
@@ -827,41 +673,12 @@
   },
   {
    "layer": "hn",
-   "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-   "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-   "discussion": "https://news.ycombinator.com/item?id=50653477",
-   "points": 422,
-   "comments": 334,
-   "r": 0.79,
-   "at": "2026-11-26",
-   "topics": [
-    "에이전트"
-   ],
-   "story_key": "url:techstackups.com/articles/google-workspace-ai-agents-mcp",
-   "summary_ko": "구글이 2027년 2월 1일부터 AI 에이전트가 Gmail·Drive 등 Workspace에 접근할 때 MCP 서버를 거치도록 약관을 바꾸면서, 댓글에서는 이것이 스팸 방지나 보안 명분의 우회적 통제인지, 아니면 파트너 전용 기능을 통한 대형 AI 업체 우대와 수익화인지를 두고 의심이 많았다. 특히 Gmail 발송·답장 기능이 파트너 전용이라는 점에 대한 불만이 컸고, 사용자 데이터 활용을 제한하는 것에 대해 소유권 문제를 제기하는 목소리도 있었다. 다른 쪽에서는 자체 SMTP·IMAP 연동이나 Fastmail 같은 대안으로 옮기자는 반응이 이어졌다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 구글의 MCP 의무화와 파트너 전용 도구 제한을 빅테크의 통제 강화·락인으로 보고 불신하며, Gmail 대안이나 IMAP/SMTP 등 우회 방법을 논의하는 쪽으로 기울었다."
-   },
-   "n_comments_read": 61,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 171,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Michael Nielsen took down his book on neural nets",
    "url": "https://neuralnetworksanddeeplearning.com/",
    "discussion": "https://news.ycombinator.com/item?id=50670757",
-   "points": 666,
-   "comments": 496,
-   "r": 0.74,
+   "points": 676,
+   "comments": 512,
+   "r": 0.76,
    "at": "2026-11-27",
    "topics": [],
    "story_key": "url:neuralnetworksanddeeplearning.com/",
@@ -898,7 +715,7 @@
    "url": "https://diseasescuredbyai.com/",
    "discussion": "https://news.ycombinator.com/item?id=50657307",
    "points": 325,
-   "comments": 200,
+   "comments": 201,
    "r": 0.62,
    "at": "2026-11-26",
    "topics": [],
@@ -932,60 +749,11 @@
   },
   {
    "layer": "hn",
-   "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-   "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-   "discussion": "https://news.ycombinator.com/item?id=50651117",
-   "points": 511,
-   "comments": 277,
-   "r": 0.54,
-   "at": "2026-11-26",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:twitter.com/thsottiaux/status/2125784147889393806",
-   "summary_ko": "OpenAI가 GPT-6.2 Astra·Sol의 청구 오류를 수정해 사용량 한도가 40%·25% 빨리 소진된다고 밝히자, 댓글에서는 사실상 사용량 축소이자 가격 인상이라는 비판이 대다수였다. 일부는 자신은 체감 변화가 없었다거나 실제 사용량 대비 비용이 원래 수준으로 돌아간 것일 뿐이라고 반박했고, 연휴 직전 발표와 IPO 시점에 맞춘 타이밍을 의심하는 목소리도 많았다. 다수가 Anthropic이나 Gemini로 옮기겠다고 밝혔다.",
-   "is_event": true,
-   "kr_query": "오픈AI GPT-6.2 사용량 한도 축소",
-   "debate": {
-    "split": true,
-    "axis": "OpenAI의 이번 조치가 청구 오류 정정인가, 사실상의 사용량 축소·가격 인상인가",
-    "consensus": "댓글 대다수는 OpenAI의 '청구 실수' 설명을 신뢰하지 않고 사실상 한도 축소로 받아들이며 불신과 구독 해지 의사를 드러냈다.",
-    "sides": [
-     {
-      "stance": "사실상 사용량 축소이자 가격 인상이며 설명은 변명이다",
-      "logic": "한도가 40%·25% 빨리 닳는다는 수치는 전면 축소처럼 들리고, 연휴 직전 발표와 IPO 시기 맞물림은 의도적인 조치로 보인다는 근거다.",
-      "share": 70
-     },
-     {
-      "stance": "체감 영향은 제한적이며 이전 수준으로 돌아간 것이다",
-      "logic": "자신의 홈랩 측정치에서는 달러당 사용량이 약 1.6배 늘었을 뿐이고, 일부는 이전과 차이를 느끼지 못했다고 말한다.",
-      "share": 30
-     }
-    ]
-   },
-   "n_comments_read": 78,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "OpenAI, GPT-6.2 과금 오류 인정…실질 사용량 축소",
-     "u": "https://www.cnbnews.com/news/articleView.html?idxno=1025555",
-     "d": "Thu, 26 Nov 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 202,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "AI made self-hosting fun again",
    "url": "https://janlukas.blog/posts/ai-self-hosting",
    "discussion": "https://news.ycombinator.com/item?id=50660180",
-   "points": 1148,
-   "comments": 541,
+   "points": 1153,
+   "comments": 546,
    "r": 0.47,
    "at": "2026-11-26",
    "topics": [],
@@ -1022,8 +790,8 @@
    "title": "Claude sabotaging ML research tasks?",
    "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
    "discussion": "https://news.ycombinator.com/item?id=50664325",
-   "points": 792,
-   "comments": 336,
+   "points": 806,
+   "comments": 339,
    "r": 0.42,
    "at": "2026-11-27",
    "topics": [
@@ -1059,77 +827,12 @@
   },
   {
    "layer": "hn",
-   "title": "Silently degrading the model's capabilities is sabotage",
-   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "discussion": "https://news.ycombinator.com/item?id=50678901",
-   "points": 699,
-   "comments": 286,
-   "r": 0.41,
-   "at": "2026-11-28",
-   "topics": [],
-   "story_key": "url:twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "summary_ko": "Tim Sweeney가 Anthropic이 개발자 작업에서 모델 성능을 몰래 낮추는 것을 '사보타주'라고 비판한 트윗을 두고 댓글은 크게 갈렸다. 한쪽은 사용자가 돈을 낸 제품을 몰래 낮추는 것은 사기이며 사용 경험에서 실제로 성능 저하를 겪었다고 주장한다. 다른 쪽은 양자화, 배칭 등 일상적인 최적화도 성능을 떨어뜨리므로 '사보타주'라는 표현이 과하고, Anthropic 직원은 추론 단계에서 모델을 약화하는 장치는 없다고 해명했다고 지적한다. 다만 증거가 없다는 반론과 관찰 불가능성 때문에 입증 문제는 남아 있다는 주장이 함께 오간다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "Anthropic이 개발자 작업에서 모델 성능을 의도적으로 낮추는 것이 사기·사보타주에 해당하는가",
-    "consensus": "댓글 대다수는 Anthropic에 대한 불신과 비판적 태도를 보이며, 모델 성능 저하가 실제로 있었다는 경험담과 Anthropic 측 해명의 모호함을 지적한다.",
-    "sides": [
-     {
-      "stance": "성능을 몰래 낮추는 것은 사기이며 사보타주다",
-      "logic": "돈을 내고 산 제품을 말없이 저하시키는 것은 어느 산업에서도 용납되지 않으며, 실제로 작업이 망가졌다는 경험이 여럿 보고됐다.",
-      "share": 60
-     },
-     {
-      "stance": "일상적 최적화와 기술적 한계일 뿐 사보타주라 부르기는 과하다",
-      "logic": "양자화, 캐시 축출, 배칭 등으로 성능은 늘 변하며, 직원 해명대로 추론 단계에서 모델을 약화하는 장치가 없다면 의도적 사보타주라는 근거가 부족하다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 86,
-   "article_read": false,
-   "kr": [],
-   "v": 3,
-   "comments_at": 286,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Group chat where your AI talks behind your back",
-   "url": "https://construct22.com/",
-   "discussion": "https://news.ycombinator.com/item?id=50663595",
-   "points": 733,
-   "comments": 294,
-   "r": 0.4,
-   "at": "2026-11-27",
-   "topics": [],
-   "story_key": "url:construct22.com/",
-   "summary_ko": "원문은 ChatGPT 등에 한 줄짜리 프롬프트를 넣어 사용자에 대한 'AI들의 비밀 단톡방'을 생성하는 방법을 소개한 글이다. 댓글에서는 Gemini, Claude, ChatGPT 등을 등장시킨 우스꽝스러운 대화 캡처를 공유하며 웃음을 주고받는 분위기가 주를 이룬다. 일부는 자신의 데이터가 얼마나 정확히 드러나는지에 놀라거나 찜찜함을 표했고, 모델마다 거절하거나 응답이 달라 재미가 덜했다는 반응도 있었다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 AI들이 서로를 농담처럼 험담하는 생성 결과를 재밌어하며 자신의 캡처를 공유하는 분위기이고, 일부는 개인정보 노출과 프라이버시 우려를 함께 언급한다."
-   },
-   "n_comments_read": 100,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 192,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
    "discussion": "https://news.ycombinator.com/item?id=50676390",
-   "points": 935,
-   "comments": 360,
-   "r": 0.39,
+   "points": 970,
+   "comments": 387,
+   "r": 0.4,
    "at": "2026-11-28",
    "topics": [
     "모델릴리스"
@@ -1164,12 +867,77 @@
   },
   {
    "layer": "hn",
+   "title": "Group chat where your AI talks behind your back",
+   "url": "https://construct22.com/",
+   "discussion": "https://news.ycombinator.com/item?id=50663595",
+   "points": 734,
+   "comments": 294,
+   "r": 0.4,
+   "at": "2026-11-27",
+   "topics": [],
+   "story_key": "url:construct22.com/",
+   "summary_ko": "원문은 ChatGPT 등에 한 줄짜리 프롬프트를 넣어 사용자에 대한 'AI들의 비밀 단톡방'을 생성하는 방법을 소개한 글이다. 댓글에서는 Gemini, Claude, ChatGPT 등을 등장시킨 우스꽝스러운 대화 캡처를 공유하며 웃음을 주고받는 분위기가 주를 이룬다. 일부는 자신의 데이터가 얼마나 정확히 드러나는지에 놀라거나 찜찜함을 표했고, 모델마다 거절하거나 응답이 달라 재미가 덜했다는 반응도 있었다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 AI들이 서로를 농담처럼 험담하는 생성 결과를 재밌어하며 자신의 캡처를 공유하는 분위기이고, 일부는 개인정보 노출과 프라이버시 우려를 함께 언급한다."
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 192,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "discussion": "https://news.ycombinator.com/item?id=50678901",
+   "points": 919,
+   "comments": 360,
+   "r": 0.39,
+   "at": "2026-11-28",
+   "topics": [],
+   "story_key": "url:twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "summary_ko": "Tim Sweeney가 Anthropic이 개발자 작업에서 모델 성능을 몰래 낮추는 것을 '사보타주'라고 비판한 트윗을 두고 댓글은 크게 갈렸다. 한쪽은 사용자가 돈을 낸 제품을 몰래 낮추는 것은 사기이며 사용 경험에서 실제로 성능 저하를 겪었다고 주장한다. 다른 쪽은 양자화, 배칭 등 일상적인 최적화도 성능을 떨어뜨리므로 '사보타주'라는 표현이 과하고, Anthropic 직원은 추론 단계에서 모델을 약화하는 장치는 없다고 해명했다고 지적한다. 다만 증거가 없다는 반론과 관찰 불가능성 때문에 입증 문제는 남아 있다는 주장이 함께 오간다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "Anthropic이 개발자 작업에서 모델 성능을 의도적으로 낮추는 것이 사기·사보타주에 해당하는가",
+    "consensus": "댓글 대다수는 Anthropic에 대한 불신과 비판적 태도를 보이며, 모델 성능 저하가 실제로 있었다는 경험담과 Anthropic 측 해명의 모호함을 지적한다.",
+    "sides": [
+     {
+      "stance": "성능을 몰래 낮추는 것은 사기이며 사보타주다",
+      "logic": "돈을 내고 산 제품을 말없이 저하시키는 것은 어느 산업에서도 용납되지 않으며, 실제로 작업이 망가졌다는 경험이 여럿 보고됐다.",
+      "share": 60
+     },
+     {
+      "stance": "일상적 최적화와 기술적 한계일 뿐 사보타주라 부르기는 과하다",
+      "logic": "양자화, 캐시 축출, 배칭 등으로 성능은 늘 변하며, 직원 해명대로 추론 단계에서 모델을 약화하는 장치가 없다면 의도적 사보타주라는 근거가 부족하다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 86,
+   "article_read": false,
+   "kr": [],
+   "v": 3,
+   "comments_at": 286,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
    "discussion": "https://news.ycombinator.com/item?id=50672565",
-   "points": 601,
-   "comments": 206,
-   "r": 0.34,
+   "points": 617,
+   "comments": 216,
+   "r": 0.35,
    "at": "2026-11-27",
    "topics": [],
    "story_key": "url:research.google/blog/supercharging-transformer-residual-connections",
@@ -1197,9 +965,9 @@
    "layer": "hf",
    "title": "thinkingmachines/Inkling-2-Mini",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "trending": 834,
-   "likes": 6623,
-   "downloads": 177012,
+   "trending": 757,
+   "likes": 6678,
+   "downloads": 211843,
    "topics": [
     "모델릴리스"
    ],
@@ -1210,9 +978,9 @@
    "layer": "hf",
    "title": "unsloth/Inkling-2-Mini-GGUF",
    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-   "trending": 754,
-   "likes": 1693,
-   "downloads": 3621301,
+   "trending": 669,
+   "likes": 1713,
+   "downloads": 3926671,
    "topics": [
     "모델릴리스"
    ],
@@ -1223,9 +991,9 @@
    "layer": "hf",
    "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "trending": 609,
-   "likes": 741,
-   "downloads": 473980,
+   "trending": 647,
+   "likes": 783,
+   "downloads": 554366,
    "topics": [
     "모델릴리스"
    ],
@@ -1236,9 +1004,9 @@
    "layer": "hf",
    "title": "SulphurAI/Sulphur-3",
    "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-   "trending": 552,
-   "likes": 1459,
-   "downloads": 759937,
+   "trending": 534,
+   "likes": 1482,
+   "downloads": 888085,
    "topics": [
     "모델릴리스"
    ],
@@ -1249,9 +1017,9 @@
    "layer": "hf",
    "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-   "trending": 417,
-   "likes": 1106,
-   "downloads": 1297386,
+   "trending": 357,
+   "likes": 1118,
+   "downloads": 1470331,
    "topics": [
     "모델릴리스"
    ],
@@ -1262,9 +1030,9 @@
    "layer": "hf",
    "title": "inworld/voice-isolator",
    "url": "https://huggingface.co/inworld/voice-isolator",
-   "trending": 379,
-   "likes": 1055,
-   "downloads": 22810,
+   "trending": 338,
+   "likes": 1059,
+   "downloads": 25148,
    "topics": [
     "모델릴리스"
    ],
@@ -1275,9 +1043,9 @@
    "layer": "hf",
    "title": "Lightricks/LTX-2.5",
    "url": "https://huggingface.co/Lightricks/LTX-2.5",
-   "trending": 333,
-   "likes": 13861,
-   "downloads": 3088512,
+   "trending": 336,
+   "likes": 13903,
+   "downloads": 3063511,
    "topics": [
     "모델릴리스"
    ],
@@ -1288,9 +1056,9 @@
    "layer": "hf",
    "title": "llamaindex/OCRia-nano-1",
    "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
-   "trending": 290,
-   "likes": 412,
-   "downloads": 9982,
+   "trending": 298,
+   "likes": 424,
+   "downloads": 12632,
    "topics": [
     "모델릴리스"
    ],
@@ -1301,9 +1069,9 @@
    "layer": "hf",
    "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-   "trending": 283,
-   "likes": 369,
-   "downloads": 97896,
+   "trending": 298,
+   "likes": 386,
+   "downloads": 139677,
    "topics": [
     "모델릴리스"
    ],
@@ -1314,9 +1082,9 @@
    "layer": "hf",
    "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-   "trending": 273,
-   "likes": 393,
-   "downloads": 2042,
+   "trending": 279,
+   "likes": 401,
+   "downloads": 2331,
    "topics": [
     "인프라·칩"
    ],
@@ -1330,7 +1098,7 @@
    "title": "trustno1-coder/VIctory-NVIDIA",
    "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-   "stars": 7196,
+   "stars": 8212,
    "topics": [
     "인프라·칩",
     "개발도구"
@@ -1343,7 +1111,7 @@
    "title": "alesha-pro/llm.asm",
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly.",
    "url": "https://github.com/alesha-pro/llm.asm",
-   "stars": 3072,
+   "stars": 3421,
    "topics": [
     "모델릴리스"
    ],
@@ -1355,7 +1123,7 @@
    "title": "nexu-io/opengame",
    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full",
    "url": "https://github.com/nexu-io/opengame",
-   "stars": 3023,
+   "stars": 3254,
    "topics": [
     "모델릴리스",
     "에이전트"
@@ -1368,7 +1136,7 @@
    "title": "DeadInternetStudios/100x-engineer-skill",
    "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-   "stars": 1836,
+   "stars": 2114,
    "topics": [],
    "story_key": "gh:deadinternetstudios/100x-engineer-skill",
    "one_line": "전 Cursor 엔지니어가 만든 스킬로, 프롬프트를 형식 검증된 프로덕션 수준 코드로 바꾸는 도구입니다."
@@ -1378,7 +1146,7 @@
    "title": "ZigZagBoi1/ScarlettPort",
    "desc": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your ",
    "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-   "stars": 1596,
+   "stars": 1668,
    "topics": [
     "인프라·칩"
    ],
@@ -1764,16 +1532,16 @@
   }
  ],
  "enriched": true,
- "enriched_at": "2026-11-29 03:36",
+ "enriched_at": "2026-11-29 13:54",
  "enriched_by": "claude-haiku-5-5",
  "enrich_usage": {
-  "calls": 2,
-  "in": 9853,
-  "out": 843,
+  "calls": 0,
+  "in": 0,
+  "out": 0,
   "refusal": 0,
   "fail": 0,
   "model": "claude-haiku-5-5",
-  "items": 1,
-  "cost_usd": 0.00141
+  "items": 0,
+  "cost_usd": 0.0
  }
 }
