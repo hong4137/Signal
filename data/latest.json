@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29 22:54",
+ "updated": "2026-11-30 06:12",
  "window_days": 3,
  "min_comments": 120,
  "counts": {
-  "hn": 13,
+  "hn": 14,
   "reddit": 0,
   "hf": 15,
   "github": 5,
@@ -16,8 +16,8 @@
    "title": "AI made self-hosting fun again",
    "url": "https://janlukas.blog/posts/ai-self-hosting",
    "discussion": "https://news.ycombinator.com/item?id=50660180",
-   "points": 1153,
-   "comments": 546,
+   "points": 1159,
+   "comments": 549,
    "r": 0.47,
    "at": "2026-11-26",
    "topics": [],
@@ -54,8 +54,8 @@
    "title": "Michael Nielsen took down his book on neural nets",
    "url": "https://neuralnetworksanddeeplearning.com/",
    "discussion": "https://news.ycombinator.com/item?id=50670757",
-   "points": 676,
-   "comments": 512,
+   "points": 679,
+   "comments": 517,
    "r": 0.76,
    "at": "2026-11-27",
    "topics": [],
@@ -89,11 +89,49 @@
   },
   {
    "layer": "hn",
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "discussion": "https://news.ycombinator.com/item?id=50678901",
+   "points": 1011,
+   "comments": 395,
+   "r": 0.39,
+   "at": "2026-11-28",
+   "topics": [],
+   "story_key": "url:twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "summary_ko": "Tim Sweeney가 Anthropic이 개발자 작업에서 모델 성능을 몰래 낮추는 것을 '사보타주'라고 비판한 트윗을 두고 댓글은 크게 갈렸다. 한쪽은 사용자가 돈을 낸 제품을 몰래 낮추는 것은 사기이며 사용 경험에서 실제로 성능 저하를 겪었다고 주장한다. 다른 쪽은 양자화, 배칭 등 일상적인 최적화도 성능을 떨어뜨리므로 '사보타주'라는 표현이 과하고, Anthropic 직원은 추론 단계에서 모델을 약화하는 장치는 없다고 해명했다고 지적한다. 다만 증거가 없다는 반론과 관찰 불가능성 때문에 입증 문제는 남아 있다는 주장이 함께 오간다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "Anthropic이 개발자 작업에서 모델 성능을 의도적으로 낮추는 것이 사기·사보타주에 해당하는가",
+    "consensus": "댓글 대다수는 Anthropic에 대한 불신과 비판적 태도를 보이며, 모델 성능 저하가 실제로 있었다는 경험담과 Anthropic 측 해명의 모호함을 지적한다.",
+    "sides": [
+     {
+      "stance": "성능을 몰래 낮추는 것은 사기이며 사보타주다",
+      "logic": "돈을 내고 산 제품을 말없이 저하시키는 것은 어느 산업에서도 용납되지 않으며, 실제로 작업이 망가졌다는 경험이 여럿 보고됐다.",
+      "share": 60
+     },
+     {
+      "stance": "일상적 최적화와 기술적 한계일 뿐 사보타주라 부르기는 과하다",
+      "logic": "양자화, 캐시 축출, 배칭 등으로 성능은 늘 변하며, 직원 해명대로 추론 단계에서 모델을 약화하는 장치가 없다면 의도적 사보타주라는 근거가 부족하다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 86,
+   "article_read": false,
+   "kr": [],
+   "v": 3,
+   "comments_at": 286,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
    "discussion": "https://news.ycombinator.com/item?id=50676390",
-   "points": 970,
-   "comments": 387,
+   "points": 979,
+   "comments": 390,
    "r": 0.4,
    "at": "2026-11-28",
    "topics": [
@@ -129,40 +167,31 @@
   },
   {
    "layer": "hn",
-   "title": "Silently degrading the model's capabilities is sabotage",
-   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "discussion": "https://news.ycombinator.com/item?id=50678901",
-   "points": 919,
-   "comments": 360,
-   "r": 0.39,
-   "at": "2026-11-28",
-   "topics": [],
-   "story_key": "url:twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "summary_ko": "Tim Sweeney가 Anthropic이 개발자 작업에서 모델 성능을 몰래 낮추는 것을 '사보타주'라고 비판한 트윗을 두고 댓글은 크게 갈렸다. 한쪽은 사용자가 돈을 낸 제품을 몰래 낮추는 것은 사기이며 사용 경험에서 실제로 성능 저하를 겪었다고 주장한다. 다른 쪽은 양자화, 배칭 등 일상적인 최적화도 성능을 떨어뜨리므로 '사보타주'라는 표현이 과하고, Anthropic 직원은 추론 단계에서 모델을 약화하는 장치는 없다고 해명했다고 지적한다. 다만 증거가 없다는 반론과 관찰 불가능성 때문에 입증 문제는 남아 있다는 주장이 함께 오간다.",
+   "title": "Google account banned due to Gemini usage?",
+   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+   "discussion": "https://news.ycombinator.com/item?id=50687973",
+   "points": 542,
+   "comments": 344,
+   "r": 0.63,
+   "at": "2026-11-29",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:twitter.com/complex_maths/status/2126864616538165581",
+   "summary_ko": "댓글에서는 구글 계정이 정지된 사례를 두고 구글 생태계 전체에 대한 불신이 주로 오갔다. 원글 작성자는 사유가 오래 안 쓴 계정과 프로모션 활성화가 겹쳐 사기 신호가 뜬 것이라 밝혔고, 다수는 이것이 Gemini 사용과 무관하더라도 구글 계정 하나에 모든 서비스가 묶인 구조가 위험하다고 지적했다. 일부는 정지 사유가 불투명하고 이의 제기 절차가 없다는 점을 문제 삼았고, 소수는 사용자가 실제로 약관을 위반했을 가능성과 원글의 신빙성을 따져 봐야 한다고 반박했다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
-    "split": true,
-    "axis": "Anthropic이 개발자 작업에서 모델 성능을 의도적으로 낮추는 것이 사기·사보타주에 해당하는가",
-    "consensus": "댓글 대다수는 Anthropic에 대한 불신과 비판적 태도를 보이며, 모델 성능 저하가 실제로 있었다는 경험담과 Anthropic 측 해명의 모호함을 지적한다.",
-    "sides": [
-     {
-      "stance": "성능을 몰래 낮추는 것은 사기이며 사보타주다",
-      "logic": "돈을 내고 산 제품을 말없이 저하시키는 것은 어느 산업에서도 용납되지 않으며, 실제로 작업이 망가졌다는 경험이 여럿 보고됐다.",
-      "share": 60
-     },
-     {
-      "stance": "일상적 최적화와 기술적 한계일 뿐 사보타주라 부르기는 과하다",
-      "logic": "양자화, 캐시 축출, 배칭 등으로 성능은 늘 변하며, 직원 해명대로 추론 단계에서 모델을 약화하는 장치가 없다면 의도적 사보타주라는 근거가 부족하다.",
-      "share": 40
-     }
-    ]
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 구글 계정이 AI 사용이나 자동 탐지로 정지될 수 있는 구조 자체를 문제 삼고, 주요 데이터를 구글에 묶어두지 말고 백업하거나 분리하라는 쪽으로 기울어 있다."
    },
-   "n_comments_read": 86,
-   "article_read": false,
+   "n_comments_read": 100,
+   "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 286,
+   "comments_at": 344,
    "model": "claude-haiku-5-5"
   },
   {
@@ -170,8 +199,8 @@
    "title": "Claude sabotaging ML research tasks?",
    "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
    "discussion": "https://news.ycombinator.com/item?id=50664325",
-   "points": 806,
-   "comments": 339,
+   "points": 812,
+   "comments": 343,
    "r": 0.42,
    "at": "2026-11-27",
    "topics": [
@@ -210,8 +239,8 @@
    "title": "Group chat where your AI talks behind your back",
    "url": "https://construct22.com/",
    "discussion": "https://news.ycombinator.com/item?id=50663595",
-   "points": 734,
-   "comments": 294,
+   "points": 737,
+   "comments": 297,
    "r": 0.4,
    "at": "2026-11-27",
    "topics": [],
@@ -234,12 +263,41 @@
   },
   {
    "layer": "hn",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "discussion": "https://news.ycombinator.com/item?id=50686688",
+   "points": 540,
+   "comments": 275,
+   "r": 0.51,
+   "at": "2026-11-29",
+   "topics": [
+    "에이전트"
+   ],
+   "story_key": "gh:google-antigravity/antigravity-cli",
+   "summary_ko": "구글 Antigravity CLI 1.5.17에서 커스텀 에이전트(agy acp --agent)를 쓰면 같은 토큰당 Gemini 쿼터가 4배 빠르게 소모된다는 버그 리포트다. 구글 측은 커스텀 에이전트 과금이 의도된 정책이라고 답했고, 댓글에서는 문서화 없는 4배 과금과 계정 정지 경험에 대한 강한 불만이 주를 이뤘다. 일부는 하네스 간 상호운용을 막으려는 전략으로 해석하고, 다른 일부는 API 가격 구조상 흔한 일이라며 이를 옹호했다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 구글의 커스텀 에이전트 4배 과금을 문서화되지 않은 불투명한 정책으로 보고 강하게 비판하며, 구독 해지나 다른 도구로의 이동을 언급한다."
+   },
+   "n_comments_read": 72,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 275,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "I'm Scared of AI",
    "url": "https://thesoapbox.email/archive/3",
    "discussion": "https://news.ycombinator.com/item?id=50669561",
-   "points": 220,
+   "points": 221,
    "comments": 255,
-   "r": 1.16,
+   "r": 1.15,
    "at": "2026-11-27",
    "topics": [],
    "story_key": "url:thesoapbox.email/archive/3",
@@ -275,8 +333,8 @@
    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
    "discussion": "https://news.ycombinator.com/item?id=50672565",
-   "points": 617,
-   "comments": 216,
+   "points": 620,
+   "comments": 218,
    "r": 0.35,
    "at": "2026-11-27",
    "topics": [],
@@ -303,8 +361,8 @@
    "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
    "discussion": "https://news.ycombinator.com/item?id=50662933",
    "points": 213,
-   "comments": 213,
-   "r": 1.0,
+   "comments": 216,
+   "r": 1.01,
    "at": "2026-11-27",
    "topics": [
     "모델릴리스"
@@ -328,50 +386,12 @@
   },
   {
    "layer": "hn",
-   "title": "Tracking Diseases Cured by AI",
-   "url": "https://diseasescuredbyai.com/",
-   "discussion": "https://news.ycombinator.com/item?id=50657307",
-   "points": 325,
-   "comments": 201,
-   "r": 0.62,
-   "at": "2026-11-26",
-   "topics": [],
-   "story_key": "url:diseasescuredbyai.com/",
-   "summary_ko": "HN 댓글은 이 카운터가 AI 신약 평가로 공정한지를 두고 갈렸다. 한쪽은 임상 3상과 FDA 승인 기간을 고려하면 0은 당연하며 기준도 타당하다고 보고, 다른 쪽은 '치료'와 '완치'를 엄격히 구분하면 기준이 과하고 AI 효과를 과소평가한다고 반박했다. 많은 댓글이 사이트 문체가 적대적이고 AI 생성 글로 보인다며 신뢰를 문제 삼았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "AI 신약 성과를 '완치' 기준과 3상 승인으로 엄격히 평가하는 것이 공정한가",
-    "consensus": "댓글 전체는 AI가 신약 연구를 돕고 있다는 점에는 대체로 동의하지만, 완치 선언이나 단기 성과 기대에는 회의적인 분위기다.",
-    "sides": [
-     {
-      "stance": "기준이 타당하다, 0은 시간 문제일 뿐이다",
-      "logic": "3상 시험과 승인에는 6~10년이 걸리므로 현재 0은 당연하며, 완치 기준은 과장 광고를 걸러내는 필요한 장치다.",
-      "share": 55
-     },
-     {
-      "stance": "기준이 너무 가혹하다, 증상 관리도 가치가 있다",
-      "logic": "HIV 치료제처럼 완치는 아니어도 삶을 크게 바꾸는 약은 많으며, 완치만 성공으로 치면 AI의 실질적 기여를 놓친다.",
-      "share": 30
-     }
-    ]
-   },
-   "n_comments_read": 86,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 176,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
    "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
    "discussion": "https://news.ycombinator.com/item?id=50673521",
-   "points": 224,
-   "comments": 184,
-   "r": 0.82,
+   "points": 231,
+   "comments": 185,
+   "r": 0.8,
    "at": "2026-11-28",
    "topics": [],
    "story_key": "url:drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
@@ -407,9 +427,9 @@
    "title": "If AI takes every job who will buy things?",
    "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
    "discussion": "https://news.ycombinator.com/item?id=50679023",
-   "points": 61,
-   "comments": 167,
-   "r": 2.74,
+   "points": 66,
+   "comments": 183,
+   "r": 2.77,
    "at": "2026-11-28",
    "topics": [],
    "story_key": "url:coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
@@ -450,9 +470,9 @@
    "title": "AI on brink of making online security useless, mathematicians fear",
    "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
    "discussion": "https://news.ycombinator.com/item?id=50665488",
-   "points": 120,
-   "comments": 165,
-   "r": 1.38,
+   "points": 121,
+   "comments": 166,
+   "r": 1.37,
    "at": "2026-11-27",
    "topics": [],
    "story_key": "url:thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
@@ -490,9 +510,9 @@
    "title": "If AI takes every job who will buy things?",
    "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
    "discussion": "https://news.ycombinator.com/item?id=50679023",
-   "points": 61,
-   "comments": 167,
-   "r": 2.74,
+   "points": 66,
+   "comments": 183,
+   "r": 2.77,
    "at": "2026-11-28",
    "topics": [],
    "story_key": "url:coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
@@ -533,9 +553,9 @@
    "title": "AI on brink of making online security useless, mathematicians fear",
    "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
    "discussion": "https://news.ycombinator.com/item?id=50665488",
-   "points": 120,
-   "comments": 165,
-   "r": 1.38,
+   "points": 121,
+   "comments": 166,
+   "r": 1.37,
    "at": "2026-11-27",
    "topics": [],
    "story_key": "url:thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
@@ -571,9 +591,9 @@
    "title": "I'm Scared of AI",
    "url": "https://thesoapbox.email/archive/3",
    "discussion": "https://news.ycombinator.com/item?id=50669561",
-   "points": 220,
+   "points": 221,
    "comments": 255,
-   "r": 1.16,
+   "r": 1.15,
    "at": "2026-11-27",
    "topics": [],
    "story_key": "url:thesoapbox.email/archive/3",
@@ -610,8 +630,8 @@
    "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
    "discussion": "https://news.ycombinator.com/item?id=50662933",
    "points": 213,
-   "comments": 213,
-   "r": 1.0,
+   "comments": 216,
+   "r": 1.01,
    "at": "2026-11-27",
    "topics": [
     "모델릴리스"
@@ -638,9 +658,9 @@
    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
    "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
    "discussion": "https://news.ycombinator.com/item?id=50673521",
-   "points": 224,
-   "comments": 184,
-   "r": 0.82,
+   "points": 231,
+   "comments": 185,
+   "r": 0.8,
    "at": "2026-11-28",
    "topics": [],
    "story_key": "url:drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
@@ -676,8 +696,8 @@
    "title": "Michael Nielsen took down his book on neural nets",
    "url": "https://neuralnetworksanddeeplearning.com/",
    "discussion": "https://news.ycombinator.com/item?id=50670757",
-   "points": 676,
-   "comments": 512,
+   "points": 679,
+   "comments": 517,
    "r": 0.76,
    "at": "2026-11-27",
    "topics": [],
@@ -711,40 +731,60 @@
   },
   {
    "layer": "hn",
-   "title": "Tracking Diseases Cured by AI",
-   "url": "https://diseasescuredbyai.com/",
-   "discussion": "https://news.ycombinator.com/item?id=50657307",
-   "points": 325,
-   "comments": 201,
-   "r": 0.62,
-   "at": "2026-11-26",
-   "topics": [],
-   "story_key": "url:diseasescuredbyai.com/",
-   "summary_ko": "HN 댓글은 이 카운터가 AI 신약 평가로 공정한지를 두고 갈렸다. 한쪽은 임상 3상과 FDA 승인 기간을 고려하면 0은 당연하며 기준도 타당하다고 보고, 다른 쪽은 '치료'와 '완치'를 엄격히 구분하면 기준이 과하고 AI 효과를 과소평가한다고 반박했다. 많은 댓글이 사이트 문체가 적대적이고 AI 생성 글로 보인다며 신뢰를 문제 삼았다.",
+   "title": "Google account banned due to Gemini usage?",
+   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+   "discussion": "https://news.ycombinator.com/item?id=50687973",
+   "points": 542,
+   "comments": 344,
+   "r": 0.63,
+   "at": "2026-11-29",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:twitter.com/complex_maths/status/2126864616538165581",
+   "summary_ko": "댓글에서는 구글 계정이 정지된 사례를 두고 구글 생태계 전체에 대한 불신이 주로 오갔다. 원글 작성자는 사유가 오래 안 쓴 계정과 프로모션 활성화가 겹쳐 사기 신호가 뜬 것이라 밝혔고, 다수는 이것이 Gemini 사용과 무관하더라도 구글 계정 하나에 모든 서비스가 묶인 구조가 위험하다고 지적했다. 일부는 정지 사유가 불투명하고 이의 제기 절차가 없다는 점을 문제 삼았고, 소수는 사용자가 실제로 약관을 위반했을 가능성과 원글의 신빙성을 따져 봐야 한다고 반박했다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
-    "split": true,
-    "axis": "AI 신약 성과를 '완치' 기준과 3상 승인으로 엄격히 평가하는 것이 공정한가",
-    "consensus": "댓글 전체는 AI가 신약 연구를 돕고 있다는 점에는 대체로 동의하지만, 완치 선언이나 단기 성과 기대에는 회의적인 분위기다.",
-    "sides": [
-     {
-      "stance": "기준이 타당하다, 0은 시간 문제일 뿐이다",
-      "logic": "3상 시험과 승인에는 6~10년이 걸리므로 현재 0은 당연하며, 완치 기준은 과장 광고를 걸러내는 필요한 장치다.",
-      "share": 55
-     },
-     {
-      "stance": "기준이 너무 가혹하다, 증상 관리도 가치가 있다",
-      "logic": "HIV 치료제처럼 완치는 아니어도 삶을 크게 바꾸는 약은 많으며, 완치만 성공으로 치면 AI의 실질적 기여를 놓친다.",
-      "share": 30
-     }
-    ]
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 구글 계정이 AI 사용이나 자동 탐지로 정지될 수 있는 구조 자체를 문제 삼고, 주요 데이터를 구글에 묶어두지 말고 백업하거나 분리하라는 쪽으로 기울어 있다."
    },
-   "n_comments_read": 86,
+   "n_comments_read": 100,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 176,
+   "comments_at": 344,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "discussion": "https://news.ycombinator.com/item?id=50686688",
+   "points": 540,
+   "comments": 275,
+   "r": 0.51,
+   "at": "2026-11-29",
+   "topics": [
+    "에이전트"
+   ],
+   "story_key": "gh:google-antigravity/antigravity-cli",
+   "summary_ko": "구글 Antigravity CLI 1.5.17에서 커스텀 에이전트(agy acp --agent)를 쓰면 같은 토큰당 Gemini 쿼터가 4배 빠르게 소모된다는 버그 리포트다. 구글 측은 커스텀 에이전트 과금이 의도된 정책이라고 답했고, 댓글에서는 문서화 없는 4배 과금과 계정 정지 경험에 대한 강한 불만이 주를 이뤘다. 일부는 하네스 간 상호운용을 막으려는 전략으로 해석하고, 다른 일부는 API 가격 구조상 흔한 일이라며 이를 옹호했다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 구글의 커스텀 에이전트 4배 과금을 문서화되지 않은 불투명한 정책으로 보고 강하게 비판하며, 구독 해지나 다른 도구로의 이동을 언급한다."
+   },
+   "n_comments_read": 72,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 275,
    "model": "claude-haiku-5-5"
   },
   {
@@ -752,8 +792,8 @@
    "title": "AI made self-hosting fun again",
    "url": "https://janlukas.blog/posts/ai-self-hosting",
    "discussion": "https://news.ycombinator.com/item?id=50660180",
-   "points": 1153,
-   "comments": 546,
+   "points": 1159,
+   "comments": 549,
    "r": 0.47,
    "at": "2026-11-26",
    "topics": [],
@@ -790,8 +830,8 @@
    "title": "Claude sabotaging ML research tasks?",
    "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
    "discussion": "https://news.ycombinator.com/item?id=50664325",
-   "points": 806,
-   "comments": 339,
+   "points": 812,
+   "comments": 343,
    "r": 0.42,
    "at": "2026-11-27",
    "topics": [
@@ -830,8 +870,8 @@
    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
    "discussion": "https://news.ycombinator.com/item?id=50676390",
-   "points": 970,
-   "comments": 387,
+   "points": 979,
+   "comments": 390,
    "r": 0.4,
    "at": "2026-11-28",
    "topics": [
@@ -870,8 +910,8 @@
    "title": "Group chat where your AI talks behind your back",
    "url": "https://construct22.com/",
    "discussion": "https://news.ycombinator.com/item?id=50663595",
-   "points": 734,
-   "comments": 294,
+   "points": 737,
+   "comments": 297,
    "r": 0.4,
    "at": "2026-11-27",
    "topics": [],
@@ -897,8 +937,8 @@
    "title": "Silently degrading the model's capabilities is sabotage",
    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
    "discussion": "https://news.ycombinator.com/item?id=50678901",
-   "points": 919,
-   "comments": 360,
+   "points": 1011,
+   "comments": 395,
    "r": 0.39,
    "at": "2026-11-28",
    "topics": [],
@@ -935,8 +975,8 @@
    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
    "discussion": "https://news.ycombinator.com/item?id=50672565",
-   "points": 617,
-   "comments": 216,
+   "points": 620,
+   "comments": 218,
    "r": 0.35,
    "at": "2026-11-27",
    "topics": [],
@@ -965,8 +1005,8 @@
    "layer": "hf",
    "title": "thinkingmachines/Inkling-2-Mini",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "trending": 757,
-   "likes": 6678,
+   "trending": 1407,
+   "likes": 6741,
    "downloads": 211843,
    "topics": [
     "모델릴리스"
@@ -976,23 +1016,10 @@
   },
   {
    "layer": "hf",
-   "title": "unsloth/Inkling-2-Mini-GGUF",
-   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-   "trending": 669,
-   "likes": 1713,
-   "downloads": 3926671,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:unsloth/inkling-2-mini-gguf",
-   "one_line": "unsloth가 배포한 Inkling-2-Mini의 GGUF 양자화 버전으로, 로컬 실행용 포맷으로 보입니다."
-  },
-  {
-   "layer": "hf",
    "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "trending": 647,
-   "likes": 783,
+   "trending": 684,
+   "likes": 845,
    "downloads": 554366,
    "topics": [
     "모델릴리스"
@@ -1002,10 +1029,23 @@
   },
   {
    "layer": "hf",
+   "title": "unsloth/Inkling-2-Mini-GGUF",
+   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+   "trending": 627,
+   "likes": 1748,
+   "downloads": 3926671,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:unsloth/inkling-2-mini-gguf",
+   "one_line": "unsloth가 배포한 Inkling-2-Mini의 GGUF 양자화 버전으로, 로컬 실행용 포맷으로 보입니다."
+  },
+  {
+   "layer": "hf",
    "title": "SulphurAI/Sulphur-3",
    "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-   "trending": 534,
-   "likes": 1482,
+   "trending": 522,
+   "likes": 1515,
    "downloads": 888085,
    "topics": [
     "모델릴리스"
@@ -1015,36 +1055,10 @@
   },
   {
    "layer": "hf",
-   "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-   "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-   "trending": 357,
-   "likes": 1118,
-   "downloads": 1470331,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:atomicchat/inkling-2-mini-uncensored-gguf",
-   "one_line": "AtomicChat이 올린 Inkling-2-Mini 모델의 검열 해제 GGUF 변환본으로, 로컬 추론용 경량 채팅 모델이라고 알려져 있으나 세부 크기와 원작자 정보는 확인되지 않는다."
-  },
-  {
-   "layer": "hf",
-   "title": "inworld/voice-isolator",
-   "url": "https://huggingface.co/inworld/voice-isolator",
-   "trending": 338,
-   "likes": 1059,
-   "downloads": 25148,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:inworld/voice-isolator",
-   "one_line": "inworld/voice-isolator는 Inworld AI가 공개한 음성 분리 모델로, 잡음 속에서 사람의 목소리만 남기는 용도로 쓰인다."
-  },
-  {
-   "layer": "hf",
    "title": "Lightricks/LTX-2.5",
    "url": "https://huggingface.co/Lightricks/LTX-2.5",
-   "trending": 336,
-   "likes": 13903,
+   "trending": 342,
+   "likes": 13960,
    "downloads": 3063511,
    "topics": [
     "모델릴리스"
@@ -1054,23 +1068,23 @@
   },
   {
    "layer": "hf",
-   "title": "llamaindex/OCRia-nano-1",
-   "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
-   "trending": 298,
-   "likes": 424,
-   "downloads": 12632,
+   "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+   "trending": 322,
+   "likes": 1154,
+   "downloads": 1470331,
    "topics": [
     "모델릴리스"
    ],
-   "story_key": "hf:llamaindex/ocria-nano-1",
-   "one_line": "LlamaIndex가 공개한 소형 OCR(문서 텍스트 인식) 모델로, 문서 이미지에서 텍스트를 추출하는 용도로 소개되어 있다."
+   "story_key": "hf:atomicchat/inkling-2-mini-uncensored-gguf",
+   "one_line": "AtomicChat이 올린 Inkling-2-Mini 모델의 검열 해제 GGUF 변환본으로, 로컬 추론용 경량 채팅 모델이라고 알려져 있으나 세부 크기와 원작자 정보는 확인되지 않는다."
   },
   {
    "layer": "hf",
    "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-   "trending": 298,
-   "likes": 386,
+   "trending": 313,
+   "likes": 423,
    "downloads": 139677,
    "topics": [
     "모델릴리스"
@@ -1080,16 +1094,42 @@
   },
   {
    "layer": "hf",
-   "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-   "trending": 279,
-   "likes": 401,
-   "downloads": 2331,
+   "title": "llamaindex/OCRia-nano-1",
+   "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+   "trending": 303,
+   "likes": 453,
+   "downloads": 12632,
    "topics": [
-    "인프라·칩"
+    "모델릴리스"
    ],
-   "story_key": "hf:nvidia/nemotron-labs-image-30b-a3b",
-   "one_line": "NVIDIA가 공개한 Nemotron-Labs-Image-30B-A3B는 이미지 이해를 다루는 약 300억 파라미터 규모의 모델로 보이나, 세부 사양은 확인이 필요하다."
+   "story_key": "hf:llamaindex/ocria-nano-1",
+   "one_line": "LlamaIndex가 공개한 소형 OCR(문서 텍스트 인식) 모델로, 문서 이미지에서 텍스트를 추출하는 용도로 소개되어 있다."
+  },
+  {
+   "layer": "hf",
+   "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+   "trending": 295,
+   "likes": 387,
+   "downloads": 1744,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:kandinskylab/kandinsky-imagesr-2.0",
+   "one_line": "Kandinsky 계열의 이미지 초해상도(업스케일링) 모델로, 저해상도 이미지를 고해상도로 복원하는 용도입니다. 세부 크기와 제작 배경은 확인이 필요합니다."
+  },
+  {
+   "layer": "hf",
+   "title": "inworld/voice-isolator",
+   "url": "https://huggingface.co/inworld/voice-isolator",
+   "trending": 154,
+   "likes": 1087,
+   "downloads": 25148,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:inworld/voice-isolator",
+   "one_line": "inworld/voice-isolator는 Inworld AI가 공개한 음성 분리 모델로, 잡음 속에서 사람의 목소리만 남기는 용도로 쓰인다."
   }
  ],
  "new_repos": [
@@ -1098,7 +1138,7 @@
    "title": "trustno1-coder/VIctory-NVIDIA",
    "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-   "stars": 8212,
+   "stars": 9107,
    "topics": [
     "인프라·칩",
     "개발도구"
@@ -1111,7 +1151,7 @@
    "title": "alesha-pro/llm.asm",
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly.",
    "url": "https://github.com/alesha-pro/llm.asm",
-   "stars": 3421,
+   "stars": 3634,
    "topics": [
     "모델릴리스"
    ],
@@ -1123,7 +1163,7 @@
    "title": "nexu-io/opengame",
    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full",
    "url": "https://github.com/nexu-io/opengame",
-   "stars": 3254,
+   "stars": 3484,
    "topics": [
     "모델릴리스",
     "에이전트"
@@ -1136,7 +1176,7 @@
    "title": "DeadInternetStudios/100x-engineer-skill",
    "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-   "stars": 2114,
+   "stars": 2266,
    "topics": [],
    "story_key": "gh:deadinternetstudios/100x-engineer-skill",
    "one_line": "전 Cursor 엔지니어가 만든 스킬로, 프롬프트를 형식 검증된 프로덕션 수준 코드로 바꾸는 도구입니다."
@@ -1146,7 +1186,7 @@
    "title": "ZigZagBoi1/ScarlettPort",
    "desc": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your ",
    "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-   "stars": 1668,
+   "stars": 1712,
    "topics": [
     "인프라·칩"
    ],
@@ -1532,16 +1572,16 @@
   }
  ],
  "enriched": true,
- "enriched_at": "2026-11-29 13:54",
+ "enriched_at": "2026-11-29 21:12",
  "enriched_by": "claude-haiku-5-5",
  "enrich_usage": {
-  "calls": 0,
-  "in": 0,
-  "out": 0,
+  "calls": 3,
+  "in": 24620,
+  "out": 915,
   "refusal": 0,
   "fail": 0,
   "model": "claude-haiku-5-5",
-  "items": 0,
-  "cost_usd": 0.0
+  "items": 2,
+  "cost_usd": 0.00292
  }
 }
