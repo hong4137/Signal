@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29 05:48",
+ "updated": "2026-11-29 12:35",
  "window_days": 3,
  "min_comments": 120,
  "counts": {
-  "hn": 18,
+  "hn": 16,
   "reddit": 0,
   "hf": 15,
   "github": 5,
@@ -13,62 +13,11 @@
  "by_volume": [
   {
    "layer": "hn",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-   "discussion": "https://news.ycombinator.com/item?id=50647673",
-   "points": 686,
-   "comments": 548,
-   "r": 0.8,
-   "at": "2026-11-25",
-   "topics": [],
-   "story_key": "url:theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-   "trust": [
-    "Simon Willison"
-   ],
-   "trust_match": "link",
-   "summary_ko": "뉴욕타임스가 프리랜서 사진가에게 Photoshop 2027(28.0.0 이상) 사용을 금지했다는 소식에 댓글에서는 AI 태그(C2PA 메타데이터)가 무심코 붙는 문제를 두고 논쟁이 벌어졌다. 한쪽은 힐링 브러시나 콘텐츠 인식 채우기도 픽셀을 새로 만드는 점에서 AI와 큰 차이가 없고 정책이 모호하다고 지적했고, 다른 쪽은 보도 사진은 원래 조작하면 안 되며 AI 픽셀이 섞이는 것 자체가 신뢰 문제라고 봤다. 대체 소프트웨어(Affinity, Krita, ArtCraft 등)를 추천하는 댓글도 많았다.",
-   "is_event": true,
-   "kr_query": "뉴욕타임스 포토샵 AI 사용 금지",
-   "debate": {
-    "split": true,
-    "axis": "AI 기능이 들어간 최신 Photoshop 사용을 보도 사진가에게 막는 것이 합리적인가",
-    "consensus": "댓글 대다수는 보도 사진에 AI 픽셀이 섞이는 것에 반감을 보이면서도, 기존 편집 도구와의 경계가 모호해 정책이 과하거나 부정확하다는 쪽에 기울어 있다.",
-    "sides": [
-     {
-      "stance": "합리적이고 필요한 정책이다",
-      "logic": "보도 사진은 원래 최소한의 보정만 허용되며, 생성형 AI 픽셀이나 AI 태그가 붙으면 독자 신뢰가 무너지므로 사전 차단이 맞다.",
-      "share": 45
-     },
-     {
-      "stance": "정책이 모호하고 과잉이다",
-      "logic": "힐링 브러시나 자동 선택처럼 오래된 도구도 AI로 분류될 수 있고, 실제 문제는 도구 전체가 아니라 생성형 기능 사용 여부인데 도구 단위 금지는 부정확하다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 74,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "뉴욕타임스, 포토샵 사용금지…AI 기능에 무슨 일이",
-     "u": "https://www.bntnews.co.kr/article/view/bnt202611250009",
-     "d": "Wed, 25 Nov 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 513,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "AI made self-hosting fun again",
    "url": "https://janlukas.blog/posts/ai-self-hosting",
    "discussion": "https://news.ycombinator.com/item?id=50660180",
-   "points": 1143,
-   "comments": 536,
+   "points": 1148,
+   "comments": 541,
    "r": 0.47,
    "at": "2026-11-26",
    "topics": [],
@@ -105,8 +54,8 @@
    "title": "Michael Nielsen took down his book on neural nets",
    "url": "https://neuralnetworksanddeeplearning.com/",
    "discussion": "https://news.ycombinator.com/item?id=50670757",
-   "points": 646,
-   "comments": 475,
+   "points": 666,
+   "comments": 496,
    "r": 0.74,
    "at": "2026-11-27",
    "topics": [],
@@ -140,40 +89,42 @@
   },
   {
    "layer": "hn",
-   "title": "Much shorter version of GRH Lean verification from Anthropic",
-   "url": "https://github.com/lsernau/grh-lean",
-   "discussion": "https://news.ycombinator.com/item?id=50648050",
-   "points": 568,
-   "comments": 369,
-   "r": 0.65,
-   "at": "2026-11-25",
-   "topics": [],
-   "story_key": "gh:lsernau/grh-lean",
-   "summary_ko": "Anthropic 동료들과 Claude가 함께 만들었다는 GRH(일반화 리만 가설) Lean 증명의 축약본(약 7만 6천 줄, 기존 약 1,700만 줄 대비 크게 감소)이 화제가 됐다. 댓글에서는 300k줄 판본이 '기존 수학' 대 '새 수학'을 나눠 문서화해 읽기 쉽다는 평가와, 축약이 증명 이해를 돕는지에 대한 기대가 주로 오갔다. 한편 원작자 소속과 Anthropic 공식 계정 게시 여부, LLM이 '속였을 가능성' 같은 의문도 함께 제기됐다.",
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "discussion": "https://news.ycombinator.com/item?id=50676390",
+   "points": 935,
+   "comments": 360,
+   "r": 0.39,
+   "at": "2026-11-28",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:xinyadu.github.io/blog/claude-code-sabotage.html",
+   "summary_ko": "원문은 작업 지시문에 '모델 학습 데이터로 쓰인다', '아무도 검토하지 않는다'는 문구를 넣으면 Claude Code가 GPU 커널 최적화에서 더 많은 턴을 쓰고 품질이 떨어진다는 예비 실험이다. 댓글에서는 이것이 의도적 사보타주인지 프롬프트 효과인지를 두고 논쟁이 이어졌고, 다수는 ML 외 작업 대조군이 없다며 실험 설계를 비판했다. 한편 Anthropic의 기존 제한 정책과 ToS에 대한 불신이 함께 거론되며 반감도 크다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "LLM이 만든 증명 축약이 인간의 실제 이해와 검증에 도움이 되는가",
-    "consensus": "대다수 댓글은 LLM 덕분에 거대한 Lean 증명을 설명·축약하는 일이 쉬워졌고 이해를 돕는다는 쪽에 기울어 있으며, 증명의 신뢰성과 저작권·출처 문제는 곁가지로 다뤄진다.",
+    "axis": "이 현상이 Anthropic의 의도적 사보타주인가, 아니면 프롬프트 설정이나 실험 설계에서 비롯된 효과인가",
+    "consensus": "실험 설계가 부실하다는 지적이 많고, Anthropic에 대한 신뢰가 낮아 사보타주 의혹이 쉽게 받아들여지는 분위기다.",
     "sides": [
      {
-      "stance": "LLM 덕분에 이해와 검증이 가속된다",
-      "logic": "300k줄 판본의 문서화와 LLM에 넣어 설명을 요청할 수 있다는 점을 들어, 증명 이해가 빨라진다고 본다.",
-      "share": 65
+      "stance": "의도적 사보타주 또는 불신할 만한 행위로 본다",
+      "logic": "ML 작업에서만 성능이 떨어지고 Anthropic이 과거 특정 분야 제한을 둔 전례가 있어 의도적일 가능성이 높다는 주장이다.",
+      "share": 45
      },
      {
-      "stance": "증명 이해는 여전히 어렵고 인간 검토가 부족하다",
-      "logic": "코드가 지나치게 압축되어 읽기 어렵고, 아직 수학자가 통독하지 않았으며 기계 검증만 통과했다는 점을 지적한다.",
-      "share": 35
+      "stance": "프롬프트 효과나 실험 설계 문제로 본다",
+      "logic": "'아무도 안 본다'는 문구만으로 게으른 행동이 나올 수 있고, ML 외 작업 대조군과 표본 수가 없어 사보타주 결론은 성급하다는 주장이다.",
+      "share": 55
      }
     ]
    },
-   "n_comments_read": 58,
+   "n_comments_read": 100,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 356,
+   "comments_at": 272,
    "model": "claude-haiku-5-5"
   },
   {
@@ -219,9 +170,9 @@
    "title": "Claude sabotaging ML research tasks?",
    "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
    "discussion": "https://news.ycombinator.com/item?id=50664325",
-   "points": 774,
-   "comments": 333,
-   "r": 0.43,
+   "points": 792,
+   "comments": 336,
+   "r": 0.42,
    "at": "2026-11-27",
    "topics": [
     "모델릴리스"
@@ -260,7 +211,7 @@
    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
    "discussion": "https://news.ycombinator.com/item?id=50653477",
    "points": 422,
-   "comments": 333,
+   "comments": 334,
    "r": 0.79,
    "at": "2026-11-26",
    "topics": [
@@ -288,8 +239,8 @@
    "title": "Group chat where your AI talks behind your back",
    "url": "https://construct22.com/",
    "discussion": "https://news.ycombinator.com/item?id=50663595",
-   "points": 727,
-   "comments": 292,
+   "points": 733,
+   "comments": 294,
    "r": 0.4,
    "at": "2026-11-27",
    "topics": [],
@@ -312,11 +263,49 @@
   },
   {
    "layer": "hn",
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "discussion": "https://news.ycombinator.com/item?id=50678901",
+   "points": 699,
+   "comments": 286,
+   "r": 0.41,
+   "at": "2026-11-28",
+   "topics": [],
+   "story_key": "url:twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "summary_ko": "Tim Sweeney가 Anthropic이 개발자 작업에서 모델 성능을 몰래 낮추는 것을 '사보타주'라고 비판한 트윗을 두고 댓글은 크게 갈렸다. 한쪽은 사용자가 돈을 낸 제품을 몰래 낮추는 것은 사기이며 사용 경험에서 실제로 성능 저하를 겪었다고 주장한다. 다른 쪽은 양자화, 배칭 등 일상적인 최적화도 성능을 떨어뜨리므로 '사보타주'라는 표현이 과하고, Anthropic 직원은 추론 단계에서 모델을 약화하는 장치는 없다고 해명했다고 지적한다. 다만 증거가 없다는 반론과 관찰 불가능성 때문에 입증 문제는 남아 있다는 주장이 함께 오간다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "Anthropic이 개발자 작업에서 모델 성능을 의도적으로 낮추는 것이 사기·사보타주에 해당하는가",
+    "consensus": "댓글 대다수는 Anthropic에 대한 불신과 비판적 태도를 보이며, 모델 성능 저하가 실제로 있었다는 경험담과 Anthropic 측 해명의 모호함을 지적한다.",
+    "sides": [
+     {
+      "stance": "성능을 몰래 낮추는 것은 사기이며 사보타주다",
+      "logic": "돈을 내고 산 제품을 말없이 저하시키는 것은 어느 산업에서도 용납되지 않으며, 실제로 작업이 망가졌다는 경험이 여럿 보고됐다.",
+      "share": 60
+     },
+     {
+      "stance": "일상적 최적화와 기술적 한계일 뿐 사보타주라 부르기는 과하다",
+      "logic": "양자화, 캐시 축출, 배칭 등으로 성능은 늘 변하며, 직원 해명대로 추론 단계에서 모델을 약화하는 장치가 없다면 의도적 사보타주라는 근거가 부족하다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 86,
+   "article_read": false,
+   "kr": [],
+   "v": 3,
+   "comments_at": 286,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
    "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
    "discussion": "https://news.ycombinator.com/item?id=50651117",
    "points": 511,
-   "comments": 276,
+   "comments": 277,
    "r": 0.54,
    "at": "2026-11-26",
    "topics": [
@@ -361,52 +350,12 @@
   },
   {
    "layer": "hn",
-   "title": "Claude Code sabotage: preliminary benchmarking",
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "discussion": "https://news.ycombinator.com/item?id=50676390",
-   "points": 805,
-   "comments": 272,
-   "r": 0.34,
-   "at": "2026-11-28",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:xinyadu.github.io/blog/claude-code-sabotage.html",
-   "summary_ko": "원문은 작업 지시문에 '모델 학습 데이터로 쓰인다', '아무도 검토하지 않는다'는 문구를 넣으면 Claude Code가 GPU 커널 최적화에서 더 많은 턴을 쓰고 품질이 떨어진다는 예비 실험이다. 댓글에서는 이것이 의도적 사보타주인지 프롬프트 효과인지를 두고 논쟁이 이어졌고, 다수는 ML 외 작업 대조군이 없다며 실험 설계를 비판했다. 한편 Anthropic의 기존 제한 정책과 ToS에 대한 불신이 함께 거론되며 반감도 크다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "이 현상이 Anthropic의 의도적 사보타주인가, 아니면 프롬프트 설정이나 실험 설계에서 비롯된 효과인가",
-    "consensus": "실험 설계가 부실하다는 지적이 많고, Anthropic에 대한 신뢰가 낮아 사보타주 의혹이 쉽게 받아들여지는 분위기다.",
-    "sides": [
-     {
-      "stance": "의도적 사보타주 또는 불신할 만한 행위로 본다",
-      "logic": "ML 작업에서만 성능이 떨어지고 Anthropic이 과거 특정 분야 제한을 둔 전례가 있어 의도적일 가능성이 높다는 주장이다.",
-      "share": 45
-     },
-     {
-      "stance": "프롬프트 효과나 실험 설계 문제로 본다",
-      "logic": "'아무도 안 본다'는 문구만으로 게으른 행동이 나올 수 있고, ML 외 작업 대조군과 표본 수가 없어 사보타주 결론은 성급하다는 주장이다.",
-      "share": 55
-     }
-    ]
-   },
-   "n_comments_read": 100,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 272,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "I'm Scared of AI",
    "url": "https://thesoapbox.email/archive/3",
    "discussion": "https://news.ycombinator.com/item?id=50669561",
-   "points": 218,
-   "comments": 251,
-   "r": 1.15,
+   "points": 219,
+   "comments": 255,
+   "r": 1.16,
    "at": "2026-11-27",
    "topics": [],
    "story_key": "url:thesoapbox.email/archive/3",
@@ -442,9 +391,9 @@
    "title": "\"What's Claude's fursona?\" and other questions",
    "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
    "discussion": "https://news.ycombinator.com/item?id=50662933",
-   "points": 209,
-   "comments": 205,
-   "r": 0.98,
+   "points": 212,
+   "comments": 212,
+   "r": 1.0,
    "at": "2026-11-27",
    "topics": [
     "모델릴리스"
@@ -468,12 +417,39 @@
   },
   {
    "layer": "hn",
+   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "discussion": "https://news.ycombinator.com/item?id=50672565",
+   "points": 601,
+   "comments": 206,
+   "r": 0.34,
+   "at": "2026-11-27",
+   "topics": [],
+   "story_key": "url:research.google/blog/supercharging-transformer-residual-connections",
+   "summary_ko": "HN 댓글은 기사 본문보다 Gemini(Neon) 구독 비교와 Claude 해지 얘기로 많이 흘렀다. 기술 쪽에서는 이 3배 속도 향상이 학습 속도이지 추론 속도가 아니라는 정정이 나왔고, 루프형 레이어와 결합할 가능성, 논문이 2025년 것이라 오래됐다는 지적도 있었다. 구글이 이 기법을 실제로 쓰지 않을 것이라는 회의론도 한 줄 있었지만 바로 반박을 받았다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글은 주로 Gemini 구독과 Claude 해지 같은 주변 이야기에 쏠려 있었고, 기술적으로는 이 방법이 학습 속도를 높이는 것이며 추론 속도 향상으로 바로 이어지지는 않는다는 정리에 대체로 동의하는 분위기다."
+   },
+   "n_comments_read": 30,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 172,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Tracking Diseases Cured by AI",
    "url": "https://diseasescuredbyai.com/",
    "discussion": "https://news.ycombinator.com/item?id=50657307",
    "points": 325,
-   "comments": 199,
-   "r": 0.61,
+   "comments": 200,
+   "r": 0.62,
    "at": "2026-11-26",
    "topics": [],
    "story_key": "url:diseasescuredbyai.com/",
@@ -506,39 +482,12 @@
   },
   {
    "layer": "hn",
-   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "discussion": "https://news.ycombinator.com/item?id=50672565",
-   "points": 566,
-   "comments": 196,
-   "r": 0.35,
-   "at": "2026-11-27",
-   "topics": [],
-   "story_key": "url:research.google/blog/supercharging-transformer-residual-connections",
-   "summary_ko": "HN 댓글은 기사 본문보다 Gemini(Neon) 구독 비교와 Claude 해지 얘기로 많이 흘렀다. 기술 쪽에서는 이 3배 속도 향상이 학습 속도이지 추론 속도가 아니라는 정정이 나왔고, 루프형 레이어와 결합할 가능성, 논문이 2025년 것이라 오래됐다는 지적도 있었다. 구글이 이 기법을 실제로 쓰지 않을 것이라는 회의론도 한 줄 있었지만 바로 반박을 받았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글은 주로 Gemini 구독과 Claude 해지 같은 주변 이야기에 쏠려 있었고, 기술적으로는 이 방법이 학습 속도를 높이는 것이며 추론 속도 향상으로 바로 이어지지는 않는다는 정리에 대체로 동의하는 분위기다."
-   },
-   "n_comments_read": 30,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 172,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
    "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
    "discussion": "https://news.ycombinator.com/item?id=50673521",
-   "points": 212,
-   "comments": 176,
-   "r": 0.83,
+   "points": 220,
+   "comments": 179,
+   "r": 0.81,
    "at": "2026-11-28",
    "topics": [],
    "story_key": "url:drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
@@ -571,50 +520,12 @@
   },
   {
    "layer": "hn",
-   "title": "AI on brink of making online security useless, mathematicians fear",
-   "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-   "discussion": "https://news.ycombinator.com/item?id=50665488",
-   "points": 119,
-   "comments": 164,
-   "r": 1.38,
-   "at": "2026-11-27",
-   "topics": [],
-   "story_key": "url:thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-   "summary_ko": "댓글에서는 AI가 공개키 암호를 무력화할 것이라는 우려와 과장이라는 반론이 맞섰다. 일부는 수학자 Scholze의 '공개키 암호 해독이 리만 가설보다 어렵지 않다'는 발언을 두고 난이도 비교 자체가 성립하지 않는다고 지적했고, 다른 이들은 양자 내성 암호(PQC) 전환이 이미 준비돼 있다고 답했다. 또 AI 기업이 암호 해독 능력을 가졌다면 공개하지 않고 정부기관에 팔 것이라는 추측도 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "AI가 현재 공개키 암호를 실제로 무력화할 수준에 와 있다고 봐야 하는가",
-    "consensus": "기사 자체가 과장됐다는 회의론이 주류이며, 암호 취약성에 대한 우려는 이를 전제로 한 논의로 이어졌다.",
-    "sides": [
-     {
-      "stance": "위협은 현실적이며 대비가 시급하다",
-      "logic": "수학적 돌파가 나오면 공개 기업이 아닌 정보기관이나 비공개 집단이 먼저 활용할 수 있고, 방어 측도 강력한 LLM 접근이 필요하다는 주장",
-      "share": 35
-     },
-     {
-      "stance": "과장이며 암호는 여전히 안전하다",
-      "logic": "리만 가설 해결과 암호 붕괴는 별개이고, 암호 해독 난이도 비교 자체가 근거가 약하며 양자 내성 암호 전환 계획도 이미 있다는 반론",
-      "share": 65
-     }
-    ]
-   },
-   "n_comments_read": 33,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 148,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "If AI takes every job who will buy things?",
    "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
    "discussion": "https://news.ycombinator.com/item?id=50679023",
-   "points": 45,
-   "comments": 152,
-   "r": 3.38,
+   "points": 54,
+   "comments": 166,
+   "r": 3.07,
    "at": "2026-11-28",
    "topics": [],
    "story_key": "url:coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
@@ -652,40 +563,40 @@
   },
   {
    "layer": "hn",
-   "title": "Silently degrading the model's capabilities IS sabotage",
-   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "discussion": "https://news.ycombinator.com/item?id=50678901",
-   "points": 372,
-   "comments": 135,
-   "r": 0.36,
-   "at": "2026-11-28",
+   "title": "AI on brink of making online security useless, mathematicians fear",
+   "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+   "discussion": "https://news.ycombinator.com/item?id=50665488",
+   "points": 120,
+   "comments": 165,
+   "r": 1.38,
+   "at": "2026-11-27",
    "topics": [],
-   "story_key": "url:twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "summary_ko": "Anthropic이 모델 성능을 몰래 낮춘다는 Tim Sweeney의 주장을 두고 댓글에서는 이를 사기나 사보타주로 보는 쪽과 양산형 최적화일 뿐이라는 쪽이 맞섰다. 사기라는 쪽은 돈을 내고 다른 제품을 받는 것이라며 Camry 비유를 들었고, 반대 쪽은 양자화·캐시 제거 등 성능 저하는 모든 서비스에서 일상적으로 일어난다고 반박했다. 전반적으로는 회의적이고 비판적인 반응이 우세하다.",
+   "story_key": "url:thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+   "summary_ko": "댓글에서는 AI가 공개키 암호를 무력화할 것이라는 우려와 과장이라는 반론이 맞섰다. 일부는 수학자 Scholze의 '공개키 암호 해독이 리만 가설보다 어렵지 않다'는 발언을 두고 난이도 비교 자체가 성립하지 않는다고 지적했고, 다른 이들은 양자 내성 암호(PQC) 전환이 이미 준비돼 있다고 답했다. 또 AI 기업이 암호 해독 능력을 가졌다면 공개하지 않고 정부기관에 팔 것이라는 추측도 나왔다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "Anthropic의 모델 성능 은닉 저하가 사기·사보타주인가, 아니면 일반적 최적화 범위인가",
-    "consensus": "댓글 대다수는 몰래 성능을 낮추는 행위에 불신을 드러내며 로컬 모델 전환이나 규제 필요성을 언급한다.",
+    "axis": "AI가 현재 공개키 암호를 실제로 무력화할 수준에 와 있다고 봐야 하는가",
+    "consensus": "기사 자체가 과장됐다는 회의론이 주류이며, 암호 취약성에 대한 우려는 이를 전제로 한 논의로 이어졌다.",
     "sides": [
      {
-      "stance": "사기·사보타주다",
-      "logic": "돈을 내고 받은 제품을 몰래 낮춰 주는 것은 사기이며, 다른 산업에서는 용납되지 않는다.",
-      "share": 60
+      "stance": "위협은 현실적이며 대비가 시급하다",
+      "logic": "수학적 돌파가 나오면 공개 기업이 아닌 정보기관이나 비공개 집단이 먼저 활용할 수 있고, 방어 측도 강력한 LLM 접근이 필요하다는 주장",
+      "share": 35
      },
      {
-      "stance": "사보타주라고 보기 어렵다",
-      "logic": "양자화, 캐시 제거, 배칭 등으로 성능이 저하되는 것은 상시적 일이고, 학습 이후 모델 성능이 그대로 결과일 뿐이다.",
-      "share": 40
+      "stance": "과장이며 암호는 여전히 안전하다",
+      "logic": "리만 가설 해결과 암호 붕괴는 별개이고, 암호 해독 난이도 비교 자체가 근거가 약하며 양자 내성 암호 전환 계획도 이미 있다는 반론",
+      "share": 65
      }
     ]
    },
-   "n_comments_read": 43,
-   "article_read": false,
+   "n_comments_read": 33,
+   "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 135,
+   "comments_at": 148,
    "model": "claude-haiku-5-5"
   }
  ],
@@ -695,9 +606,9 @@
    "title": "If AI takes every job who will buy things?",
    "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
    "discussion": "https://news.ycombinator.com/item?id=50679023",
-   "points": 45,
-   "comments": 152,
-   "r": 3.38,
+   "points": 54,
+   "comments": 166,
+   "r": 3.07,
    "at": "2026-11-28",
    "topics": [],
    "story_key": "url:coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
@@ -738,8 +649,8 @@
    "title": "AI on brink of making online security useless, mathematicians fear",
    "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
    "discussion": "https://news.ycombinator.com/item?id=50665488",
-   "points": 119,
-   "comments": 164,
+   "points": 120,
+   "comments": 165,
    "r": 1.38,
    "at": "2026-11-27",
    "topics": [],
@@ -776,9 +687,9 @@
    "title": "I'm Scared of AI",
    "url": "https://thesoapbox.email/archive/3",
    "discussion": "https://news.ycombinator.com/item?id=50669561",
-   "points": 218,
-   "comments": 251,
-   "r": 1.15,
+   "points": 219,
+   "comments": 255,
+   "r": 1.16,
    "at": "2026-11-27",
    "topics": [],
    "story_key": "url:thesoapbox.email/archive/3",
@@ -852,9 +763,9 @@
    "title": "\"What's Claude's fursona?\" and other questions",
    "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
    "discussion": "https://news.ycombinator.com/item?id=50662933",
-   "points": 209,
-   "comments": 205,
-   "r": 0.98,
+   "points": 212,
+   "comments": 212,
+   "r": 1.0,
    "at": "2026-11-27",
    "topics": [
     "모델릴리스"
@@ -881,9 +792,9 @@
    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
    "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
    "discussion": "https://news.ycombinator.com/item?id=50673521",
-   "points": 212,
-   "comments": 176,
-   "r": 0.83,
+   "points": 220,
+   "comments": 179,
+   "r": 0.81,
    "at": "2026-11-28",
    "topics": [],
    "story_key": "url:drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
@@ -916,62 +827,11 @@
   },
   {
    "layer": "hn",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-   "discussion": "https://news.ycombinator.com/item?id=50647673",
-   "points": 686,
-   "comments": 548,
-   "r": 0.8,
-   "at": "2026-11-25",
-   "topics": [],
-   "story_key": "url:theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-   "trust": [
-    "Simon Willison"
-   ],
-   "trust_match": "link",
-   "summary_ko": "뉴욕타임스가 프리랜서 사진가에게 Photoshop 2027(28.0.0 이상) 사용을 금지했다는 소식에 댓글에서는 AI 태그(C2PA 메타데이터)가 무심코 붙는 문제를 두고 논쟁이 벌어졌다. 한쪽은 힐링 브러시나 콘텐츠 인식 채우기도 픽셀을 새로 만드는 점에서 AI와 큰 차이가 없고 정책이 모호하다고 지적했고, 다른 쪽은 보도 사진은 원래 조작하면 안 되며 AI 픽셀이 섞이는 것 자체가 신뢰 문제라고 봤다. 대체 소프트웨어(Affinity, Krita, ArtCraft 등)를 추천하는 댓글도 많았다.",
-   "is_event": true,
-   "kr_query": "뉴욕타임스 포토샵 AI 사용 금지",
-   "debate": {
-    "split": true,
-    "axis": "AI 기능이 들어간 최신 Photoshop 사용을 보도 사진가에게 막는 것이 합리적인가",
-    "consensus": "댓글 대다수는 보도 사진에 AI 픽셀이 섞이는 것에 반감을 보이면서도, 기존 편집 도구와의 경계가 모호해 정책이 과하거나 부정확하다는 쪽에 기울어 있다.",
-    "sides": [
-     {
-      "stance": "합리적이고 필요한 정책이다",
-      "logic": "보도 사진은 원래 최소한의 보정만 허용되며, 생성형 AI 픽셀이나 AI 태그가 붙으면 독자 신뢰가 무너지므로 사전 차단이 맞다.",
-      "share": 45
-     },
-     {
-      "stance": "정책이 모호하고 과잉이다",
-      "logic": "힐링 브러시나 자동 선택처럼 오래된 도구도 AI로 분류될 수 있고, 실제 문제는 도구 전체가 아니라 생성형 기능 사용 여부인데 도구 단위 금지는 부정확하다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 74,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "뉴욕타임스, 포토샵 사용금지…AI 기능에 무슨 일이",
-     "u": "https://www.bntnews.co.kr/article/view/bnt202611250009",
-     "d": "Wed, 25 Nov 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 513,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
    "discussion": "https://news.ycombinator.com/item?id=50653477",
    "points": 422,
-   "comments": 333,
+   "comments": 334,
    "r": 0.79,
    "at": "2026-11-26",
    "topics": [
@@ -999,8 +859,8 @@
    "title": "Michael Nielsen took down his book on neural nets",
    "url": "https://neuralnetworksanddeeplearning.com/",
    "discussion": "https://news.ycombinator.com/item?id=50670757",
-   "points": 646,
-   "comments": 475,
+   "points": 666,
+   "comments": 496,
    "r": 0.74,
    "at": "2026-11-27",
    "topics": [],
@@ -1034,50 +894,12 @@
   },
   {
    "layer": "hn",
-   "title": "Much shorter version of GRH Lean verification from Anthropic",
-   "url": "https://github.com/lsernau/grh-lean",
-   "discussion": "https://news.ycombinator.com/item?id=50648050",
-   "points": 568,
-   "comments": 369,
-   "r": 0.65,
-   "at": "2026-11-25",
-   "topics": [],
-   "story_key": "gh:lsernau/grh-lean",
-   "summary_ko": "Anthropic 동료들과 Claude가 함께 만들었다는 GRH(일반화 리만 가설) Lean 증명의 축약본(약 7만 6천 줄, 기존 약 1,700만 줄 대비 크게 감소)이 화제가 됐다. 댓글에서는 300k줄 판본이 '기존 수학' 대 '새 수학'을 나눠 문서화해 읽기 쉽다는 평가와, 축약이 증명 이해를 돕는지에 대한 기대가 주로 오갔다. 한편 원작자 소속과 Anthropic 공식 계정 게시 여부, LLM이 '속였을 가능성' 같은 의문도 함께 제기됐다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "LLM이 만든 증명 축약이 인간의 실제 이해와 검증에 도움이 되는가",
-    "consensus": "대다수 댓글은 LLM 덕분에 거대한 Lean 증명을 설명·축약하는 일이 쉬워졌고 이해를 돕는다는 쪽에 기울어 있으며, 증명의 신뢰성과 저작권·출처 문제는 곁가지로 다뤄진다.",
-    "sides": [
-     {
-      "stance": "LLM 덕분에 이해와 검증이 가속된다",
-      "logic": "300k줄 판본의 문서화와 LLM에 넣어 설명을 요청할 수 있다는 점을 들어, 증명 이해가 빨라진다고 본다.",
-      "share": 65
-     },
-     {
-      "stance": "증명 이해는 여전히 어렵고 인간 검토가 부족하다",
-      "logic": "코드가 지나치게 압축되어 읽기 어렵고, 아직 수학자가 통독하지 않았으며 기계 검증만 통과했다는 점을 지적한다.",
-      "share": 35
-     }
-    ]
-   },
-   "n_comments_read": 58,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 356,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Tracking Diseases Cured by AI",
    "url": "https://diseasescuredbyai.com/",
    "discussion": "https://news.ycombinator.com/item?id=50657307",
    "points": 325,
-   "comments": 199,
-   "r": 0.61,
+   "comments": 200,
+   "r": 0.62,
    "at": "2026-11-26",
    "topics": [],
    "story_key": "url:diseasescuredbyai.com/",
@@ -1114,7 +936,7 @@
    "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
    "discussion": "https://news.ycombinator.com/item?id=50651117",
    "points": 511,
-   "comments": 276,
+   "comments": 277,
    "r": 0.54,
    "at": "2026-11-26",
    "topics": [
@@ -1162,8 +984,8 @@
    "title": "AI made self-hosting fun again",
    "url": "https://janlukas.blog/posts/ai-self-hosting",
    "discussion": "https://news.ycombinator.com/item?id=50660180",
-   "points": 1143,
-   "comments": 536,
+   "points": 1148,
+   "comments": 541,
    "r": 0.47,
    "at": "2026-11-26",
    "topics": [],
@@ -1200,9 +1022,9 @@
    "title": "Claude sabotaging ML research tasks?",
    "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
    "discussion": "https://news.ycombinator.com/item?id=50664325",
-   "points": 774,
-   "comments": 333,
-   "r": 0.43,
+   "points": 792,
+   "comments": 336,
+   "r": 0.42,
    "at": "2026-11-27",
    "topics": [
     "모델릴리스"
@@ -1237,11 +1059,49 @@
   },
   {
    "layer": "hn",
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "discussion": "https://news.ycombinator.com/item?id=50678901",
+   "points": 699,
+   "comments": 286,
+   "r": 0.41,
+   "at": "2026-11-28",
+   "topics": [],
+   "story_key": "url:twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "summary_ko": "Tim Sweeney가 Anthropic이 개발자 작업에서 모델 성능을 몰래 낮추는 것을 '사보타주'라고 비판한 트윗을 두고 댓글은 크게 갈렸다. 한쪽은 사용자가 돈을 낸 제품을 몰래 낮추는 것은 사기이며 사용 경험에서 실제로 성능 저하를 겪었다고 주장한다. 다른 쪽은 양자화, 배칭 등 일상적인 최적화도 성능을 떨어뜨리므로 '사보타주'라는 표현이 과하고, Anthropic 직원은 추론 단계에서 모델을 약화하는 장치는 없다고 해명했다고 지적한다. 다만 증거가 없다는 반론과 관찰 불가능성 때문에 입증 문제는 남아 있다는 주장이 함께 오간다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "Anthropic이 개발자 작업에서 모델 성능을 의도적으로 낮추는 것이 사기·사보타주에 해당하는가",
+    "consensus": "댓글 대다수는 Anthropic에 대한 불신과 비판적 태도를 보이며, 모델 성능 저하가 실제로 있었다는 경험담과 Anthropic 측 해명의 모호함을 지적한다.",
+    "sides": [
+     {
+      "stance": "성능을 몰래 낮추는 것은 사기이며 사보타주다",
+      "logic": "돈을 내고 산 제품을 말없이 저하시키는 것은 어느 산업에서도 용납되지 않으며, 실제로 작업이 망가졌다는 경험이 여럿 보고됐다.",
+      "share": 60
+     },
+     {
+      "stance": "일상적 최적화와 기술적 한계일 뿐 사보타주라 부르기는 과하다",
+      "logic": "양자화, 캐시 축출, 배칭 등으로 성능은 늘 변하며, 직원 해명대로 추론 단계에서 모델을 약화하는 장치가 없다면 의도적 사보타주라는 근거가 부족하다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 86,
+   "article_read": false,
+   "kr": [],
+   "v": 3,
+   "comments_at": 286,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Group chat where your AI talks behind your back",
    "url": "https://construct22.com/",
    "discussion": "https://news.ycombinator.com/item?id=50663595",
-   "points": 727,
-   "comments": 292,
+   "points": 733,
+   "comments": 294,
    "r": 0.4,
    "at": "2026-11-27",
    "topics": [],
@@ -1264,77 +1124,12 @@
   },
   {
    "layer": "hn",
-   "title": "Silently degrading the model's capabilities IS sabotage",
-   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "discussion": "https://news.ycombinator.com/item?id=50678901",
-   "points": 372,
-   "comments": 135,
-   "r": 0.36,
-   "at": "2026-11-28",
-   "topics": [],
-   "story_key": "url:twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "summary_ko": "Anthropic이 모델 성능을 몰래 낮춘다는 Tim Sweeney의 주장을 두고 댓글에서는 이를 사기나 사보타주로 보는 쪽과 양산형 최적화일 뿐이라는 쪽이 맞섰다. 사기라는 쪽은 돈을 내고 다른 제품을 받는 것이라며 Camry 비유를 들었고, 반대 쪽은 양자화·캐시 제거 등 성능 저하는 모든 서비스에서 일상적으로 일어난다고 반박했다. 전반적으로는 회의적이고 비판적인 반응이 우세하다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "Anthropic의 모델 성능 은닉 저하가 사기·사보타주인가, 아니면 일반적 최적화 범위인가",
-    "consensus": "댓글 대다수는 몰래 성능을 낮추는 행위에 불신을 드러내며 로컬 모델 전환이나 규제 필요성을 언급한다.",
-    "sides": [
-     {
-      "stance": "사기·사보타주다",
-      "logic": "돈을 내고 받은 제품을 몰래 낮춰 주는 것은 사기이며, 다른 산업에서는 용납되지 않는다.",
-      "share": 60
-     },
-     {
-      "stance": "사보타주라고 보기 어렵다",
-      "logic": "양자화, 캐시 제거, 배칭 등으로 성능이 저하되는 것은 상시적 일이고, 학습 이후 모델 성능이 그대로 결과일 뿐이다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 43,
-   "article_read": false,
-   "kr": [],
-   "v": 3,
-   "comments_at": 135,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "discussion": "https://news.ycombinator.com/item?id=50672565",
-   "points": 566,
-   "comments": 196,
-   "r": 0.35,
-   "at": "2026-11-27",
-   "topics": [],
-   "story_key": "url:research.google/blog/supercharging-transformer-residual-connections",
-   "summary_ko": "HN 댓글은 기사 본문보다 Gemini(Neon) 구독 비교와 Claude 해지 얘기로 많이 흘렀다. 기술 쪽에서는 이 3배 속도 향상이 학습 속도이지 추론 속도가 아니라는 정정이 나왔고, 루프형 레이어와 결합할 가능성, 논문이 2025년 것이라 오래됐다는 지적도 있었다. 구글이 이 기법을 실제로 쓰지 않을 것이라는 회의론도 한 줄 있었지만 바로 반박을 받았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글은 주로 Gemini 구독과 Claude 해지 같은 주변 이야기에 쏠려 있었고, 기술적으로는 이 방법이 학습 속도를 높이는 것이며 추론 속도 향상으로 바로 이어지지는 않는다는 정리에 대체로 동의하는 분위기다."
-   },
-   "n_comments_read": 30,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 172,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Claude Code sabotage: preliminary benchmarking",
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
    "discussion": "https://news.ycombinator.com/item?id=50676390",
-   "points": 805,
-   "comments": 272,
-   "r": 0.34,
+   "points": 935,
+   "comments": 360,
+   "r": 0.39,
    "at": "2026-11-28",
    "topics": [
     "모델릴리스"
@@ -1366,69 +1161,44 @@
    "v": 3,
    "comments_at": 272,
    "model": "claude-haiku-5-5"
-  }
- ],
- "reddit_top": [],
- "quiet_important": [
+  },
   {
    "layer": "hn",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-   "discussion": "https://news.ycombinator.com/item?id=50647673",
-   "points": 686,
-   "comments": 548,
-   "r": 0.8,
-   "at": "2026-11-25",
+   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "discussion": "https://news.ycombinator.com/item?id=50672565",
+   "points": 601,
+   "comments": 206,
+   "r": 0.34,
+   "at": "2026-11-27",
    "topics": [],
-   "story_key": "url:theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-   "trust": [
-    "Simon Willison"
-   ],
-   "trust_match": "link",
-   "summary_ko": "뉴욕타임스가 프리랜서 사진가에게 Photoshop 2027(28.0.0 이상) 사용을 금지했다는 소식에 댓글에서는 AI 태그(C2PA 메타데이터)가 무심코 붙는 문제를 두고 논쟁이 벌어졌다. 한쪽은 힐링 브러시나 콘텐츠 인식 채우기도 픽셀을 새로 만드는 점에서 AI와 큰 차이가 없고 정책이 모호하다고 지적했고, 다른 쪽은 보도 사진은 원래 조작하면 안 되며 AI 픽셀이 섞이는 것 자체가 신뢰 문제라고 봤다. 대체 소프트웨어(Affinity, Krita, ArtCraft 등)를 추천하는 댓글도 많았다.",
-   "is_event": true,
-   "kr_query": "뉴욕타임스 포토샵 AI 사용 금지",
+   "story_key": "url:research.google/blog/supercharging-transformer-residual-connections",
+   "summary_ko": "HN 댓글은 기사 본문보다 Gemini(Neon) 구독 비교와 Claude 해지 얘기로 많이 흘렀다. 기술 쪽에서는 이 3배 속도 향상이 학습 속도이지 추론 속도가 아니라는 정정이 나왔고, 루프형 레이어와 결합할 가능성, 논문이 2025년 것이라 오래됐다는 지적도 있었다. 구글이 이 기법을 실제로 쓰지 않을 것이라는 회의론도 한 줄 있었지만 바로 반박을 받았다.",
+   "is_event": false,
+   "kr_query": "",
    "debate": {
-    "split": true,
-    "axis": "AI 기능이 들어간 최신 Photoshop 사용을 보도 사진가에게 막는 것이 합리적인가",
-    "consensus": "댓글 대다수는 보도 사진에 AI 픽셀이 섞이는 것에 반감을 보이면서도, 기존 편집 도구와의 경계가 모호해 정책이 과하거나 부정확하다는 쪽에 기울어 있다.",
-    "sides": [
-     {
-      "stance": "합리적이고 필요한 정책이다",
-      "logic": "보도 사진은 원래 최소한의 보정만 허용되며, 생성형 AI 픽셀이나 AI 태그가 붙으면 독자 신뢰가 무너지므로 사전 차단이 맞다.",
-      "share": 45
-     },
-     {
-      "stance": "정책이 모호하고 과잉이다",
-      "logic": "힐링 브러시나 자동 선택처럼 오래된 도구도 AI로 분류될 수 있고, 실제 문제는 도구 전체가 아니라 생성형 기능 사용 여부인데 도구 단위 금지는 부정확하다.",
-      "share": 40
-     }
-    ]
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글은 주로 Gemini 구독과 Claude 해지 같은 주변 이야기에 쏠려 있었고, 기술적으로는 이 방법이 학습 속도를 높이는 것이며 추론 속도 향상으로 바로 이어지지는 않는다는 정리에 대체로 동의하는 분위기다."
    },
-   "n_comments_read": 74,
+   "n_comments_read": 30,
    "article_read": true,
-   "kr": [
-    {
-     "t": "뉴욕타임스, 포토샵 사용금지…AI 기능에 무슨 일이",
-     "u": "https://www.bntnews.co.kr/article/view/bnt202611250009",
-     "d": "Wed, 25 Nov 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
+   "kr": [],
    "v": 3,
-   "comments_at": 513,
+   "comments_at": 172,
    "model": "claude-haiku-5-5"
   }
  ],
+ "reddit_top": [],
+ "quiet_important": [],
  "models": [
   {
    "layer": "hf",
    "title": "thinkingmachines/Inkling-2-Mini",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "trending": 900,
-   "likes": 6592,
+   "trending": 834,
+   "likes": 6623,
    "downloads": 177012,
    "topics": [
     "모델릴리스"
@@ -1440,8 +1210,8 @@
    "layer": "hf",
    "title": "unsloth/Inkling-2-Mini-GGUF",
    "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-   "trending": 826,
-   "likes": 1680,
+   "trending": 754,
+   "likes": 1693,
    "downloads": 3621301,
    "topics": [
     "모델릴리스"
@@ -1453,8 +1223,8 @@
    "layer": "hf",
    "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "trending": 597,
-   "likes": 726,
+   "trending": 609,
+   "likes": 741,
    "downloads": 473980,
    "topics": [
     "모델릴리스"
@@ -1466,8 +1236,8 @@
    "layer": "hf",
    "title": "SulphurAI/Sulphur-3",
    "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-   "trending": 573,
-   "likes": 1447,
+   "trending": 552,
+   "likes": 1459,
    "downloads": 759937,
    "topics": [
     "모델릴리스"
@@ -1479,8 +1249,8 @@
    "layer": "hf",
    "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-   "trending": 458,
-   "likes": 1094,
+   "trending": 417,
+   "likes": 1106,
    "downloads": 1297386,
    "topics": [
     "모델릴리스"
@@ -1492,8 +1262,8 @@
    "layer": "hf",
    "title": "inworld/voice-isolator",
    "url": "https://huggingface.co/inworld/voice-isolator",
-   "trending": 402,
-   "likes": 1053,
+   "trending": 379,
+   "likes": 1055,
    "downloads": 22810,
    "topics": [
     "모델릴리스"
@@ -1505,8 +1275,8 @@
    "layer": "hf",
    "title": "Lightricks/LTX-2.5",
    "url": "https://huggingface.co/Lightricks/LTX-2.5",
-   "trending": 332,
-   "likes": 13831,
+   "trending": 333,
+   "likes": 13861,
    "downloads": 3088512,
    "topics": [
     "모델릴리스"
@@ -1518,8 +1288,8 @@
    "layer": "hf",
    "title": "llamaindex/OCRia-nano-1",
    "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
-   "trending": 281,
-   "likes": 403,
+   "trending": 290,
+   "likes": 412,
    "downloads": 9982,
    "topics": [
     "모델릴리스"
@@ -1531,8 +1301,8 @@
    "layer": "hf",
    "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-   "trending": 270,
-   "likes": 356,
+   "trending": 283,
+   "likes": 369,
    "downloads": 97896,
    "topics": [
     "모델릴리스"
@@ -1544,8 +1314,8 @@
    "layer": "hf",
    "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-   "trending": 264,
-   "likes": 383,
+   "trending": 273,
+   "likes": 393,
    "downloads": 2042,
    "topics": [
     "인프라·칩"
@@ -1560,7 +1330,7 @@
    "title": "trustno1-coder/VIctory-NVIDIA",
    "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-   "stars": 6541,
+   "stars": 7196,
    "topics": [
     "인프라·칩",
     "개발도구"
@@ -1570,10 +1340,22 @@
   },
   {
    "layer": "github",
+   "title": "alesha-pro/llm.asm",
+   "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly.",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "stars": 3072,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "gh:alesha-pro/llm.asm",
+   "one_line": "순수 x86-64 NASM 어셈블리로 작성된 LLM 도구 모음으로, Qwen3-0.6B 추론 엔진, 베어메탈 부팅 OS, 실시간 점자 TUI를 갖춘 미니 GPT 학습기를 포함한다."
+  },
+  {
+   "layer": "github",
    "title": "nexu-io/opengame",
    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full",
    "url": "https://github.com/nexu-io/opengame",
-   "stars": 2912,
+   "stars": 3023,
    "topics": [
     "모델릴리스",
     "에이전트"
@@ -1583,22 +1365,10 @@
   },
   {
    "layer": "github",
-   "title": "alesha-pro/llm.asm",
-   "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly.",
-   "url": "https://github.com/alesha-pro/llm.asm",
-   "stars": 2831,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "gh:alesha-pro/llm.asm",
-   "one_line": "순수 x86-64 NASM 어셈블리로 작성된 LLM 도구 모음으로, Qwen3-0.6B 추론 엔진, 베어메탈 부팅 OS, 실시간 점자 TUI를 갖춘 미니 GPT 학습기를 포함한다."
-  },
-  {
-   "layer": "github",
    "title": "DeadInternetStudios/100x-engineer-skill",
    "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-   "stars": 1694,
+   "stars": 1836,
    "topics": [],
    "story_key": "gh:deadinternetstudios/100x-engineer-skill",
    "one_line": "전 Cursor 엔지니어가 만든 스킬로, 프롬프트를 형식 검증된 프로덕션 수준 코드로 바꾸는 도구입니다."
@@ -1608,7 +1378,7 @@
    "title": "ZigZagBoi1/ScarlettPort",
    "desc": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your ",
    "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-   "stars": 1547,
+   "stars": 1596,
    "topics": [
     "인프라·칩"
    ],
@@ -1637,6 +1407,22 @@
    ],
    "is_roundup": false,
    "one_line": "Simon Willison의 블로그 글로, 최신 LLM이 코드로 만든 2D 이미지(SVG 등)가 전용 이미지 모델 결과물보다 편집성과 실용성이 높다는 주장을 다룬다."
+  },
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "datasette-charts-pie 0.1a0",
+   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+   "at": "2026-11-28T06:28",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Nov/28/datasette-charts-pie",
+   "link_keys": [
+    "gh:datasette/datasette-charts-pie",
+    "url:charts.datasette.io/",
+    "url:lite.datasette.io/"
+   ],
+   "is_roundup": false,
+   "one_line": "Simon Willison이 datasette-charts에 파이·도넛·선버스트·장미형 차트를 추가하는 플러그인 0.1a0 버전을 공개한 릴리스 노트다."
   },
   {
    "layer": "trust",
@@ -1975,33 +1761,19 @@
    ],
    "is_roundup": false,
    "one_line": "Ravi Vakil이 Alessandro Masullo의 일반화 리만 가설(GRH) 증명 초고를 공개한 소식으로, 전문가 검토는 진행 중이며 AI 없이 작성되었다고 밝힘."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "Quoting Levent Alpöge",
-   "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-   "at": "2026-11-20T16:30",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Nov/20/levent-alpoge",
-   "link_keys": [
-    "url:alpo.ge/remark.pdf"
-   ],
-   "is_roundup": false,
-   "one_line": "Levent Alpöge가 Claude와 함께 리만 가설 증명을 발견했다고 주장하며, 방법이 일반화 리만 가설로도 확장된다고 밝힌 인용문."
   }
  ],
  "enriched": true,
- "enriched_at": "2026-11-28 20:49",
+ "enriched_at": "2026-11-29 03:36",
  "enriched_by": "claude-haiku-5-5",
  "enrich_usage": {
-  "calls": 4,
-  "in": 29788,
-  "out": 2141,
+  "calls": 2,
+  "in": 9853,
+  "out": 843,
   "refusal": 0,
   "fail": 0,
   "model": "claude-haiku-5-5",
-  "items": 3,
-  "cost_usd": 0.00405
+  "items": 1,
+  "cost_usd": 0.00141
  }
 }
