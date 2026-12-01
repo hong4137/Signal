@@ -1,66 +1,38 @@
 {
- "generated_at": "2026-12-01T06:23:05+09:00",
- "raw_generated_at": "2026-11-30T02:55:00+09:00",
+ "generated_at": "2026-12-02T06:23:23+09:00",
+ "raw_generated_at": "2026-12-01T07:40:02+09:00",
  "window": {
-  "from": "2026-12-01",
-  "to": "2026-12-11"
+  "from": "2026-12-02",
+  "to": "2026-12-12"
  },
  "events": [
   {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "time": null,
    "region": "KR",
    "category": "경제지표",
-   "title": "11월 수출입동향(산업통상부)",
+   "title": "11월 소비자물가동향(국가데이터처)",
    "importance": 4,
-   "why": "반도체 수출이 이어지는지 보는 월간 핵심 지표",
+   "why": "국내 물가 흐름, 한은 금리 경로를 가늠하는 지표",
    "consensus": null,
    "previous": null,
-   "source": "https://www.motir.go.kr/",
+   "source": "https://www.mods.go.kr/ansk/file/schedule_2026.pdf",
    "verified": true,
-   "note": "여러 매체가 12/1 발표로 보도. 발표 시각은 확인 못 함"
+   "note": "공표일 12/2(수) 국가데이터처 일정표 확인. 시각은 공표 기관 페이지에서 확인 필요"
   },
   {
-   "date": "2026-12-02",
-   "time": "00:00",
+   "date": "2026-12-03",
+   "time": "06:05",
    "region": "US",
-   "category": "경제지표",
-   "title": "미국 10월 구인·이직(JOLTS)",
+   "category": "실적",
+   "title": "세일즈포스 3분기 실적",
    "importance": 3,
-   "why": "고용 둔화인지 가늠하는 재료",
-   "consensus": null,
+   "why": "기업용 AI·소프트웨어 수요를 보는 대형 실적",
+   "consensus": "회사 가이던스 매출 114.2~115.0억달러 · non-GAAP EPS 3.42~3.44달러",
    "previous": null,
-   "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+   "source": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
    "verified": true,
-   "note": "미 동부 12/1 10:00 기준"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "01:30",
-   "region": "GLOBAL",
-   "category": "기업 행사",
-   "title": "AWS re:Invent 기조연설(매트 가먼)",
-   "importance": 3,
-   "why": "클라우드·AI 인프라 투자 방향을 밝히는 무대",
-   "consensus": null,
-   "previous": null,
-   "source": "https://aws.amazon.com/events/reinvent/",
-   "verified": true,
-   "note": "행사 11/30~12/4 라스베이거스. 현지 12/1 08:30~10:30 PT 기준"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "04:00",
-   "region": "US",
-   "category": "기업 행사",
-   "title": "엔비디아 GTC 워싱턴 DC 기조연설(젠슨 황)",
-   "importance": 4,
-   "why": "AI 칩·데이터센터 수요 방향을 가늠하는 무대",
-   "consensus": null,
-   "previous": null,
-   "source": "https://www.nvidia.com/en-us/gtc-dc/attend/",
-   "verified": true,
-   "note": "행사 11/30~12/3. 현지 12/1 14:00 ET 기준"
+   "note": "미 동부 12/2 장 마감 후 발표 기준으로 한국 시각 환산"
   },
   {
    "date": "2026-12-03",
@@ -78,17 +50,45 @@
   },
   {
    "date": "2026-12-04",
+   "time": "00:00",
+   "region": "US",
+   "category": "경제지표",
+   "title": "미국 11월 ISM 서비스업 PMI",
+   "importance": 3,
+   "why": "서비스업 경기 온도를 보는 대표 지표",
+   "consensus": null,
+   "previous": null,
+   "source": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/october/",
+   "verified": true,
+   "note": "미 동부 12/3 10:00 기준(ISM 공식 페이지 확인)"
+  },
+  {
+   "date": "2026-12-04",
    "time": "22:30",
    "region": "US",
    "category": "경제지표",
    "title": "미국 11월 고용보고서(비농업 고용·실업률)",
    "importance": 5,
-   "why": "12월 FOMC 직전에 나오는 가장 큰 고용 지표",
-   "consensus": null,
+   "why": "12월 FOMC 직전 나오는 가장 큰 고용 지표",
+   "consensus": "비농업 고용 예상 약 9만~9.2만명(매체 집계)",
    "previous": null,
    "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
    "verified": true,
-   "note": "미 동부 12/4 08:30 기준. BLS 일정 페이지는 2026-02-18 갱신"
+   "note": "미 동부 12/4 08:30 기준. BLS 공식 일정 확인"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "08:00",
+   "region": "KR",
+   "category": "경제지표",
+   "title": "10월 국제수지(잠정)",
+   "importance": 3,
+   "why": "경상수지 흐름을 보는 월간 지표",
+   "consensus": null,
+   "previous": null,
+   "source": "https://www.bok.or.kr/portal/stats/statsPublictSchdul/listCldr.do?menuNo=200775",
+   "verified": true,
+   "note": "11월분이 아니라 10월분 발표. 한국은행 공표일정표 기준"
   },
   {
    "date": "2026-12-10",
@@ -97,12 +97,40 @@
    "category": "통화정책",
    "title": "FOMC 금리 결정(12월 회의)",
    "importance": 5,
-   "why": "연준 금리 결정과 경제전망 발표, 시장 전체의 변수",
+   "why": "시장이 인상 가능성을 높게 보는 연준 회의",
    "consensus": null,
-   "previous": null,
+   "previous": "기준금리 연 3.75~4.00%",
    "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "verified": true,
-   "note": "12/8~9 회의, 12/9 14:00 ET 성명 기준"
+   "note": "12/8~9 회의, 12/9 미 동부 14:00 성명 기준"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "06:05",
+   "region": "US",
+   "category": "실적",
+   "title": "브로드컴 4분기 실적",
+   "importance": 4,
+   "why": "AI 반도체·네트워킹 수요를 가늠하는 실적",
+   "consensus": "EPS 3.89달러 · 매출 355.9억달러(Finnhub 집계)",
+   "previous": null,
+   "source": "https://investors.broadcom.com/financial-information/financial-news-releases",
+   "verified": true,
+   "note": "12/9 미 동부 장 마감 후 발표(회사 11/9 공지). 회사 가이던스 매출 348억달러와 집계치 차이, 확인 필요"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "06:05",
+   "region": "US",
+   "category": "실적",
+   "title": "어도비 4분기·연간 실적",
+   "importance": 3,
+   "why": "AI 시대 소프트웨어 수요를 보는 실적",
+   "consensus": "EPS 6.33달러 · 매출 68.3억달러(시장 집계)",
+   "previous": null,
+   "source": "https://finance.yahoo.com/markets/stocks/articles/adobe-announce-q4-fy2026-earnings-180000067.html",
+   "verified": true,
+   "note": "12/9 미 동부 장 마감 후 발표(회사 11/30 공지)"
   },
   {
    "date": "2026-12-10",
@@ -116,7 +144,7 @@
    "previous": null,
    "source": "https://www.krx.co.kr/",
    "verified": true,
-   "note": "둘째 목요일 규칙. 블로그·TradingView 2곳 일치. 15:20 마감은 블로그 기준"
+   "note": "둘째 목요일 규칙. 전일 확인분 유지"
   },
   {
    "date": "2026-12-10",
@@ -130,50 +158,38 @@
    "previous": null,
    "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
    "verified": true,
-   "note": "미 동부 12/10 08:30 기준"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "22:30",
-   "region": "US",
-   "category": "경제지표",
-   "title": "미국 주간 신규 실업수당 청구",
-   "importance": 3,
-   "why": "고용시장 체감을 매주 보여 주는 지표",
-   "consensus": null,
-   "previous": null,
-   "source": "https://fred.stlouisfed.org/release?rid=180",
-   "verified": true,
-   "note": "미 동부 12/10 08:30 기준"
+   "note": "미 동부 12/10 08:30 기준. BLS 공식 일정 확인"
   },
   {
    "date": "2026-12-11",
-   "time": "06:05",
+   "time": null,
    "region": "US",
-   "category": "실적",
-   "title": "브로드컴 4분기 실적",
+   "category": "정책",
+   "title": "미 연방정부 예산 시한(셧다운 위기)",
    "importance": 4,
-   "why": "AI 반도체·네트워킹 수요를 가늠하는 실적",
-   "consensus": "EPS 예상 3.89달러 · 매출 예상 355.9억달러",
+   "why": "시한 넘기면 정부 업무 중단, 지표 발표도 영향",
+   "consensus": null,
    "previous": null,
-   "source": "https://finnhub.io/",
+   "source": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/",
    "verified": true,
-   "note": "미국 12/10 장 마감 후 기준(미 동부 16:05). 원자료 날짜는 미국 날짜라 한국 날짜로 옮김"
+   "note": "12/11(금) 안에 예산 통과 못 하면 12/12부터 셧다운 절차(보도 기준)"
   }
  ],
  "notes": [
-  "원자료 묵음 — generated_at 2026-11-30T02:55:00+09:00, 27.4시간 전",
+  "원자료 묵음 — generated_at 2026-12-01T07:40:02+09:00, 22.7시간 전",
+  "원자료 DART 공시 0건 — 공시 날짜 확인 대상 없음",
   "원자료 FRED 'Gross Domestic Product by County'는 국가 GDP가 아니어서 뺌",
-  "미확정으로 뺌: 관세청 12/1~10 수출입 잠정치(12/11 관행, 이번 검색으로 확인 못 함)",
-  "미확정으로 뺌: 오라클 2분기 실적(12/10 추정 보도뿐, 회사 공지 전)",
-  "미확정으로 뺌: 젠슨 황 의회 청문회(날짜 미확인). 연합뉴스 1건의 GTC DC 차질 보도는 다른 기사와 충돌해 쓰지 않음",
-  "미확정으로 뺌: BEA 11월 개인소득·지출 발표일(12/8 또는 12/23 등 스냅샷 엇갈림)",
-  "검색 결과 없음: 정부 반도체·AI 12/1·12/6 발표, 국회 일정, 중국 11월 지표 발표일",
-  "한은: 12월 금통위 결정 없음으로 보이나 출처별 날짜가 엇갈려 한은 공식 일정 재확인 필요",
-  "ECB 12/17, BOJ 12/18은 범위 밖이라 뺌",
-  "DART 원자료 공시 0건. 국내 기업 행사는 매체 1곳뿐이라 뺌(LG화학 12/1~2 도쿄 IR 등)",
-  "원자료 Finnhub 브로드컴 날짜를 미국 날짜에서 한국 날짜 12/11 06:05로 옮김",
-  "확정 가능한 일정이 11건이라 목표 12건에 못 미침(확정된 것만 실음)"
+  "원자료 'AWS re:Invent 기조연설 12/2'는 검색상 12/1 이미 열린 것으로 확인돼 뺌",
+  "원자료 '마벨 실적'은 12/1 발표로 이미 지나 뺌",
+  "원자료 '엔비디아 GTC DC 기조연설 12/2'는 보도에서 젠슨 황 기조연설 불참으로 나와 뺌",
+  "미확정으로 뺌: 관세청 12/1~10 수출입 잠정치(12/11 관행, 발표 전이라 확인 못 함)",
+  "미확정으로 뺌: 오라클 2분기 실적(회사 공지 전, 보도 날짜 12/9·12/10·12/14 엇갈림)",
+  "미확정으로 뺌: 국가데이터처 11월 소비자물가 시각(날짜만 공표 일정표에서 확인)",
+  "미확정으로 뺌: 코리아 테크 페스티벌·컴업(12/9~11, 전문매체 1곳 보도)",
+  "검색 결과 없음: 정부 반도체·AI 12/2·12/7 발표, 국회 일정, 중국 11월 무역지표 날짜, 반도체 관세(232조) 시한",
+  "범위 밖 참고: 국가데이터처 11월 고용 12/16, 미 PPI 12/15, 금통위 다음 1/15(12월 금통위 없음), ECB 12/17, BOJ 12/18, BEA 11월 PCE 12/23",
+  "OPEC+ 12월 회의는 확인 못 함(11/29 회의 결과 미확인)",
+  "Broadcom 실적 — 원자료 Finnhub 날짜(12/10 장 마감 후)는 한국 날짜로 옮기면서 12/9 미 동부 기준으로 정정함"
  ],
- "searches": 28
+ "searches": 31
 }
