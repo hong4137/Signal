@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-02 08:20",
+ "updated": "2026-12-02 20:39",
  "window_days": 3,
  "min_comments": 120,
  "counts": {
   "hn": 20,
   "reddit": 0,
   "hf": 15,
-  "github": 6,
-  "trust": 80
+  "github": 4,
+  "trust": 100
  },
  "reddit_mode": "none",
  "by_volume": [
@@ -16,9 +16,9 @@
    "title": "Cryptanalytic result from Anthropic: paper title leaked",
    "url": "https://scottaaronson.blog/?p=10405",
    "discussion": "https://news.ycombinator.com/item?id=50701252",
-   "points": 555,
-   "comments": 771,
-   "r": 1.39,
+   "points": 558,
+   "comments": 772,
+   "r": 1.38,
    "at": "2026-11-30",
    "topics": [
     "보안·사고"
@@ -73,9 +73,9 @@
    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
    "discussion": "https://news.ycombinator.com/item?id=50691466",
-   "points": 646,
-   "comments": 620,
-   "r": 0.96,
+   "points": 647,
+   "comments": 627,
+   "r": 0.97,
    "at": "2026-11-29",
    "topics": [],
    "story_key": "url:twitter.com/AndrewCurran_/status/2127127873802911864",
@@ -108,11 +108,55 @@
   },
   {
    "layer": "hn",
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "discussion": "https://news.ycombinator.com/item?id=50718402",
+   "points": 1523,
+   "comments": 603,
+   "r": 0.4,
+   "at": "2026-12-01",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:aboutamazon.com/amazon-ergo",
+   "trust": [
+    "Latent Space"
+   ],
+   "trust_match": "link",
+   "summary_ko": "Amazon이 공개한 오픈웨이트 모델 Ergo를 두고 댓글에서는 속도와 가격, Bedrock의 제로 데이터 보존 조건을 높이 평가하는 반응이 많았다. 다만 라이선스의 '안전장치 우회 금지' 조항과 1.1T 규모로 로컬 실행이 어렵다는 점을 두고 '진짜 오픈 모델이 아니다'라는 지적도 나왔다. 벤치마크 수치는 긍정적이지만 실사용에서 검증이 필요하다는 신중론이 함께 있다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "Ergo 라이선스를 '진짜 오픈 모델'로 볼 수 있는가",
+    "consensus": "속도·가격·데이터 보존 조건에 호평이 많지만, 라이선스 제한과 대형 모델 규모에 대한 아쉬움도 함께 제기됐다.",
+    "sides": [
+     {
+      "stance": "오픈웨이트라고 보기 어렵다",
+      "logic": "안전장치를 우회하는 가중치 수정을 금지하는 라이선스 조항과 대규모 매출 기업에 별도 계약을 요구하는 조항은 기존 오픈소스 정의에 맞지 않는다.",
+      "share": 45
+     },
+     {
+      "stance": "공개된 것만으로도 의미가 있다",
+      "logic": "미국 기업이 강력한 오픈웨이트 모델을 냈다는 점과 경쟁 확대 효과가 크기 때문에 라이선스 세부사항보다 공개 자체를 높이 평가해야 한다.",
+      "share": 55
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 330,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
    "url": "https://github.com/QuixiAI/nvdriver",
    "discussion": "https://news.ycombinator.com/item?id=50698903",
-   "points": 921,
-   "comments": 456,
+   "points": 939,
+   "comments": 465,
    "r": 0.5,
    "at": "2026-11-30",
    "topics": [
@@ -152,8 +196,8 @@
    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
    "url": "https://cirg.org/statements/1/",
    "discussion": "https://news.ycombinator.com/item?id=50707834",
-   "points": 799,
-   "comments": 435,
+   "points": 804,
+   "comments": 437,
    "r": 0.54,
    "at": "2026-11-30",
    "topics": [],
@@ -190,7 +234,7 @@
    "title": "People report Claude sabotages any ML-related projects/tasks",
    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
    "discussion": "https://news.ycombinator.com/item?id=50698797",
-   "points": 1096,
+   "points": 1104,
    "comments": 373,
    "r": 0.34,
    "at": "2026-11-30",
@@ -230,9 +274,9 @@
    "title": "Google account banned due to Gemini usage?",
    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
    "discussion": "https://news.ycombinator.com/item?id=50687973",
-   "points": 596,
+   "points": 597,
    "comments": 373,
-   "r": 0.63,
+   "r": 0.62,
    "at": "2026-11-29",
    "topics": [
     "모델릴리스"
@@ -256,80 +300,11 @@
   },
   {
    "layer": "hn",
-   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-   "url": "https://www.aboutamazon.com/amazon-ergo",
-   "discussion": "https://news.ycombinator.com/item?id=50718402",
-   "points": 767,
-   "comments": 330,
-   "r": 0.43,
-   "at": "2026-12-01",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:aboutamazon.com/amazon-ergo",
-   "summary_ko": "Amazon이 공개한 오픈웨이트 모델 Ergo를 두고 댓글에서는 속도와 가격, Bedrock의 제로 데이터 보존 조건을 높이 평가하는 반응이 많았다. 다만 라이선스의 '안전장치 우회 금지' 조항과 1.1T 규모로 로컬 실행이 어렵다는 점을 두고 '진짜 오픈 모델이 아니다'라는 지적도 나왔다. 벤치마크 수치는 긍정적이지만 실사용에서 검증이 필요하다는 신중론이 함께 있다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "Ergo 라이선스를 '진짜 오픈 모델'로 볼 수 있는가",
-    "consensus": "속도·가격·데이터 보존 조건에 호평이 많지만, 라이선스 제한과 대형 모델 규모에 대한 아쉬움도 함께 제기됐다.",
-    "sides": [
-     {
-      "stance": "오픈웨이트라고 보기 어렵다",
-      "logic": "안전장치를 우회하는 가중치 수정을 금지하는 라이선스 조항과 대규모 매출 기업에 별도 계약을 요구하는 조항은 기존 오픈소스 정의에 맞지 않는다.",
-      "share": 45
-     },
-     {
-      "stance": "공개된 것만으로도 의미가 있다",
-      "logic": "미국 기업이 강력한 오픈웨이트 모델을 냈다는 점과 경쟁 확대 효과가 크기 때문에 라이선스 세부사항보다 공개 자체를 높이 평가해야 한다.",
-      "share": 55
-     }
-    ]
-   },
-   "n_comments_read": 100,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 330,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "discussion": "https://news.ycombinator.com/item?id=50686688",
-   "points": 664,
-   "comments": 321,
-   "r": 0.48,
-   "at": "2026-11-29",
-   "topics": [
-    "에이전트"
-   ],
-   "story_key": "gh:google-antigravity/antigravity-cli",
-   "summary_ko": "구글 Antigravity CLI 1.5.17에서 커스텀 에이전트(agy acp --agent)를 쓰면 같은 토큰당 Gemini 쿼터가 4배 빠르게 소모된다는 버그 리포트다. 구글 측은 커스텀 에이전트 과금이 의도된 정책이라고 답했고, 댓글에서는 문서화 없는 4배 과금과 계정 정지 경험에 대한 강한 불만이 주를 이뤘다. 일부는 하네스 간 상호운용을 막으려는 전략으로 해석하고, 다른 일부는 API 가격 구조상 흔한 일이라며 이를 옹호했다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 구글의 커스텀 에이전트 4배 과금을 문서화되지 않은 불투명한 정책으로 보고 강하게 비판하며, 구독 해지나 다른 도구로의 이동을 언급한다."
-   },
-   "n_comments_read": 72,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 275,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Anthropic suspended us in the busiest week of the year",
    "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
    "discussion": "https://news.ycombinator.com/item?id=50716345",
-   "points": 429,
-   "comments": 317,
+   "points": 476,
+   "comments": 351,
    "r": 0.74,
    "at": "2026-12-01",
    "topics": [],
@@ -375,8 +350,8 @@
    "title": "AI is now smarter than me",
    "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
    "discussion": "https://news.ycombinator.com/item?id=50699176",
-   "points": 262,
-   "comments": 273,
+   "points": 270,
+   "comments": 282,
    "r": 1.04,
    "at": "2026-11-30",
    "topics": [],
@@ -413,8 +388,8 @@
    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
    "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
    "discussion": "https://news.ycombinator.com/item?id=50694304",
-   "points": 289,
-   "comments": 248,
+   "points": 290,
+   "comments": 249,
    "r": 0.86,
    "at": "2026-11-30",
    "topics": [
@@ -442,8 +417,8 @@
    "title": "CrowdGPT – A Collaboratively Trained AI",
    "url": "https://www.crowdgpt.net/",
    "discussion": "https://news.ycombinator.com/item?id=50705136",
-   "points": 584,
-   "comments": 234,
+   "points": 592,
+   "comments": 239,
    "r": 0.4,
    "at": "2026-11-30",
    "topics": [],
@@ -480,9 +455,9 @@
    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
    "discussion": "https://news.ycombinator.com/item?id=50703563",
-   "points": 259,
+   "points": 265,
    "comments": 210,
-   "r": 0.81,
+   "r": 0.79,
    "at": "2026-11-30",
    "topics": [
     "모델릴리스"
@@ -521,8 +496,8 @@
    "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
    "discussion": "https://news.ycombinator.com/item?id=50692564",
    "points": 291,
-   "comments": 202,
-   "r": 0.69,
+   "comments": 203,
+   "r": 0.7,
    "at": "2026-11-29",
    "topics": [],
    "story_key": "gh:zkpstandard/latticefrontier",
@@ -558,8 +533,8 @@
    "title": "Claude and I found a dwarf planet candidate",
    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
    "discussion": "https://news.ycombinator.com/item?id=50693649",
-   "points": 529,
-   "comments": 200,
+   "points": 531,
+   "comments": 202,
    "r": 0.38,
    "at": "2026-11-29",
    "topics": [
@@ -595,52 +570,12 @@
   },
   {
    "layer": "hn",
-   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-   "url": "https://weights-as-code.pages.dev/",
-   "discussion": "https://news.ycombinator.com/item?id=50699217",
-   "points": 528,
-   "comments": 183,
-   "r": 0.35,
-   "at": "2026-11-30",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:weights-as-code.pages.dev/",
-   "summary_ko": "댓글에서는 제목과 달리 LLM이 가중치를 직접 쓴 것이 아니라 LLM이 짠 컴파일러가 코퍼스 통계로 희소 테이블을 만들고 그 위에 소형 네트워크를 학습시킨 구조라는 점을 짚는 반응이 많았다. '지속적 지식 업데이트'도 단순 문자열 매칭 기반의 Q&A 패치라 ML적 의미의 업데이트가 아니라는 반론이 나왔다. 반면 테이블 8GB 추가 메모리 비용, 약한 테스트, 11% 개선이 규모가 커지면 사라질 것이라는 회의론도 함께 제기됐다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "이 방식을 '가중치 공간 프로그래밍'이나 '지속적 지식 업데이트'로 볼 수 있는가",
-    "consensus": "제목이 과장되었고 실제로는 LLM이 설계한 특징 추출 후 경사하강법으로 학습하는 구조라는 평가가 대체적이며, 성능 주장과 테스트 설계에는 의문이 많다.",
-    "sides": [
-     {
-      "stance": "가중치 공간 프로그래밍이나 지속적 업데이트라는 명명은 과장이다",
-      "logic": "LLM은 가중치를 직접 쓰지 않고 컴파일러 코드만 작성하며, 편집 층은 키워드와 은닉상태 매칭으로 답을 덮어쓸 뿐 모델 가중치를 갱신하지 않는다.",
-      "share": 70
-     },
-     {
-      "stance": "개념 자체는 흥미롭고 의미 있는 접근이다",
-      "logic": "LLM이 코드로 데이터 기반 특징을 설계하고 편집 층으로 사실을 무학습 추가하는 방식은 새로운 방향이며, 이전의 해석 가능한 전문가 시스템과도 다른 가능성을 보여준다.",
-      "share": 30
-     }
-    ]
-   },
-   "n_comments_read": 44,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 164,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
    "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
    "discussion": "https://news.ycombinator.com/item?id=50713966",
-   "points": 215,
-   "comments": 182,
-   "r": 0.85,
+   "points": 225,
+   "comments": 188,
+   "r": 0.84,
    "at": "2026-12-01",
    "topics": [],
    "story_key": "url:lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
@@ -676,9 +611,9 @@
    "title": "Hetzner Inference API",
    "url": "https://www.hetzner.com/ai/inference-api/",
    "discussion": "https://news.ycombinator.com/item?id=50712416",
-   "points": 526,
-   "comments": 174,
-   "r": 0.33,
+   "points": 544,
+   "comments": 186,
+   "r": 0.34,
    "at": "2026-12-01",
    "topics": [],
    "story_key": "url:hetzner.com/ai/inference-api",
@@ -711,10 +646,90 @@
   },
   {
    "layer": "hn",
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+   "url": "https://weights-as-code.pages.dev/",
+   "discussion": "https://news.ycombinator.com/item?id=50699217",
+   "points": 529,
+   "comments": 183,
+   "r": 0.35,
+   "at": "2026-11-30",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:weights-as-code.pages.dev/",
+   "summary_ko": "댓글에서는 제목과 달리 LLM이 가중치를 직접 쓴 것이 아니라 LLM이 짠 컴파일러가 코퍼스 통계로 희소 테이블을 만들고 그 위에 소형 네트워크를 학습시킨 구조라는 점을 짚는 반응이 많았다. '지속적 지식 업데이트'도 단순 문자열 매칭 기반의 Q&A 패치라 ML적 의미의 업데이트가 아니라는 반론이 나왔다. 반면 테이블 8GB 추가 메모리 비용, 약한 테스트, 11% 개선이 규모가 커지면 사라질 것이라는 회의론도 함께 제기됐다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "이 방식을 '가중치 공간 프로그래밍'이나 '지속적 지식 업데이트'로 볼 수 있는가",
+    "consensus": "제목이 과장되었고 실제로는 LLM이 설계한 특징 추출 후 경사하강법으로 학습하는 구조라는 평가가 대체적이며, 성능 주장과 테스트 설계에는 의문이 많다.",
+    "sides": [
+     {
+      "stance": "가중치 공간 프로그래밍이나 지속적 업데이트라는 명명은 과장이다",
+      "logic": "LLM은 가중치를 직접 쓰지 않고 컴파일러 코드만 작성하며, 편집 층은 키워드와 은닉상태 매칭으로 답을 덮어쓸 뿐 모델 가중치를 갱신하지 않는다.",
+      "share": 70
+     },
+     {
+      "stance": "개념 자체는 흥미롭고 의미 있는 접근이다",
+      "logic": "LLM이 코드로 데이터 기반 특징을 설계하고 편집 층으로 사실을 무학습 추가하는 방식은 새로운 방향이며, 이전의 해석 가능한 전문가 시스템과도 다른 가능성을 보여준다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 44,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 164,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "discussion": "https://news.ycombinator.com/item?id=50717029",
+   "points": 407,
+   "comments": 175,
+   "r": 0.43,
+   "at": "2026-12-01",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:requesty.ai/blog/claude-5-minute-prompt-cache",
+   "summary_ko": "이 글은 Claude API의 5분 프롬프트 캐시와 GPT의 30분 캐시를 비교해, 개발자가 자리를 비운 사이 캐시가 만료돼 생기는 비용 손실을 분석한다. 댓글에서는 이 글이 API 과금 기준이라는 점이 핵심 쟁점으로 떠올랐다. Anthropic 직원은 구독 플랜의 Claude Code는 기본 1시간 캐시를 쓴다고 지적했고, 다른 이들은 API 사용자에게는 여전히 중요한 문제라고 봤다. 또한 keep-alive 핑, 1시간 TTL 설정, 로컬 모델 대안, 글의 AI 작성 문체에 대한 비판 등이 이어졌다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "Claude 5분 캐시 손실이 실사용자에게 중요한 문제인가, 구독 플랜에서는 사실상 무관한가",
+    "consensus": "댓글 대부분은 캐시 TTL이 비용에 큰 영향을 준다는 데 동의하며, 특히 API 과금 사용자는 1시간 TTL이나 keep-alive 같은 설정을 점검해야 한다고 본다.",
+    "sides": [
+     {
+      "stance": "API 사용자에게는 중요한 문제다",
+      "logic": "API로 과금되는 작업에서는 5분 TTL 만료가 실제 비용 증가로 이어지므로, 긴 빌드·사람 대기 구간이 있는 세션은 1시간 캐시나 설정 변경을 고려해야 한다.",
+      "share": 55
+     },
+     {
+      "stance": "구독 플랜 사용자에게는 대부분 무관하다",
+      "logic": "Claude Code 구독은 메인 대화에 기본 1시간 캐시를 쓰고 자동 압축도 되므로, 글의 손실 수치는 API 과금 사례에 해당한다는 반론이다.",
+      "share": 35
+     }
+    ]
+   },
+   "n_comments_read": 45,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 134,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
    "discussion": "https://news.ycombinator.com/item?id=50690625",
-   "points": 335,
+   "points": 336,
    "comments": 159,
    "r": 0.47,
    "at": "2026-11-29",
@@ -751,42 +766,44 @@
   },
   {
    "layer": "hn",
-   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "discussion": "https://news.ycombinator.com/item?id=50717029",
-   "points": 308,
-   "comments": 134,
-   "r": 0.44,
-   "at": "2026-12-01",
-   "topics": [
-    "모델릴리스"
+   "title": "Code-driven AI illustrations are more useful than images from image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "discussion": "https://news.ycombinator.com/item?id=50724017",
+   "points": 250,
+   "comments": 137,
+   "r": 0.55,
+   "at": "2026-12-02",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+   "trust": [
+    "Simon Willison"
    ],
-   "story_key": "url:requesty.ai/blog/claude-5-minute-prompt-cache",
-   "summary_ko": "이 글은 Claude API의 5분 프롬프트 캐시와 GPT의 30분 캐시를 비교해, 개발자가 자리를 비운 사이 캐시가 만료돼 생기는 비용 손실을 분석한다. 댓글에서는 이 글이 API 과금 기준이라는 점이 핵심 쟁점으로 떠올랐다. Anthropic 직원은 구독 플랜의 Claude Code는 기본 1시간 캐시를 쓴다고 지적했고, 다른 이들은 API 사용자에게는 여전히 중요한 문제라고 봤다. 또한 keep-alive 핑, 1시간 TTL 설정, 로컬 모델 대안, 글의 AI 작성 문체에 대한 비판 등이 이어졌다.",
+   "trust_match": "key",
+   "summary_ko": "댓글에서는 코드로 만든 이미지가 편집 가능하다는 점은 대체로 인정됐다. 다이어그램, 기술 도해, 3D 모델처럼 수정이 잦은 작업에는 실용적이라는 반응이 많았다. 반면 글의 예시 포스터는 전형적인 AI 이미지처럼 보여 미학적으로 실패했다는 비판이 많았고, '편집 가능하다'는 주장으로 이 문제를 넘어갈 수 없다는 반론도 이어졌다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "Claude 5분 캐시 손실이 실사용자에게 중요한 문제인가, 구독 플랜에서는 사실상 무관한가",
-    "consensus": "댓글 대부분은 캐시 TTL이 비용에 큰 영향을 준다는 데 동의하며, 특히 API 과금 사용자는 1시간 TTL이나 keep-alive 같은 설정을 점검해야 한다고 본다.",
+    "axis": "코드로 만든 이미지가 이미지 모델 결과물보다 실제로 쓸모 있는가?",
+    "consensus": "편집 가능성과 도해·3D 작업에서의 실용성은 대체로 인정하지만, 예시 포스터의 미학은 AI 티가 나서 설득력이 약하다는 반응이 우세하다.",
     "sides": [
      {
-      "stance": "API 사용자에게는 중요한 문제다",
-      "logic": "API로 과금되는 작업에서는 5분 TTL 만료가 실제 비용 증가로 이어지므로, 긴 빌드·사람 대기 구간이 있는 세션은 1시간 캐시나 설정 변경을 고려해야 한다.",
-      "share": 55
+      "stance": "코드 기반 이미지가 실용적으로 낫다",
+      "logic": "SVG·Blender·다이어그램 코드는 수정과 재사용이 쉬워 기술 도해, 건축 시각화, 게임 에셋 같은 작업에 맞는다.",
+      "share": 50
      },
      {
-      "stance": "구독 플랜 사용자에게는 대부분 무관하다",
-      "logic": "Claude Code 구독은 메인 대화에 기본 1시간 캐시를 쓰고 자동 압축도 되므로, 글의 손실 수치는 API 과금 사례에 해당한다는 반론이다.",
+      "stance": "결과물이 못생겨 쓸모가 없다",
+      "logic": "예시 포스터는 기형적인 동물 묘사와 텍스트 배치 문제가 있고, Claude 식 이미지는 AI 슬롭처럼 보여 편집 가능성만으로는 가치가 없다.",
       "share": 35
      }
     ]
    },
-   "n_comments_read": 45,
+   "n_comments_read": 64,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 134,
+   "comments_at": 137,
    "model": "claude-haiku-5-5"
   }
  ],
@@ -796,9 +813,9 @@
    "title": "Cryptanalytic result from Anthropic: paper title leaked",
    "url": "https://scottaaronson.blog/?p=10405",
    "discussion": "https://news.ycombinator.com/item?id=50701252",
-   "points": 555,
-   "comments": 771,
-   "r": 1.39,
+   "points": 558,
+   "comments": 772,
+   "r": 1.38,
    "at": "2026-11-30",
    "topics": [
     "보안·사고"
@@ -853,8 +870,8 @@
    "title": "AI is now smarter than me",
    "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
    "discussion": "https://news.ycombinator.com/item?id=50699176",
-   "points": 262,
-   "comments": 273,
+   "points": 270,
+   "comments": 282,
    "r": 1.04,
    "at": "2026-11-30",
    "topics": [],
@@ -891,9 +908,9 @@
    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
    "discussion": "https://news.ycombinator.com/item?id=50691466",
-   "points": 646,
-   "comments": 620,
-   "r": 0.96,
+   "points": 647,
+   "comments": 627,
+   "r": 0.97,
    "at": "2026-11-29",
    "topics": [],
    "story_key": "url:twitter.com/AndrewCurran_/status/2127127873802911864",
@@ -929,8 +946,8 @@
    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
    "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
    "discussion": "https://news.ycombinator.com/item?id=50694304",
-   "points": 289,
-   "comments": 248,
+   "points": 290,
+   "comments": 249,
    "r": 0.86,
    "at": "2026-11-30",
    "topics": [
@@ -958,9 +975,9 @@
    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
    "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
    "discussion": "https://news.ycombinator.com/item?id=50713966",
-   "points": 215,
-   "comments": 182,
-   "r": 0.85,
+   "points": 225,
+   "comments": 188,
+   "r": 0.84,
    "at": "2026-12-01",
    "topics": [],
    "story_key": "url:lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
@@ -996,9 +1013,9 @@
    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
    "discussion": "https://news.ycombinator.com/item?id=50703563",
-   "points": 259,
+   "points": 265,
    "comments": 210,
-   "r": 0.81,
+   "r": 0.79,
    "at": "2026-11-30",
    "topics": [
     "모델릴리스"
@@ -1036,8 +1053,8 @@
    "title": "Anthropic suspended us in the busiest week of the year",
    "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
    "discussion": "https://news.ycombinator.com/item?id=50716345",
-   "points": 429,
-   "comments": 317,
+   "points": 476,
+   "comments": 351,
    "r": 0.74,
    "at": "2026-12-01",
    "topics": [],
@@ -1084,8 +1101,8 @@
    "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
    "discussion": "https://news.ycombinator.com/item?id=50692564",
    "points": 291,
-   "comments": 202,
-   "r": 0.69,
+   "comments": 203,
+   "r": 0.7,
    "at": "2026-11-29",
    "topics": [],
    "story_key": "gh:zkpstandard/latticefrontier",
@@ -1121,9 +1138,9 @@
    "title": "Google account banned due to Gemini usage?",
    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
    "discussion": "https://news.ycombinator.com/item?id=50687973",
-   "points": 596,
+   "points": 597,
    "comments": 373,
-   "r": 0.63,
+   "r": 0.62,
    "at": "2026-11-29",
    "topics": [
     "모델릴리스"
@@ -1147,11 +1164,53 @@
   },
   {
    "layer": "hn",
+   "title": "Code-driven AI illustrations are more useful than images from image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "discussion": "https://news.ycombinator.com/item?id=50724017",
+   "points": 250,
+   "comments": 137,
+   "r": 0.55,
+   "at": "2026-12-02",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+   "trust": [
+    "Simon Willison"
+   ],
+   "trust_match": "key",
+   "summary_ko": "댓글에서는 코드로 만든 이미지가 편집 가능하다는 점은 대체로 인정됐다. 다이어그램, 기술 도해, 3D 모델처럼 수정이 잦은 작업에는 실용적이라는 반응이 많았다. 반면 글의 예시 포스터는 전형적인 AI 이미지처럼 보여 미학적으로 실패했다는 비판이 많았고, '편집 가능하다'는 주장으로 이 문제를 넘어갈 수 없다는 반론도 이어졌다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "코드로 만든 이미지가 이미지 모델 결과물보다 실제로 쓸모 있는가?",
+    "consensus": "편집 가능성과 도해·3D 작업에서의 실용성은 대체로 인정하지만, 예시 포스터의 미학은 AI 티가 나서 설득력이 약하다는 반응이 우세하다.",
+    "sides": [
+     {
+      "stance": "코드 기반 이미지가 실용적으로 낫다",
+      "logic": "SVG·Blender·다이어그램 코드는 수정과 재사용이 쉬워 기술 도해, 건축 시각화, 게임 에셋 같은 작업에 맞는다.",
+      "share": 50
+     },
+     {
+      "stance": "결과물이 못생겨 쓸모가 없다",
+      "logic": "예시 포스터는 기형적인 동물 묘사와 텍스트 배치 문제가 있고, Claude 식 이미지는 AI 슬롭처럼 보여 편집 가능성만으로는 가치가 없다.",
+      "share": 35
+     }
+    ]
+   },
+   "n_comments_read": 64,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 137,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
    "url": "https://cirg.org/statements/1/",
    "discussion": "https://news.ycombinator.com/item?id=50707834",
-   "points": 799,
-   "comments": 435,
+   "points": 804,
+   "comments": 437,
    "r": 0.54,
    "at": "2026-11-30",
    "topics": [],
@@ -1188,8 +1247,8 @@
    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
    "url": "https://github.com/QuixiAI/nvdriver",
    "discussion": "https://news.ycombinator.com/item?id=50698903",
-   "points": 921,
-   "comments": 456,
+   "points": 939,
+   "comments": 465,
    "r": 0.5,
    "at": "2026-11-30",
    "topics": [
@@ -1226,39 +1285,10 @@
   },
   {
    "layer": "hn",
-   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "discussion": "https://news.ycombinator.com/item?id=50686688",
-   "points": 664,
-   "comments": 321,
-   "r": 0.48,
-   "at": "2026-11-29",
-   "topics": [
-    "에이전트"
-   ],
-   "story_key": "gh:google-antigravity/antigravity-cli",
-   "summary_ko": "구글 Antigravity CLI 1.5.17에서 커스텀 에이전트(agy acp --agent)를 쓰면 같은 토큰당 Gemini 쿼터가 4배 빠르게 소모된다는 버그 리포트다. 구글 측은 커스텀 에이전트 과금이 의도된 정책이라고 답했고, 댓글에서는 문서화 없는 4배 과금과 계정 정지 경험에 대한 강한 불만이 주를 이뤘다. 일부는 하네스 간 상호운용을 막으려는 전략으로 해석하고, 다른 일부는 API 가격 구조상 흔한 일이라며 이를 옹호했다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 구글의 커스텀 에이전트 4배 과금을 문서화되지 않은 불투명한 정책으로 보고 강하게 비판하며, 구독 해지나 다른 도구로의 이동을 언급한다."
-   },
-   "n_comments_read": 72,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 275,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
    "discussion": "https://news.ycombinator.com/item?id=50690625",
-   "points": 335,
+   "points": 336,
    "comments": 159,
    "r": 0.47,
    "at": "2026-11-29",
@@ -1298,9 +1328,9 @@
    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
    "discussion": "https://news.ycombinator.com/item?id=50717029",
-   "points": 308,
-   "comments": 134,
-   "r": 0.44,
+   "points": 407,
+   "comments": 175,
+   "r": 0.43,
    "at": "2026-12-01",
    "topics": [
     "모델릴리스"
@@ -1338,14 +1368,18 @@
    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
    "url": "https://www.aboutamazon.com/amazon-ergo",
    "discussion": "https://news.ycombinator.com/item?id=50718402",
-   "points": 767,
-   "comments": 330,
-   "r": 0.43,
+   "points": 1523,
+   "comments": 603,
+   "r": 0.4,
    "at": "2026-12-01",
    "topics": [
     "모델릴리스"
    ],
    "story_key": "url:aboutamazon.com/amazon-ergo",
+   "trust": [
+    "Latent Space"
+   ],
+   "trust_match": "link",
    "summary_ko": "Amazon이 공개한 오픈웨이트 모델 Ergo를 두고 댓글에서는 속도와 가격, Bedrock의 제로 데이터 보존 조건을 높이 평가하는 반응이 많았다. 다만 라이선스의 '안전장치 우회 금지' 조항과 1.1T 규모로 로컬 실행이 어렵다는 점을 두고 '진짜 오픈 모델이 아니다'라는 지적도 나왔다. 벤치마크 수치는 긍정적이지만 실사용에서 검증이 필요하다는 신중론이 함께 있다.",
    "is_event": false,
    "kr_query": "",
@@ -1378,8 +1412,8 @@
    "title": "CrowdGPT – A Collaboratively Trained AI",
    "url": "https://www.crowdgpt.net/",
    "discussion": "https://news.ycombinator.com/item?id=50705136",
-   "points": 584,
-   "comments": 234,
+   "points": 592,
+   "comments": 239,
    "r": 0.4,
    "at": "2026-11-30",
    "topics": [],
@@ -1416,8 +1450,8 @@
    "title": "Claude and I found a dwarf planet candidate",
    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
    "discussion": "https://news.ycombinator.com/item?id=50693649",
-   "points": 529,
-   "comments": 200,
+   "points": 531,
+   "comments": 202,
    "r": 0.38,
    "at": "2026-11-29",
    "topics": [
@@ -1456,7 +1490,7 @@
    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
    "url": "https://weights-as-code.pages.dev/",
    "discussion": "https://news.ycombinator.com/item?id=50699217",
-   "points": 528,
+   "points": 529,
    "comments": 183,
    "r": 0.35,
    "at": "2026-11-30",
@@ -1496,7 +1530,7 @@
    "title": "People report Claude sabotages any ML-related projects/tasks",
    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
    "discussion": "https://news.ycombinator.com/item?id=50698797",
-   "points": 1096,
+   "points": 1104,
    "comments": 373,
    "r": 0.34,
    "at": "2026-11-30",
@@ -1536,9 +1570,9 @@
    "title": "Hetzner Inference API",
    "url": "https://www.hetzner.com/ai/inference-api/",
    "discussion": "https://news.ycombinator.com/item?id=50712416",
-   "points": 526,
-   "comments": 174,
-   "r": 0.33,
+   "points": 544,
+   "comments": 186,
+   "r": 0.34,
    "at": "2026-12-01",
    "topics": [],
    "story_key": "url:hetzner.com/ai/inference-api",
@@ -1571,54 +1605,102 @@
   }
  ],
  "reddit_top": [],
- "quiet_important": [],
+ "quiet_important": [
+  {
+   "layer": "hn",
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "discussion": "https://news.ycombinator.com/item?id=50718402",
+   "points": 1523,
+   "comments": 603,
+   "r": 0.4,
+   "at": "2026-12-01",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:aboutamazon.com/amazon-ergo",
+   "trust": [
+    "Latent Space"
+   ],
+   "trust_match": "link",
+   "summary_ko": "Amazon이 공개한 오픈웨이트 모델 Ergo를 두고 댓글에서는 속도와 가격, Bedrock의 제로 데이터 보존 조건을 높이 평가하는 반응이 많았다. 다만 라이선스의 '안전장치 우회 금지' 조항과 1.1T 규모로 로컬 실행이 어렵다는 점을 두고 '진짜 오픈 모델이 아니다'라는 지적도 나왔다. 벤치마크 수치는 긍정적이지만 실사용에서 검증이 필요하다는 신중론이 함께 있다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "Ergo 라이선스를 '진짜 오픈 모델'로 볼 수 있는가",
+    "consensus": "속도·가격·데이터 보존 조건에 호평이 많지만, 라이선스 제한과 대형 모델 규모에 대한 아쉬움도 함께 제기됐다.",
+    "sides": [
+     {
+      "stance": "오픈웨이트라고 보기 어렵다",
+      "logic": "안전장치를 우회하는 가중치 수정을 금지하는 라이선스 조항과 대규모 매출 기업에 별도 계약을 요구하는 조항은 기존 오픈소스 정의에 맞지 않는다.",
+      "share": 45
+     },
+     {
+      "stance": "공개된 것만으로도 의미가 있다",
+      "logic": "미국 기업이 강력한 오픈웨이트 모델을 냈다는 점과 경쟁 확대 효과가 크기 때문에 라이선스 세부사항보다 공개 자체를 높이 평가해야 한다.",
+      "share": 55
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 330,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Code-driven AI illustrations are more useful than images from image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "discussion": "https://news.ycombinator.com/item?id=50724017",
+   "points": 250,
+   "comments": 137,
+   "r": 0.55,
+   "at": "2026-12-02",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+   "trust": [
+    "Simon Willison"
+   ],
+   "trust_match": "key",
+   "summary_ko": "댓글에서는 코드로 만든 이미지가 편집 가능하다는 점은 대체로 인정됐다. 다이어그램, 기술 도해, 3D 모델처럼 수정이 잦은 작업에는 실용적이라는 반응이 많았다. 반면 글의 예시 포스터는 전형적인 AI 이미지처럼 보여 미학적으로 실패했다는 비판이 많았고, '편집 가능하다'는 주장으로 이 문제를 넘어갈 수 없다는 반론도 이어졌다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "코드로 만든 이미지가 이미지 모델 결과물보다 실제로 쓸모 있는가?",
+    "consensus": "편집 가능성과 도해·3D 작업에서의 실용성은 대체로 인정하지만, 예시 포스터의 미학은 AI 티가 나서 설득력이 약하다는 반응이 우세하다.",
+    "sides": [
+     {
+      "stance": "코드 기반 이미지가 실용적으로 낫다",
+      "logic": "SVG·Blender·다이어그램 코드는 수정과 재사용이 쉬워 기술 도해, 건축 시각화, 게임 에셋 같은 작업에 맞는다.",
+      "share": 50
+     },
+     {
+      "stance": "결과물이 못생겨 쓸모가 없다",
+      "logic": "예시 포스터는 기형적인 동물 묘사와 텍스트 배치 문제가 있고, Claude 식 이미지는 AI 슬롭처럼 보여 편집 가능성만으로는 가치가 없다.",
+      "share": 35
+     }
+    ]
+   },
+   "n_comments_read": 64,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 137,
+   "model": "claude-haiku-5-5"
+  }
+ ],
  "models": [
-  {
-   "layer": "hf",
-   "title": "thinkingmachines/Inkling-2-Mini",
-   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "trending": 996,
-   "likes": 7148,
-   "downloads": 264829,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:thinkingmachines/inkling-2-mini",
-   "one_line": "thinkingmachines가 올린 Inkling-2 소형(Mini) 모델로 표기되어 있으나, 세부 사양은 확인되지 않습니다."
-  },
-  {
-   "layer": "hf",
-   "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "trending": 795,
-   "likes": 1137,
-   "downloads": 793413,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:prism-ml/ternary-bonsai-2.5-27b-gguf",
-   "one_line": "prism-ml이 공개한 27B 규모의 삼진법(Ternary) 가중치 GGUF 양자화 모델로, 경량 추론용으로 알려져 있다."
-  },
-  {
-   "layer": "hf",
-   "title": "baidu/Unlimited-SVG",
-   "url": "https://huggingface.co/baidu/Unlimited-SVG",
-   "trending": 705,
-   "likes": 759,
-   "downloads": 206,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:baidu/unlimited-svg",
-   "one_line": "바이두가 공개한 Hugging Face 모델로, 다양한 SVG 벡터 그래픽 생성을 목표로 하는 모델입니다. 세부 크기와 구조는 확인이 필요합니다."
-  },
   {
    "layer": "hf",
    "title": "Amazon-FMR/Ergo",
    "url": "https://huggingface.co/Amazon-FMR/Ergo",
-   "trending": 530,
-   "likes": 578,
-   "downloads": 41,
+   "trending": 1041,
+   "likes": 1136,
+   "downloads": 3035,
    "topics": [
     "모델릴리스"
    ],
@@ -1627,24 +1709,50 @@
   },
   {
    "layer": "hf",
-   "title": "SulphurAI/Sulphur-3",
-   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-   "trending": 507,
-   "likes": 1641,
-   "downloads": 1033077,
+   "title": "thinkingmachines/Inkling-2-Mini",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "trending": 965,
+   "likes": 7214,
+   "downloads": 286752,
    "topics": [
     "모델릴리스"
    ],
-   "story_key": "hf:sulphurai/sulphur-3",
-   "one_line": "SulphurAI/Sulphur-3는 Hugging Face에 공개된 모델로, 제작사와 세부 사양은 제가 확인할 수 없어 자세히 소개하기 어렵습니다."
+   "story_key": "hf:thinkingmachines/inkling-2-mini",
+   "one_line": "thinkingmachines가 올린 Inkling-2 소형(Mini) 모델로 표기되어 있으나, 세부 사양은 확인되지 않습니다."
+  },
+  {
+   "layer": "hf",
+   "title": "baidu/Unlimited-SVG",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "trending": 963,
+   "likes": 1114,
+   "downloads": 5610,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:baidu/unlimited-svg",
+   "one_line": "바이두가 공개한 Hugging Face 모델로, 다양한 SVG 벡터 그래픽 생성을 목표로 하는 모델입니다. 세부 크기와 구조는 확인이 필요합니다."
+  },
+  {
+   "layer": "hf",
+   "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "trending": 726,
+   "likes": 1173,
+   "downloads": 881090,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:prism-ml/ternary-bonsai-2.5-27b-gguf",
+   "one_line": "prism-ml이 공개한 27B 규모의 삼진법(Ternary) 가중치 GGUF 양자화 모델로, 경량 추론용으로 알려져 있다."
   },
   {
    "layer": "hf",
    "title": "kandinskylab/Kandinsky-ImageSR-2.0",
    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-   "trending": 454,
-   "likes": 603,
-   "downloads": 4002,
+   "trending": 478,
+   "likes": 630,
+   "downloads": 5452,
    "topics": [
     "모델릴리스"
    ],
@@ -1653,24 +1761,24 @@
   },
   {
    "layer": "hf",
-   "title": "unsloth/Inkling-2-Mini-GGUF",
-   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-   "trending": 200,
-   "likes": 1892,
-   "downloads": 4564134,
+   "title": "SulphurAI/Sulphur-3",
+   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+   "trending": 456,
+   "likes": 1650,
+   "downloads": 1105896,
    "topics": [
     "모델릴리스"
    ],
-   "story_key": "hf:unsloth/inkling-2-mini-gguf",
-   "one_line": "unsloth가 배포한 Inkling-2-Mini의 GGUF 양자화 버전으로, 로컬 실행용 포맷으로 보입니다."
+   "story_key": "hf:sulphurai/sulphur-3",
+   "one_line": "SulphurAI/Sulphur-3는 Hugging Face에 공개된 모델로, 제작사와 세부 사양은 제가 확인할 수 없어 자세히 소개하기 어렵습니다."
   },
   {
    "layer": "hf",
    "title": "ibm-granite/granite-docling-v2-2b",
    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-   "trending": 196,
-   "likes": 267,
-   "downloads": 602,
+   "trending": 242,
+   "likes": 316,
+   "downloads": 3088,
    "topics": [
     "모델릴리스"
    ],
@@ -1679,63 +1787,51 @@
   },
   {
    "layer": "hf",
-   "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-   "trending": 184,
-   "likes": 543,
-   "downloads": 201798,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:ista-daslab/inkling-2-mini-gsq-rco-gguf",
-   "one_line": "ISTA-DASLab이 공개한 Inkling-2-Mini의 GGUF 양자화 버전으로, 세부 크기와 용도는 확인되지 않음."
-  },
-  {
-   "layer": "hf",
    "title": "mistralai/Mistral-Multimodal-Embed-1B",
    "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
-   "trending": 181,
-   "likes": 241,
-   "downloads": 932,
+   "trending": 223,
+   "likes": 283,
+   "downloads": 3636,
    "topics": [
     "모델릴리스"
    ],
    "story_key": "hf:mistralai/mistral-multimodal-embed-1b",
    "one_line": "mistralai/Mistral-Multimodal-Embed-1B는 제가 확실히 알고 있는 공개 모델이 아니어서, 크기와 제작자 등 세부 정보를 확인하기 어렵습니다."
+  },
+  {
+   "layer": "hf",
+   "title": "poseljacob/Inkling-2-Mini-tweet-v5",
+   "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+   "trending": 189,
+   "likes": 227,
+   "downloads": 0,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:poseljacob/inkling-2-mini-tweet-v5",
+   "one_line": "poseljacob이 올린 Inkling-2-Mini-tweet-v5 모델이나, 크기와 용도 등 세부 정보를 확인할 수 없어 소개가 어렵다."
+  },
+  {
+   "layer": "hf",
+   "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+   "trending": 188,
+   "likes": 554,
+   "downloads": 230289,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:ista-daslab/inkling-2-mini-gsq-rco-gguf",
+   "one_line": "ISTA-DASLab이 공개한 Inkling-2-Mini의 GGUF 양자화 버전으로, 세부 크기와 용도는 확인되지 않음."
   }
  ],
  "new_repos": [
   {
    "layer": "github",
-   "title": "alesha-pro/llm.asm",
-   "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly.",
-   "url": "https://github.com/alesha-pro/llm.asm",
-   "stars": 4577,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "gh:alesha-pro/llm.asm",
-   "one_line": "순수 x86-64 NASM 어셈블리로 작성된 LLM 도구 모음으로, Qwen3-0.6B 추론 엔진, 베어메탈 부팅 OS, 실시간 점자 TUI를 갖춘 미니 GPT 학습기를 포함한다."
-  },
-  {
-   "layer": "github",
-   "title": "nexu-io/opengame",
-   "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. P",
-   "url": "https://github.com/nexu-io/opengame",
-   "stars": 4525,
-   "topics": [
-    "모델릴리스",
-    "에이전트"
-   ],
-   "story_key": "gh:nexu-io/opengame",
-   "one_line": "nexu-io/opengame은 여러 AI 코딩 에이전트를 게임 개발에 활용하도록 돕는 도구로, 설명에 따르면 100개 이상의 게임을 리믹스할 수 있다고 합니다. 자세한 기능은 저장소 설명만으로는 확인하기 어렵습니다."
-  },
-  {
-   "layer": "github",
    "title": "readmet3xt-lab/foxhound",
    "desc": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the consol",
    "url": "https://github.com/readmet3xt-lab/foxhound",
-   "stars": 2763,
+   "stars": 3041,
    "topics": [
     "인프라·칩"
    ],
@@ -1747,7 +1843,7 @@
    "title": "sol1560/Captae",
    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "url": "https://github.com/sol1560/Captae",
-   "stars": 1658,
+   "stars": 1737,
    "topics": [
     "에이전트",
     "개발도구"
@@ -1760,7 +1856,7 @@
    "title": "Nwflower/Reims-Go",
    "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
    "url": "https://github.com/Nwflower/Reims-Go",
-   "stars": 1425,
+   "stars": 1666,
    "topics": [
     "모델릴리스",
     "인프라·칩"
@@ -1770,18 +1866,50 @@
   },
   {
    "layer": "github",
-   "title": "Moh4696/inkworks-skill",
-   "desc": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-   "url": "https://github.com/Moh4696/inkworks-skill",
-   "stars": 744,
+   "title": "sherwinvishesh/clara",
+   "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+   "url": "https://github.com/sherwinvishesh/clara",
+   "stars": 665,
    "topics": [
     "에이전트"
    ],
-   "story_key": "gh:moh4696/inkworks-skill",
-   "one_line": "엔지니어링 도면 스타일로 그린 대화형 3D 작동 원리 페이지를 만드는 에이전트 스킬입니다."
+   "story_key": "gh:sherwinvishesh/clara",
+   "one_line": "코딩 에이전트와 함께 일하는 소프트웨어 팀을 위한 프로젝트 관리 도구로, 보드를 저장소 안의 Markdown으로 관리하며 CLI·웹 보드·MCP를 지원한다."
   }
  ],
  "trust_recent": [
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+   "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+   "at": "2026-12-01T23:59",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+   "link_keys": [
+    "url:docs.datasette.io/en/latest/changelog.html",
+    "url:inaturalist.org/home",
+    "yt:_M0VqicJWqA"
+   ],
+   "is_roundup": false,
+   "one_line": "Datasette 1.0a46에 추가된 대용량 CSV 가져오기 기능을 소개하는 어드벤트 달력 첫날 글로, 브라우저에서 스트리밍 파싱해 배치로 전송하는 방식을 설명한다."
+  },
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "datasette 1.0a46",
+   "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+   "at": "2026-12-01T23:08",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/1/datasette-2",
+   "link_keys": [
+    "gh:simonw/datasette",
+    "url:datasette.io/legislators/legislators/O000172",
+    "url:docs.datasette.io/en/latest/many_to_many.html"
+   ],
+   "is_roundup": false,
+   "one_line": "Datasette 1.0a46 릴리스 노트로, 대용량 CSV 가져오기가 핵심이며 행 페이지에 들어오는 다대일 외래키 행 목록 표시도 함께 추가됐다고 알린다."
+  },
   {
    "layer": "trust",
    "source": "Simon Willison",
@@ -2079,49 +2207,19 @@
    ],
    "is_roundup": false,
    "one_line": "Simon Willison이 AI Engineer Code Summit 기조연설 내용을 바탕으로, 지난 12개월 동안 LLM과 코딩 에이전트의 능력에서 나타난 세 번의 변곡점을 정리한 글이다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "GPT 6.2 Astra Solves a Historical Mystery",
-   "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-   "at": "2026-11-24T16:53",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Nov/24/astra-historical-mystery",
-   "link_keys": [
-    "url:beinecke.library.yale.edu/",
-    "url:collections.library.yale.edu/catalog/32369099",
-    "url:generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
-   ],
-   "is_roundup": false,
-   "one_line": "사이먼 윌리슨 블로그에 실린 링크 글로, 역사학자 마크 험프리스가 GPT-6.2 Astra로 1808년 익명 스케치북의 작성자를 찾은 사례와 역사학계에 미칠 영향을 다룬다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "datasette-charts 0.2a1",
-   "url": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
-   "at": "2026-11-24T06:07",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Nov/24/datasette-charts-2",
-   "link_keys": [
-    "gh:datasette/datasette-charts"
-   ],
-   "is_roundup": false,
-   "one_line": "Simon Willison이 2026년 11월 24일 공개한 Datasette용 차트 플러그인 datasette-charts 0.2a1 릴리스로, 차트 패널 배치와 데이터 복사 버튼 등 UI를 소폭 개선했다."
   }
  ],
  "enriched": true,
- "enriched_at": "2026-12-01 23:21",
+ "enriched_at": "2026-12-02 11:39",
  "enriched_by": "claude-haiku-5-5",
  "enrich_usage": {
-  "calls": 9,
-  "in": 60603,
-  "out": 5740,
+  "calls": 4,
+  "in": 13373,
+  "out": 1896,
   "refusal": 0,
   "fail": 0,
   "model": "claude-haiku-5-5",
-  "items": 5,
-  "cost_usd": 0.00893
+  "items": 1,
+  "cost_usd": 0.00229
  }
 }
