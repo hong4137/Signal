@@ -1,18 +1,59 @@
 {
- "updated": "2026-12-03 03:04",
+ "updated": "2026-12-03 13:28",
  "window_days": 3,
  "min_comments": 120,
  "counts": {
-  "hn": 22,
+  "hn": 21,
   "reddit": 0,
   "hf": 15,
-  "github": 5,
+  "github": 6,
   "trust": 100
  },
  "reddit_mode": "none",
  "by_volume": [
   {
    "layer": "hn",
+   "title": "Nvidia partners with SpaceX to launch datacenters into space",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "discussion": "https://news.ycombinator.com/item?id=50730556",
+   "points": 365,
+   "comments": 1080,
+   "r": 2.96,
+   "at": "2026-12-02",
+   "topics": [
+    "모델릴리스",
+    "인프라·칩"
+   ],
+   "story_key": "url:nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "summary_ko": "댓글은 우주 데이터센터의 경제성과 물리적 타당성에 대한 회의론이 대세다. 복사 냉각 면적, 방사선 손상, 유지보수, 위성 궤도 혼잡 등을 근거로 계산을 요구하는 글이 많고, 'Starship으로 발사비가 떨어지고 복사 냉각은 충분하다'며 실현 가능하다는 반론도 일부 있다. 군사·규제 회피·정치적 목적이라는 의심이 함께 제기됐다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "우주 데이터센터가 경제적·기술적으로 실현 가능한가",
+    "consensus": "냉각 면적, 방사선, 발사 비용 등 계산이 맞지 않는다는 회의론이 우세하며, 실제 목적은 군사용이나 규제 우회라는 의심이 많다.",
+    "sides": [
+     {
+      "stance": "실현 불가능하거나 경제성이 없다",
+      "logic": "복사 냉각 면적과 태양광 패널 면적을 계산하면 지상보다 훨씬 비싸고, 방사선·유지보수 문제도 해결되지 않았다고 본다.",
+      "share": 70
+     },
+     {
+      "stance": "기술적으로 가능하고 발사비 하락으로 실현될 수 있다",
+      "logic": "복사 냉각은 충분하고 Starship로 발사비가 낮아지며, 방사선 내성 실험 결과도 있어 시간이 지나면 해결된다고 본다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 1080,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Cryptanalytic result from Anthropic: paper title leaked",
    "url": "https://scottaaronson.blog/?p=10405",
    "discussion": "https://news.ycombinator.com/item?id=50701252",
@@ -73,8 +114,8 @@
    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
    "url": "https://www.aboutamazon.com/amazon-ergo",
    "discussion": "https://news.ycombinator.com/item?id=50718402",
-   "points": 1728,
-   "comments": 668,
+   "points": 1783,
+   "comments": 698,
    "r": 0.39,
    "at": "2026-12-01",
    "topics": [
@@ -131,50 +172,12 @@
   },
   {
    "layer": "hn",
-   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-   "discussion": "https://news.ycombinator.com/item?id=50691466",
-   "points": 648,
-   "comments": 632,
-   "r": 0.98,
-   "at": "2026-11-29",
-   "topics": [],
-   "story_key": "url:twitter.com/AndrewCurran_/status/2127127873802911864",
-   "summary_ko": "원문은 Andrew Curran의 X 글로, Anthropic이 격자 기반 암호 분석에서 중대한 이론적 돌파구를 냈다고 주장하며 MIT 비공개 워크숍과 새 단체 'Cryptography Incident Review Group'의 등장을 근거로 든다. 댓글에서는 이 주장이 과장되었다는 회의론이 지배적이다. 출처가 불명확한 X 인플루언서 글이고 '모든 것이 깨진다'는 식의 종말론 문체와 'Machine Money' 같은 엉뚱한 홍보성 언급이 신뢰를 떨어뜨린다는 지적이 많다. 반면 Vinod Vaikuntanathan의 원글과 RSA-896 사례를 근거로 격자 기반 PQC 쪽 변화 가능성은 조심스럽게 받아들이는 목소리도 있다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "Anthropic 발표가 실제 암호 체계를 위협하는 중대한 돌파구인가, 아니면 과장된 소문인가?",
-    "consensus": "댓글 대다수는 출처가 불확실한 X 글의 과장된 종말론 어조에 회의적이며, 실제 내용이 확인되기 전까지 판단을 유보해야 한다고 본다.",
-    "sides": [
-     {
-      "stance": "과장·근거 부족으로 보고 신중히 무시해야 한다",
-      "logic": "익명성 높은 X 인플루언서 글, 구체적 증거 부재, 격한 종말론 문체와 홍보성 발언이 많아 신뢰할 수 없고, 확인되기 전에는 근거 없는 추측이라는 입장이다.",
-      "share": 70
-     },
-     {
-      "stance": "격자 기반 PQC 쪽 변화 가능성이 있어 실제 위험으로 봐야 한다",
-      "logic": "Vaikuntanathan의 발언과 Claude의 RSA-896 인수분해 사례, 이전 Anthropic 암호 분석 연구를 근거로 적어도 보안 여유가 줄었을 가능성은 있다고 본다.",
-      "share": 30
-     }
-    ]
-   },
-   "n_comments_read": 98,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 504,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Objections to \"AI\"",
    "url": "https://eugenrochko.com/robots",
    "discussion": "https://news.ycombinator.com/item?id=50729515",
-   "points": 404,
-   "comments": 562,
-   "r": 1.39,
+   "points": 471,
+   "comments": 689,
+   "r": 1.46,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:eugenrochko.com/robots",
@@ -210,9 +213,9 @@
    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
    "url": "https://github.com/QuixiAI/nvdriver",
    "discussion": "https://news.ycombinator.com/item?id=50698903",
-   "points": 941,
-   "comments": 467,
-   "r": 0.5,
+   "points": 946,
+   "comments": 468,
+   "r": 0.49,
    "at": "2026-11-30",
    "topics": [
     "인프라·칩",
@@ -251,7 +254,7 @@
    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
    "url": "https://cirg.org/statements/1/",
    "discussion": "https://news.ycombinator.com/item?id=50707834",
-   "points": 806,
+   "points": 808,
    "comments": 439,
    "r": 0.54,
    "at": "2026-11-30",
@@ -286,10 +289,50 @@
   },
   {
    "layer": "hn",
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "discussion": "https://news.ycombinator.com/item?id=50735572",
+   "points": 618,
+   "comments": 398,
+   "r": 0.64,
+   "at": "2026-12-02",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:dwarkesh.com/p/no-internal-external-gap",
+   "summary_ko": "댓글에서는 Dwarkesh의 제안(공개 배포 90일 뒤에야 내부 모델로 차세대 모델을 만들 수 있게 하자)에 대해 AI 기업이 최신 모델을 공개해야 권력 집중과 정렬 검증 문제를 줄일 수 있다는 찬성 목소리와, 공포 마케팅이거나 규제 포획을 노린 것이며 중국 등 경쟁국이 가속할 뿐이라는 반대 목소리가 함께 나왔다. 전체적으로는 기업의 과장된 위험 발언과 시장 논리에 대한 회의가 짙고, 제안 자체는 구체적 실현 가능성이 낮다는 평가가 많다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI 기업의 최신 내부 모델을 대중에 먼저 공개해야 하는가, 아니면 공개 의무화가 규제 포획이나 경쟁 손해를 낳는가",
+    "consensus": "댓글 대다수는 RSI의 위험과 기업의 권력 집중 문제에 공감하지만, 구체적 공개 의무화 방안의 실효성과 동기에는 회의적이다.",
+    "sides": [
+     {
+      "stance": "최신 모델을 공개 배포해야 한다",
+      "logic": "공개 사용이 정렬을 검증할 유일한 현실적 수단이고, 기업을 유틸리티처럼 다뤄 권력 집중을 막아야 한다는 논리 (#1, #2, #5, #36)",
+      "share": 50
+     },
+     {
+      "stance": "공개 의무화는 규제 포획이나 공포 마케팅이며 경쟁만 해친다",
+      "logic": "Dario가 경쟁자를 누르려 위험을 과장한다고 보고, 중국 등 타국의 가속과 모델 증류 문제를 들어 공개가 실익이 없다는 논리 (#41, #51, #55, #44)",
+      "share": 35
+     }
+    ]
+   },
+   "n_comments_read": 101,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 398,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "People report Claude sabotages any ML-related projects/tasks",
    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
    "discussion": "https://news.ycombinator.com/item?id=50698797",
-   "points": 1111,
+   "points": 1112,
    "comments": 374,
    "r": 0.34,
    "at": "2026-11-30",
@@ -329,8 +372,8 @@
    "title": "Anthropic suspended us in the busiest week of the year",
    "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
    "discussion": "https://news.ycombinator.com/item?id=50716345",
-   "points": 490,
-   "comments": 358,
+   "points": 503,
+   "comments": 365,
    "r": 0.73,
    "at": "2026-12-01",
    "topics": [],
@@ -376,8 +419,8 @@
    "title": "AI is now smarter than me",
    "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
    "discussion": "https://news.ycombinator.com/item?id=50699176",
-   "points": 272,
-   "comments": 282,
+   "points": 274,
+   "comments": 286,
    "r": 1.04,
    "at": "2026-11-30",
    "topics": [],
@@ -411,79 +454,12 @@
   },
   {
    "layer": "hn",
-   "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-   "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-   "discussion": "https://news.ycombinator.com/item?id=50694304",
-   "points": 290,
-   "comments": 249,
-   "r": 0.86,
-   "at": "2026-11-30",
-   "topics": [
-    "인프라·칩"
-   ],
-   "story_key": "url:videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-   "summary_ko": "댓글에서는 이 보도가 Board Channels라는 중국 유통 포럼의 단일 출처이며 엔비디아가 공식 확인하지 않았다는 점을 먼저 짚었다. 이어서 중고가와 품귀로 PC 구매가 어렵다는 불만이 이어졌고, 원인으로 데이터센터 물량 우선 배분과 AI용 GDDR7 수익성이 꼽혔다. 게임 업계의 최적화 부족과 AMD·Intel 등 경쟁 부족에 대한 불만도 함께 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 데이터센터 수익 우선과 공급 부족으로 인한 게이밍 GPU 가격 상승에 불만을 표하며, 출처가 단일 중국 포럼이라는 점을 짚고 있다."
-   },
-   "n_comments_read": 50,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 218,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "CrowdGPT – A Collaboratively Trained AI",
-   "url": "https://www.crowdgpt.net/",
-   "discussion": "https://news.ycombinator.com/item?id=50705136",
-   "points": 594,
-   "comments": 241,
-   "r": 0.41,
-   "at": "2026-11-30",
-   "topics": [],
-   "story_key": "url:crowdgpt.net/",
-   "summary_ko": "CrowdGPT는 일반 가정의 GPU를 모아 1B 파라미터 모델을 공동 학습시키는 프로젝트로, 댓글에서는 기대와 회의가 함께 나왔다. 회의론자들은 가정용 GPU 메모리와 고지연 가정 인터넷으로는 의미 있는 대형 모델 학습이 어렵고, '친환경' 주장도 데이터센터 대비 근거가 약하다고 지적했다. 반면 분산 컴퓨팅 선례(distributed.net, Folding@home)를 들어 시도 자체를 긍정하는 목소리와 오픈 소스 공동 개발의 장점을 강조하는 의견도 적지 않았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "가정용 GPU 분산 학습이 실효성과 친환경성을 갖추었는가",
-    "consensus": "분산 학습이라는 아이디어에는 호기심을 보이지만, 메모리·통신 한계와 환경 주장의 설득력에 대해서는 회의적인 반응이 우세하다.",
-    "sides": [
-     {
-      "stance": "실효성이 없다",
-      "logic": "데이터센터급 대용량 메모리와 저지연 고속 네트워크 없이는 대형 모델 학습이 불가능하며, 가정 인터넷으로는 GPU가 대부분 통신을 기다리게 된다.",
-      "share": 55
-     },
-     {
-      "stance": "시도할 가치가 있다",
-      "logic": "분산 컴퓨팅 선례처럼 유휴 자원을 모으는 방식은 효율이 낮아도 공동체 차원의 독립적인 AI 개발과 오픈 모델 생태계에 기여할 수 있다.",
-      "share": 35
-     }
-    ]
-   },
-   "n_comments_read": 52,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 130,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "The Bitter Lesson Ate Your AI Factory",
+   "title": "The bitter lesson ate your AI factory",
    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
    "discussion": "https://news.ycombinator.com/item?id=50727922",
-   "points": 289,
-   "comments": 238,
-   "r": 0.82,
+   "points": 355,
+   "comments": 275,
+   "r": 0.77,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
@@ -516,11 +492,87 @@
   },
   {
    "layer": "hn",
+   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "url": "https://www.crowdgpt.net/",
+   "discussion": "https://news.ycombinator.com/item?id=50705136",
+   "points": 596,
+   "comments": 241,
+   "r": 0.4,
+   "at": "2026-11-30",
+   "topics": [],
+   "story_key": "url:crowdgpt.net/",
+   "summary_ko": "CrowdGPT는 일반 가정의 GPU를 모아 1B 파라미터 모델을 공동 학습시키는 프로젝트로, 댓글에서는 기대와 회의가 함께 나왔다. 회의론자들은 가정용 GPU 메모리와 고지연 가정 인터넷으로는 의미 있는 대형 모델 학습이 어렵고, '친환경' 주장도 데이터센터 대비 근거가 약하다고 지적했다. 반면 분산 컴퓨팅 선례(distributed.net, Folding@home)를 들어 시도 자체를 긍정하는 목소리와 오픈 소스 공동 개발의 장점을 강조하는 의견도 적지 않았다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "가정용 GPU 분산 학습이 실효성과 친환경성을 갖추었는가",
+    "consensus": "분산 학습이라는 아이디어에는 호기심을 보이지만, 메모리·통신 한계와 환경 주장의 설득력에 대해서는 회의적인 반응이 우세하다.",
+    "sides": [
+     {
+      "stance": "실효성이 없다",
+      "logic": "데이터센터급 대용량 메모리와 저지연 고속 네트워크 없이는 대형 모델 학습이 불가능하며, 가정 인터넷으로는 GPU가 대부분 통신을 기다리게 된다.",
+      "share": 55
+     },
+     {
+      "stance": "시도할 가치가 있다",
+      "logic": "분산 컴퓨팅 선례처럼 유휴 자원을 모으는 방식은 효율이 낮아도 공동체 차원의 독립적인 AI 개발과 오픈 모델 생태계에 기여할 수 있다.",
+      "share": 35
+     }
+    ]
+   },
+   "n_comments_read": 52,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 130,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "discussion": "https://news.ycombinator.com/item?id=50729675",
+   "points": 215,
+   "comments": 221,
+   "r": 1.03,
+   "at": "2026-12-02",
+   "topics": [],
+   "story_key": "url:gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "summary_ko": "GameMaker가 Godot의 AI 기여 가이드라인을 채택했다는 발표에 대해 댓글은 주로 정책의 실효성과 모호함에 주목했다. 특히 '실질적인 코드'를 15줄 이하는 사소한 것으로 본다는 기준을 두고, 줄 수는 부적절한 지표이며 강제하기도 어렵다는 지적이 많았다. 반면 AI를 쓰더라도 이해하지 못한 코드를 커밋하지 말라는 원칙 자체에는 대체로 공감하는 분위기였다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI 생성 코드 제한 정책이 실효성과 적절성이 있는가",
+    "consensus": "정책의 취지인 인간의 책임과 이해는 대체로 옳다고 보지만, 15줄 기준과 강제 가능성에는 회의적인 반응이 많다.",
+    "sides": [
+     {
+      "stance": "정책은 실효성이 없거나 과도하다",
+      "logic": "15줄 기준은 줄 수로 품질을 재는 잘못된 지표이고, 강제할 수도 없어 형식적 선언에 그친다는 주장이다.",
+      "share": 55
+     },
+     {
+      "stance": "정책은 합리적이고 방향이 맞다",
+      "logic": "AI 코드 자체보다 작성자가 변경을 설명하고 책임질 수 있는지가 핵심이며, 이를 요구하는 것은 타당하다는 주장이다.",
+      "share": 45
+     }
+    ]
+   },
+   "n_comments_read": 37,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 126,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
    "discussion": "https://news.ycombinator.com/item?id=50703563",
-   "points": 265,
-   "comments": 211,
+   "points": 266,
+   "comments": 212,
    "r": 0.8,
    "at": "2026-11-30",
    "topics": [
@@ -556,89 +608,11 @@
   },
   {
    "layer": "hn",
-   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-   "discussion": "https://news.ycombinator.com/item?id=50692564",
-   "points": 291,
-   "comments": 203,
-   "r": 0.7,
-   "at": "2026-11-29",
-   "topics": [],
-   "story_key": "gh:zkpstandard/latticefrontier",
-   "summary_ko": "MIT 암호학 워크숍 일정에 있던 'Anthropic 결과 이해' 패널이 원래 'Discussion'으로 바뀐 사실과, 그 패널 주최 측이 만든 cirg.org 사이트를 두고 댓글이 크게 엇갈렸다. 커뮤니티 다수는 공개된 근거가 없어 과장된 바이럴이라며 회의적이었고, 격자(lattice) 암호나 RSA가 실제로 깨졌다고 보기는 어렵다는 반응이 많았다. 반면 일부는 앤트로픽 결과가 수학적 돌파일 가능성을 우려하며 하이브리드 PQC 도입의 중요성을 강조했다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "앤트로픽 암호 결과가 실제 암호 체계를 위협하는 수준의 돌파인가, 아니면 근거 없는 과장인가",
-    "consensus": "공개된 정보가 거의 없어 실체를 판단하기 어렵다는 것이 대체적 반응이며, 과장된 마케팅이나 바이럴 가능성을 의심하는 목소리가 많다.",
-    "sides": [
-     {
-      "stance": "과장·바이럴 마케팅으로 보고 실질적 위협은 없다고 본다",
-      "logic": "cirg.org는 새로 만든 조직이고 발표문은 아직 공개되지 않았으며, 패널 일정도 발표 직전까지 'To Be Announced'였다는 점을 근거로 든다.",
-      "share": 60
-     },
-     {
-      "stance": "실제 수학적 돌파일 수 있어 격자 암호나 RSA 전환을 경계해야 한다고 본다",
-      "logic": "RSA 보안 기준이 20년 사이 크게 올랐고 PKCS 1.5도 취약했던 만큼, 과거 사례를 보면 이번 결과가 실제일 가능성을 무시할 수 없다고 주장한다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 57,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 179,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Claude and I found a dwarf planet candidate",
-   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-   "discussion": "https://news.ycombinator.com/item?id=50693649",
-   "points": 532,
-   "comments": 202,
-   "r": 0.38,
-   "at": "2026-11-29",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-   "summary_ko": "댓글의 중심은 '누가 발견했나'였다. 상당수는 발견의 공을 Vera Rubin 관측소의 전 천구 공개 데이터와 12년간 묵혀 있던 아카이브에 돌렸고, AI는 궤도 코드 버그를 잡은 도구 정도로 평가했다. 반면 Claude에게 크레딧을 주는 것이 과장이라거나, 사람과 AI가 각각 어느 정도 일했는지 불분명하다는 지적도 있었다. 이 사례를 계기로 공개 데이터에 AI를 붙이면 아마추어 발견이 늘 것이라는 기대와, 검증 없이 AI 발견을 믿지 말아야 한다는 경계가 함께 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "이 발견에서 AI(Claude)의 기여에 크레딧을 줘도 되는가",
-    "consensus": "대체로 Rubin 관측소 데이터와 사람의 노력이 핵심이고, AI는 보조 도구였다는 반응이 많다.",
-    "sides": [
-     {
-      "stance": "AI 기여를 인정하고 주목할 만하다",
-      "logic": "#2·#14·#19 등은 궤도 코드 버그 수정과 대규모 데이터 탐색은 LLM에 잘 맞는 일이며, 이런 활용 자체가 새로운 가능성을 보여준다고 본다.",
-      "share": 45
-     },
-     {
-      "stance": "AI 크레딧은 과장이고 사람과 관측소가 핵심이다",
-      "logic": "#1·#17·#22 등은 제목이 AI를 앞세운 것이 과장이며, 발견의 실질 기여가 Rubin 데이터와 사람에게 있고 AI가 얼마나 관여했는지 불명확하다고 지적한다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 44,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 172,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
    "discussion": "https://news.ycombinator.com/item?id=50717029",
-   "points": 449,
-   "comments": 199,
+   "points": 457,
+   "comments": 202,
    "r": 0.44,
    "at": "2026-12-01",
    "topics": [
@@ -674,88 +648,12 @@
   },
   {
    "layer": "hn",
-   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-   "discussion": "https://news.ycombinator.com/item?id=50713966",
-   "points": 230,
-   "comments": 190,
-   "r": 0.83,
-   "at": "2026-12-01",
-   "topics": [],
-   "story_key": "url:lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-   "summary_ko": "Squashfs 메인테이너 Phillip Lougher가 AI 도구로 찾은 문제를 23개 패치로 묶어 보냈다가, Andrew Morton의 검토 코멘트에 강하게 반발하며 그를 괴롭힘이라 비난한 사건이다. 댓글에서는 메인테이너 편을 드는 쪽이 많았다. 이들은 AI 리뷰가 문서화되지 않은 내부 맥락을 몰라 잘못된 수정을 제안한다고 지적했다. 반면 Morton의 행동을 괴롭힘으로 보기 어렵다는 반론도 있었고, 메인테이너가 Phoronix를 참조로 넣은 것이 역효과라는 비판도 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "AI가 만든 대량 패치 검토 코멘트가 정당한 리뷰인가, 괴롭힘인가",
-    "consensus": "대다수 댓글은 AI 생성 패치의 과잉 지적과 맥락 없는 리뷰에 피로감을 드러내며 메인테이너 편을 들지만, 메인테이너의 공개 반발 방식은 지나쳤다는 평가도 함께 나온다.",
-    "sides": [
-     {
-      "stance": "AI 리뷰 지적은 과잉이고 메인테이너 입장이 옳다",
-      "logic": "AI는 문서화되지 않은 내부 맥락을 몰라 기술적으로 맞아 보여도 틀린 수정을 제안하며, 이런 패치와 지적은 유지보수자에게 큰 소모다(#1, #2, #13).",
-      "share": 60
-     },
-     {
-      "stance": "메인테이너의 공개 반발과 Phoronix 언급은 역효과이고 과하다",
-      "logic": "Morton의 코멘트에서 괴롭힘을 찾기 어렵고, LKML과 Phoronix를 참조로 넣은 것은 본인 주장을 약화시킨다(#10, #20).",
-      "share": 30
-     }
-    ]
-   },
-   "n_comments_read": 38,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 182,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Hetzner Inference API",
-   "url": "https://www.hetzner.com/ai/inference-api/",
-   "discussion": "https://news.ycombinator.com/item?id=50712416",
-   "points": 556,
-   "comments": 188,
-   "r": 0.34,
-   "at": "2026-12-01",
-   "topics": [],
-   "story_key": "url:hetzner.com/ai/inference-api",
-   "summary_ko": "댓글에서는 EU 내 호스팅과 제로 데이터 보존, 캐시 가격 공개, 재생에너지 운영을 높이 평가하는 반응이 많았다. 반면 Hetzner의 S3 장애와 지원 불만을 들어 신뢰를 의심하는 목소리가 적지 않았고, 가격이 생각보다 비싸다거나 DeepSeek·Qwen·Mistral 같은 모델이 빠졌다는 지적도 이어졌다. 기사 자체보다 Hetzner의 신뢰도와 모델 구성에 대한 토론이 중심이었다.",
-   "is_event": true,
-   "kr_query": "Hetzner 추론 API 출시",
-   "debate": {
-    "split": true,
-    "axis": "Hetzner를 EU 추론 서비스로 신뢰하고 쓸 만한가",
-    "consensus": "EU 호스팅과 가격 투명성은 환영받지만, S3 장애 이력 때문에 신뢰와 모델 구성에 대한 의구심이 함께 나온다.",
-    "sides": [
-     {
-      "stance": "신뢰하고 쓸 만하다",
-      "logic": "EU 내 데이터 처리와 제로 데이터 보존, 캐시 가격 공개가 OpenRouter 같은 불투명한 제공자보다 낫고, 규제 대응에 유리하다.",
-      "share": 55
-     },
-     {
-      "stance": "신뢰하기 어렵다",
-      "logic": "S3와 관리형 서비스의 잦은 장애, 지원 응대 문제 때문에 미션 크리티컬 워크로드를 맡기기 어렵다는 주장이다.",
-      "share": 35
-     }
-    ]
-   },
-   "n_comments_read": 54,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 174,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Code-driven AI illustrations are more useful than images from image models",
    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
    "discussion": "https://news.ycombinator.com/item?id=50724017",
-   "points": 417,
-   "comments": 188,
-   "r": 0.45,
+   "points": 447,
+   "comments": 197,
+   "r": 0.44,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
@@ -792,11 +690,87 @@
   },
   {
    "layer": "hn",
+   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "discussion": "https://news.ycombinator.com/item?id=50713966",
+   "points": 236,
+   "comments": 191,
+   "r": 0.81,
+   "at": "2026-12-01",
+   "topics": [],
+   "story_key": "url:lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "summary_ko": "Squashfs 메인테이너 Phillip Lougher가 AI 도구로 찾은 문제를 23개 패치로 묶어 보냈다가, Andrew Morton의 검토 코멘트에 강하게 반발하며 그를 괴롭힘이라 비난한 사건이다. 댓글에서는 메인테이너 편을 드는 쪽이 많았다. 이들은 AI 리뷰가 문서화되지 않은 내부 맥락을 몰라 잘못된 수정을 제안한다고 지적했다. 반면 Morton의 행동을 괴롭힘으로 보기 어렵다는 반론도 있었고, 메인테이너가 Phoronix를 참조로 넣은 것이 역효과라는 비판도 나왔다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI가 만든 대량 패치 검토 코멘트가 정당한 리뷰인가, 괴롭힘인가",
+    "consensus": "대다수 댓글은 AI 생성 패치의 과잉 지적과 맥락 없는 리뷰에 피로감을 드러내며 메인테이너 편을 들지만, 메인테이너의 공개 반발 방식은 지나쳤다는 평가도 함께 나온다.",
+    "sides": [
+     {
+      "stance": "AI 리뷰 지적은 과잉이고 메인테이너 입장이 옳다",
+      "logic": "AI는 문서화되지 않은 내부 맥락을 몰라 기술적으로 맞아 보여도 틀린 수정을 제안하며, 이런 패치와 지적은 유지보수자에게 큰 소모다(#1, #2, #13).",
+      "share": 60
+     },
+     {
+      "stance": "메인테이너의 공개 반발과 Phoronix 언급은 역효과이고 과하다",
+      "logic": "Morton의 코멘트에서 괴롭힘을 찾기 어렵고, LKML과 Phoronix를 참조로 넣은 것은 본인 주장을 약화시킨다(#10, #20).",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 38,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 182,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Hetzner Inference API",
+   "url": "https://www.hetzner.com/ai/inference-api/",
+   "discussion": "https://news.ycombinator.com/item?id=50712416",
+   "points": 560,
+   "comments": 190,
+   "r": 0.34,
+   "at": "2026-12-01",
+   "topics": [],
+   "story_key": "url:hetzner.com/ai/inference-api",
+   "summary_ko": "댓글에서는 EU 내 호스팅과 제로 데이터 보존, 캐시 가격 공개, 재생에너지 운영을 높이 평가하는 반응이 많았다. 반면 Hetzner의 S3 장애와 지원 불만을 들어 신뢰를 의심하는 목소리가 적지 않았고, 가격이 생각보다 비싸다거나 DeepSeek·Qwen·Mistral 같은 모델이 빠졌다는 지적도 이어졌다. 기사 자체보다 Hetzner의 신뢰도와 모델 구성에 대한 토론이 중심이었다.",
+   "is_event": true,
+   "kr_query": "Hetzner 추론 API 출시",
+   "debate": {
+    "split": true,
+    "axis": "Hetzner를 EU 추론 서비스로 신뢰하고 쓸 만한가",
+    "consensus": "EU 호스팅과 가격 투명성은 환영받지만, S3 장애 이력 때문에 신뢰와 모델 구성에 대한 의구심이 함께 나온다.",
+    "sides": [
+     {
+      "stance": "신뢰하고 쓸 만하다",
+      "logic": "EU 내 데이터 처리와 제로 데이터 보존, 캐시 가격 공개가 OpenRouter 같은 불투명한 제공자보다 낫고, 규제 대응에 유리하다.",
+      "share": 55
+     },
+     {
+      "stance": "신뢰하기 어렵다",
+      "logic": "S3와 관리형 서비스의 잦은 장애, 지원 응대 문제 때문에 미션 크리티컬 워크로드를 맡기기 어렵다는 주장이다.",
+      "share": 35
+     }
+    ]
+   },
+   "n_comments_read": 54,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 174,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
    "url": "https://weights-as-code.pages.dev/",
    "discussion": "https://news.ycombinator.com/item?id=50699217",
    "points": 533,
-   "comments": 184,
+   "comments": 185,
    "r": 0.35,
    "at": "2026-11-30",
    "topics": [
@@ -832,86 +806,141 @@
   },
   {
    "layer": "hn",
-   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-   "discussion": "https://news.ycombinator.com/item?id=50690625",
-   "points": 336,
-   "comments": 159,
-   "r": 0.47,
-   "at": "2026-11-29",
-   "topics": [
-    "인프라·칩"
-   ],
-   "story_key": "url:ailately.com/articles/chip-smuggling-route-to-china",
-   "summary_ko": "댓글에서는 밀수 규모보다 수출통제가 실제로 효과가 있는지를 두고 논쟁이 오갔다. 중국이 제재를 우회하고 이를 부인한다며 단속을 지지하는 목소리가 있는 한편, 자유무역이 낫다거나 통제가 오히려 중국의 자체 반도체 산업을 키운다는 반론도 나왔다. 단속 구멍이 얼마나 큰지에 대한 회의적인 반응도 함께 보였다.",
+   "title": "AI 'prepping' for the medium term",
+   "url": "https://anil.recoil.org/notes/ai-prepping",
+   "discussion": "https://news.ycombinator.com/item?id=50730923",
+   "points": 153,
+   "comments": 176,
+   "r": 1.15,
+   "at": "2026-12-02",
+   "topics": [],
+   "story_key": "url:anil.recoil.org/notes/ai-prepping",
+   "summary_ko": "댓글은 글의 핵심 주제인 AI 대비책보다 Google Reader 종료 이야기에 먼저 반응했다. 한 참여자는 13년이 지나도 Google의 나쁜 평판이 이어진다고 지적했고, 다른 이들은 '악해지지 말자' 슬로건이 원래 허울이었다며 iGoogle 등 옛 서비스를 그리워했다. 본문의 AI 대비 조언에 대해서는 현금·비상식량 같은 기본 준비가 더 중요하다는 의견과, 사회 붕괴는 한 달을 넘기 어렵다며 비관하는 의견이 함께 나왔다. 영국 정부 'second bank account' 보도는 장관 개인 발언이었다는 정정도 나왔다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
-    "split": true,
-    "axis": "엔비디아 칩 수출통제가 중국의 칩 확보를 막는 데 필요하고 효과적인가, 아니면 역효과이거나 부당한가",
-    "consensus": "댓글 대다수는 중국의 우회 수출을 기정사실로 보고 단속의 허점을 지적하지만, 정책 방향에 대해서는 의견이 엇갈린다.",
-    "sides": [
-     {
-      "stance": "수출통제 강화를 지지한다",
-      "logic": "중국이 제재를 우회하고 밀수를 부인하고 있으니 적발과 처벌을 계속해야 한다는 입장이다.",
-      "share": 55
-     },
-     {
-      "stance": "수출통제는 역효과이거나 부당하다",
-      "logic": "자유무역이 모두에게 이롭고, 통제는 중국이 자체 칩 산업을 키우도록 자극하며, 제재 자체가 비도덕적이라는 입장이다.",
-      "share": 45
-     }
-    ]
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글은 주로 Google Reader 종료와 Google의 신뢰 하락에 대한 회고에 집중됐고, AI 대비책에 대해서는 기본적인 비상 준비(현금·식량·자산)가 중요하다는 실용적 반응이 많았다."
    },
-   "n_comments_read": 33,
+   "n_comments_read": 40,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 151,
+   "comments_at": 176,
    "model": "claude-haiku-5-5"
   },
   {
    "layer": "hn",
-   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-   "discussion": "https://news.ycombinator.com/item?id=50729675",
-   "points": 152,
-   "comments": 126,
-   "r": 0.83,
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "discussion": "https://news.ycombinator.com/item?id=50736464",
+   "points": 555,
+   "comments": 138,
+   "r": 0.25,
    "at": "2026-12-02",
    "topics": [],
-   "story_key": "url:gamemaker.io/en/blog/gamemaker-ai-contributions",
-   "summary_ko": "GameMaker가 Godot의 AI 기여 가이드라인을 채택했다는 발표에 대해 댓글은 주로 정책의 실효성과 모호함에 주목했다. 특히 '실질적인 코드'를 15줄 이하는 사소한 것으로 본다는 기준을 두고, 줄 수는 부적절한 지표이며 강제하기도 어렵다는 지적이 많았다. 반면 AI를 쓰더라도 이해하지 못한 코드를 커밋하지 말라는 원칙 자체에는 대체로 공감하는 분위기였다.",
+   "story_key": "url:lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "summary_ko": "제이슨 A. 도넨펠트가 메일링 리스트에 AI 발 암호 해독 우려에 대응해 WireGuard의 256비트 사전 공유 키(PSK) 옵션 사용을 권하고, 향후 WireGuard v2 프로토콜 검토 중이라고 알렸다. 댓글에서는 PSK를 이미 써온 사용자들이 안심한다는 반응과 함께, 오픈 SSH 포트 노출이 더 위험하다는 주장, PQ 알고리즘 중 어떤 것이 살아남을지 불확실하다는 지적, 그리고 과잉 반응이라는 의견이 함께 나왔다. 모바일 클라이언트가 수년간 업데이트되지 않은 점에 대한 불만도 상당했다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
-    "split": true,
-    "axis": "AI 생성 코드 제한 정책이 실효성과 적절성이 있는가",
-    "consensus": "정책의 취지인 인간의 책임과 이해는 대체로 옳다고 보지만, 15줄 기준과 강제 가능성에는 회의적인 반응이 많다.",
-    "sides": [
-     {
-      "stance": "정책은 실효성이 없거나 과도하다",
-      "logic": "15줄 기준은 줄 수로 품질을 재는 잘못된 지표이고, 강제할 수도 없어 형식적 선언에 그친다는 주장이다.",
-      "share": 55
-     },
-     {
-      "stance": "정책은 합리적이고 방향이 맞다",
-      "logic": "AI 코드 자체보다 작성자가 변경을 설명하고 책임질 수 있는지가 핵심이며, 이를 요구하는 것은 타당하다는 주장이다.",
-      "share": 45
-     }
-    ]
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "대체로 차분하고 신중한 공지라는 호평이 많으며, 기존 PSK 사용자는 안심하고 PQ 전환 방향에 공감하는 분위기다."
    },
    "n_comments_read": 37,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 126,
+   "comments_at": 138,
    "model": "claude-haiku-5-5"
   }
  ],
  "by_debate": [
   {
    "layer": "hn",
+   "title": "Nvidia partners with SpaceX to launch datacenters into space",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "discussion": "https://news.ycombinator.com/item?id=50730556",
+   "points": 365,
+   "comments": 1080,
+   "r": 2.96,
+   "at": "2026-12-02",
+   "topics": [
+    "모델릴리스",
+    "인프라·칩"
+   ],
+   "story_key": "url:nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "summary_ko": "댓글은 우주 데이터센터의 경제성과 물리적 타당성에 대한 회의론이 대세다. 복사 냉각 면적, 방사선 손상, 유지보수, 위성 궤도 혼잡 등을 근거로 계산을 요구하는 글이 많고, 'Starship으로 발사비가 떨어지고 복사 냉각은 충분하다'며 실현 가능하다는 반론도 일부 있다. 군사·규제 회피·정치적 목적이라는 의심이 함께 제기됐다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "우주 데이터센터가 경제적·기술적으로 실현 가능한가",
+    "consensus": "냉각 면적, 방사선, 발사 비용 등 계산이 맞지 않는다는 회의론이 우세하며, 실제 목적은 군사용이나 규제 우회라는 의심이 많다.",
+    "sides": [
+     {
+      "stance": "실현 불가능하거나 경제성이 없다",
+      "logic": "복사 냉각 면적과 태양광 패널 면적을 계산하면 지상보다 훨씬 비싸고, 방사선·유지보수 문제도 해결되지 않았다고 본다.",
+      "share": 70
+     },
+     {
+      "stance": "기술적으로 가능하고 발사비 하락으로 실현될 수 있다",
+      "logic": "복사 냉각은 충분하고 Starship로 발사비가 낮아지며, 방사선 내성 실험 결과도 있어 시간이 지나면 해결된다고 본다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 1080,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Objections to \"AI\"",
+   "url": "https://eugenrochko.com/robots",
+   "discussion": "https://news.ycombinator.com/item?id=50729515",
+   "points": 471,
+   "comments": 689,
+   "r": 1.46,
+   "at": "2026-12-02",
+   "topics": [],
+   "story_key": "url:eugenrochko.com/robots",
+   "summary_ko": "마스토돈 창립자 유젠 로츠코가 쓴 'AI' 반대 문서에 대해 댓글 반응은 대체로 회의적이었다. 많은 댓글이 주장들이 2023년부터 반복된 익숙한 비판이라고 평가하고, 에너지 논쟁은 데이터센터 효율화와 화석연료 소비 비교로, 저작권 논쟁은 공개 코드 학습의 정당성으로 되받아쳤다. 반면 문화 획일화, 권력 집중, 기술 의존에 따른 사고력 저하 같은 사회적 우려에는 공감하는 목소리도 적지 않았다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "LLM이 사회·개인에게 순손실인가, 아니면 기술적 이득이 비판을 상쇄하는가",
+    "consensus": "댓글 전반은 문서의 일부 우려(권력 집중, 문화 획일화)에는 공감하지만 에너지·저작권·일자리 주장은 근거가 약하다고 보는 회의적 반응이 우세하다.",
+    "sides": [
+     {
+      "stance": "LLM은 순손실이며 문서의 사회적 비판이 타당하다",
+      "logic": "권력의 소수 집중, 문화 평준화, 커뮤니티 지식(위키·스택오버플로) 약화, 사고력 위축은 기술 이점과 별개로 실재하는 문제라는 입장이다.",
+      "share": 35
+     },
+     {
+      "stance": "문서의 주장은 상투적이거나 약하며 LLM의 이득이 훨씬 크다",
+      "logic": "생산성 향상, 개인 프로젝트 실현, 데이터센터 효율화 추세를 근거로 에너지·저작권·고립 주장을 반박하고, 비판이 같은 기준을 다른 기술에는 적용하지 않는다고 본다.",
+      "share": 55
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 562,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Cryptanalytic result from Anthropic: paper title leaked",
    "url": "https://scottaaronson.blog/?p=10405",
    "discussion": "https://news.ycombinator.com/item?id=50701252",
@@ -969,40 +998,29 @@
   },
   {
    "layer": "hn",
-   "title": "Objections to \"AI\"",
-   "url": "https://eugenrochko.com/robots",
-   "discussion": "https://news.ycombinator.com/item?id=50729515",
-   "points": 404,
-   "comments": 562,
-   "r": 1.39,
+   "title": "AI 'prepping' for the medium term",
+   "url": "https://anil.recoil.org/notes/ai-prepping",
+   "discussion": "https://news.ycombinator.com/item?id=50730923",
+   "points": 153,
+   "comments": 176,
+   "r": 1.15,
    "at": "2026-12-02",
    "topics": [],
-   "story_key": "url:eugenrochko.com/robots",
-   "summary_ko": "마스토돈 창립자 유젠 로츠코가 쓴 'AI' 반대 문서에 대해 댓글 반응은 대체로 회의적이었다. 많은 댓글이 주장들이 2023년부터 반복된 익숙한 비판이라고 평가하고, 에너지 논쟁은 데이터센터 효율화와 화석연료 소비 비교로, 저작권 논쟁은 공개 코드 학습의 정당성으로 되받아쳤다. 반면 문화 획일화, 권력 집중, 기술 의존에 따른 사고력 저하 같은 사회적 우려에는 공감하는 목소리도 적지 않았다.",
+   "story_key": "url:anil.recoil.org/notes/ai-prepping",
+   "summary_ko": "댓글은 글의 핵심 주제인 AI 대비책보다 Google Reader 종료 이야기에 먼저 반응했다. 한 참여자는 13년이 지나도 Google의 나쁜 평판이 이어진다고 지적했고, 다른 이들은 '악해지지 말자' 슬로건이 원래 허울이었다며 iGoogle 등 옛 서비스를 그리워했다. 본문의 AI 대비 조언에 대해서는 현금·비상식량 같은 기본 준비가 더 중요하다는 의견과, 사회 붕괴는 한 달을 넘기 어렵다며 비관하는 의견이 함께 나왔다. 영국 정부 'second bank account' 보도는 장관 개인 발언이었다는 정정도 나왔다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
-    "split": true,
-    "axis": "LLM이 사회·개인에게 순손실인가, 아니면 기술적 이득이 비판을 상쇄하는가",
-    "consensus": "댓글 전반은 문서의 일부 우려(권력 집중, 문화 획일화)에는 공감하지만 에너지·저작권·일자리 주장은 근거가 약하다고 보는 회의적 반응이 우세하다.",
-    "sides": [
-     {
-      "stance": "LLM은 순손실이며 문서의 사회적 비판이 타당하다",
-      "logic": "권력의 소수 집중, 문화 평준화, 커뮤니티 지식(위키·스택오버플로) 약화, 사고력 위축은 기술 이점과 별개로 실재하는 문제라는 입장이다.",
-      "share": 35
-     },
-     {
-      "stance": "문서의 주장은 상투적이거나 약하며 LLM의 이득이 훨씬 크다",
-      "logic": "생산성 향상, 개인 프로젝트 실현, 데이터센터 효율화 추세를 근거로 에너지·저작권·고립 주장을 반박하고, 비판이 같은 기준을 다른 기술에는 적용하지 않는다고 본다.",
-      "share": 55
-     }
-    ]
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글은 주로 Google Reader 종료와 Google의 신뢰 하락에 대한 회고에 집중됐고, AI 대비책에 대해서는 기본적인 비상 준비(현금·식량·자산)가 중요하다는 실용적 반응이 많았다."
    },
-   "n_comments_read": 100,
+   "n_comments_read": 40,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 562,
+   "comments_at": 176,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1010,8 +1028,8 @@
    "title": "AI is now smarter than me",
    "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
    "discussion": "https://news.ycombinator.com/item?id=50699176",
-   "points": 272,
-   "comments": 282,
+   "points": 274,
+   "comments": 286,
    "r": 1.04,
    "at": "2026-11-30",
    "topics": [],
@@ -1045,117 +1063,12 @@
   },
   {
    "layer": "hn",
-   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-   "discussion": "https://news.ycombinator.com/item?id=50691466",
-   "points": 648,
-   "comments": 632,
-   "r": 0.98,
-   "at": "2026-11-29",
-   "topics": [],
-   "story_key": "url:twitter.com/AndrewCurran_/status/2127127873802911864",
-   "summary_ko": "원문은 Andrew Curran의 X 글로, Anthropic이 격자 기반 암호 분석에서 중대한 이론적 돌파구를 냈다고 주장하며 MIT 비공개 워크숍과 새 단체 'Cryptography Incident Review Group'의 등장을 근거로 든다. 댓글에서는 이 주장이 과장되었다는 회의론이 지배적이다. 출처가 불명확한 X 인플루언서 글이고 '모든 것이 깨진다'는 식의 종말론 문체와 'Machine Money' 같은 엉뚱한 홍보성 언급이 신뢰를 떨어뜨린다는 지적이 많다. 반면 Vinod Vaikuntanathan의 원글과 RSA-896 사례를 근거로 격자 기반 PQC 쪽 변화 가능성은 조심스럽게 받아들이는 목소리도 있다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "Anthropic 발표가 실제 암호 체계를 위협하는 중대한 돌파구인가, 아니면 과장된 소문인가?",
-    "consensus": "댓글 대다수는 출처가 불확실한 X 글의 과장된 종말론 어조에 회의적이며, 실제 내용이 확인되기 전까지 판단을 유보해야 한다고 본다.",
-    "sides": [
-     {
-      "stance": "과장·근거 부족으로 보고 신중히 무시해야 한다",
-      "logic": "익명성 높은 X 인플루언서 글, 구체적 증거 부재, 격한 종말론 문체와 홍보성 발언이 많아 신뢰할 수 없고, 확인되기 전에는 근거 없는 추측이라는 입장이다.",
-      "share": 70
-     },
-     {
-      "stance": "격자 기반 PQC 쪽 변화 가능성이 있어 실제 위험으로 봐야 한다",
-      "logic": "Vaikuntanathan의 발언과 Claude의 RSA-896 인수분해 사례, 이전 Anthropic 암호 분석 연구를 근거로 적어도 보안 여유가 줄었을 가능성은 있다고 본다.",
-      "share": 30
-     }
-    ]
-   },
-   "n_comments_read": 98,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 504,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-   "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-   "discussion": "https://news.ycombinator.com/item?id=50694304",
-   "points": 290,
-   "comments": 249,
-   "r": 0.86,
-   "at": "2026-11-30",
-   "topics": [
-    "인프라·칩"
-   ],
-   "story_key": "url:videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-   "summary_ko": "댓글에서는 이 보도가 Board Channels라는 중국 유통 포럼의 단일 출처이며 엔비디아가 공식 확인하지 않았다는 점을 먼저 짚었다. 이어서 중고가와 품귀로 PC 구매가 어렵다는 불만이 이어졌고, 원인으로 데이터센터 물량 우선 배분과 AI용 GDDR7 수익성이 꼽혔다. 게임 업계의 최적화 부족과 AMD·Intel 등 경쟁 부족에 대한 불만도 함께 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 데이터센터 수익 우선과 공급 부족으로 인한 게이밍 GPU 가격 상승에 불만을 표하며, 출처가 단일 중국 포럼이라는 점을 짚고 있다."
-   },
-   "n_comments_read": 50,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 218,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-   "discussion": "https://news.ycombinator.com/item?id=50713966",
-   "points": 230,
-   "comments": 190,
-   "r": 0.83,
-   "at": "2026-12-01",
-   "topics": [],
-   "story_key": "url:lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-   "summary_ko": "Squashfs 메인테이너 Phillip Lougher가 AI 도구로 찾은 문제를 23개 패치로 묶어 보냈다가, Andrew Morton의 검토 코멘트에 강하게 반발하며 그를 괴롭힘이라 비난한 사건이다. 댓글에서는 메인테이너 편을 드는 쪽이 많았다. 이들은 AI 리뷰가 문서화되지 않은 내부 맥락을 몰라 잘못된 수정을 제안한다고 지적했다. 반면 Morton의 행동을 괴롭힘으로 보기 어렵다는 반론도 있었고, 메인테이너가 Phoronix를 참조로 넣은 것이 역효과라는 비판도 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "AI가 만든 대량 패치 검토 코멘트가 정당한 리뷰인가, 괴롭힘인가",
-    "consensus": "대다수 댓글은 AI 생성 패치의 과잉 지적과 맥락 없는 리뷰에 피로감을 드러내며 메인테이너 편을 들지만, 메인테이너의 공개 반발 방식은 지나쳤다는 평가도 함께 나온다.",
-    "sides": [
-     {
-      "stance": "AI 리뷰 지적은 과잉이고 메인테이너 입장이 옳다",
-      "logic": "AI는 문서화되지 않은 내부 맥락을 몰라 기술적으로 맞아 보여도 틀린 수정을 제안하며, 이런 패치와 지적은 유지보수자에게 큰 소모다(#1, #2, #13).",
-      "share": 60
-     },
-     {
-      "stance": "메인테이너의 공개 반발과 Phoronix 언급은 역효과이고 과하다",
-      "logic": "Morton의 코멘트에서 괴롭힘을 찾기 어렵고, LKML과 Phoronix를 참조로 넣은 것은 본인 주장을 약화시킨다(#10, #20).",
-      "share": 30
-     }
-    ]
-   },
-   "n_comments_read": 38,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 182,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
    "discussion": "https://news.ycombinator.com/item?id=50729675",
-   "points": 152,
-   "comments": 126,
-   "r": 0.83,
+   "points": 215,
+   "comments": 221,
+   "r": 1.03,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:gamemaker.io/en/blog/gamemaker-ai-contributions",
@@ -1188,40 +1101,40 @@
   },
   {
    "layer": "hn",
-   "title": "The Bitter Lesson Ate Your AI Factory",
-   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "discussion": "https://news.ycombinator.com/item?id=50727922",
-   "points": 289,
-   "comments": 238,
-   "r": 0.82,
-   "at": "2026-12-02",
+   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "discussion": "https://news.ycombinator.com/item?id=50713966",
+   "points": 236,
+   "comments": 191,
+   "r": 0.81,
+   "at": "2026-12-01",
    "topics": [],
-   "story_key": "url:zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
-   "summary_ko": "댓글에서는 모델이 좋아질수록 프롬프트·스킬·팩토리 같은 워크플로가 쓸모없어진다는 글의 핵심 주장에 대체로 공감하는 목소리가 많았다. 다만 복잡한 도메인 문제나 대규모 장기 프로젝트에서는 여전히 스펙·컨텍스트 관리·검증 체계가 필요하다는 반론이 이어졌고, 리뷰어 워크플로가 실제로 쓸모없어졌는지에 대해서도 경험이 엇갈렸다. Gemini를 프론티어 밖이라고 한 대목에는 최신 Gemini가 뛰어나다는 반박이 여럿 달렸다.",
+   "story_key": "url:lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "summary_ko": "Squashfs 메인테이너 Phillip Lougher가 AI 도구로 찾은 문제를 23개 패치로 묶어 보냈다가, Andrew Morton의 검토 코멘트에 강하게 반발하며 그를 괴롭힘이라 비난한 사건이다. 댓글에서는 메인테이너 편을 드는 쪽이 많았다. 이들은 AI 리뷰가 문서화되지 않은 내부 맥락을 몰라 잘못된 수정을 제안한다고 지적했다. 반면 Morton의 행동을 괴롭힘으로 보기 어렵다는 반론도 있었고, 메인테이너가 Phoronix를 참조로 넣은 것이 역효과라는 비판도 나왔다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "최신 모델이 나오면 에이전트 워크플로·스킬·리뷰 체계는 불필요해지는가",
-    "consensus": "모델 발전으로 복잡한 하네스가 빨리 낡는다는 데는 대체로 동의하지만, 도메인 복잡성이나 대규모 프로젝트에서는 컨텍스트 관리와 검증 구조가 여전히 필요하다는 의견이 많다.",
+    "axis": "AI가 만든 대량 패치 검토 코멘트가 정당한 리뷰인가, 괴롭힘인가",
+    "consensus": "대다수 댓글은 AI 생성 패치의 과잉 지적과 맥락 없는 리뷰에 피로감을 드러내며 메인테이너 편을 들지만, 메인테이너의 공개 반발 방식은 지나쳤다는 평가도 함께 나온다.",
     "sides": [
      {
-      "stance": "워크플로·팩토리는 대부분 불필요해졌다",
-      "logic": "프론티어 모델이 장기 작업과 판단을 스스로 처리하고 과도한 규칙은 오히려 성능을 떨어뜨리므로 단순한 프롬프트가 낫다.",
-      "share": 55
+      "stance": "AI 리뷰 지적은 과잉이고 메인테이너 입장이 옳다",
+      "logic": "AI는 문서화되지 않은 내부 맥락을 몰라 기술적으로 맞아 보여도 틀린 수정을 제안하며, 이런 패치와 지적은 유지보수자에게 큰 소모다(#1, #2, #13).",
+      "share": 60
      },
      {
-      "stance": "여전히 구조화된 스펙·검증·컨텍스트 관리가 필요하다",
-      "logic": "복잡한 도메인 문제와 수십만 줄 규모의 장기 프로젝트는 모델의 추측만으로 해결되지 않아 사람이 맥락과 기준을 제공해야 한다.",
-      "share": 45
+      "stance": "메인테이너의 공개 반발과 Phoronix 언급은 역효과이고 과하다",
+      "logic": "Morton의 코멘트에서 괴롭힘을 찾기 어렵고, LKML과 Phoronix를 참조로 넣은 것은 본인 주장을 약화시킨다(#10, #20).",
+      "share": 30
      }
     ]
    },
-   "n_comments_read": 100,
+   "n_comments_read": 38,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 238,
+   "comments_at": 182,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1229,8 +1142,8 @@
    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
    "discussion": "https://news.ycombinator.com/item?id=50703563",
-   "points": 265,
-   "comments": 211,
+   "points": 266,
+   "comments": 212,
    "r": 0.8,
    "at": "2026-11-30",
    "topics": [
@@ -1266,11 +1179,49 @@
   },
   {
    "layer": "hn",
+   "title": "The bitter lesson ate your AI factory",
+   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+   "discussion": "https://news.ycombinator.com/item?id=50727922",
+   "points": 355,
+   "comments": 275,
+   "r": 0.77,
+   "at": "2026-12-02",
+   "topics": [],
+   "story_key": "url:zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+   "summary_ko": "댓글에서는 모델이 좋아질수록 프롬프트·스킬·팩토리 같은 워크플로가 쓸모없어진다는 글의 핵심 주장에 대체로 공감하는 목소리가 많았다. 다만 복잡한 도메인 문제나 대규모 장기 프로젝트에서는 여전히 스펙·컨텍스트 관리·검증 체계가 필요하다는 반론이 이어졌고, 리뷰어 워크플로가 실제로 쓸모없어졌는지에 대해서도 경험이 엇갈렸다. Gemini를 프론티어 밖이라고 한 대목에는 최신 Gemini가 뛰어나다는 반박이 여럿 달렸다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "최신 모델이 나오면 에이전트 워크플로·스킬·리뷰 체계는 불필요해지는가",
+    "consensus": "모델 발전으로 복잡한 하네스가 빨리 낡는다는 데는 대체로 동의하지만, 도메인 복잡성이나 대규모 프로젝트에서는 컨텍스트 관리와 검증 구조가 여전히 필요하다는 의견이 많다.",
+    "sides": [
+     {
+      "stance": "워크플로·팩토리는 대부분 불필요해졌다",
+      "logic": "프론티어 모델이 장기 작업과 판단을 스스로 처리하고 과도한 규칙은 오히려 성능을 떨어뜨리므로 단순한 프롬프트가 낫다.",
+      "share": 55
+     },
+     {
+      "stance": "여전히 구조화된 스펙·검증·컨텍스트 관리가 필요하다",
+      "logic": "복잡한 도메인 문제와 수십만 줄 규모의 장기 프로젝트는 모델의 추측만으로 해결되지 않아 사람이 맥락과 기준을 제공해야 한다.",
+      "share": 45
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 238,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Anthropic suspended us in the busiest week of the year",
    "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
    "discussion": "https://news.ycombinator.com/item?id=50716345",
-   "points": 490,
-   "comments": 358,
+   "points": 503,
+   "comments": 365,
    "r": 0.73,
    "at": "2026-12-01",
    "topics": [],
@@ -1313,40 +1264,42 @@
   },
   {
    "layer": "hn",
-   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-   "discussion": "https://news.ycombinator.com/item?id=50692564",
-   "points": 291,
-   "comments": 203,
-   "r": 0.7,
-   "at": "2026-11-29",
-   "topics": [],
-   "story_key": "gh:zkpstandard/latticefrontier",
-   "summary_ko": "MIT 암호학 워크숍 일정에 있던 'Anthropic 결과 이해' 패널이 원래 'Discussion'으로 바뀐 사실과, 그 패널 주최 측이 만든 cirg.org 사이트를 두고 댓글이 크게 엇갈렸다. 커뮤니티 다수는 공개된 근거가 없어 과장된 바이럴이라며 회의적이었고, 격자(lattice) 암호나 RSA가 실제로 깨졌다고 보기는 어렵다는 반응이 많았다. 반면 일부는 앤트로픽 결과가 수학적 돌파일 가능성을 우려하며 하이브리드 PQC 도입의 중요성을 강조했다.",
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "discussion": "https://news.ycombinator.com/item?id=50735572",
+   "points": 618,
+   "comments": 398,
+   "r": 0.64,
+   "at": "2026-12-02",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:dwarkesh.com/p/no-internal-external-gap",
+   "summary_ko": "댓글에서는 Dwarkesh의 제안(공개 배포 90일 뒤에야 내부 모델로 차세대 모델을 만들 수 있게 하자)에 대해 AI 기업이 최신 모델을 공개해야 권력 집중과 정렬 검증 문제를 줄일 수 있다는 찬성 목소리와, 공포 마케팅이거나 규제 포획을 노린 것이며 중국 등 경쟁국이 가속할 뿐이라는 반대 목소리가 함께 나왔다. 전체적으로는 기업의 과장된 위험 발언과 시장 논리에 대한 회의가 짙고, 제안 자체는 구체적 실현 가능성이 낮다는 평가가 많다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "앤트로픽 암호 결과가 실제 암호 체계를 위협하는 수준의 돌파인가, 아니면 근거 없는 과장인가",
-    "consensus": "공개된 정보가 거의 없어 실체를 판단하기 어렵다는 것이 대체적 반응이며, 과장된 마케팅이나 바이럴 가능성을 의심하는 목소리가 많다.",
+    "axis": "AI 기업의 최신 내부 모델을 대중에 먼저 공개해야 하는가, 아니면 공개 의무화가 규제 포획이나 경쟁 손해를 낳는가",
+    "consensus": "댓글 대다수는 RSI의 위험과 기업의 권력 집중 문제에 공감하지만, 구체적 공개 의무화 방안의 실효성과 동기에는 회의적이다.",
     "sides": [
      {
-      "stance": "과장·바이럴 마케팅으로 보고 실질적 위협은 없다고 본다",
-      "logic": "cirg.org는 새로 만든 조직이고 발표문은 아직 공개되지 않았으며, 패널 일정도 발표 직전까지 'To Be Announced'였다는 점을 근거로 든다.",
-      "share": 60
+      "stance": "최신 모델을 공개 배포해야 한다",
+      "logic": "공개 사용이 정렬을 검증할 유일한 현실적 수단이고, 기업을 유틸리티처럼 다뤄 권력 집중을 막아야 한다는 논리 (#1, #2, #5, #36)",
+      "share": 50
      },
      {
-      "stance": "실제 수학적 돌파일 수 있어 격자 암호나 RSA 전환을 경계해야 한다고 본다",
-      "logic": "RSA 보안 기준이 20년 사이 크게 올랐고 PKCS 1.5도 취약했던 만큼, 과거 사례를 보면 이번 결과가 실제일 가능성을 무시할 수 없다고 주장한다.",
-      "share": 40
+      "stance": "공개 의무화는 규제 포획이나 공포 마케팅이며 경쟁만 해친다",
+      "logic": "Dario가 경쟁자를 누르려 위험을 과장한다고 보고, 중국 등 타국의 가속과 모델 증류 문제를 들어 공개가 실익이 없다는 논리 (#41, #51, #55, #44)",
+      "share": 35
      }
     ]
    },
-   "n_comments_read": 57,
+   "n_comments_read": 101,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 179,
+   "comments_at": 398,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1354,7 +1307,7 @@
    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
    "url": "https://cirg.org/statements/1/",
    "discussion": "https://news.ycombinator.com/item?id=50707834",
-   "points": 806,
+   "points": 808,
    "comments": 439,
    "r": 0.54,
    "at": "2026-11-30",
@@ -1392,9 +1345,9 @@
    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
    "url": "https://github.com/QuixiAI/nvdriver",
    "discussion": "https://news.ycombinator.com/item?id=50698903",
-   "points": 941,
-   "comments": 467,
-   "r": 0.5,
+   "points": 946,
+   "comments": 468,
+   "r": 0.49,
    "at": "2026-11-30",
    "topics": [
     "인프라·칩",
@@ -1430,42 +1383,42 @@
   },
   {
    "layer": "hn",
-   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-   "discussion": "https://news.ycombinator.com/item?id=50690625",
-   "points": 336,
-   "comments": 159,
-   "r": 0.47,
-   "at": "2026-11-29",
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "discussion": "https://news.ycombinator.com/item?id=50717029",
+   "points": 457,
+   "comments": 202,
+   "r": 0.44,
+   "at": "2026-12-01",
    "topics": [
-    "인프라·칩"
+    "모델릴리스"
    ],
-   "story_key": "url:ailately.com/articles/chip-smuggling-route-to-china",
-   "summary_ko": "댓글에서는 밀수 규모보다 수출통제가 실제로 효과가 있는지를 두고 논쟁이 오갔다. 중국이 제재를 우회하고 이를 부인한다며 단속을 지지하는 목소리가 있는 한편, 자유무역이 낫다거나 통제가 오히려 중국의 자체 반도체 산업을 키운다는 반론도 나왔다. 단속 구멍이 얼마나 큰지에 대한 회의적인 반응도 함께 보였다.",
+   "story_key": "url:requesty.ai/blog/claude-5-minute-prompt-cache",
+   "summary_ko": "이 글은 Claude API의 5분 프롬프트 캐시와 GPT의 30분 캐시를 비교해, 개발자가 자리를 비운 사이 캐시가 만료돼 생기는 비용 손실을 분석한다. 댓글에서는 이 글이 API 과금 기준이라는 점이 핵심 쟁점으로 떠올랐다. Anthropic 직원은 구독 플랜의 Claude Code는 기본 1시간 캐시를 쓴다고 지적했고, 다른 이들은 API 사용자에게는 여전히 중요한 문제라고 봤다. 또한 keep-alive 핑, 1시간 TTL 설정, 로컬 모델 대안, 글의 AI 작성 문체에 대한 비판 등이 이어졌다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "엔비디아 칩 수출통제가 중국의 칩 확보를 막는 데 필요하고 효과적인가, 아니면 역효과이거나 부당한가",
-    "consensus": "댓글 대다수는 중국의 우회 수출을 기정사실로 보고 단속의 허점을 지적하지만, 정책 방향에 대해서는 의견이 엇갈린다.",
+    "axis": "Claude 5분 캐시 손실이 실사용자에게 중요한 문제인가, 구독 플랜에서는 사실상 무관한가",
+    "consensus": "댓글 대부분은 캐시 TTL이 비용에 큰 영향을 준다는 데 동의하며, 특히 API 과금 사용자는 1시간 TTL이나 keep-alive 같은 설정을 점검해야 한다고 본다.",
     "sides": [
      {
-      "stance": "수출통제 강화를 지지한다",
-      "logic": "중국이 제재를 우회하고 밀수를 부인하고 있으니 적발과 처벌을 계속해야 한다는 입장이다.",
+      "stance": "API 사용자에게는 중요한 문제다",
+      "logic": "API로 과금되는 작업에서는 5분 TTL 만료가 실제 비용 증가로 이어지므로, 긴 빌드·사람 대기 구간이 있는 세션은 1시간 캐시나 설정 변경을 고려해야 한다.",
       "share": 55
      },
      {
-      "stance": "수출통제는 역효과이거나 부당하다",
-      "logic": "자유무역이 모두에게 이롭고, 통제는 중국이 자체 칩 산업을 키우도록 자극하며, 제재 자체가 비도덕적이라는 입장이다.",
-      "share": 45
+      "stance": "구독 플랜 사용자에게는 대부분 무관하다",
+      "logic": "Claude Code 구독은 메인 대화에 기본 1시간 캐시를 쓰고 자동 압축도 되므로, 글의 손실 수치는 API 과금 사례에 해당한다는 반론이다.",
+      "share": 35
      }
     ]
    },
-   "n_comments_read": 33,
+   "n_comments_read": 45,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 151,
+   "comments_at": 134,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1473,9 +1426,9 @@
    "title": "Code-driven AI illustrations are more useful than images from image models",
    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
    "discussion": "https://news.ycombinator.com/item?id=50724017",
-   "points": 417,
-   "comments": 188,
-   "r": 0.45,
+   "points": 447,
+   "comments": 197,
+   "r": 0.44,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
@@ -1512,52 +1465,12 @@
   },
   {
    "layer": "hn",
-   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "discussion": "https://news.ycombinator.com/item?id=50717029",
-   "points": 449,
-   "comments": 199,
-   "r": 0.44,
-   "at": "2026-12-01",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:requesty.ai/blog/claude-5-minute-prompt-cache",
-   "summary_ko": "이 글은 Claude API의 5분 프롬프트 캐시와 GPT의 30분 캐시를 비교해, 개발자가 자리를 비운 사이 캐시가 만료돼 생기는 비용 손실을 분석한다. 댓글에서는 이 글이 API 과금 기준이라는 점이 핵심 쟁점으로 떠올랐다. Anthropic 직원은 구독 플랜의 Claude Code는 기본 1시간 캐시를 쓴다고 지적했고, 다른 이들은 API 사용자에게는 여전히 중요한 문제라고 봤다. 또한 keep-alive 핑, 1시간 TTL 설정, 로컬 모델 대안, 글의 AI 작성 문체에 대한 비판 등이 이어졌다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "Claude 5분 캐시 손실이 실사용자에게 중요한 문제인가, 구독 플랜에서는 사실상 무관한가",
-    "consensus": "댓글 대부분은 캐시 TTL이 비용에 큰 영향을 준다는 데 동의하며, 특히 API 과금 사용자는 1시간 TTL이나 keep-alive 같은 설정을 점검해야 한다고 본다.",
-    "sides": [
-     {
-      "stance": "API 사용자에게는 중요한 문제다",
-      "logic": "API로 과금되는 작업에서는 5분 TTL 만료가 실제 비용 증가로 이어지므로, 긴 빌드·사람 대기 구간이 있는 세션은 1시간 캐시나 설정 변경을 고려해야 한다.",
-      "share": 55
-     },
-     {
-      "stance": "구독 플랜 사용자에게는 대부분 무관하다",
-      "logic": "Claude Code 구독은 메인 대화에 기본 1시간 캐시를 쓰고 자동 압축도 되므로, 글의 손실 수치는 API 과금 사례에 해당한다는 반론이다.",
-      "share": 35
-     }
-    ]
-   },
-   "n_comments_read": 45,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 134,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "CrowdGPT – A Collaboratively Trained AI",
    "url": "https://www.crowdgpt.net/",
    "discussion": "https://news.ycombinator.com/item?id=50705136",
-   "points": 594,
+   "points": 596,
    "comments": 241,
-   "r": 0.41,
+   "r": 0.4,
    "at": "2026-11-30",
    "topics": [],
    "story_key": "url:crowdgpt.net/",
@@ -1593,8 +1506,8 @@
    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
    "url": "https://www.aboutamazon.com/amazon-ergo",
    "discussion": "https://news.ycombinator.com/item?id=50718402",
-   "points": 1728,
-   "comments": 668,
+   "points": 1783,
+   "comments": 698,
    "r": 0.39,
    "at": "2026-12-01",
    "topics": [
@@ -1651,51 +1564,11 @@
   },
   {
    "layer": "hn",
-   "title": "Claude and I found a dwarf planet candidate",
-   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-   "discussion": "https://news.ycombinator.com/item?id=50693649",
-   "points": 532,
-   "comments": 202,
-   "r": 0.38,
-   "at": "2026-11-29",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-   "summary_ko": "댓글의 중심은 '누가 발견했나'였다. 상당수는 발견의 공을 Vera Rubin 관측소의 전 천구 공개 데이터와 12년간 묵혀 있던 아카이브에 돌렸고, AI는 궤도 코드 버그를 잡은 도구 정도로 평가했다. 반면 Claude에게 크레딧을 주는 것이 과장이라거나, 사람과 AI가 각각 어느 정도 일했는지 불분명하다는 지적도 있었다. 이 사례를 계기로 공개 데이터에 AI를 붙이면 아마추어 발견이 늘 것이라는 기대와, 검증 없이 AI 발견을 믿지 말아야 한다는 경계가 함께 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "이 발견에서 AI(Claude)의 기여에 크레딧을 줘도 되는가",
-    "consensus": "대체로 Rubin 관측소 데이터와 사람의 노력이 핵심이고, AI는 보조 도구였다는 반응이 많다.",
-    "sides": [
-     {
-      "stance": "AI 기여를 인정하고 주목할 만하다",
-      "logic": "#2·#14·#19 등은 궤도 코드 버그 수정과 대규모 데이터 탐색은 LLM에 잘 맞는 일이며, 이런 활용 자체가 새로운 가능성을 보여준다고 본다.",
-      "share": 45
-     },
-     {
-      "stance": "AI 크레딧은 과장이고 사람과 관측소가 핵심이다",
-      "logic": "#1·#17·#22 등은 제목이 AI를 앞세운 것이 과장이며, 발견의 실질 기여가 Rubin 데이터와 사람에게 있고 AI가 얼마나 관여했는지 불명확하다고 지적한다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 44,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 172,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
    "url": "https://weights-as-code.pages.dev/",
    "discussion": "https://news.ycombinator.com/item?id=50699217",
    "points": 533,
-   "comments": 184,
+   "comments": 185,
    "r": 0.35,
    "at": "2026-11-30",
    "topics": [
@@ -1734,7 +1607,7 @@
    "title": "People report Claude sabotages any ML-related projects/tasks",
    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
    "discussion": "https://news.ycombinator.com/item?id=50698797",
-   "points": 1111,
+   "points": 1112,
    "comments": 374,
    "r": 0.34,
    "at": "2026-11-30",
@@ -1774,8 +1647,8 @@
    "title": "Hetzner Inference API",
    "url": "https://www.hetzner.com/ai/inference-api/",
    "discussion": "https://news.ycombinator.com/item?id=50712416",
-   "points": 556,
-   "comments": 188,
+   "points": 560,
+   "comments": 190,
    "r": 0.34,
    "at": "2026-12-01",
    "topics": [],
@@ -1805,6 +1678,33 @@
    "kr": [],
    "v": 3,
    "comments_at": 174,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "discussion": "https://news.ycombinator.com/item?id=50736464",
+   "points": 555,
+   "comments": 138,
+   "r": 0.25,
+   "at": "2026-12-02",
+   "topics": [],
+   "story_key": "url:lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "summary_ko": "제이슨 A. 도넨펠트가 메일링 리스트에 AI 발 암호 해독 우려에 대응해 WireGuard의 256비트 사전 공유 키(PSK) 옵션 사용을 권하고, 향후 WireGuard v2 프로토콜 검토 중이라고 알렸다. 댓글에서는 PSK를 이미 써온 사용자들이 안심한다는 반응과 함께, 오픈 SSH 포트 노출이 더 위험하다는 주장, PQ 알고리즘 중 어떤 것이 살아남을지 불확실하다는 지적, 그리고 과잉 반응이라는 의견이 함께 나왔다. 모바일 클라이언트가 수년간 업데이트되지 않은 점에 대한 불만도 상당했다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "대체로 차분하고 신중한 공지라는 호평이 많으며, 기존 PSK 사용자는 안심하고 PQ 전환 방향에 공감하는 분위기다."
+   },
+   "n_comments_read": 37,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 138,
    "model": "claude-haiku-5-5"
   }
  ],
@@ -1815,8 +1715,8 @@
    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
    "url": "https://www.aboutamazon.com/amazon-ergo",
    "discussion": "https://news.ycombinator.com/item?id=50718402",
-   "points": 1728,
-   "comments": 668,
+   "points": 1783,
+   "comments": 698,
    "r": 0.39,
    "at": "2026-12-01",
    "topics": [
@@ -1876,9 +1776,9 @@
    "title": "Code-driven AI illustrations are more useful than images from image models",
    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
    "discussion": "https://news.ycombinator.com/item?id=50724017",
-   "points": 417,
-   "comments": 188,
-   "r": 0.45,
+   "points": 447,
+   "comments": 197,
+   "r": 0.44,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
@@ -1919,8 +1819,8 @@
    "layer": "hf",
    "title": "Amazon-FMR/Ergo",
    "url": "https://huggingface.co/Amazon-FMR/Ergo",
-   "trending": 1264,
-   "likes": 1372,
+   "trending": 1449,
+   "likes": 1681,
    "downloads": 3035,
    "topics": [
     "모델릴리스"
@@ -1932,8 +1832,8 @@
    "layer": "hf",
    "title": "baidu/Unlimited-SVG",
    "url": "https://huggingface.co/baidu/Unlimited-SVG",
-   "trending": 1056,
-   "likes": 1194,
+   "trending": 1158,
+   "likes": 1378,
    "downloads": 5610,
    "topics": [
     "모델릴리스"
@@ -1945,8 +1845,8 @@
    "layer": "hf",
    "title": "thinkingmachines/Inkling-2-Mini",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "trending": 941,
-   "likes": 3835,
+   "trending": 901,
+   "likes": 3912,
    "downloads": 286752,
    "topics": [
     "모델릴리스"
@@ -1958,8 +1858,8 @@
    "layer": "hf",
    "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "trending": 681,
-   "likes": 1024,
+   "trending": 640,
+   "likes": 1085,
    "downloads": 881090,
    "topics": [
     "모델릴리스"
@@ -1971,8 +1871,8 @@
    "layer": "hf",
    "title": "kandinskylab/Kandinsky-ImageSR-2.0",
    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-   "trending": 497,
-   "likes": 520,
+   "trending": 484,
+   "likes": 568,
    "downloads": 5452,
    "topics": [
     "모델릴리스"
@@ -1982,23 +1882,10 @@
   },
   {
    "layer": "hf",
-   "title": "SulphurAI/Sulphur-3",
-   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-   "trending": 434,
-   "likes": 1298,
-   "downloads": 1105896,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:sulphurai/sulphur-3",
-   "one_line": "SulphurAI/Sulphur-3는 Hugging Face에 공개된 모델로, 제작사와 세부 사양은 제가 확인할 수 없어 자세히 소개하기 어렵습니다."
-  },
-  {
-   "layer": "hf",
    "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-   "trending": 387,
-   "likes": 414,
+   "trending": 393,
+   "likes": 458,
    "downloads": 230289,
    "topics": [
     "모델릴리스"
@@ -2008,23 +1895,23 @@
   },
   {
    "layer": "hf",
-   "title": "unsloth/Inkling-2-Mini-GGUF",
-   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-   "trending": 361,
-   "likes": 1662,
-   "downloads": 4862336,
+   "title": "SulphurAI/Sulphur-3",
+   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+   "trending": 375,
+   "likes": 1343,
+   "downloads": 1105896,
    "topics": [
     "모델릴리스"
    ],
-   "story_key": "hf:unsloth/inkling-2-mini-gguf",
-   "one_line": "unsloth가 배포한 Inkling-2-Mini의 GGUF 양자화 버전으로, 로컬 실행용 포맷으로 보입니다."
+   "story_key": "hf:sulphurai/sulphur-3",
+   "one_line": "SulphurAI/Sulphur-3는 Hugging Face에 공개된 모델로, 제작사와 세부 사양은 제가 확인할 수 없어 자세히 소개하기 어렵습니다."
   },
   {
    "layer": "hf",
    "title": "Lightricks/LTX-2.5",
    "url": "https://huggingface.co/Lightricks/LTX-2.5",
-   "trending": 357,
-   "likes": 13721,
+   "trending": 358,
+   "likes": 13790,
    "downloads": 3059203,
    "topics": [
     "모델릴리스"
@@ -2034,50 +1921,38 @@
   },
   {
    "layer": "hf",
-   "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-   "trending": 277,
-   "likes": 413,
-   "downloads": 3488,
+   "title": "unsloth/Inkling-2-Mini-GGUF",
+   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+   "trending": 342,
+   "likes": 1706,
+   "downloads": 4862336,
    "topics": [
-    "인프라·칩"
+    "모델릴리스"
    ],
-   "story_key": "hf:nvidia/nemotron-labs-image-30b-a3b",
-   "one_line": "NVIDIA가 공개한 Nemotron-Labs-Image-30B-A3B는 이미지 이해를 다루는 약 300억 파라미터 규모의 모델로 보이나, 세부 사양은 확인이 필요하다."
+   "story_key": "hf:unsloth/inkling-2-mini-gguf",
+   "one_line": "unsloth가 배포한 Inkling-2-Mini의 GGUF 양자화 버전으로, 로컬 실행용 포맷으로 보입니다."
+  },
+  {
+   "layer": "hf",
+   "title": "ibm-granite/granite-docling-v2-2b",
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+   "trending": 279,
+   "likes": 333,
+   "downloads": 3088,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:ibm-granite/granite-docling-v2-2b",
+   "one_line": "IBM의 Granite 계열 모델로, 문서 이미지를 구조화된 텍스트로 변환하는 용도의 약 20억 파라미터급 모델입니다."
   }
  ],
  "new_repos": [
   {
    "layer": "github",
-   "title": "readmet3xt-lab/foxhound",
-   "desc": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the consol",
-   "url": "https://github.com/readmet3xt-lab/foxhound",
-   "stars": 3193,
-   "topics": [
-    "인프라·칩"
-   ],
-   "story_key": "gh:readmet3xt-lab/foxhound",
-   "one_line": "Xbox Series 호환 레이어를 NVIDIA RTX GPU에 맞춰 조정한 포크로, DLSS 업스케일링과 프레임 생성을 지원하는 도구입니다."
-  },
-  {
-   "layer": "github",
-   "title": "sol1560/Captae",
-   "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-   "url": "https://github.com/sol1560/Captae",
-   "stars": 1767,
-   "topics": [
-    "에이전트",
-    "개발도구"
-   ],
-   "story_key": "gh:sol1560/captae",
-   "one_line": "macOS, Windows, Linux에서 동작하는 로컬 미디어 다운로더이자 라이브러리로, 브라우저 확장과 AI 어시스턴트용 MCP 서버를 함께 제공합니다."
-  },
-  {
-   "layer": "github",
    "title": "Nwflower/Reims-Go",
    "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
    "url": "https://github.com/Nwflower/Reims-Go",
-   "stars": 1744,
+   "stars": 1832,
    "topics": [
     "모델릴리스",
     "인프라·칩"
@@ -2087,28 +1962,95 @@
   },
   {
    "layer": "github",
+   "title": "wrong-nebula/forma",
+   "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "url": "https://github.com/wrong-nebula/forma",
+   "stars": 1441,
+   "topics": [
+    "에이전트",
+    "개발도구"
+   ],
+   "story_key": "gh:wrong-nebula/forma",
+   "one_line": "AI 에이전트를 위해 만든 헤드리스 Blender의 순수 Rust 재작성 버전으로, 3D B-rep 모델링 엔진과 CLI, MCP 서버를 제공하는 도구입니다."
+  },
+  {
+   "layer": "github",
    "title": "paipiange/uncensored-nsfw-ai-zh",
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-   "stars": 772,
+   "stars": 918,
    "topics": [],
    "story_key": "gh:paipiange/uncensored-nsfw-ai-zh",
    "one_line": "무검열 NSFW AI 이미지·영상 생성 도구를 모아 소개하는 중국어(간체) 안내 저장소로, 18세 이상 대상 도구 54종과 모델 튜토리얼 8편을 담고 있다."
   },
   {
    "layer": "github",
-   "title": "sherwinvishesh/clara",
-   "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-   "url": "https://github.com/sherwinvishesh/clara",
-   "stars": 721,
+   "title": "Root0ne/gguf-radar",
+   "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+   "url": "https://github.com/Root0ne/gguf-radar",
+   "stars": 628,
+   "topics": [
+    "모델릴리스",
+    "보안·사고"
+   ],
+   "story_key": "gh:root0ne/gguf-radar",
+   "one_line": "LLM 모델 파일(GGUF)을 실행하지 않고 숨겨진 악성코드와 오염된 채팅 템플릿을 검사하고, 정상적인 GGUF 파일 사본을 만드는 도구입니다."
+  },
+  {
+   "layer": "github",
+   "title": "finiteloop/truss",
+   "desc": "Truss is a programming language designed for agent-written software",
+   "url": "https://github.com/finiteloop/truss",
+   "stars": 613,
    "topics": [
     "에이전트"
    ],
-   "story_key": "gh:sherwinvishesh/clara",
-   "one_line": "코딩 에이전트와 함께 일하는 소프트웨어 팀을 위한 프로젝트 관리 도구로, 보드를 저장소 안의 Markdown으로 관리하며 CLI·웹 보드·MCP를 지원한다."
+   "story_key": "gh:finiteloop/truss",
+   "one_line": "에이전트가 작성하는 소프트웨어를 위해 설계된 프로그래밍 언어 Truss입니다."
+  },
+  {
+   "layer": "github",
+   "title": "mocasus/unprompted",
+   "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-",
+   "url": "https://github.com/mocasus/unprompted",
+   "stars": 529,
+   "topics": [
+    "에이전트"
+   ],
+   "story_key": "gh:mocasus/unprompted",
+   "one_line": "AI 코딩 에이전트용 웹 디자인 엔진이자 안티 슬롭 필터로, WCAG 아키타입 기반 디자인 생성과 Tailwind v4·shadcn 내보내기, 25개 규칙의 CLI 검사 및 자동 수정 기능을 제공합니다."
   }
  ],
  "trust_recent": [
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "Datasette Charts: Datasette Advent Day 2",
+   "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+   "at": "2026-12-02T23:59",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/2/datasette-charts",
+   "link_keys": [
+    "url:charts.datasette.io/",
+    "yt:gRBVV3mzfgA"
+   ],
+   "is_roundup": false,
+   "one_line": "Simon Willison이 Datasette의 새 플러그인 Datasette Charts를 소개하며, 데이터 형태에 맞춰 차트를 자동 추천하는 기능과 iNaturalist 펠리컨 데이터 시연 영상을 다룬 글이다."
+  },
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "datasette 1.0a47",
+   "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+   "at": "2026-12-02T20:09",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/2/datasette",
+   "link_keys": [
+    "gh:simonw/datasette"
+   ],
+   "is_roundup": false,
+   "one_line": "Datasette 1.0a47 알파 릴리스 노트로, 역방향 다대일 관계 표시, 드래그로 열 순서 변경, 템플릿 기반 관련 행 라벨 설정 등 새 기능을 설명한다."
+  },
   {
    "layer": "trust",
    "source": "Simon Willison",
@@ -2396,61 +2338,19 @@
    ],
    "is_roundup": false,
    "one_line": "Simon Willison이 인용한 Scott Aaronson의 글로, 복잡도 이론과 수학적 진리의 새로운 영역이 열리고 있다는 주장을 현미경·망원경 발견에 비유해 전한다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "datasette-charts 0.3a0",
-   "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-   "at": "2026-11-25T18:16",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Nov/25/datasette-charts",
-   "link_keys": [
-    "gh:datasette/datasette-charts",
-    "url:agent.datasette.io/",
-    "url:lite.datasette.io/"
-   ],
-   "is_roundup": false,
-   "one_line": "Datasette용 차트 플러그인 datasette-charts 0.3a0 릴리스를 알리며, 차트에 선·음영 영역·라벨 등 주석을 추가하는 기능을 설명한다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "Three LLM inflection points in twelve months",
-   "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-   "at": "2026-11-24T23:02",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:simonwillison.net/2026/Nov/24/llm-inflection-points",
-   "link_keys": [
-    "url:ai.engineer/code/2026",
-    "url:anthropic.com/news/claude-3-7-sonnet",
-    "url:anthropic.com/news/claude-opus-4-5",
-    "url:docs.datasette.io/en/latest/changelog.html",
-    "url:gamingbolt.com/gta-6-is-the-last-pre-ai-blockbuster-video-game-of-its-kind-says-former-take-two-ceo",
-    "url:kotaku.com/big-walk-ai-disclosure-igf-awards-vg-chat-2000755514",
-    "url:llm.datasette.io/en/stable/changelog.html",
-    "url:simonw.github.io/battledrones/models.html",
-    "url:static.simonwillison.net/static/2026/gemini-4-neon-yonkers/index.html",
-    "url:til.simonwillison.net/llms/blender-coding-agents-macos",
-    "yt:9RKrSF9d2SE"
-   ],
-   "is_roundup": false,
-   "one_line": "Simon Willison이 AI Engineer Code Summit 기조연설 내용을 바탕으로, 지난 12개월 동안 LLM과 코딩 에이전트의 능력에서 나타난 세 번의 변곡점을 정리한 글이다."
   }
  ],
  "enriched": true,
- "enriched_at": "2026-12-02 18:04",
+ "enriched_at": "2026-12-03 04:29",
  "enriched_by": "claude-haiku-5-5",
  "enrich_usage": {
   "calls": 6,
-  "in": 54461,
-  "out": 2872,
+  "in": 46734,
+  "out": 2797,
   "refusal": 0,
   "fail": 0,
   "model": "claude-haiku-5-5",
   "items": 4,
-  "cost_usd": 0.00688
+  "cost_usd": 0.00607
  }
 }
