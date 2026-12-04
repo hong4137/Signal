@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04 07:02",
+ "updated": "2026-12-04 14:40",
  "window_days": 3,
  "min_comments": 120,
  "counts": {
-  "hn": 19,
+  "hn": 22,
   "reddit": 0,
   "hf": 15,
-  "github": 6,
+  "github": 10,
   "trust": 100
  },
  "reddit_mode": "none",
@@ -16,9 +16,9 @@
    "title": "Nvidia partners with SpaceX to launch datacenters into space",
    "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
    "discussion": "https://news.ycombinator.com/item?id=50730556",
-   "points": 553,
-   "comments": 1616,
-   "r": 2.92,
+   "points": 558,
+   "comments": 1649,
+   "r": 2.96,
    "at": "2026-12-02",
    "topics": [
     "모델릴리스",
@@ -57,9 +57,9 @@
    "title": "Objections to \"AI\"",
    "url": "https://eugenrochko.com/robots",
    "discussion": "https://news.ycombinator.com/item?id=50729515",
-   "points": 489,
-   "comments": 715,
-   "r": 1.46,
+   "points": 493,
+   "comments": 717,
+   "r": 1.45,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:eugenrochko.com/robots",
@@ -95,8 +95,8 @@
    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
    "url": "https://www.aboutamazon.com/amazon-ergo",
    "discussion": "https://news.ycombinator.com/item?id=50718402",
-   "points": 1813,
-   "comments": 712,
+   "points": 1814,
+   "comments": 714,
    "r": 0.39,
    "at": "2026-12-01",
    "topics": [
@@ -157,8 +157,8 @@
    "title": "Anthropic and OpenAI should release their secret internal models",
    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
    "discussion": "https://news.ycombinator.com/item?id=50735572",
-   "points": 845,
-   "comments": 549,
+   "points": 860,
+   "comments": 557,
    "r": 0.65,
    "at": "2026-12-02",
    "topics": [
@@ -194,44 +194,42 @@
   },
   {
    "layer": "hn",
-   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-   "url": "https://cirg.org/statements/1/",
-   "discussion": "https://news.ycombinator.com/item?id=50707834",
-   "points": 811,
-   "comments": 438,
-   "r": 0.54,
-   "at": "2026-11-30",
-   "topics": [],
-   "story_key": "url:cirg.org/statements/1",
-   "trust": [
-    "Latent Space"
+   "title": "How far behind are open-weight models?",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "discussion": "https://news.ycombinator.com/item?id=50748168",
+   "points": 593,
+   "comments": 479,
+   "r": 0.81,
+   "at": "2026-12-03",
+   "topics": [
+    "모델릴리스"
    ],
-   "trust_match": "link",
-   "summary_ko": "앤트로픽이 격자 암호(lattice cryptography)에서 양자 준다항 시간 공격을 찾았다는 발표에 대해, 댓글들은 대체로 공포가 과장됐다는 데 동의한다. 현재 NIST 표준(ML-KEM, ML-DSA)을 실제로 깨기에는 비용이 갈락틱(galactic) 수준이고 양자 컴퓨터도 아직 없어 당장 위협은 아니라는 반응이 많다. 반면 '발표를 두 주 늦춘 것은 책임 있는 공개가 아니었다'거나 '앤트로픽의 홍보 전략'이라는 비판도 적지 않았다.",
+   "story_key": "url:sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "summary_ko": "댓글에서는 오픈웨이트 모델이 프런티어에 얼마나 뒤처졌는지를 두고 격차 체감이 엇갈렸다. 비용 효율과 자체 호스팅 장점, 일상 업무에는 충분하다는 의견이 있는 반면, 코딩·장시간 작업에서는 여전히 차이가 크다는 반론이 많았다. 벤치마크 점수 자체가 실제 성능을 잘 반영하지 못한다는 비판과, 폐쇄형 연구소가 증류를 막으면서 격차가 벌어질 수 있다는 전망도 함께 나왔다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "앤트로픽의 이번 격자 암호 발표는 과장된 위협인가, 아니면 정당하게 공개된 연구인가?",
-    "consensus": "대다수 댓글은 이번 결과가 흥미롭지만 현재 표준을 깨는 실질적 위협은 아니며, 소란은 과장된 루머와 홍보 탓이라는 데 공감한다.",
+    "axis": "오픈웨이트 모델이 실사용에서 프런티어 모델을 충분히 대체할 수 있는가",
+    "consensus": "댓글 대다수는 오픈웨이트 모델이 가격 대비 충분히 쓸만하다는 데 동의하지만, 최고 성능 과제에서는 여전히 뒤처진다는 견해가 우세하다.",
     "sides": [
      {
-      "stance": "과장된 홍보·소란이며 실질적 위협은 없다",
-      "logic": "공격 비용이 갈락틱 수준이고 양자 컴퓨터가 없으니 당장 위험하지 않으며, 트위터 루머가 공포를 부풀렸다고 본다.",
-      "share": 60
+      "stance": "일상·업무용으로 충분하며 격차는 감수할 만하다",
+      "logic": "비용이 극히 낮고 자체 호스팅·가중치 고정으로 재현성을 확보할 수 있어, 6개월 정도 뒤처져도 실용적이다.",
+      "share": 45
      },
      {
-      "stance": "공개 방식과 홍보 전략 자체가 문제였다",
-      "logic": "발표가 두 주 지연되고 루머가 퍼지는 동안 방치됐으며, 이는 책임 있는 공개가 아니라 주가 등을 노린 홍보라고 본다.",
+      "stance": "실제 과제에서는 격차가 크고 벤치마크가 과장되어 있다",
+      "logic": "벤치마크 점수는 실사용 성능과 다르며, 장시간 코딩이나 복잡한 작업에서 오픈 모델은 품질이 떨어진다.",
       "share": 40
      }
     ]
    },
-   "n_comments_read": 60,
+   "n_comments_read": 67,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 238,
+   "comments_at": 326,
    "model": "claude-haiku-5-5"
   },
   {
@@ -239,9 +237,9 @@
    "title": "A fictional, and simplified, account of an AI-enabled attack",
    "url": "https://ai-killchain.airwars.org",
    "discussion": "https://news.ycombinator.com/item?id=50742477",
-   "points": 526,
-   "comments": 396,
-   "r": 0.75,
+   "points": 538,
+   "comments": 421,
+   "r": 0.78,
    "at": "2026-12-03",
    "topics": [
     "보안·사고"
@@ -284,9 +282,9 @@
    "title": "Anthropic suspended us in the busiest week of the year",
    "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
    "discussion": "https://news.ycombinator.com/item?id=50716345",
-   "points": 507,
+   "points": 508,
    "comments": 373,
-   "r": 0.74,
+   "r": 0.73,
    "at": "2026-12-01",
    "topics": [],
    "story_key": "url:weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
@@ -328,52 +326,12 @@
   },
   {
    "layer": "hn",
-   "title": "How Far Behind Are Open-Weight Models?",
-   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-   "discussion": "https://news.ycombinator.com/item?id=50748168",
-   "points": 396,
-   "comments": 326,
-   "r": 0.82,
-   "at": "2026-12-03",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-   "summary_ko": "댓글에서는 오픈웨이트 모델이 프런티어에 얼마나 뒤처졌는지를 두고 격차 체감이 엇갈렸다. 비용 효율과 자체 호스팅 장점, 일상 업무에는 충분하다는 의견이 있는 반면, 코딩·장시간 작업에서는 여전히 차이가 크다는 반론이 많았다. 벤치마크 점수 자체가 실제 성능을 잘 반영하지 못한다는 비판과, 폐쇄형 연구소가 증류를 막으면서 격차가 벌어질 수 있다는 전망도 함께 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "오픈웨이트 모델이 실사용에서 프런티어 모델을 충분히 대체할 수 있는가",
-    "consensus": "댓글 대다수는 오픈웨이트 모델이 가격 대비 충분히 쓸만하다는 데 동의하지만, 최고 성능 과제에서는 여전히 뒤처진다는 견해가 우세하다.",
-    "sides": [
-     {
-      "stance": "일상·업무용으로 충분하며 격차는 감수할 만하다",
-      "logic": "비용이 극히 낮고 자체 호스팅·가중치 고정으로 재현성을 확보할 수 있어, 6개월 정도 뒤처져도 실용적이다.",
-      "share": 45
-     },
-     {
-      "stance": "실제 과제에서는 격차가 크고 벤치마크가 과장되어 있다",
-      "logic": "벤치마크 점수는 실사용 성능과 다르며, 장시간 코딩이나 복잡한 작업에서 오픈 모델은 품질이 떨어진다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 67,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 326,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "The bitter lesson ate your AI factory",
    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
    "discussion": "https://news.ycombinator.com/item?id=50727922",
-   "points": 414,
-   "comments": 297,
-   "r": 0.72,
+   "points": 424,
+   "comments": 300,
+   "r": 0.71,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
@@ -409,9 +367,9 @@
    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
    "discussion": "https://news.ycombinator.com/item?id=50729675",
-   "points": 237,
-   "comments": 268,
-   "r": 1.13,
+   "points": 242,
+   "comments": 270,
+   "r": 1.12,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:gamemaker.io/en/blog/gamemaker-ai-contributions",
@@ -447,8 +405,8 @@
    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
    "discussion": "https://news.ycombinator.com/item?id=50736464",
-   "points": 978,
-   "comments": 223,
+   "points": 988,
+   "comments": 228,
    "r": 0.23,
    "at": "2026-12-02",
    "topics": [],
@@ -471,12 +429,88 @@
   },
   {
    "layer": "hn",
+   "title": "Redmond WA Police secretly implemented AI mass surveillance",
+   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+   "discussion": "https://news.ycombinator.com/item?id=50752383",
+   "points": 239,
+   "comments": 226,
+   "r": 0.95,
+   "at": "2026-12-03",
+   "topics": [],
+   "story_key": "url:eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
+   "summary_ko": "HN 댓글은 워싱턴주 레드몬드 경찰이 AXON FUSUS 기반 AI 감시 체계를 시의회와 시민에게 충분히 알리지 않고 도입했다는 점에 대체로 분노와 불신을 보였다. 다만 범죄 억제 효과를 근거로 감시 확대를 지지하는 목소리도 일부 있었고, 댓글 안에서는 감시 자체보다 접근 통제와 감사 장치를 어떻게 둘지가 주로 논의됐다. 레드몬드 실제 범죄 상황을 두고는 시애틀과 다르다는 현지 평가와 도심 범죄가 심각하다는 반박이 엇갈렸다.",
+   "is_event": true,
+   "kr_query": "레드몬드 경찰 AI 감시 액슨 퓨서스",
+   "debate": {
+    "split": true,
+    "axis": "AI 기반 카메라 감시 확대가 공공 안전을 위해 용인될 수 있는가",
+    "consensus": "댓글 대다수는 경찰이 시의회와 시민에게 알리지 않고 AI 감시를 도입한 데 비판적이며, 투명성과 책임을 강하게 요구한다.",
+    "sides": [
+     {
+      "stance": "감시 확대에 반대하며 즉각 중단과 책임자 처벌을 요구",
+      "logic": "시민 동의 없이 24시간 추적과 패턴 분석이 가능해져 무고한 사람이 용의자가 될 수 있고, 인종 기반 치안을 악화시킨다는 논리다.",
+      "share": 60
+     },
+     {
+      "stance": "조건부로 수용하며 접근 제한과 감사 로그를 조건으로 요구",
+      "logic": "스트리트 레이싱과 절도 같은 생활 범죄 억제에 도움이 되므로, 짧은 보존 기간과 영장 요건, 접근 기록 감사를 두면 용인할 수 있다는 입장이다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 31,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 226,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Prelude 9B open European model",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "discussion": "https://news.ycombinator.com/item?id=50749376",
+   "points": 845,
+   "comments": 211,
+   "r": 0.25,
+   "at": "2026-12-03",
+   "topics": [],
+   "story_key": "url:openeurollm.eu/blog/prelude-announcement",
+   "summary_ko": "유럽 컨소시엄 OpenEuroLLM이 공개한 9B 규모 기본(base) 모델 Prelude에 대해, 댓글들은 학습 데이터·코드까지 전면 공개된 점을 높이 평가했다. 반면 기본 모델이라 바로 쓰기는 어렵고 인스트럭트 버전을 기다려야 한다는 지적, 그리고 유럽의 AI 규제와 행정 중심 추진 방식에 대한 회의론도 함께 나왔다. 일부는 RLHF 이전 모델의 창의적 출력을 신선하다고 보았다.",
+   "is_event": true,
+   "kr_query": "유럽 오픈 언어모델 Prelude 9B",
+   "debate": {
+    "split": true,
+    "axis": "유럽의 공공 주도 오픈 AI 모델 추진이 실질적 의미가 있는가",
+    "consensus": "완전 공개된 유럽산 모델이라는 점은 대체로 환영받지만, 기본 모델의 실용성과 유럽 AI 정책에 대해서는 회의적인 목소리가 많다.",
+    "sides": [
+     {
+      "stance": "의미 있는 시도이며 응원할 만하다",
+      "logic": "학습 데이터·코드·로그까지 공개된 완전 오픈 모델은 드물고, 연구와 재현, 기술 주권 측면에서 가치가 크다.",
+      "share": 60
+     },
+     {
+      "stance": "정책 실효성이 의심스럽다",
+      "logic": "유럽은 규제가 강하고 공공 자금 프로젝트는 성과가 제한적이라, 기업 경쟁력으로 이어지기 어렵다는 주장이다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 48,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 144,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
    "discussion": "https://news.ycombinator.com/item?id=50717029",
    "points": 461,
-   "comments": 205,
-   "r": 0.44,
+   "comments": 207,
+   "r": 0.45,
    "at": "2026-12-01",
    "topics": [
     "모델릴리스"
@@ -514,8 +548,8 @@
    "title": "Code-driven AI illustrations are more useful than images from image models",
    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
    "discussion": "https://news.ycombinator.com/item?id=50724017",
-   "points": 460,
-   "comments": 200,
+   "points": 464,
+   "comments": 201,
    "r": 0.43,
    "at": "2026-12-02",
    "topics": [],
@@ -591,10 +625,48 @@
   },
   {
    "layer": "hn",
+   "title": "I quit big tech to build with AI",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "discussion": "https://news.ycombinator.com/item?id=50754860",
+   "points": 326,
+   "comments": 191,
+   "r": 0.59,
+   "at": "2026-12-04",
+   "topics": [],
+   "story_key": "url:drawsolve.com/blog/building-with-ai",
+   "summary_ko": "댓글은 글쓴이의 경험(에이전트가 복잡도를 더하고 설계 판단만 남는다는 점)에 대체로 공감하는 분위기다. 반면 'AI가 일자리를 대체하지 않는다'는 주장과 1인 제품의 해자(moat)에 대해서는 회의적인 목소리가 많고, 홍보성 글이라는 지적도 나왔다. 글쓴이가 말한 '주장'을 댓글 쪽에서 얼마나 믿을지는 갈린다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI가 일자리를 대체하지 않고 더 보람 있는 일로 진화시킬 것인가",
+    "consensus": "글쓴이가 설명한 '에이전트가 허드렛일을 없애고 어려운 판단만 남긴다'는 경험에는 대체로 공감하지만, 일자리와 제품 해자에 대한 낙관론은 상당수가 회의적이다.",
+    "sides": [
+     {
+      "stance": "일자리는 대체되기보다 복잡도와 기대치가 올라가며 역할이 진화한다",
+      "logic": "AI가 기술 작업을 맡으면 사람은 방향 설정과 복잡한 중간 영역을 맡게 되고, 엔지니어링 분야가 과거 CAD처럼 오히려 인력 수요를 늘렸다는 논리다.",
+      "share": 45
+     },
+     {
+      "stance": "AI가 일자리를 잠식하고 저숙련 역할과 1인 제품의 경쟁력도 빠르게 사라진다",
+      "logic": "AI가 쉬운 업무를 먼저 흡수해 남는 일자리가 줄고, 모델이 스캐폴딩을 금방 먹어치우며 AI 래퍼 제품은 해자가 없다는 주장이다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 95,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 191,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
    "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
    "discussion": "https://news.ycombinator.com/item?id=50713966",
-   "points": 241,
+   "points": 242,
    "comments": 190,
    "r": 0.79,
    "at": "2026-12-01",
@@ -633,8 +705,8 @@
    "url": "https://anil.recoil.org/notes/ai-prepping",
    "discussion": "https://news.ycombinator.com/item?id=50730923",
    "points": 162,
-   "comments": 185,
-   "r": 1.14,
+   "comments": 186,
+   "r": 1.15,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:anil.recoil.org/notes/ai-prepping",
@@ -659,8 +731,8 @@
    "title": "AI adoption is an org design problem",
    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
    "discussion": "https://news.ycombinator.com/item?id=50733215",
-   "points": 187,
-   "comments": 169,
+   "points": 189,
+   "comments": 171,
    "r": 0.9,
    "at": "2026-12-02",
    "topics": [],
@@ -694,40 +766,59 @@
   },
   {
    "layer": "hn",
-   "title": "Prelude 9B open European model",
-   "url": "https://openeurollm.eu/blog/prelude-announcement",
-   "discussion": "https://news.ycombinator.com/item?id=50749376",
-   "points": 598,
-   "comments": 144,
-   "r": 0.24,
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "discussion": "https://news.ycombinator.com/item?id=50747624",
+   "points": 457,
+   "comments": 150,
+   "r": 0.33,
    "at": "2026-12-03",
-   "topics": [],
-   "story_key": "url:openeurollm.eu/blog/prelude-announcement",
-   "summary_ko": "유럽 컨소시엄 OpenEuroLLM이 공개한 9B 규모 기본(base) 모델 Prelude에 대해, 댓글들은 학습 데이터·코드까지 전면 공개된 점을 높이 평가했다. 반면 기본 모델이라 바로 쓰기는 어렵고 인스트럭트 버전을 기다려야 한다는 지적, 그리고 유럽의 AI 규제와 행정 중심 추진 방식에 대한 회의론도 함께 나왔다. 일부는 RLHF 이전 모델의 창의적 출력을 신선하다고 보았다.",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "gh:minimax-ai/minimax-m4",
+   "summary_ko": "댓글은 MiniMax-M4의 성능보다 화웨이 950DT 등 국산 칩에서 추론 비용 효율이 높다는 점에 주목했다. 가격이 Kimi K3.1 Pro보다 훨씬 낮아 실용성이 있다는 반응이 많았지만, 벤치마크 과적합 우려와 OpenRouter를 통한 프롬프트 유출 문제 때문에 신뢰를 보류하는 목소리도 함께 나왔다.",
    "is_event": true,
-   "kr_query": "유럽 오픈 언어모델 Prelude 9B",
+   "kr_query": "미니맥스 M4 화웨이 950DT",
    "debate": {
     "split": true,
-    "axis": "유럽의 공공 주도 오픈 AI 모델 추진이 실질적 의미가 있는가",
-    "consensus": "완전 공개된 유럽산 모델이라는 점은 대체로 환영받지만, 기본 모델의 실용성과 유럽 AI 정책에 대해서는 회의적인 목소리가 많다.",
+    "axis": "M4의 실제 성능이 벤치마크만큼 믿을 만한가",
+    "consensus": "가격 대비 효율과 국산 칩 활용에 대한 관심은 높지만, 실사용 품질과 신뢰성에 대해서는 대체로 유보적인 분위기다.",
     "sides": [
      {
-      "stance": "의미 있는 시도이며 응원할 만하다",
-      "logic": "학습 데이터·코드·로그까지 공개된 완전 오픈 모델은 드물고, 연구와 재현, 기술 주권 측면에서 가치가 크다.",
-      "share": 60
+      "stance": "벤치마크보다 실사용이 중요하며 과적합 가능성을 경계해야 한다",
+      "logic": "M2·M3가 벤치마크에 과적합되어 실사용에서 기대에 못 미쳤고, 일부 사용자는 Kimi K3.1이 더 나은 코딩 능력을 보였다고 말한다.",
+      "share": 45
      },
      {
-      "stance": "정책 실효성이 의심스럽다",
-      "logic": "유럽은 규제가 강하고 공공 자금 프로젝트는 성과가 제한적이라, 기업 경쟁력으로 이어지기 어렵다는 주장이다.",
+      "stance": "성능과 가격 모두 경쟁력이 있어 실사용 가치가 충분하다",
+      "logic": "데이터 분석 평가에서 3.1 Flash보다 빠르고 20% 저렴했으며, Kimi K3.1 Pro 대비 약 30% 가격으로 비슷한 수준이라는 평가가 있다.",
       "share": 40
      }
     ]
    },
-   "n_comments_read": 48,
+   "n_comments_read": 50,
    "article_read": true,
-   "kr": [],
+   "kr": [
+    {
+     "t": "中 AI 업계, 모델공개 제한·칩 자립 '투트랙'",
+     "u": "https://www.yna.co.kr/view/AKR20261204074100009?input=1195m",
+     "d": "Fri, 04 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "中 미니맥스, 중국산 AI 칩 특화 'M4' 출시에 주가 19%…美 칩 규제 후 첫...",
+     "u": "https://www.ddaily.co.kr/page/view/2026120406455975507",
+     "d": "Fri, 04 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
    "v": 3,
-   "comments_at": 144,
+   "comments_at": 150,
    "model": "claude-haiku-5-5"
   },
   {
@@ -736,8 +827,8 @@
    "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
    "discussion": "https://news.ycombinator.com/item?id=50731700",
    "points": 154,
-   "comments": 131,
-   "r": 0.85,
+   "comments": 132,
+   "r": 0.86,
    "at": "2026-12-02",
    "topics": [
     "인프라·칩"
@@ -786,6 +877,67 @@
    "v": 3,
    "comments_at": 128,
    "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Personal Finance in Claude",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "discussion": "https://news.ycombinator.com/item?id=50754549",
+   "points": 119,
+   "comments": 132,
+   "r": 1.11,
+   "at": "2026-12-04",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "trust": [
+    "AI Supremacy"
+   ],
+   "trust_match": "link",
+   "summary_ko": "Anthropic이 Claude에 개인 재무 기능(Personal Finance)을 베타로 내놓자, 댓글에서는 은행 데이터를 AI에 넘기는 것에 대한 강한 우려가 주를 이뤘다. 특히 Plaid를 거치는 연결 구조, 민감한 소비 정보가 기업에 쌓이는 문제, 읽기 전용이라도 '당분간'일 뿐이라는 지적이 많았다. 반면 기존 가계부 앱(YNAB, Actual Budget, Monarch 등)에 LLM을 붙여 CSV나 로컬 스크립트로 분석하는 방식이 더 낫다는 대안 제시가 이어졌고, 일부는 AI 질의 편의성 자체는 유용하다고 평가했다.",
+   "is_event": true,
+   "kr_query": "앤트로픽 클로드 개인 재무 기능",
+   "debate": {
+    "split": true,
+    "axis": "은행·카드 데이터를 Claude에 연결하는 것이 편리한 재무 도구인가, 아니면 프라이버시상 받아들이기 어려운 위험인가",
+    "consensus": "댓글 대다수는 재무 데이터를 외부 AI에 연결하는 데 회의적이며, 가계부 앱이나 로컬 도구에 LLM을 붙이는 방식을 선호한다.",
+    "sides": [
+     {
+      "stance": "민감한 금융·소비 데이터를 외부 AI 기업에 맡기는 것은 위험하다",
+      "logic": "읽기 전용이라도 기업이 소비 패턴과 생활 프로필을 쌓을 수 있고, 권한이 나중에 확대될 수 있으며, Plaid를 통한 연결 자체를 신뢰하기 어렵다는 논리다.",
+      "share": 70
+     },
+     {
+      "stance": "AI로 재무를 질의·분석하는 것은 실용적이고 유용하다",
+      "logic": "자연어로 지출을 묻고 중복 결제나 구독을 찾아내는 것이 기존 앱보다 편리하며, 가계부 데이터를 CSV로 주고 분석하는 방식으로 이미 쓰고 있다는 경험담이 근거다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 63,
+   "article_read": true,
+   "kr": [
+    {
+     "t": "\"이달 내 소비 습관은?\"…앤트로픽, 클로드에 '재무 서비스' 추가",
+     "u": "https://zdnet.co.kr/view/?no=20261106093335",
+     "d": "Fri, 06 Nov 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "내 통장 들여다보는 클로드…앤트로픽, 개인 재무 관리 기능 선봬",
+     "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=713280",
+     "d": "Fri, 06 Nov 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
+   "v": 3,
+   "comments_at": 132,
+   "model": "claude-haiku-5-5"
   }
  ],
  "by_debate": [
@@ -794,9 +946,9 @@
    "title": "Nvidia partners with SpaceX to launch datacenters into space",
    "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
    "discussion": "https://news.ycombinator.com/item?id=50730556",
-   "points": 553,
-   "comments": 1616,
-   "r": 2.92,
+   "points": 558,
+   "comments": 1649,
+   "r": 2.96,
    "at": "2026-12-02",
    "topics": [
     "모델릴리스",
@@ -835,9 +987,9 @@
    "title": "Objections to \"AI\"",
    "url": "https://eugenrochko.com/robots",
    "discussion": "https://news.ycombinator.com/item?id=50729515",
-   "points": 489,
-   "comments": 715,
-   "r": 1.46,
+   "points": 493,
+   "comments": 717,
+   "r": 1.45,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:eugenrochko.com/robots",
@@ -874,8 +1026,8 @@
    "url": "https://anil.recoil.org/notes/ai-prepping",
    "discussion": "https://news.ycombinator.com/item?id=50730923",
    "points": 162,
-   "comments": 185,
-   "r": 1.14,
+   "comments": 186,
+   "r": 1.15,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:anil.recoil.org/notes/ai-prepping",
@@ -900,9 +1052,9 @@
    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
    "discussion": "https://news.ycombinator.com/item?id=50729675",
-   "points": 237,
-   "comments": 268,
-   "r": 1.13,
+   "points": 242,
+   "comments": 270,
+   "r": 1.12,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:gamemaker.io/en/blog/gamemaker-ai-contributions",
@@ -935,11 +1087,110 @@
   },
   {
    "layer": "hn",
+   "title": "Personal Finance in Claude",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "discussion": "https://news.ycombinator.com/item?id=50754549",
+   "points": 119,
+   "comments": 132,
+   "r": 1.11,
+   "at": "2026-12-04",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "trust": [
+    "AI Supremacy"
+   ],
+   "trust_match": "link",
+   "summary_ko": "Anthropic이 Claude에 개인 재무 기능(Personal Finance)을 베타로 내놓자, 댓글에서는 은행 데이터를 AI에 넘기는 것에 대한 강한 우려가 주를 이뤘다. 특히 Plaid를 거치는 연결 구조, 민감한 소비 정보가 기업에 쌓이는 문제, 읽기 전용이라도 '당분간'일 뿐이라는 지적이 많았다. 반면 기존 가계부 앱(YNAB, Actual Budget, Monarch 등)에 LLM을 붙여 CSV나 로컬 스크립트로 분석하는 방식이 더 낫다는 대안 제시가 이어졌고, 일부는 AI 질의 편의성 자체는 유용하다고 평가했다.",
+   "is_event": true,
+   "kr_query": "앤트로픽 클로드 개인 재무 기능",
+   "debate": {
+    "split": true,
+    "axis": "은행·카드 데이터를 Claude에 연결하는 것이 편리한 재무 도구인가, 아니면 프라이버시상 받아들이기 어려운 위험인가",
+    "consensus": "댓글 대다수는 재무 데이터를 외부 AI에 연결하는 데 회의적이며, 가계부 앱이나 로컬 도구에 LLM을 붙이는 방식을 선호한다.",
+    "sides": [
+     {
+      "stance": "민감한 금융·소비 데이터를 외부 AI 기업에 맡기는 것은 위험하다",
+      "logic": "읽기 전용이라도 기업이 소비 패턴과 생활 프로필을 쌓을 수 있고, 권한이 나중에 확대될 수 있으며, Plaid를 통한 연결 자체를 신뢰하기 어렵다는 논리다.",
+      "share": 70
+     },
+     {
+      "stance": "AI로 재무를 질의·분석하는 것은 실용적이고 유용하다",
+      "logic": "자연어로 지출을 묻고 중복 결제나 구독을 찾아내는 것이 기존 앱보다 편리하며, 가계부 데이터를 CSV로 주고 분석하는 방식으로 이미 쓰고 있다는 경험담이 근거다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 63,
+   "article_read": true,
+   "kr": [
+    {
+     "t": "\"이달 내 소비 습관은?\"…앤트로픽, 클로드에 '재무 서비스' 추가",
+     "u": "https://zdnet.co.kr/view/?no=20261106093335",
+     "d": "Fri, 06 Nov 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "내 통장 들여다보는 클로드…앤트로픽, 개인 재무 관리 기능 선봬",
+     "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=713280",
+     "d": "Fri, 06 Nov 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
+   "v": 3,
+   "comments_at": 132,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Redmond WA Police secretly implemented AI mass surveillance",
+   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+   "discussion": "https://news.ycombinator.com/item?id=50752383",
+   "points": 239,
+   "comments": 226,
+   "r": 0.95,
+   "at": "2026-12-03",
+   "topics": [],
+   "story_key": "url:eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
+   "summary_ko": "HN 댓글은 워싱턴주 레드몬드 경찰이 AXON FUSUS 기반 AI 감시 체계를 시의회와 시민에게 충분히 알리지 않고 도입했다는 점에 대체로 분노와 불신을 보였다. 다만 범죄 억제 효과를 근거로 감시 확대를 지지하는 목소리도 일부 있었고, 댓글 안에서는 감시 자체보다 접근 통제와 감사 장치를 어떻게 둘지가 주로 논의됐다. 레드몬드 실제 범죄 상황을 두고는 시애틀과 다르다는 현지 평가와 도심 범죄가 심각하다는 반박이 엇갈렸다.",
+   "is_event": true,
+   "kr_query": "레드몬드 경찰 AI 감시 액슨 퓨서스",
+   "debate": {
+    "split": true,
+    "axis": "AI 기반 카메라 감시 확대가 공공 안전을 위해 용인될 수 있는가",
+    "consensus": "댓글 대다수는 경찰이 시의회와 시민에게 알리지 않고 AI 감시를 도입한 데 비판적이며, 투명성과 책임을 강하게 요구한다.",
+    "sides": [
+     {
+      "stance": "감시 확대에 반대하며 즉각 중단과 책임자 처벌을 요구",
+      "logic": "시민 동의 없이 24시간 추적과 패턴 분석이 가능해져 무고한 사람이 용의자가 될 수 있고, 인종 기반 치안을 악화시킨다는 논리다.",
+      "share": 60
+     },
+     {
+      "stance": "조건부로 수용하며 접근 제한과 감사 로그를 조건으로 요구",
+      "logic": "스트리트 레이싱과 절도 같은 생활 범죄 억제에 도움이 되므로, 짧은 보존 기간과 영장 요건, 접근 기록 감사를 두면 용인할 수 있다는 입장이다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 31,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 226,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "AI adoption is an org design problem",
    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
    "discussion": "https://news.ycombinator.com/item?id=50733215",
-   "points": 187,
-   "comments": 169,
+   "points": 189,
+   "comments": 171,
    "r": 0.9,
    "at": "2026-12-02",
    "topics": [],
@@ -977,8 +1228,8 @@
    "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
    "discussion": "https://news.ycombinator.com/item?id=50731700",
    "points": 154,
-   "comments": 131,
-   "r": 0.85,
+   "comments": 132,
+   "r": 0.86,
    "at": "2026-12-02",
    "topics": [
     "인프라·칩"
@@ -1030,12 +1281,12 @@
   },
   {
    "layer": "hn",
-   "title": "How Far Behind Are Open-Weight Models?",
+   "title": "How far behind are open-weight models?",
    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
    "discussion": "https://news.ycombinator.com/item?id=50748168",
-   "points": 396,
-   "comments": 326,
-   "r": 0.82,
+   "points": 593,
+   "comments": 479,
+   "r": 0.81,
    "at": "2026-12-03",
    "topics": [
     "모델릴리스"
@@ -1073,7 +1324,7 @@
    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
    "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
    "discussion": "https://news.ycombinator.com/item?id=50713966",
-   "points": 241,
+   "points": 242,
    "comments": 190,
    "r": 0.79,
    "at": "2026-12-01",
@@ -1111,9 +1362,9 @@
    "title": "A fictional, and simplified, account of an AI-enabled attack",
    "url": "https://ai-killchain.airwars.org",
    "discussion": "https://news.ycombinator.com/item?id=50742477",
-   "points": 526,
-   "comments": 396,
-   "r": 0.75,
+   "points": 538,
+   "comments": 421,
+   "r": 0.78,
    "at": "2026-12-03",
    "topics": [
     "보안·사고"
@@ -1156,9 +1407,9 @@
    "title": "Anthropic suspended us in the busiest week of the year",
    "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
    "discussion": "https://news.ycombinator.com/item?id=50716345",
-   "points": 507,
+   "points": 508,
    "comments": 373,
-   "r": 0.74,
+   "r": 0.73,
    "at": "2026-12-01",
    "topics": [],
    "story_key": "url:weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
@@ -1203,9 +1454,9 @@
    "title": "The bitter lesson ate your AI factory",
    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
    "discussion": "https://news.ycombinator.com/item?id=50727922",
-   "points": 414,
-   "comments": 297,
-   "r": 0.72,
+   "points": 424,
+   "comments": 300,
+   "r": 0.71,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
@@ -1241,8 +1492,8 @@
    "title": "Anthropic and OpenAI should release their secret internal models",
    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
    "discussion": "https://news.ycombinator.com/item?id=50735572",
-   "points": 845,
-   "comments": 549,
+   "points": 860,
+   "comments": 557,
    "r": 0.65,
    "at": "2026-12-02",
    "topics": [
@@ -1278,44 +1529,40 @@
   },
   {
    "layer": "hn",
-   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-   "url": "https://cirg.org/statements/1/",
-   "discussion": "https://news.ycombinator.com/item?id=50707834",
-   "points": 811,
-   "comments": 438,
-   "r": 0.54,
-   "at": "2026-11-30",
+   "title": "I quit big tech to build with AI",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "discussion": "https://news.ycombinator.com/item?id=50754860",
+   "points": 326,
+   "comments": 191,
+   "r": 0.59,
+   "at": "2026-12-04",
    "topics": [],
-   "story_key": "url:cirg.org/statements/1",
-   "trust": [
-    "Latent Space"
-   ],
-   "trust_match": "link",
-   "summary_ko": "앤트로픽이 격자 암호(lattice cryptography)에서 양자 준다항 시간 공격을 찾았다는 발표에 대해, 댓글들은 대체로 공포가 과장됐다는 데 동의한다. 현재 NIST 표준(ML-KEM, ML-DSA)을 실제로 깨기에는 비용이 갈락틱(galactic) 수준이고 양자 컴퓨터도 아직 없어 당장 위협은 아니라는 반응이 많다. 반면 '발표를 두 주 늦춘 것은 책임 있는 공개가 아니었다'거나 '앤트로픽의 홍보 전략'이라는 비판도 적지 않았다.",
+   "story_key": "url:drawsolve.com/blog/building-with-ai",
+   "summary_ko": "댓글은 글쓴이의 경험(에이전트가 복잡도를 더하고 설계 판단만 남는다는 점)에 대체로 공감하는 분위기다. 반면 'AI가 일자리를 대체하지 않는다'는 주장과 1인 제품의 해자(moat)에 대해서는 회의적인 목소리가 많고, 홍보성 글이라는 지적도 나왔다. 글쓴이가 말한 '주장'을 댓글 쪽에서 얼마나 믿을지는 갈린다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "앤트로픽의 이번 격자 암호 발표는 과장된 위협인가, 아니면 정당하게 공개된 연구인가?",
-    "consensus": "대다수 댓글은 이번 결과가 흥미롭지만 현재 표준을 깨는 실질적 위협은 아니며, 소란은 과장된 루머와 홍보 탓이라는 데 공감한다.",
+    "axis": "AI가 일자리를 대체하지 않고 더 보람 있는 일로 진화시킬 것인가",
+    "consensus": "글쓴이가 설명한 '에이전트가 허드렛일을 없애고 어려운 판단만 남긴다'는 경험에는 대체로 공감하지만, 일자리와 제품 해자에 대한 낙관론은 상당수가 회의적이다.",
     "sides": [
      {
-      "stance": "과장된 홍보·소란이며 실질적 위협은 없다",
-      "logic": "공격 비용이 갈락틱 수준이고 양자 컴퓨터가 없으니 당장 위험하지 않으며, 트위터 루머가 공포를 부풀렸다고 본다.",
-      "share": 60
+      "stance": "일자리는 대체되기보다 복잡도와 기대치가 올라가며 역할이 진화한다",
+      "logic": "AI가 기술 작업을 맡으면 사람은 방향 설정과 복잡한 중간 영역을 맡게 되고, 엔지니어링 분야가 과거 CAD처럼 오히려 인력 수요를 늘렸다는 논리다.",
+      "share": 45
      },
      {
-      "stance": "공개 방식과 홍보 전략 자체가 문제였다",
-      "logic": "발표가 두 주 지연되고 루머가 퍼지는 동안 방치됐으며, 이는 책임 있는 공개가 아니라 주가 등을 노린 홍보라고 본다.",
+      "stance": "AI가 일자리를 잠식하고 저숙련 역할과 1인 제품의 경쟁력도 빠르게 사라진다",
+      "logic": "AI가 쉬운 업무를 먼저 흡수해 남는 일자리가 줄고, 모델이 스캐폴딩을 금방 먹어치우며 AI 래퍼 제품은 해자가 없다는 주장이다.",
       "share": 40
      }
     ]
    },
-   "n_comments_read": 60,
+   "n_comments_read": 95,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 238,
+   "comments_at": 191,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1324,8 +1571,8 @@
    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
    "discussion": "https://news.ycombinator.com/item?id=50717029",
    "points": 461,
-   "comments": 205,
-   "r": 0.44,
+   "comments": 207,
+   "r": 0.45,
    "at": "2026-12-01",
    "topics": [
     "모델릴리스"
@@ -1363,8 +1610,8 @@
    "title": "Code-driven AI illustrations are more useful than images from image models",
    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
    "discussion": "https://news.ycombinator.com/item?id=50724017",
-   "points": 460,
-   "comments": 200,
+   "points": 464,
+   "comments": 201,
    "r": 0.43,
    "at": "2026-12-02",
    "topics": [],
@@ -1405,8 +1652,8 @@
    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
    "url": "https://www.aboutamazon.com/amazon-ergo",
    "discussion": "https://news.ycombinator.com/item?id=50718402",
-   "points": 1813,
-   "comments": 712,
+   "points": 1814,
+   "comments": 714,
    "r": 0.39,
    "at": "2026-12-01",
    "topics": [
@@ -1502,12 +1749,69 @@
   },
   {
    "layer": "hn",
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "discussion": "https://news.ycombinator.com/item?id=50747624",
+   "points": 457,
+   "comments": 150,
+   "r": 0.33,
+   "at": "2026-12-03",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "gh:minimax-ai/minimax-m4",
+   "summary_ko": "댓글은 MiniMax-M4의 성능보다 화웨이 950DT 등 국산 칩에서 추론 비용 효율이 높다는 점에 주목했다. 가격이 Kimi K3.1 Pro보다 훨씬 낮아 실용성이 있다는 반응이 많았지만, 벤치마크 과적합 우려와 OpenRouter를 통한 프롬프트 유출 문제 때문에 신뢰를 보류하는 목소리도 함께 나왔다.",
+   "is_event": true,
+   "kr_query": "미니맥스 M4 화웨이 950DT",
+   "debate": {
+    "split": true,
+    "axis": "M4의 실제 성능이 벤치마크만큼 믿을 만한가",
+    "consensus": "가격 대비 효율과 국산 칩 활용에 대한 관심은 높지만, 실사용 품질과 신뢰성에 대해서는 대체로 유보적인 분위기다.",
+    "sides": [
+     {
+      "stance": "벤치마크보다 실사용이 중요하며 과적합 가능성을 경계해야 한다",
+      "logic": "M2·M3가 벤치마크에 과적합되어 실사용에서 기대에 못 미쳤고, 일부 사용자는 Kimi K3.1이 더 나은 코딩 능력을 보였다고 말한다.",
+      "share": 45
+     },
+     {
+      "stance": "성능과 가격 모두 경쟁력이 있어 실사용 가치가 충분하다",
+      "logic": "데이터 분석 평가에서 3.1 Flash보다 빠르고 20% 저렴했으며, Kimi K3.1 Pro 대비 약 30% 가격으로 비슷한 수준이라는 평가가 있다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 50,
+   "article_read": true,
+   "kr": [
+    {
+     "t": "中 AI 업계, 모델공개 제한·칩 자립 '투트랙'",
+     "u": "https://www.yna.co.kr/view/AKR20261204074100009?input=1195m",
+     "d": "Fri, 04 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "中 미니맥스, 중국산 AI 칩 특화 'M4' 출시에 주가 19%…美 칩 규제 후 첫...",
+     "u": "https://www.ddaily.co.kr/page/view/2026120406455975507",
+     "d": "Fri, 04 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
+   "v": 3,
+   "comments_at": 150,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Prelude 9B open European model",
    "url": "https://openeurollm.eu/blog/prelude-announcement",
    "discussion": "https://news.ycombinator.com/item?id=50749376",
-   "points": 598,
-   "comments": 144,
-   "r": 0.24,
+   "points": 845,
+   "comments": 211,
+   "r": 0.25,
    "at": "2026-12-03",
    "topics": [],
    "story_key": "url:openeurollm.eu/blog/prelude-announcement",
@@ -1543,8 +1847,8 @@
    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
    "discussion": "https://news.ycombinator.com/item?id=50736464",
-   "points": 978,
-   "comments": 223,
+   "points": 988,
+   "comments": 228,
    "r": 0.23,
    "at": "2026-12-02",
    "topics": [],
@@ -1573,8 +1877,8 @@
    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
    "url": "https://www.aboutamazon.com/amazon-ergo",
    "discussion": "https://news.ycombinator.com/item?id=50718402",
-   "points": 1813,
-   "comments": 712,
+   "points": 1814,
+   "comments": 714,
    "r": 0.39,
    "at": "2026-12-01",
    "topics": [
@@ -1632,53 +1936,11 @@
   },
   {
    "layer": "hn",
-   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-   "url": "https://cirg.org/statements/1/",
-   "discussion": "https://news.ycombinator.com/item?id=50707834",
-   "points": 811,
-   "comments": 438,
-   "r": 0.54,
-   "at": "2026-11-30",
-   "topics": [],
-   "story_key": "url:cirg.org/statements/1",
-   "trust": [
-    "Latent Space"
-   ],
-   "trust_match": "link",
-   "summary_ko": "앤트로픽이 격자 암호(lattice cryptography)에서 양자 준다항 시간 공격을 찾았다는 발표에 대해, 댓글들은 대체로 공포가 과장됐다는 데 동의한다. 현재 NIST 표준(ML-KEM, ML-DSA)을 실제로 깨기에는 비용이 갈락틱(galactic) 수준이고 양자 컴퓨터도 아직 없어 당장 위협은 아니라는 반응이 많다. 반면 '발표를 두 주 늦춘 것은 책임 있는 공개가 아니었다'거나 '앤트로픽의 홍보 전략'이라는 비판도 적지 않았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "앤트로픽의 이번 격자 암호 발표는 과장된 위협인가, 아니면 정당하게 공개된 연구인가?",
-    "consensus": "대다수 댓글은 이번 결과가 흥미롭지만 현재 표준을 깨는 실질적 위협은 아니며, 소란은 과장된 루머와 홍보 탓이라는 데 공감한다.",
-    "sides": [
-     {
-      "stance": "과장된 홍보·소란이며 실질적 위협은 없다",
-      "logic": "공격 비용이 갈락틱 수준이고 양자 컴퓨터가 없으니 당장 위험하지 않으며, 트위터 루머가 공포를 부풀렸다고 본다.",
-      "share": 60
-     },
-     {
-      "stance": "공개 방식과 홍보 전략 자체가 문제였다",
-      "logic": "발표가 두 주 지연되고 루머가 퍼지는 동안 방치됐으며, 이는 책임 있는 공개가 아니라 주가 등을 노린 홍보라고 본다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 60,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 238,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Code-driven AI illustrations are more useful than images from image models",
    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
    "discussion": "https://news.ycombinator.com/item?id=50724017",
-   "points": 460,
-   "comments": 200,
+   "points": 464,
+   "comments": 201,
    "r": 0.43,
    "at": "2026-12-02",
    "topics": [],
@@ -1713,6 +1975,67 @@
    "v": 3,
    "comments_at": 137,
    "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Personal Finance in Claude",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "discussion": "https://news.ycombinator.com/item?id=50754549",
+   "points": 119,
+   "comments": 132,
+   "r": 1.11,
+   "at": "2026-12-04",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "trust": [
+    "AI Supremacy"
+   ],
+   "trust_match": "link",
+   "summary_ko": "Anthropic이 Claude에 개인 재무 기능(Personal Finance)을 베타로 내놓자, 댓글에서는 은행 데이터를 AI에 넘기는 것에 대한 강한 우려가 주를 이뤘다. 특히 Plaid를 거치는 연결 구조, 민감한 소비 정보가 기업에 쌓이는 문제, 읽기 전용이라도 '당분간'일 뿐이라는 지적이 많았다. 반면 기존 가계부 앱(YNAB, Actual Budget, Monarch 등)에 LLM을 붙여 CSV나 로컬 스크립트로 분석하는 방식이 더 낫다는 대안 제시가 이어졌고, 일부는 AI 질의 편의성 자체는 유용하다고 평가했다.",
+   "is_event": true,
+   "kr_query": "앤트로픽 클로드 개인 재무 기능",
+   "debate": {
+    "split": true,
+    "axis": "은행·카드 데이터를 Claude에 연결하는 것이 편리한 재무 도구인가, 아니면 프라이버시상 받아들이기 어려운 위험인가",
+    "consensus": "댓글 대다수는 재무 데이터를 외부 AI에 연결하는 데 회의적이며, 가계부 앱이나 로컬 도구에 LLM을 붙이는 방식을 선호한다.",
+    "sides": [
+     {
+      "stance": "민감한 금융·소비 데이터를 외부 AI 기업에 맡기는 것은 위험하다",
+      "logic": "읽기 전용이라도 기업이 소비 패턴과 생활 프로필을 쌓을 수 있고, 권한이 나중에 확대될 수 있으며, Plaid를 통한 연결 자체를 신뢰하기 어렵다는 논리다.",
+      "share": 70
+     },
+     {
+      "stance": "AI로 재무를 질의·분석하는 것은 실용적이고 유용하다",
+      "logic": "자연어로 지출을 묻고 중복 결제나 구독을 찾아내는 것이 기존 앱보다 편리하며, 가계부 데이터를 CSV로 주고 분석하는 방식으로 이미 쓰고 있다는 경험담이 근거다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 63,
+   "article_read": true,
+   "kr": [
+    {
+     "t": "\"이달 내 소비 습관은?\"…앤트로픽, 클로드에 '재무 서비스' 추가",
+     "u": "https://zdnet.co.kr/view/?no=20261106093335",
+     "d": "Fri, 06 Nov 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "내 통장 들여다보는 클로드…앤트로픽, 개인 재무 관리 기능 선봬",
+     "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=713280",
+     "d": "Fri, 06 Nov 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
+   "v": 3,
+   "comments_at": 132,
+   "model": "claude-haiku-5-5"
   }
  ],
  "models": [
@@ -1720,8 +2043,8 @@
    "layer": "hf",
    "title": "Amazon-FMR/Ergo",
    "url": "https://huggingface.co/Amazon-FMR/Ergo",
-   "trending": 1671,
-   "likes": 1992,
+   "trending": 1733,
+   "likes": 2069,
    "downloads": 10312,
    "topics": [
     "모델릴리스"
@@ -1731,10 +2054,23 @@
   },
   {
    "layer": "hf",
+   "title": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "trending": 1432,
+   "likes": 1537,
+   "downloads": 12,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:qwen/qwen4-35b-a3b",
+   "one_line": "Qwen 계열의 35B(활성 3B) 모델로 보이나, 출시 정보를 확인할 수 없어 용도와 제작 세부는 알 수 없다."
+  },
+  {
+   "layer": "hf",
    "title": "baidu/Unlimited-SVG",
    "url": "https://huggingface.co/baidu/Unlimited-SVG",
-   "trending": 1326,
-   "likes": 1578,
+   "trending": 1373,
+   "likes": 1631,
    "downloads": 20060,
    "topics": [
     "모델릴리스"
@@ -1746,8 +2082,8 @@
    "layer": "hf",
    "title": "thinkingmachines/Inkling-2-Mini",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "trending": 847,
-   "likes": 4018,
+   "trending": 836,
+   "likes": 4057,
    "downloads": 300528,
    "topics": [
     "모델릴리스"
@@ -1759,8 +2095,8 @@
    "layer": "hf",
    "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "trending": 564,
-   "likes": 1165,
+   "trending": 541,
+   "likes": 1181,
    "downloads": 962541,
    "topics": [
     "모델릴리스"
@@ -1772,8 +2108,8 @@
    "layer": "hf",
    "title": "kandinskylab/Kandinsky-ImageSR-2.0",
    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-   "trending": 459,
-   "likes": 649,
+   "trending": 461,
+   "likes": 668,
    "downloads": 7870,
    "topics": [
     "모델릴리스"
@@ -1783,10 +2119,23 @@
   },
   {
    "layer": "hf",
+   "title": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "trending": 421,
+   "likes": 434,
+   "downloads": 0,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:unsloth/qwen4-35b-a3b-gguf",
+   "one_line": "Qwen4-35B-A3B를 unsloth가 GGUF 형식으로 변환한 것으로 보이나, 세부 정보는 확인되지 않는다."
+  },
+  {
+   "layer": "hf",
    "title": "Lightricks/LTX-2.5",
    "url": "https://huggingface.co/Lightricks/LTX-2.5",
-   "trending": 363,
-   "likes": 13924,
+   "trending": 366,
+   "likes": 13956,
    "downloads": 3030400,
    "topics": [
     "모델릴리스"
@@ -1796,23 +2145,10 @@
   },
   {
    "layer": "hf",
-   "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-   "trending": 355,
-   "likes": 503,
-   "downloads": 261617,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:ista-daslab/inkling-2-mini-gsq-rco-gguf",
-   "one_line": "ISTA-DASLab이 공개한 Inkling-2-Mini의 GGUF 양자화 버전으로, 세부 크기와 용도는 확인되지 않음."
-  },
-  {
-   "layer": "hf",
    "title": "ibm-granite/granite-docling-v2-2b",
    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-   "trending": 325,
-   "likes": 409,
+   "trending": 344,
+   "likes": 431,
    "downloads": 6054,
    "topics": [
     "모델릴리스"
@@ -1824,27 +2160,14 @@
    "layer": "hf",
    "title": "google/cellgemma-e4b",
    "url": "https://huggingface.co/google/cellgemma-e4b",
-   "trending": 313,
-   "likes": 412,
+   "trending": 326,
+   "likes": 434,
    "downloads": 6108,
    "topics": [
     "모델릴리스"
    ],
    "story_key": "hf:google/cellgemma-e4b",
    "one_line": "구글이 Gemma 계열을 바탕으로 만든 단일세포 생물학 연구용 모델로 알려져 있다."
-  },
-  {
-   "layer": "hf",
-   "title": "SulphurAI/Sulphur-3",
-   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-   "trending": 310,
-   "likes": 1390,
-   "downloads": 1189108,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:sulphurai/sulphur-3",
-   "one_line": "SulphurAI/Sulphur-3는 Hugging Face에 공개된 모델로, 제작사와 세부 사양은 제가 확인할 수 없어 자세히 소개하기 어렵습니다."
   }
  ],
  "new_repos": [
@@ -1853,7 +2176,7 @@
    "title": "wrong-nebula/forma",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "url": "https://github.com/wrong-nebula/forma",
-   "stars": 4742,
+   "stars": 5777,
    "topics": [
     "에이전트",
     "개발도구"
@@ -1866,7 +2189,7 @@
    "title": "Nwflower/Reims-Go",
    "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
    "url": "https://github.com/Nwflower/Reims-Go",
-   "stars": 2009,
+   "stars": 2101,
    "topics": [
     "모델릴리스",
     "인프라·칩"
@@ -1879,17 +2202,27 @@
    "title": "paipiange/uncensored-nsfw-ai-zh",
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1078,
+   "stars": 1120,
    "topics": [],
    "story_key": "gh:paipiange/uncensored-nsfw-ai-zh",
    "one_line": "무검열 NSFW AI 이미지·영상 생성 도구를 모아 소개하는 중국어(간체) 안내 저장소로, 18세 이상 대상 도구 54종과 모델 튜토리얼 8편을 담고 있다."
   },
   {
    "layer": "github",
+   "title": "luka0x12/Lyra",
+   "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipe",
+   "url": "https://github.com/luka0x12/Lyra",
+   "stars": 797,
+   "topics": [],
+   "story_key": "gh:luka0x12/lyra",
+   "one_line": "RTX 3060 Ti 한 대로 처음부터 학습한 3억 2600만 파라미터 디코더 전용 Transformer 모델로, 사전학습·SFT·추론 파이프라인을 포함한다."
+  },
+  {
+   "layer": "github",
    "title": "finiteloop/truss",
    "desc": "Truss is a programming language designed for agent-written software",
    "url": "https://github.com/finiteloop/truss",
-   "stars": 730,
+   "stars": 768,
    "topics": [
     "에이전트"
    ],
@@ -1898,31 +2231,93 @@
   },
   {
    "layer": "github",
-   "title": "Root0ne/gguf-radar",
-   "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-   "url": "https://github.com/Root0ne/gguf-radar",
-   "stars": 648,
+   "title": "NebuSec/ArtexPot",
+   "desc": "Honeypots that hack the hacking agent back",
+   "url": "https://github.com/NebuSec/ArtexPot",
+   "stars": 618,
    "topics": [
-    "모델릴리스",
-    "보안·사고"
+    "에이전트"
    ],
-   "story_key": "gh:root0ne/gguf-radar",
-   "one_line": "LLM 모델 파일(GGUF)을 실행하지 않고 숨겨진 악성코드와 오염된 채팅 템플릿을 검사하고, 정상적인 GGUF 파일 사본을 만드는 도구입니다."
+   "story_key": "gh:nebusec/artexpot",
+   "one_line": "해킹 에이전트를 역으로 공격하는 허니팟을 만드는 보안 도구로, 공격자 자동화 도구에 되돌아가는 대응을 목표로 한다."
   },
   {
    "layer": "github",
    "title": "mocasus/unprompted",
    "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-",
    "url": "https://github.com/mocasus/unprompted",
-   "stars": 582,
+   "stars": 615,
    "topics": [
     "에이전트"
    ],
    "story_key": "gh:mocasus/unprompted",
    "one_line": "AI 코딩 에이전트용 웹 디자인 엔진이자 안티 슬롭 필터로, WCAG 아키타입 기반 디자인 생성과 Tailwind v4·shadcn 내보내기, 25개 규칙의 CLI 검사 및 자동 수정 기능을 제공합니다."
+  },
+  {
+   "layer": "github",
+   "title": "MiniMax-AI/MiniMax-M4",
+   "desc": "",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "stars": 575,
+   "topics": [],
+   "story_key": "gh:minimax-ai/minimax-m4",
+   "one_line": "MiniMax-AI 조직의 MiniMax-M4 저장소로, 저장소 설명이 비어 있어 구체적인 기능은 확인할 수 없다."
+  },
+  {
+   "layer": "github",
+   "title": "DEEIX-AI/cpui",
+   "desc": "Native desktop apps in Rust, rendered on the CPU.",
+   "url": "https://github.com/DEEIX-AI/cpui",
+   "stars": 572,
+   "topics": [
+    "개발도구"
+   ],
+   "story_key": "gh:deeix-ai/cpui",
+   "one_line": "Rust로 작성된 네이티브 데스크톱 앱 프레임워크로, GPU 없이 CPU에서 화면을 렌더링하는 것이 특징이다."
+  },
+  {
+   "layer": "github",
+   "title": "nullmoth/daisy",
+   "desc": "Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.",
+   "url": "https://github.com/nullmoth/daisy",
+   "stars": 537,
+   "topics": [],
+   "story_key": "gh:nullmoth/daisy",
+   "one_line": "Windows 프로그램, 32비트 구형 Mac 앱, VST 플러그인을 64비트 Mac 앱으로 변환하는 도구이며 전체 소스를 공개한다."
   }
  ],
  "trust_recent": [
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+   "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "at": "2026-12-03T23:59",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
+   "link_keys": [
+    "url:docs.datasette.io/en/latest/changelog.html",
+    "yt:i3dfR7xm3iI"
+   ],
+   "is_roundup": false,
+   "one_line": "Simon Willison이 Datasette에서 테이블 생성, 데이터 입력, 외래키·다대다 관계 설정을 다룬 영상을 소개하는 링크 글로, 1.0a47의 레이블 컬럼 설정 기능도 함께 다룬다."
+  },
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "datasette-graphql 3.1a0",
+   "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+   "at": "2026-12-03T19:04",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/3/datasette-graphql",
+   "link_keys": [
+    "gh:graphql/graphiql",
+    "gh:simonw/datasette-graphql",
+    "url:lite.datasette.io/"
+   ],
+   "is_roundup": false,
+   "one_line": "datasette-graphql 3.1a0 릴리스 소식으로, 인증된 사용자로 GraphQL 쿼리를 실행하고 GraphiQL을 4.1.2로 올리며 Datasette 1.0a47 이상을 요구한다는 변경점을 정리한다."
+  },
   {
    "layer": "trust",
    "source": "Simon Willison",
@@ -2202,54 +2597,19 @@
    ],
    "is_roundup": false,
    "one_line": "Simon Willison이 인용한 Jack Despain Zhou의 글로, AI 확산으로 개인의 목소리와 개성이 사라지고 어디서나 Claude 같은 획일적 문체가 들린다고 비판한다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-   "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-   "at": "2026-11-26T06:08",
-   "topics": [
-    "개발도구"
-   ],
-   "story_key": "url:simonwillison.net/2026/Nov/26/sqlite3-rsync",
-   "link_keys": [
-    "url:sqlite.org/backup.html",
-    "url:sqlite.org/lang_vacuum.html",
-    "url:sqlite.org/releaselog/3_47_0.html",
-    "url:sqlite.org/releaselog/3_50_0.html",
-    "url:sqlite.org/rsync.html"
-   ],
-   "is_roundup": false,
-   "one_line": "SQLite 원격 복사 도구인 sqlite3_rsync를 소개하며, 로컬 전체 복사본 없이 SSH로 데이터베이스 스냅샷을 옮기고 동기화할 수 있다는 점을 짚는다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-   "at": "2026-11-26T05:08",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Nov/26/hn-50651685",
-   "link_keys": [
-    "hn:50647673",
-    "url:nytimes.com/2026/02/02/technology/moltbook-ai-social-media.html"
-   ],
-   "is_roundup": false,
-   "one_line": "뉴욕타임스가 사진기자에게 Photoshop의 AI 기능이 포함된 업데이트를 하지 말라고 경고했다는 소식에 대해, Willison이 자신이 겪은 NYT 촬영 경험을 덧붙인 댓글이다."
   }
  ],
  "enriched": true,
- "enriched_at": "2026-12-03 22:03",
+ "enriched_at": "2026-12-04 05:41",
  "enriched_by": "claude-haiku-5-5",
  "enrich_usage": {
-  "calls": 3,
-  "in": 17025,
-  "out": 1856,
+  "calls": 9,
+  "in": 42483,
+  "out": 4291,
   "refusal": 0,
   "fail": 0,
   "model": "claude-haiku-5-5",
-  "items": 2,
-  "cost_usd": 0.00263
+  "items": 4,
+  "cost_usd": 0.00639
  }
 }
