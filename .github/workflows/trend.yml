@@ -27,11 +27,13 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}   # 한국 인기 차트(파급 신호). 없으면 건너뜀
         run: python scripts/collect_trend.py
+      - name: Booking watch
+        run: python scripts/booking_watch.py   # 곧 예매 — 예매가 열리는 순간이 마감인 서울 공연(내한은 고양·인천까지)
       - name: Commit
         run: |
           git config user.name  "signal-bot"
           git config user.email "signal-bot@users.noreply.github.com"
-          git add data/trend/
+          git add data/trend/ data/booking_watch.json data/booking_watch_cache.json
           git diff --cached --quiet && { echo "변경 없음"; exit 0; }
           git commit -m "트렌드 후보 $(TZ=Asia/Seoul date '+%F %H:%M')"
           for i in 1 2 3; do

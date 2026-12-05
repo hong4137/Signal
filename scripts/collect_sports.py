@@ -555,6 +555,21 @@ def write_ics(evs):
               "DTSTART:" + t.strftime("%Y%m%dT%H%M%SZ"), "DTEND:" + (t + timedelta(minutes=dur)).strftime("%Y%m%dT%H%M%SZ"),
               "SUMMARY:" + title.replace(",", "\\,"), "DESCRIPTION:" + desc.replace(",", "\\,"),
               "BEGIN:VALARM", "TRIGGER:-PT30M", "ACTION:DISPLAY", "DESCRIPTION:" + title.replace(",", "\\,"), "END:VALARM", "END:VEVENT"]
+    # 곧 예매(scripts/booking_watch.py) — 예매 오픈 시각에 일정, 전날·30분 전 알림 (사용자 2026-12-05: 크리스마스 공연 예매를 놓친 뒤)
+    for b in (load(os.path.join(DATA, "booking_watch.json"), {}) or {}).get("items", []):
+        try:
+            t = datetime.strptime(b["open"], "%Y-%m-%d %H:%M").replace(tzinfo=KST).astimezone(timezone.utc)
+        except Exception:
+            continue
+        name = re.sub(r"\[단독판매\]|티켓\s*오픈\s*안내|티켓오픈\s*안내|안내", "", b.get("title") or "").strip()
+        title = "🎟️ 예매 오픈 · " + name
+        desc = " · ".join(x for x in (b.get("venue"), ("공연 " + b["show"]) if b.get("show") else None, b.get("url")) if x)
+        L += ["BEGIN:VEVENT", "UID:book-%s@sports.sharktalk" % re.sub(r"[^0-9A-Za-z]", "", b.get("id", "")),
+              "DTSTAMP:" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"),
+              "DTSTART:" + t.strftime("%Y%m%dT%H%M%SZ"), "DTEND:" + (t + timedelta(minutes=30)).strftime("%Y%m%dT%H%M%SZ"),
+              "SUMMARY:" + title.replace(",", "\\,"), "DESCRIPTION:" + desc.replace(",", "\\,"),
+              "BEGIN:VALARM", "TRIGGER:-P1D", "ACTION:DISPLAY", "DESCRIPTION:내일 " + title.replace(",", "\\,"), "END:VALARM",
+              "BEGIN:VALARM", "TRIGGER:-PT30M", "ACTION:DISPLAY", "DESCRIPTION:" + title.replace(",", "\\,"), "END:VALARM", "END:VEVENT"]
     L.append("END:VCALENDAR")
     io.open(os.path.join(DATA, "sports.ics"), "w", encoding="utf-8", newline="").write("\r\n".join(L) + "\r\n")
 

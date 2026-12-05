@@ -152,6 +152,7 @@ footer{padding:18px 28px;font-size:12px;color:var(--muted);line-height:1.7}
 .cbox li b{display:block}
 .cbox li span{font-size:12px;color:var(--muted)}
 .cbox .ph0{font-size:13px;color:var(--muted);line-height:1.6}
+.cbox.book{--sc:#E11D48;background:linear-gradient(135deg,rgba(225,29,72,.10),rgba(225,29,72,.02)),var(--soft)}
 .cbox.season{grid-column:1/-1;--sc:#C2410C;background:linear-gradient(135deg,rgba(194,65,12,.10),rgba(22,163,74,.08)),var(--soft)}
 .cbox.season ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));column-gap:18px}
 .cbox.season li:nth-child(-n+3){border-top:0}
@@ -366,7 +367,7 @@ function resultCard(p){
   set(open);
   btn.addEventListener('click', () => { const o = bd.hidden; set(o); try { localStorage.setItem('sports.board', o ? 'open' : 'closed'); } catch (e) {} }); })();
 const get = u => fetch(u + '?t=' + Date.now()).then(r => r.ok ? r.json() : {}).catch(() => ({}));
-Promise.all([get('data/sports.json'), get('data/culture.json')]).then(([D, C]) => {
+Promise.all([get('data/sports.json'), get('data/culture.json'), get('data/booking_watch.json')]).then(([D, C, B]) => {
   document.getElementById('upd').textContent = '갱신 ' + (D.updated || '-');
   const cultureAll = (C.events || []).filter(c => c.kst && c.verified !== false).map(c => ({...c, kind: 'culture', sport: c.type}));
   // 시즌 특집(크리스마스 등) — 기간 안일 때만, 일반 칸과 따로. 기간형(allday) 항목은 주간 판에 올리지 않는다(판이 넘친다)
@@ -469,7 +470,14 @@ Promise.all([get('data/sports.json'), get('data/culture.json')]).then(([D, C]) =
   const seasonBox = season && seasonItems.length ? `<div class="cbox season"><h3>🎄 ${esc(season.title)}<small>${seasonItems.length}건 · ${esc(season.to.slice(5).replace('-', '/'))}까지</small></h3><ul>${seasonItems.sort((a, b) => a.kst < b.kst ? -1 : 1).map(c => { const t = T(c.kst);
       const when = c.allday ? `${t.d}${c.until && c.until.slice(0, 10) !== c.kst.slice(0, 10) ? ' ~ ' + esc(c.until.slice(5, 10).replace('-', '/')) : ''}` : `${dayRel(t.key)} ${t.d} ${t.h}`;
       return `<li><b>${seasonIcon(c)}${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>` : esc(c.title)}</b><span>${when}${c.venue ? ' · ' + esc(c.venue) : ''}${c.where ? ' · ' + esc(c.where) : ''}</span>${c.note ? `<span style="display:block">${esc(c.note)}</span>` : ''}</li>`; }).join('')}</ul></div>` : '';
-  document.getElementById('culture').innerHTML = seasonBox +
+  // 곧 예매 — 예매가 열리는 순간이 사실상 마감인 공연(scripts/booking_watch.py). 화제 순위와 상관없이 오픈 시각 순
+  const bookClean = s => (s || '').replace(/\[단독판매\]|티켓\s*오픈\s*안내|티켓오픈\s*안내|티켓오픈안내|안내$/g, '').replace(/\s+/g, ' ').trim();
+  const FLAG = {공급: '좌석·회차 한정', 날짜: '연말·명절 날짜', 선예매: '선예매·추첨 있음'};
+  const bookItems = (B.items || []).filter(b => b.open && T(b.open).dt.getTime() > NOW - 3600e3);
+  const bookBox = bookItems.length ? `<div class="cbox season book"><h3>🎟️ 곧 예매 — 열리면 금방 끝나는 공연<small>${bookItems.length}건 · 서울(내한은 고양·인천까지) · 캘린더 구독하면 전날·30분 전 알림</small></h3><ul>${bookItems.map(b => { const t = T(b.open);
+      const tags = (b.flags || []).filter(f => FLAG[f]).map(f => FLAG[f]).concat(b.naehan ? ['내한'] : [], b.family ? ['가족'] : []).join(' · ');
+      return `<li><b>${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(bookClean(b.title))}</a>` : esc(bookClean(b.title))}</b><span>${dayRel(t.key)} ${t.d} ${t.h} 예매 오픈${b.venue ? ' · ' + esc(b.venue.replace(/\s*\(.*\)\s*$/, '')) : ''}${b.show ? ' · 공연 ' + esc(b.show.slice(5, 10).replace('-', '/')) + (b.show.slice(16) && b.show.slice(16) !== b.show.slice(5, 10) ? '~' + esc(b.show.slice(16).replace('-', '/')) : '') : ''}</span>${tags ? `<span style="display:block">${esc(tags)}</span>` : ''}</li>`; }).join('')}</ul></div>` : '';
+  document.getElementById('culture').innerHTML = bookBox + seasonBox +
     box('movie', '이번 주 개봉·출시 대작', '아무 영화·게임이나 싣지 않습니다. 많은 사람이 기다리던 큰 작품만 — 기준을 다듬는 중입니다.') +
     box('show', '이번 주 공연·전시', '이번 주에 열리거나 끝나는, 놓치면 아쉬운 공연·전시를 모읍니다 — 준비 중입니다.') +
     box('ticket', '이번 주 예매 오픈', '공연은 몇 달 뒤라도 예매가 이번 주에 열리면 여기에 띄웁니다. 오픈 시각은 달력·캘린더에도 들어갑니다 — 준비 중입니다.');
