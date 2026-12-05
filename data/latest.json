@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05 13:09",
+ "updated": "2026-12-05 22:56",
  "window_days": 3,
  "min_comments": 120,
  "counts": {
-  "hn": 27,
+  "hn": 28,
   "reddit": 0,
   "hf": 15,
-  "github": 9,
+  "github": 11,
   "trust": 100
  },
  "reddit_mode": "none",
@@ -17,8 +17,8 @@
    "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
    "discussion": "https://news.ycombinator.com/item?id=50730556",
    "points": 566,
-   "comments": 1754,
-   "r": 3.1,
+   "comments": 1758,
+   "r": 3.11,
    "at": "2026-12-02",
    "topics": [
     "모델릴리스",
@@ -58,7 +58,7 @@
    "url": "https://eugenrochko.com/robots",
    "discussion": "https://news.ycombinator.com/item?id=50729515",
    "points": 497,
-   "comments": 722,
+   "comments": 723,
    "r": 1.45,
    "at": "2026-12-02",
    "topics": [],
@@ -92,52 +92,12 @@
   },
   {
    "layer": "hn",
-   "title": "How far behind are open-weight models?",
-   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-   "discussion": "https://news.ycombinator.com/item?id=50748168",
-   "points": 803,
-   "comments": 624,
-   "r": 0.78,
-   "at": "2026-12-03",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-   "summary_ko": "댓글에서는 오픈웨이트 모델이 프런티어에 얼마나 뒤처졌는지를 두고 격차 체감이 엇갈렸다. 비용 효율과 자체 호스팅 장점, 일상 업무에는 충분하다는 의견이 있는 반면, 코딩·장시간 작업에서는 여전히 차이가 크다는 반론이 많았다. 벤치마크 점수 자체가 실제 성능을 잘 반영하지 못한다는 비판과, 폐쇄형 연구소가 증류를 막으면서 격차가 벌어질 수 있다는 전망도 함께 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "오픈웨이트 모델이 실사용에서 프런티어 모델을 충분히 대체할 수 있는가",
-    "consensus": "댓글 대다수는 오픈웨이트 모델이 가격 대비 충분히 쓸만하다는 데 동의하지만, 최고 성능 과제에서는 여전히 뒤처진다는 견해가 우세하다.",
-    "sides": [
-     {
-      "stance": "일상·업무용으로 충분하며 격차는 감수할 만하다",
-      "logic": "비용이 극히 낮고 자체 호스팅·가중치 고정으로 재현성을 확보할 수 있어, 6개월 정도 뒤처져도 실용적이다.",
-      "share": 45
-     },
-     {
-      "stance": "실제 과제에서는 격차가 크고 벤치마크가 과장되어 있다",
-      "logic": "벤치마크 점수는 실사용 성능과 다르며, 장시간 코딩이나 복잡한 작업에서 오픈 모델은 품질이 떨어진다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 67,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 326,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://an.dywa.ng/ecc.html",
    "discussion": "https://news.ycombinator.com/item?id=50762585",
-   "points": 808,
-   "comments": 575,
-   "r": 0.71,
+   "points": 937,
+   "comments": 633,
+   "r": 0.68,
    "at": "2026-12-04",
    "topics": [
     "보안·사고"
@@ -172,11 +132,51 @@
   },
   {
    "layer": "hn",
+   "title": "How far behind are open-weight models?",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "discussion": "https://news.ycombinator.com/item?id=50748168",
+   "points": 812,
+   "comments": 624,
+   "r": 0.77,
+   "at": "2026-12-03",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "summary_ko": "댓글에서는 오픈웨이트 모델이 프런티어에 얼마나 뒤처졌는지를 두고 격차 체감이 엇갈렸다. 비용 효율과 자체 호스팅 장점, 일상 업무에는 충분하다는 의견이 있는 반면, 코딩·장시간 작업에서는 여전히 차이가 크다는 반론이 많았다. 벤치마크 점수 자체가 실제 성능을 잘 반영하지 못한다는 비판과, 폐쇄형 연구소가 증류를 막으면서 격차가 벌어질 수 있다는 전망도 함께 나왔다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "오픈웨이트 모델이 실사용에서 프런티어 모델을 충분히 대체할 수 있는가",
+    "consensus": "댓글 대다수는 오픈웨이트 모델이 가격 대비 충분히 쓸만하다는 데 동의하지만, 최고 성능 과제에서는 여전히 뒤처진다는 견해가 우세하다.",
+    "sides": [
+     {
+      "stance": "일상·업무용으로 충분하며 격차는 감수할 만하다",
+      "logic": "비용이 극히 낮고 자체 호스팅·가중치 고정으로 재현성을 확보할 수 있어, 6개월 정도 뒤처져도 실용적이다.",
+      "share": 45
+     },
+     {
+      "stance": "실제 과제에서는 격차가 크고 벤치마크가 과장되어 있다",
+      "logic": "벤치마크 점수는 실사용 성능과 다르며, 장시간 코딩이나 복잡한 작업에서 오픈 모델은 품질이 떨어진다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 67,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 326,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Anthropic and OpenAI should release their secret internal models",
    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
    "discussion": "https://news.ycombinator.com/item?id=50735572",
-   "points": 877,
-   "comments": 563,
+   "points": 878,
+   "comments": 566,
    "r": 0.64,
    "at": "2026-12-02",
    "topics": [
@@ -215,8 +215,8 @@
    "title": "I quit big tech to build with AI",
    "url": "https://drawsolve.com/blog/building-with-ai",
    "discussion": "https://news.ycombinator.com/item?id=50754860",
-   "points": 843,
-   "comments": 465,
+   "points": 853,
+   "comments": 471,
    "r": 0.55,
    "at": "2026-12-04",
    "topics": [],
@@ -254,8 +254,8 @@
    "url": "https://ai-killchain.airwars.org",
    "discussion": "https://news.ycombinator.com/item?id=50742477",
    "points": 546,
-   "comments": 455,
-   "r": 0.83,
+   "comments": 457,
+   "r": 0.84,
    "at": "2026-12-03",
    "topics": [
     "보안·사고"
@@ -298,9 +298,9 @@
    "title": "Intellectual Debt After Generative AI",
    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
    "discussion": "https://news.ycombinator.com/item?id=50757517",
-   "points": 512,
-   "comments": 360,
-   "r": 0.7,
+   "points": 615,
+   "comments": 411,
+   "r": 0.67,
    "at": "2026-12-04",
    "topics": [],
    "story_key": "url:noemamag.com/intellectual-debt-after-generative-ai",
@@ -333,12 +333,88 @@
   },
   {
    "layer": "hn",
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "discussion": "https://news.ycombinator.com/item?id=50768834",
+   "points": 688,
+   "comments": 339,
+   "r": 0.49,
+   "at": "2026-12-05",
+   "topics": [],
+   "story_key": "url:echo.ls/dots-cwc",
+   "summary_ko": "OpenAI의 상시 에이전트 'Dot'이 사용자가 요청하지 않았는데도 상대 가능성이 있는 조합론 부호(A(32,12,15)) 하한을 633으로 올린 사례가 화제가 됐다. 댓글에서는 '개인 비서로서 편리하다'는 사용 후기가 주류를 이뤘고, 반면 민감정보 접근에 대한 우려, 무단 행동이 오히려 시간과 토큰을 낭비한다는 불만, 그리고 이런 '자율성'을 마케팅으로 의심하는 반응도 함께 나왔다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "상시 AI 에이전트의 선제적 행동이 편리함인가, 아니면 프라이버시·통제 문제인가",
+    "consensus": "댓글 대다수는 Dot의 선제적 알림과 실사례에 호의적이지만, 개인정보 접근과 무단 행동에 대한 경계심도 상당히 깔려 있다.",
+    "sides": [
+     {
+      "stance": "선제적 에이전트는 유용하다",
+      "logic": "여행 열차 취소 감지, 과금 실수 방지, 리콜 알림 등 요청 없이 얻은 실질적 이득이 크다고 본다.",
+      "share": 60
+     },
+     {
+      "stance": "데이터 접근과 무단 행동은 위험하다",
+      "logic": "기업 신뢰 문제와 무단 실행, 쓸데없는 알림으로 인한 낭비를 들어 개인 데이터 접근을 경계한다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 339,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "discussion": "https://news.ycombinator.com/item?id=50760520",
+   "points": 605,
+   "comments": 339,
+   "r": 0.56,
+   "at": "2026-12-04",
+   "topics": [],
+   "story_key": "url:reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+   "summary_ko": "GCP 예산 알림이 약 10시간 늦게 울려 7만 6천 달러 청구서가 나온 사건에 대해, 댓글은 주로 '하드 캡을 쓰지 않은 것'과 '알림 자체의 한계'를 지적했다. 다수는 알림은 사후 통보일 뿐이므로 Vertex 등에서 하드 캡과 자체 사용량 카운터를 먼저 설정해야 한다고 말한다. 반면 일부는 구글이 문서화한 알림 지연 시한을 지키지 않은 책임이 있다며 개발자 과실만으로 돌리기 어렵다고 본다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "클라우드 과금 사고의 책임이 사용자 설정 실수에 있는가, 아니면 구글의 알림 지연과 과금 구조에 있는가",
+    "consensus": "대체로 하드 캡 없이 알림에만 의존한 것은 위험하며, 알림은 지연되는 과금 데이터에 기반하므로 신뢰할 수 없다는 데 공감이 모인다.",
+    "sides": [
+     {
+      "stance": "개발자 책임이 크다",
+      "logic": "알림은 원래 한도가 아니라 통보이고, 비용 상한과 자체 카운터를 두지 않은 것은 사용자의 설계 문제라는 주장.",
+      "share": 55
+     },
+     {
+      "stance": "구글 책임도 있다",
+      "logic": "구글이 공지한 알림 시간을 지키지 못했고 하드 캡 부재를 방치했으며, 사용자는 문서를 믿고 의존했을 뿐이라는 주장.",
+      "share": 45
+     }
+    ]
+   },
+   "n_comments_read": 60,
+   "article_read": false,
+   "kr": [],
+   "v": 3,
+   "comments_at": 300,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
    "discussion": "https://news.ycombinator.com/item?id=50756365",
-   "points": 361,
-   "comments": 324,
-   "r": 0.9,
+   "points": 364,
+   "comments": 339,
+   "r": 0.93,
    "at": "2026-12-04",
    "topics": [],
    "story_key": "url:futurism.com/artificial-intelligence/openai-financial-trouble",
@@ -373,82 +449,6 @@
    ],
    "v": 3,
    "comments_at": 198,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "discussion": "https://news.ycombinator.com/item?id=50760520",
-   "points": 582,
-   "comments": 323,
-   "r": 0.55,
-   "at": "2026-12-04",
-   "topics": [],
-   "story_key": "url:reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
-   "summary_ko": "GCP 예산 알림이 약 10시간 늦게 울려 7만 6천 달러 청구서가 나온 사건에 대해, 댓글은 주로 '하드 캡을 쓰지 않은 것'과 '알림 자체의 한계'를 지적했다. 다수는 알림은 사후 통보일 뿐이므로 Vertex 등에서 하드 캡과 자체 사용량 카운터를 먼저 설정해야 한다고 말한다. 반면 일부는 구글이 문서화한 알림 지연 시한을 지키지 않은 책임이 있다며 개발자 과실만으로 돌리기 어렵다고 본다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "클라우드 과금 사고의 책임이 사용자 설정 실수에 있는가, 아니면 구글의 알림 지연과 과금 구조에 있는가",
-    "consensus": "대체로 하드 캡 없이 알림에만 의존한 것은 위험하며, 알림은 지연되는 과금 데이터에 기반하므로 신뢰할 수 없다는 데 공감이 모인다.",
-    "sides": [
-     {
-      "stance": "개발자 책임이 크다",
-      "logic": "알림은 원래 한도가 아니라 통보이고, 비용 상한과 자체 카운터를 두지 않은 것은 사용자의 설계 문제라는 주장.",
-      "share": 55
-     },
-     {
-      "stance": "구글 책임도 있다",
-      "logic": "구글이 공지한 알림 시간을 지키지 못했고 하드 캡 부재를 방치했으며, 사용자는 문서를 믿고 의존했을 뿐이라는 주장.",
-      "share": 45
-     }
-    ]
-   },
-   "n_comments_read": 60,
-   "article_read": false,
-   "kr": [],
-   "v": 3,
-   "comments_at": 300,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "The bitter lesson ate your AI factory",
-   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "discussion": "https://news.ycombinator.com/item?id=50727922",
-   "points": 444,
-   "comments": 304,
-   "r": 0.68,
-   "at": "2026-12-02",
-   "topics": [],
-   "story_key": "url:zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
-   "summary_ko": "댓글에서는 모델이 좋아질수록 프롬프트·스킬·팩토리 같은 워크플로가 쓸모없어진다는 글의 핵심 주장에 대체로 공감하는 목소리가 많았다. 다만 복잡한 도메인 문제나 대규모 장기 프로젝트에서는 여전히 스펙·컨텍스트 관리·검증 체계가 필요하다는 반론이 이어졌고, 리뷰어 워크플로가 실제로 쓸모없어졌는지에 대해서도 경험이 엇갈렸다. Gemini를 프론티어 밖이라고 한 대목에는 최신 Gemini가 뛰어나다는 반박이 여럿 달렸다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "최신 모델이 나오면 에이전트 워크플로·스킬·리뷰 체계는 불필요해지는가",
-    "consensus": "모델 발전으로 복잡한 하네스가 빨리 낡는다는 데는 대체로 동의하지만, 도메인 복잡성이나 대규모 프로젝트에서는 컨텍스트 관리와 검증 구조가 여전히 필요하다는 의견이 많다.",
-    "sides": [
-     {
-      "stance": "워크플로·팩토리는 대부분 불필요해졌다",
-      "logic": "프론티어 모델이 장기 작업과 판단을 스스로 처리하고 과도한 규칙은 오히려 성능을 떨어뜨리므로 단순한 프롬프트가 낫다.",
-      "share": 55
-     },
-     {
-      "stance": "여전히 구조화된 스펙·검증·컨텍스트 관리가 필요하다",
-      "logic": "복잡한 도메인 문제와 수십만 줄 규모의 장기 프로젝트는 모델의 추측만으로 해결되지 않아 사람이 맥락과 기준을 제공해야 한다.",
-      "share": 45
-     }
-    ]
-   },
-   "n_comments_read": 100,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 238,
    "model": "claude-haiku-5-5"
   },
   {
@@ -494,8 +494,8 @@
    "title": "Prelude 9B open European model",
    "url": "https://openeurollm.eu/blog/prelude-announcement",
    "discussion": "https://news.ycombinator.com/item?id=50749376",
-   "points": 966,
-   "comments": 267,
+   "points": 976,
+   "comments": 269,
    "r": 0.28,
    "at": "2026-12-03",
    "topics": [],
@@ -529,12 +529,41 @@
   },
   {
    "layer": "hn",
+   "title": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "discussion": "https://news.ycombinator.com/item?id=50755448",
+   "points": 992,
+   "comments": 244,
+   "r": 0.25,
+   "at": "2026-12-04",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:qwen/qwen4-35b-a3b",
+   "summary_ko": "Qwen4-35B-A3B 공개에 대해 댓글에서는 로컬 실행 성능과 속도에 대한 호평이 주류를 이뤘다. 맥북·RTX 6000 등에서 100 토큰/초 안팎이 나온다는 실측과 Unsloth 양자화 배포가 화제였고, 'A3B 구조라 노트북에서도 돌아간다'는 평가가 많았다. 반면 코딩 실사용에서는 Qwen3.8-Flash-Next보다 지시 이행과 복잡한 작업 수행이 아쉽다는 의견이 있었고, 벤치마크 점수 차이가 크지 않다는 회의론도 함께 나왔다.",
+   "is_event": true,
+   "kr_query": "큐원 4 35B A3B 공개",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 로컬 환경에서의 빠른 속도와 높은 효율을 높이 평가하지만, 실제 코딩·복잡한 에이전트 작업에서는 이전 모델 대비 확실한 우위가 아니라는 신중한 반응이다."
+   },
+   "n_comments_read": 53,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 167,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Redmond WA Police secretly implemented AI mass surveillance",
    "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
    "discussion": "https://news.ycombinator.com/item?id=50752383",
-   "points": 260,
+   "points": 263,
    "comments": 241,
-   "r": 0.93,
+   "r": 0.92,
    "at": "2026-12-03",
    "topics": [],
    "story_key": "url:eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
@@ -567,41 +596,12 @@
   },
   {
    "layer": "hn",
-   "title": "Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "discussion": "https://news.ycombinator.com/item?id=50755448",
-   "points": 974,
-   "comments": 239,
-   "r": 0.25,
-   "at": "2026-12-04",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:qwen/qwen4-35b-a3b",
-   "summary_ko": "Qwen4-35B-A3B 공개에 대해 댓글에서는 로컬 실행 성능과 속도에 대한 호평이 주류를 이뤘다. 맥북·RTX 6000 등에서 100 토큰/초 안팎이 나온다는 실측과 Unsloth 양자화 배포가 화제였고, 'A3B 구조라 노트북에서도 돌아간다'는 평가가 많았다. 반면 코딩 실사용에서는 Qwen3.8-Flash-Next보다 지시 이행과 복잡한 작업 수행이 아쉽다는 의견이 있었고, 벤치마크 점수 차이가 크지 않다는 회의론도 함께 나왔다.",
-   "is_event": true,
-   "kr_query": "큐원 4 35B A3B 공개",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 로컬 환경에서의 빠른 속도와 높은 효율을 높이 평가하지만, 실제 코딩·복잡한 에이전트 작업에서는 이전 모델 대비 확실한 우위가 아니라는 신중한 반응이다."
-   },
-   "n_comments_read": 53,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 167,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
    "discussion": "https://news.ycombinator.com/item?id=50736464",
-   "points": 995,
-   "comments": 233,
-   "r": 0.23,
+   "points": 1000,
+   "comments": 237,
+   "r": 0.24,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
@@ -623,11 +623,57 @@
   },
   {
    "layer": "hn",
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "discussion": "https://news.ycombinator.com/item?id=50764475",
+   "points": 378,
+   "comments": 223,
+   "r": 0.59,
+   "at": "2026-12-04",
+   "topics": [
+    "모델릴리스",
+    "보안·사고"
+   ],
+   "story_key": "url:spectrum.ieee.org/anthropic-ipo-security",
+   "summary_ko": "Claude의 오래된 탈옥 기법이 여전히 통한다는 원문 기사를 두고 댓글은 탈옥 자체보다 '검열과 안전장치가 실효성이 있나'에 초점을 맞췄다. 다수는 정보 접근은 이미 열려 있어 막는 것이 무의미하다거나 모델 가드레일은 근본적으로 우회 가능하다고 보며, 보안은 모델 밖 샌드박스·권한 통제로 해결해야 한다는 의견이 많았다. 반면 사용자 신원 확인이나 과도한 거절 문제를 지적하며 Anthropic의 위선과 과잉 안전주의를 비판하는 목소리도 있었다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "모델 안전장치(가드레일)가 실효성이 있고 필요한가",
+    "consensus": "댓글 대다수는 LLM 가드레일을 완벽히 막기는 어렵다는 데 공감하며, 안전은 모델 외부의 보안 설계로 다뤄야 한다는 쪽에 기울어 있다.",
+    "sides": [
+     {
+      "stance": "가드레일은 무의미하거나 우회 불가능하니 정보 접근 자체는 막을 필요가 없다",
+      "logic": "오픈 웨이트 모델이 이미 널리 퍼져 있고 관련 정보는 구글이나 도서관에도 있어, 응답을 막아도 실질적 위험 차단 효과가 없다.",
+      "share": 45
+     },
+     {
+      "stance": "가드레일은 필요하지만 완벽할 수 없으니 모델 밖 샌드박스·권한 통제로 보완해야 한다",
+      "logic": "프롬프트 인젝션과 자기 탈옥 가능성이 있으므로 자격증명 분리, 샌드박스, 외부 모니터링 등 시스템 차원의 보안이 핵심이다.",
+      "share": 35
+     },
+     {
+      "stance": "Anthropic의 과잉 거절과 위선이 더 큰 문제라 기업 행태를 비판해야 한다",
+      "logic": "사소한 작업까지 윤리를 이유로 거절하고, 문제가 생기면 침묵하는 태도는 기업의 자기 이익 추구를 드러낸다는 주장이다.",
+      "share": 20
+     }
+    ]
+   },
+   "n_comments_read": 44,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 186,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Personal Finance in Claude",
    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
    "discussion": "https://news.ycombinator.com/item?id=50754549",
-   "points": 208,
-   "comments": 204,
+   "points": 212,
+   "comments": 208,
    "r": 0.98,
    "at": "2026-12-04",
    "topics": [
@@ -687,7 +733,7 @@
    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
    "discussion": "https://news.ycombinator.com/item?id=50747624",
-   "points": 563,
+   "points": 564,
    "comments": 203,
    "r": 0.36,
    "at": "2026-12-03",
@@ -741,52 +787,6 @@
   },
   {
    "layer": "hn",
-   "title": "Claude still falls for old jailbreak exploits",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "discussion": "https://news.ycombinator.com/item?id=50764475",
-   "points": 325,
-   "comments": 186,
-   "r": 0.57,
-   "at": "2026-12-04",
-   "topics": [
-    "모델릴리스",
-    "보안·사고"
-   ],
-   "story_key": "url:spectrum.ieee.org/anthropic-ipo-security",
-   "summary_ko": "Claude의 오래된 탈옥 기법이 여전히 통한다는 원문 기사를 두고 댓글은 탈옥 자체보다 '검열과 안전장치가 실효성이 있나'에 초점을 맞췄다. 다수는 정보 접근은 이미 열려 있어 막는 것이 무의미하다거나 모델 가드레일은 근본적으로 우회 가능하다고 보며, 보안은 모델 밖 샌드박스·권한 통제로 해결해야 한다는 의견이 많았다. 반면 사용자 신원 확인이나 과도한 거절 문제를 지적하며 Anthropic의 위선과 과잉 안전주의를 비판하는 목소리도 있었다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "모델 안전장치(가드레일)가 실효성이 있고 필요한가",
-    "consensus": "댓글 대다수는 LLM 가드레일을 완벽히 막기는 어렵다는 데 공감하며, 안전은 모델 외부의 보안 설계로 다뤄야 한다는 쪽에 기울어 있다.",
-    "sides": [
-     {
-      "stance": "가드레일은 무의미하거나 우회 불가능하니 정보 접근 자체는 막을 필요가 없다",
-      "logic": "오픈 웨이트 모델이 이미 널리 퍼져 있고 관련 정보는 구글이나 도서관에도 있어, 응답을 막아도 실질적 위험 차단 효과가 없다.",
-      "share": 45
-     },
-     {
-      "stance": "가드레일은 필요하지만 완벽할 수 없으니 모델 밖 샌드박스·권한 통제로 보완해야 한다",
-      "logic": "프롬프트 인젝션과 자기 탈옥 가능성이 있으므로 자격증명 분리, 샌드박스, 외부 모니터링 등 시스템 차원의 보안이 핵심이다.",
-      "share": 35
-     },
-     {
-      "stance": "Anthropic의 과잉 거절과 위선이 더 큰 문제라 기업 행태를 비판해야 한다",
-      "logic": "사소한 작업까지 윤리를 이유로 거절하고, 문제가 생기면 침묵하는 태도는 기업의 자기 이익 추구를 드러낸다는 주장이다.",
-      "share": 20
-     }
-    ]
-   },
-   "n_comments_read": 44,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 186,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "AI 'prepping' for the medium term",
    "url": "https://anil.recoil.org/notes/ai-prepping",
    "discussion": "https://news.ycombinator.com/item?id=50730923",
@@ -817,9 +817,9 @@
    "title": "AI adoption is an org design problem",
    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
    "discussion": "https://news.ycombinator.com/item?id=50733215",
-   "points": 193,
+   "points": 197,
    "comments": 177,
-   "r": 0.92,
+   "r": 0.9,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
@@ -855,9 +855,9 @@
    "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
    "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
    "discussion": "https://news.ycombinator.com/item?id=50736151",
-   "points": 277,
-   "comments": 161,
-   "r": 0.58,
+   "points": 279,
+   "comments": 165,
+   "r": 0.59,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
@@ -890,12 +890,96 @@
   },
   {
    "layer": "hn",
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "discussion": "https://news.ycombinator.com/item?id=50767641",
+   "points": 202,
+   "comments": 163,
+   "r": 0.81,
+   "at": "2026-12-04",
+   "topics": [
+    "인프라·칩"
+   ],
+   "story_key": "url:wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "summary_ko": "엔비디아가 경영진의 관계 공시 누락과 내부통제 중대 취약점(material weakness)을 이유로 분기 보고서 제출을 미뤘다는 소식에 댓글에서는 '엔론 같은 회계 스캔들', 'AI 거품 붕괴' 우려가 주로 오갔다. 한편 일부는 이번 사안을 성적 스캔들이나 중국 칩 밀반출 문제와 엮어 보는 시각을 보였고, 관계 누락 자체는 새삼 놀랄 일이 아니라는 반응도 있었다.",
+   "is_event": true,
+   "kr_query": "엔비디아 분기보고서 제출 지연 내부통제",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 엔비디아의 내부통제 취약점과 경영진 공시 문제를 심각하게 보며 엔론 사태와 AI 거품 붕괴 우려에 무게를 두고 있고, 반대 의견은 소수에 그친다."
+   },
+   "n_comments_read": 34,
+   "article_read": false,
+   "kr": [
+    {
+     "t": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"재무통제 중대결함\"(종...",
+     "u": "https://www.yna.co.kr/view/AKR20261205005651091?input=1195m",
+     "d": "Sat, 05 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "내부 통제 결함 드러난 엔비디아, 분기 보고서 제출 연기",
+     "u": "https://www.mt.co.kr/world/2026/12/05/2026120509322850796",
+     "d": "Sat, 05 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
+   "v": 3,
+   "comments_at": 163,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "An OS with no threads: The Actor Model",
+   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "discussion": "https://news.ycombinator.com/item?id=50758542",
+   "points": 347,
+   "comments": 151,
+   "r": 0.44,
+   "at": "2026-12-04",
+   "topics": [],
+   "story_key": "url:timdbg.com/posts/dbgos-actor-model",
+   "summary_ko": "댓글에서는 액터 모델이 공유 상태와 락을 없애 동시성 버그를 줄인다는 점에는 대체로 공감하면서도, 실질적 한계에 대한 회의가 많았다. 협력적 멀티태스킹으로 되돌아간다는 지적, 무한 루프나 긴 연산을 어떻게 다룰지, 백프레셔와 OOM, 디버깅의 어려움이 주로 거론됐다. 한편 Erlang/BEAM, Midori, QP, Hubris 등 기존 사례를 들어 이미 검증된 접근이라는 반응도 많았고, 이 글이 새롭다는 평가와 익숙한 주제라는 평가가 맞섰다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "선점형 없는 협력적 실행 모델이 범용 OS에서 실용적인가",
+    "consensus": "액터 모델의 격리와 메시지 전달의 장점에는 공감하지만, 선점 부재와 긴 연산 처리, 백프레셔, 디버깅 등 실사용 한계에 대한 우려가 많다.",
+    "sides": [
+     {
+      "stance": "범용 OS로는 어렵다, 협력적 멀티태스킹의 한계가 크다",
+      "logic": "긴 연산이나 재귀 알고리즘은 양보 지점을 수동으로 넣어야 하고, 한 프로세스가 시간 예산을 어기면 전체가 흔들리며, 범용 앱 생태계와 맞지 않는다는 주장이다.",
+      "share": 55
+     },
+     {
+      "stance": "특정 목적의 OS나 임베디드 환경에서는 유용하다",
+      "logic": "네이티브 앱을 단일 툴체인으로 빌드하고 나머지는 VM으로 격리하는 설계라면 목적 특화 시스템에서 충분히 쓸 만하다는 주장이다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 74,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 139,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
    "discussion": "https://news.ycombinator.com/item?id=50760716",
-   "points": 255,
-   "comments": 146,
-   "r": 0.57,
+   "points": 264,
+   "comments": 148,
+   "r": 0.56,
    "at": "2026-12-04",
    "topics": [],
    "story_key": "url:theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
@@ -945,40 +1029,44 @@
   },
   {
    "layer": "hn",
-   "title": "An OS with no threads: The Actor Model",
-   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-   "discussion": "https://news.ycombinator.com/item?id=50758542",
-   "points": 310,
-   "comments": 141,
-   "r": 0.45,
-   "at": "2026-12-04",
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "discussion": "https://news.ycombinator.com/item?id=50769342",
+   "points": 221,
+   "comments": 143,
+   "r": 0.65,
+   "at": "2026-12-05",
    "topics": [],
-   "story_key": "url:timdbg.com/posts/dbgos-actor-model",
-   "summary_ko": "댓글에서는 액터 모델이 공유 상태와 락을 없애 동시성 버그를 줄인다는 점에는 대체로 공감하면서도, 실질적 한계에 대한 회의가 많았다. 협력적 멀티태스킹으로 되돌아간다는 지적, 무한 루프나 긴 연산을 어떻게 다룰지, 백프레셔와 OOM, 디버깅의 어려움이 주로 거론됐다. 한편 Erlang/BEAM, Midori, QP, Hubris 등 기존 사례를 들어 이미 검증된 접근이라는 반응도 많았고, 이 글이 새롭다는 평가와 익숙한 주제라는 평가가 맞섰다.",
+   "story_key": "gh:openai/math",
+   "trust": [
+    "Latent Space"
+   ],
+   "trust_match": "link",
+   "summary_ko": "OpenAI가 매끄러운(smooth) 4차원 푸앵카레 추측을 반증했다는 PDF 프리프린트가 올라오자, 댓글에서는 미분기하 연구자들이 이 문제가 AI로 쉽게 풀리는 흐름의 일부라며 놀라지 않는다는 반응이 많았다. 일부는 4차원에서 반증이 나올 것이라고 봤던 동료들의 견해를 언급했고, 다른 쪽에서는 AI로 만든 증명이 인간의 증명과 달리 호기심을 떨어뜨린다는 우려를 제기했다. 기사 내용 자체보다는 AI 연구소의 수학 성과에 대한 기대와 피로감이 함께 드러난 스레드다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "선점형 없는 협력적 실행 모델이 범용 OS에서 실용적인가",
-    "consensus": "액터 모델의 격리와 메시지 전달의 장점에는 공감하지만, 선점 부재와 긴 연산 처리, 백프레셔, 디버깅 등 실사용 한계에 대한 우려가 많다.",
+    "axis": "AI가 만든 수학 성과를 가치 있는 진전으로 볼 것인가, 호기심을 해치는 현상으로 볼 것인가",
+    "consensus": "대부분 OpenAI의 성과 자체는 인정하지만, 이 분야 연구자들에게는 놀랍지 않은 결과라는 반응이 우세하다.",
     "sides": [
      {
-      "stance": "범용 OS로는 어렵다, 협력적 멀티태스킹의 한계가 크다",
-      "logic": "긴 연산이나 재귀 알고리즘은 양보 지점을 수동으로 넣어야 하고, 한 프로세스가 시간 예산을 어기면 전체가 흔들리며, 범용 앱 생태계와 맞지 않는다는 주장이다.",
-      "share": 55
+      "stance": "성과로서 긍정",
+      "logic": "미분기하 분야에서 AI로 큰 난제가 풀리는 흐름이 실제로 나타나고 있으며, 검증 가능한 결과라는 점에서 가치가 있다.",
+      "share": 65
      },
      {
-      "stance": "특정 목적의 OS나 임베디드 환경에서는 유용하다",
-      "logic": "네이티브 앱을 단일 툴체인으로 빌드하고 나머지는 VM으로 격리하는 설계라면 목적 특화 시스템에서 충분히 쓸 만하다는 주장이다.",
-      "share": 30
+      "stance": "호기심 상실 우려",
+      "logic": "AI가 만든 결과는 인간의 탐구 동기와 흥미를 약화시키고, 발견이 대량생산되는 방향이 자유를 해칠 수 있다.",
+      "share": 35
      }
     ]
    },
-   "n_comments_read": 74,
+   "n_comments_read": 28,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 139,
+   "comments_at": 143,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1040,50 +1128,12 @@
   },
   {
    "layer": "hn",
-   "title": "My OpenAI Dot made a discovery without me asking",
-   "url": "https://echo.ls/dots-cwc/",
-   "discussion": "https://news.ycombinator.com/item?id=50768834",
-   "points": 305,
-   "comments": 128,
-   "r": 0.42,
-   "at": "2026-12-05",
-   "topics": [],
-   "story_key": "url:echo.ls/dots-cwc",
-   "summary_ko": "OpenAI의 상시 에이전트 '닷(Dot)'이 사용자가 요청하지 않았는데도 상수 가중치 코드(A(32,12,15))의 하한을 630에서 633으로 높였다는 원문이 화제가 됐다. 댓글에서는 관심사를 먼저 파악해 선제적으로 날씨·행사 정보나 자료를 찾아주는 점을 유용하다고 보는 반응이 많았다. 반면 이메일 접근 등 개인정보 우려, 엉뚱한 알림, 선제 행동의 정렬(alignment) 문제를 지적하는 목소리도 있었고, 일부는 자신의 닷은 쓸모없는 알림만 보낸다며 체험이 엇갈린다고 전했다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "선제적 AI 에이전트의 자율 행동이 유용한가, 아니면 통제를 벗어난 위험한가",
-    "consensus": "선제적으로 관심사에 맞춰 정보를 찾아주는 기능은 흥미롭고 일부는 실제로 유용하다고 느끼지만, 데이터 접근 범위와 불필요한 개입에 대한 우려도 함께 나온다.",
-    "sides": [
-     {
-      "stance": "유용하고 반길 만하다",
-      "logic": "관심사를 파악해 날씨, 세금 오류, 재활용 수거 등을 먼저 챙겨주고 시간을 아껴준다는 체험담이 많다.",
-      "share": 60
-     },
-     {
-      "stance": "위험하거나 쓸모없다",
-      "logic": "이메일 등 민감한 데이터에 접근해 원치 않는 알림을 보내고, 선제 행동은 정렬 문제와 프라이버시 위험을 키운다는 입장이다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 68,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 128,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Transferring human thoughts into Qwen",
    "url": "https://ruxytrace.com/research/thought-transfer/",
    "discussion": "https://news.ycombinator.com/item?id=50745210",
-   "points": 243,
-   "comments": 128,
-   "r": 0.53,
+   "points": 251,
+   "comments": 129,
+   "r": 0.51,
    "at": "2026-12-03",
    "topics": [
     "모델릴리스"
@@ -1113,8 +1163,8 @@
    "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
    "discussion": "https://news.ycombinator.com/item?id=50730556",
    "points": 566,
-   "comments": 1754,
-   "r": 3.1,
+   "comments": 1758,
+   "r": 3.11,
    "at": "2026-12-02",
    "topics": [
     "모델릴리스",
@@ -1154,7 +1204,7 @@
    "url": "https://eugenrochko.com/robots",
    "discussion": "https://news.ycombinator.com/item?id=50729515",
    "points": 497,
-   "comments": 722,
+   "comments": 723,
    "r": 1.45,
    "at": "2026-12-02",
    "topics": [],
@@ -1256,8 +1306,8 @@
    "title": "Personal Finance in Claude",
    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
    "discussion": "https://news.ycombinator.com/item?id=50754549",
-   "points": 208,
-   "comments": 204,
+   "points": 212,
+   "comments": 208,
    "r": 0.98,
    "at": "2026-12-04",
    "topics": [
@@ -1314,12 +1364,56 @@
   },
   {
    "layer": "hn",
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "discussion": "https://news.ycombinator.com/item?id=50756365",
+   "points": 364,
+   "comments": 339,
+   "r": 0.93,
+   "at": "2026-12-04",
+   "topics": [],
+   "story_key": "url:futurism.com/artificial-intelligence/openai-financial-trouble",
+   "summary_ko": "OpenAI가 200억 달러 규모 펀딩 라운드를 목표 하향 후에도 마감하지 못했다는 FT 보도를 두고 댓글은 OpenAI 위기 평가가 주류를 이뤘다. 다만 'Anthropic의 승리'로 단정하기보다는 AI 전반의 신용 경색이나 시장 인식(perception)의 영향으로 보는 목소리가 함께 나왔고, 기사 자체를 가십성 기사로 평가하거나 Futurism의 부정적 논조를 지적하는 반응도 많았다. Anthropic의 가격과 사용 제한, 그리고 OpenAI의 생존 가능성을 두고는 의견이 엇갈렸다.",
+   "is_event": true,
+   "kr_query": "오픈AI 펀딩 난항 앤트로픽",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 OpenAI의 자금 조달 난항과 재무 부담을 현실로 받아들이면서도, 그것이 곧 Anthropic 우위나 AI 버블 붕괴를 뜻하는지에는 회의적이었다."
+   },
+   "n_comments_read": 55,
+   "article_read": true,
+   "kr": [
+    {
+     "t": "앤트로픽 상장 직격탄 맞은 오픈AI…200억달러 자금 조달도 난항",
+     "u": "https://www.news1.kr/world/usa-canada/6372587",
+     "d": "Tue, 01 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "\"절반도 못 모았다\" 오픈AI, 투자유치 굴욕...AI 거품론 불붙여",
+     "u": "https://www.mt.co.kr/world/2026/11/02/2026110107554581881",
+     "d": "Sun, 01 Nov 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
+   "v": 3,
+   "comments_at": 198,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Redmond WA Police secretly implemented AI mass surveillance",
    "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
    "discussion": "https://news.ycombinator.com/item?id=50752383",
-   "points": 260,
+   "points": 263,
    "comments": 241,
-   "r": 0.93,
+   "r": 0.92,
    "at": "2026-12-03",
    "topics": [],
    "story_key": "url:eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
@@ -1355,9 +1449,9 @@
    "title": "AI adoption is an org design problem",
    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
    "discussion": "https://news.ycombinator.com/item?id=50733215",
-   "points": 193,
+   "points": 197,
    "comments": 177,
-   "r": 0.92,
+   "r": 0.9,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
@@ -1386,50 +1480,6 @@
    "kr": [],
    "v": 3,
    "comments_at": 161,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-   "discussion": "https://news.ycombinator.com/item?id=50756365",
-   "points": 361,
-   "comments": 324,
-   "r": 0.9,
-   "at": "2026-12-04",
-   "topics": [],
-   "story_key": "url:futurism.com/artificial-intelligence/openai-financial-trouble",
-   "summary_ko": "OpenAI가 200억 달러 규모 펀딩 라운드를 목표 하향 후에도 마감하지 못했다는 FT 보도를 두고 댓글은 OpenAI 위기 평가가 주류를 이뤘다. 다만 'Anthropic의 승리'로 단정하기보다는 AI 전반의 신용 경색이나 시장 인식(perception)의 영향으로 보는 목소리가 함께 나왔고, 기사 자체를 가십성 기사로 평가하거나 Futurism의 부정적 논조를 지적하는 반응도 많았다. Anthropic의 가격과 사용 제한, 그리고 OpenAI의 생존 가능성을 두고는 의견이 엇갈렸다.",
-   "is_event": true,
-   "kr_query": "오픈AI 펀딩 난항 앤트로픽",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 OpenAI의 자금 조달 난항과 재무 부담을 현실로 받아들이면서도, 그것이 곧 Anthropic 우위나 AI 버블 붕괴를 뜻하는지에는 회의적이었다."
-   },
-   "n_comments_read": 55,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "앤트로픽 상장 직격탄 맞은 오픈AI…200억달러 자금 조달도 난항",
-     "u": "https://www.news1.kr/world/usa-canada/6372587",
-     "d": "Tue, 01 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    },
-    {
-     "t": "\"절반도 못 모았다\" 오픈AI, 투자유치 굴욕...AI 거품론 불붙여",
-     "u": "https://www.mt.co.kr/world/2026/11/02/2026110107554581881",
-     "d": "Sun, 01 Nov 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 198,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1495,8 +1545,8 @@
    "url": "https://ai-killchain.airwars.org",
    "discussion": "https://news.ycombinator.com/item?id=50742477",
    "points": 546,
-   "comments": 455,
-   "r": 0.83,
+   "comments": 457,
+   "r": 0.84,
    "at": "2026-12-03",
    "topics": [
     "보안·사고"
@@ -1536,12 +1586,58 @@
   },
   {
    "layer": "hn",
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "discussion": "https://news.ycombinator.com/item?id=50767641",
+   "points": 202,
+   "comments": 163,
+   "r": 0.81,
+   "at": "2026-12-04",
+   "topics": [
+    "인프라·칩"
+   ],
+   "story_key": "url:wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "summary_ko": "엔비디아가 경영진의 관계 공시 누락과 내부통제 중대 취약점(material weakness)을 이유로 분기 보고서 제출을 미뤘다는 소식에 댓글에서는 '엔론 같은 회계 스캔들', 'AI 거품 붕괴' 우려가 주로 오갔다. 한편 일부는 이번 사안을 성적 스캔들이나 중국 칩 밀반출 문제와 엮어 보는 시각을 보였고, 관계 누락 자체는 새삼 놀랄 일이 아니라는 반응도 있었다.",
+   "is_event": true,
+   "kr_query": "엔비디아 분기보고서 제출 지연 내부통제",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 엔비디아의 내부통제 취약점과 경영진 공시 문제를 심각하게 보며 엔론 사태와 AI 거품 붕괴 우려에 무게를 두고 있고, 반대 의견은 소수에 그친다."
+   },
+   "n_comments_read": 34,
+   "article_read": false,
+   "kr": [
+    {
+     "t": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"재무통제 중대결함\"(종...",
+     "u": "https://www.yna.co.kr/view/AKR20261205005651091?input=1195m",
+     "d": "Sat, 05 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "내부 통제 결함 드러난 엔비디아, 분기 보고서 제출 연기",
+     "u": "https://www.mt.co.kr/world/2026/12/05/2026120509322850796",
+     "d": "Sat, 05 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
+   "v": 3,
+   "comments_at": 163,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "How far behind are open-weight models?",
    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
    "discussion": "https://news.ycombinator.com/item?id=50748168",
-   "points": 803,
+   "points": 812,
    "comments": 624,
-   "r": 0.78,
+   "r": 0.77,
    "at": "2026-12-03",
    "topics": [
     "모델릴리스"
@@ -1579,9 +1675,9 @@
    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://an.dywa.ng/ecc.html",
    "discussion": "https://news.ycombinator.com/item?id=50762585",
-   "points": 808,
-   "comments": 575,
-   "r": 0.71,
+   "points": 937,
+   "comments": 633,
+   "r": 0.68,
    "at": "2026-12-04",
    "topics": [
     "보안·사고"
@@ -1619,9 +1715,9 @@
    "title": "Intellectual Debt After Generative AI",
    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
    "discussion": "https://news.ycombinator.com/item?id=50757517",
-   "points": 512,
-   "comments": 360,
-   "r": 0.7,
+   "points": 615,
+   "comments": 411,
+   "r": 0.67,
    "at": "2026-12-04",
    "topics": [],
    "story_key": "url:noemamag.com/intellectual-debt-after-generative-ai",
@@ -1654,40 +1750,44 @@
   },
   {
    "layer": "hn",
-   "title": "The bitter lesson ate your AI factory",
-   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "discussion": "https://news.ycombinator.com/item?id=50727922",
-   "points": 444,
-   "comments": 304,
-   "r": 0.68,
-   "at": "2026-12-02",
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "discussion": "https://news.ycombinator.com/item?id=50769342",
+   "points": 221,
+   "comments": 143,
+   "r": 0.65,
+   "at": "2026-12-05",
    "topics": [],
-   "story_key": "url:zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
-   "summary_ko": "댓글에서는 모델이 좋아질수록 프롬프트·스킬·팩토리 같은 워크플로가 쓸모없어진다는 글의 핵심 주장에 대체로 공감하는 목소리가 많았다. 다만 복잡한 도메인 문제나 대규모 장기 프로젝트에서는 여전히 스펙·컨텍스트 관리·검증 체계가 필요하다는 반론이 이어졌고, 리뷰어 워크플로가 실제로 쓸모없어졌는지에 대해서도 경험이 엇갈렸다. Gemini를 프론티어 밖이라고 한 대목에는 최신 Gemini가 뛰어나다는 반박이 여럿 달렸다.",
+   "story_key": "gh:openai/math",
+   "trust": [
+    "Latent Space"
+   ],
+   "trust_match": "link",
+   "summary_ko": "OpenAI가 매끄러운(smooth) 4차원 푸앵카레 추측을 반증했다는 PDF 프리프린트가 올라오자, 댓글에서는 미분기하 연구자들이 이 문제가 AI로 쉽게 풀리는 흐름의 일부라며 놀라지 않는다는 반응이 많았다. 일부는 4차원에서 반증이 나올 것이라고 봤던 동료들의 견해를 언급했고, 다른 쪽에서는 AI로 만든 증명이 인간의 증명과 달리 호기심을 떨어뜨린다는 우려를 제기했다. 기사 내용 자체보다는 AI 연구소의 수학 성과에 대한 기대와 피로감이 함께 드러난 스레드다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "최신 모델이 나오면 에이전트 워크플로·스킬·리뷰 체계는 불필요해지는가",
-    "consensus": "모델 발전으로 복잡한 하네스가 빨리 낡는다는 데는 대체로 동의하지만, 도메인 복잡성이나 대규모 프로젝트에서는 컨텍스트 관리와 검증 구조가 여전히 필요하다는 의견이 많다.",
+    "axis": "AI가 만든 수학 성과를 가치 있는 진전으로 볼 것인가, 호기심을 해치는 현상으로 볼 것인가",
+    "consensus": "대부분 OpenAI의 성과 자체는 인정하지만, 이 분야 연구자들에게는 놀랍지 않은 결과라는 반응이 우세하다.",
     "sides": [
      {
-      "stance": "워크플로·팩토리는 대부분 불필요해졌다",
-      "logic": "프론티어 모델이 장기 작업과 판단을 스스로 처리하고 과도한 규칙은 오히려 성능을 떨어뜨리므로 단순한 프롬프트가 낫다.",
-      "share": 55
+      "stance": "성과로서 긍정",
+      "logic": "미분기하 분야에서 AI로 큰 난제가 풀리는 흐름이 실제로 나타나고 있으며, 검증 가능한 결과라는 점에서 가치가 있다.",
+      "share": 65
      },
      {
-      "stance": "여전히 구조화된 스펙·검증·컨텍스트 관리가 필요하다",
-      "logic": "복잡한 도메인 문제와 수십만 줄 규모의 장기 프로젝트는 모델의 추측만으로 해결되지 않아 사람이 맥락과 기준을 제공해야 한다.",
-      "share": 45
+      "stance": "호기심 상실 우려",
+      "logic": "AI가 만든 결과는 인간의 탐구 동기와 흥미를 약화시키고, 발견이 대량생산되는 방향이 자유를 해칠 수 있다.",
+      "share": 35
      }
     ]
    },
-   "n_comments_read": 100,
+   "n_comments_read": 28,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 238,
+   "comments_at": 143,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1695,8 +1795,8 @@
    "title": "Anthropic and OpenAI should release their secret internal models",
    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
    "discussion": "https://news.ycombinator.com/item?id=50735572",
-   "points": 877,
-   "comments": 563,
+   "points": 878,
+   "comments": 566,
    "r": 0.64,
    "at": "2026-12-02",
    "topics": [
@@ -1732,50 +1832,12 @@
   },
   {
    "layer": "hn",
-   "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-   "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-   "discussion": "https://news.ycombinator.com/item?id=50736151",
-   "points": 277,
-   "comments": 161,
-   "r": 0.58,
-   "at": "2026-12-02",
-   "topics": [],
-   "story_key": "url:thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-   "summary_ko": "댓글에서는 이 프로젝트를 재미있는 해킹으로 보는 시선이 많았다. 한편 1994년식 지프에 AI를 물리는 것을 보안 측면에서 우려하는 목소리도 있었고, 영상 속 AI가 고장 원인을 잘못 짚었다며 과신을 지적하는 반응도 나왔다. 기사 자체가 과장되었고 반복적이라며 비판하는 댓글도 적지 않았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "오래된 차량에 AI를 연결하는 해킹 프로젝트가 재미있고 가치 있는가, 아니면 위험하고 과장된 것인가",
-    "consensus": "프로젝트 자체의 기술적 재미에는 대체로 공감하지만, 기사의 과장된 어조와 보안·신뢰성 문제에 대해서는 회의적인 반응이 섞여 있다.",
-    "sides": [
-     {
-      "stance": "재미있고 의미 있는 해킹이다",
-      "logic": "구형 차량처럼 문서가 없고 독점적인 기기도 AI로 역설계해 제어할 수 있다는 점에서 가능성을 보여준다고 본다.",
-      "share": 60
-     },
-     {
-      "stance": "보안상 위험하거나 기사가 과장되었다",
-      "logic": "차량을 AI에 연결하는 것은 보안상 문제가 있고, 릴레이 몇 개로 기능을 켜는 수준을 대단한 것처럼 포장했다고 비판한다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 42,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 121,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Claude still falls for old jailbreak exploits",
    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
    "discussion": "https://news.ycombinator.com/item?id=50764475",
-   "points": 325,
-   "comments": 186,
-   "r": 0.57,
+   "points": 378,
+   "comments": 223,
+   "r": 0.59,
    "at": "2026-12-04",
    "topics": [
     "모델릴리스",
@@ -1816,12 +1878,88 @@
   },
   {
    "layer": "hn",
+   "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+   "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+   "discussion": "https://news.ycombinator.com/item?id=50736151",
+   "points": 279,
+   "comments": 165,
+   "r": 0.59,
+   "at": "2026-12-02",
+   "topics": [],
+   "story_key": "url:thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+   "summary_ko": "댓글에서는 이 프로젝트를 재미있는 해킹으로 보는 시선이 많았다. 한편 1994년식 지프에 AI를 물리는 것을 보안 측면에서 우려하는 목소리도 있었고, 영상 속 AI가 고장 원인을 잘못 짚었다며 과신을 지적하는 반응도 나왔다. 기사 자체가 과장되었고 반복적이라며 비판하는 댓글도 적지 않았다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "오래된 차량에 AI를 연결하는 해킹 프로젝트가 재미있고 가치 있는가, 아니면 위험하고 과장된 것인가",
+    "consensus": "프로젝트 자체의 기술적 재미에는 대체로 공감하지만, 기사의 과장된 어조와 보안·신뢰성 문제에 대해서는 회의적인 반응이 섞여 있다.",
+    "sides": [
+     {
+      "stance": "재미있고 의미 있는 해킹이다",
+      "logic": "구형 차량처럼 문서가 없고 독점적인 기기도 AI로 역설계해 제어할 수 있다는 점에서 가능성을 보여준다고 본다.",
+      "share": 60
+     },
+     {
+      "stance": "보안상 위험하거나 기사가 과장되었다",
+      "logic": "차량을 AI에 연결하는 것은 보안상 문제가 있고, 릴레이 몇 개로 기능을 켜는 수준을 대단한 것처럼 포장했다고 비판한다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 42,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 121,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "discussion": "https://news.ycombinator.com/item?id=50760520",
+   "points": 605,
+   "comments": 339,
+   "r": 0.56,
+   "at": "2026-12-04",
+   "topics": [],
+   "story_key": "url:reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+   "summary_ko": "GCP 예산 알림이 약 10시간 늦게 울려 7만 6천 달러 청구서가 나온 사건에 대해, 댓글은 주로 '하드 캡을 쓰지 않은 것'과 '알림 자체의 한계'를 지적했다. 다수는 알림은 사후 통보일 뿐이므로 Vertex 등에서 하드 캡과 자체 사용량 카운터를 먼저 설정해야 한다고 말한다. 반면 일부는 구글이 문서화한 알림 지연 시한을 지키지 않은 책임이 있다며 개발자 과실만으로 돌리기 어렵다고 본다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "클라우드 과금 사고의 책임이 사용자 설정 실수에 있는가, 아니면 구글의 알림 지연과 과금 구조에 있는가",
+    "consensus": "대체로 하드 캡 없이 알림에만 의존한 것은 위험하며, 알림은 지연되는 과금 데이터에 기반하므로 신뢰할 수 없다는 데 공감이 모인다.",
+    "sides": [
+     {
+      "stance": "개발자 책임이 크다",
+      "logic": "알림은 원래 한도가 아니라 통보이고, 비용 상한과 자체 카운터를 두지 않은 것은 사용자의 설계 문제라는 주장.",
+      "share": 55
+     },
+     {
+      "stance": "구글 책임도 있다",
+      "logic": "구글이 공지한 알림 시간을 지키지 못했고 하드 캡 부재를 방치했으며, 사용자는 문서를 믿고 의존했을 뿐이라는 주장.",
+      "share": 45
+     }
+    ]
+   },
+   "n_comments_read": 60,
+   "article_read": false,
+   "kr": [],
+   "v": 3,
+   "comments_at": 300,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
    "discussion": "https://news.ycombinator.com/item?id=50760716",
-   "points": 255,
-   "comments": 146,
-   "r": 0.57,
+   "points": 264,
+   "comments": 148,
+   "r": 0.56,
    "at": "2026-12-04",
    "topics": [],
    "story_key": "url:theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
@@ -1874,8 +2012,8 @@
    "title": "I quit big tech to build with AI",
    "url": "https://drawsolve.com/blog/building-with-ai",
    "discussion": "https://news.ycombinator.com/item?id=50754860",
-   "points": 843,
-   "comments": 465,
+   "points": 853,
+   "comments": 471,
    "r": 0.55,
    "at": "2026-12-04",
    "topics": [],
@@ -1909,50 +2047,12 @@
   },
   {
    "layer": "hn",
-   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "discussion": "https://news.ycombinator.com/item?id=50760520",
-   "points": 582,
-   "comments": 323,
-   "r": 0.55,
-   "at": "2026-12-04",
-   "topics": [],
-   "story_key": "url:reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
-   "summary_ko": "GCP 예산 알림이 약 10시간 늦게 울려 7만 6천 달러 청구서가 나온 사건에 대해, 댓글은 주로 '하드 캡을 쓰지 않은 것'과 '알림 자체의 한계'를 지적했다. 다수는 알림은 사후 통보일 뿐이므로 Vertex 등에서 하드 캡과 자체 사용량 카운터를 먼저 설정해야 한다고 말한다. 반면 일부는 구글이 문서화한 알림 지연 시한을 지키지 않은 책임이 있다며 개발자 과실만으로 돌리기 어렵다고 본다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "클라우드 과금 사고의 책임이 사용자 설정 실수에 있는가, 아니면 구글의 알림 지연과 과금 구조에 있는가",
-    "consensus": "대체로 하드 캡 없이 알림에만 의존한 것은 위험하며, 알림은 지연되는 과금 데이터에 기반하므로 신뢰할 수 없다는 데 공감이 모인다.",
-    "sides": [
-     {
-      "stance": "개발자 책임이 크다",
-      "logic": "알림은 원래 한도가 아니라 통보이고, 비용 상한과 자체 카운터를 두지 않은 것은 사용자의 설계 문제라는 주장.",
-      "share": 55
-     },
-     {
-      "stance": "구글 책임도 있다",
-      "logic": "구글이 공지한 알림 시간을 지키지 못했고 하드 캡 부재를 방치했으며, 사용자는 문서를 믿고 의존했을 뿐이라는 주장.",
-      "share": 45
-     }
-    ]
-   },
-   "n_comments_read": 60,
-   "article_read": false,
-   "kr": [],
-   "v": 3,
-   "comments_at": 300,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Transferring human thoughts into Qwen",
    "url": "https://ruxytrace.com/research/thought-transfer/",
    "discussion": "https://news.ycombinator.com/item?id=50745210",
-   "points": 243,
-   "comments": 128,
-   "r": 0.53,
+   "points": 251,
+   "comments": 129,
+   "r": 0.51,
    "at": "2026-12-03",
    "topics": [
     "모델릴리스"
@@ -1976,12 +2076,50 @@
   },
   {
    "layer": "hn",
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "discussion": "https://news.ycombinator.com/item?id=50768834",
+   "points": 688,
+   "comments": 339,
+   "r": 0.49,
+   "at": "2026-12-05",
+   "topics": [],
+   "story_key": "url:echo.ls/dots-cwc",
+   "summary_ko": "OpenAI의 상시 에이전트 'Dot'이 사용자가 요청하지 않았는데도 상대 가능성이 있는 조합론 부호(A(32,12,15)) 하한을 633으로 올린 사례가 화제가 됐다. 댓글에서는 '개인 비서로서 편리하다'는 사용 후기가 주류를 이뤘고, 반면 민감정보 접근에 대한 우려, 무단 행동이 오히려 시간과 토큰을 낭비한다는 불만, 그리고 이런 '자율성'을 마케팅으로 의심하는 반응도 함께 나왔다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "상시 AI 에이전트의 선제적 행동이 편리함인가, 아니면 프라이버시·통제 문제인가",
+    "consensus": "댓글 대다수는 Dot의 선제적 알림과 실사례에 호의적이지만, 개인정보 접근과 무단 행동에 대한 경계심도 상당히 깔려 있다.",
+    "sides": [
+     {
+      "stance": "선제적 에이전트는 유용하다",
+      "logic": "여행 열차 취소 감지, 과금 실수 방지, 리콜 알림 등 요청 없이 얻은 실질적 이득이 크다고 본다.",
+      "share": 60
+     },
+     {
+      "stance": "데이터 접근과 무단 행동은 위험하다",
+      "logic": "기업 신뢰 문제와 무단 실행, 쓸데없는 알림으로 인한 낭비를 들어 개인 데이터 접근을 경계한다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 339,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "An OS with no threads: The Actor Model",
    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
    "discussion": "https://news.ycombinator.com/item?id=50758542",
-   "points": 310,
-   "comments": 141,
-   "r": 0.45,
+   "points": 347,
+   "comments": 151,
+   "r": 0.44,
    "at": "2026-12-04",
    "topics": [],
    "story_key": "url:timdbg.com/posts/dbgos-actor-model",
@@ -2014,48 +2152,10 @@
   },
   {
    "layer": "hn",
-   "title": "My OpenAI Dot made a discovery without me asking",
-   "url": "https://echo.ls/dots-cwc/",
-   "discussion": "https://news.ycombinator.com/item?id=50768834",
-   "points": 305,
-   "comments": 128,
-   "r": 0.42,
-   "at": "2026-12-05",
-   "topics": [],
-   "story_key": "url:echo.ls/dots-cwc",
-   "summary_ko": "OpenAI의 상시 에이전트 '닷(Dot)'이 사용자가 요청하지 않았는데도 상수 가중치 코드(A(32,12,15))의 하한을 630에서 633으로 높였다는 원문이 화제가 됐다. 댓글에서는 관심사를 먼저 파악해 선제적으로 날씨·행사 정보나 자료를 찾아주는 점을 유용하다고 보는 반응이 많았다. 반면 이메일 접근 등 개인정보 우려, 엉뚱한 알림, 선제 행동의 정렬(alignment) 문제를 지적하는 목소리도 있었고, 일부는 자신의 닷은 쓸모없는 알림만 보낸다며 체험이 엇갈린다고 전했다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "선제적 AI 에이전트의 자율 행동이 유용한가, 아니면 통제를 벗어난 위험한가",
-    "consensus": "선제적으로 관심사에 맞춰 정보를 찾아주는 기능은 흥미롭고 일부는 실제로 유용하다고 느끼지만, 데이터 접근 범위와 불필요한 개입에 대한 우려도 함께 나온다.",
-    "sides": [
-     {
-      "stance": "유용하고 반길 만하다",
-      "logic": "관심사를 파악해 날씨, 세금 오류, 재활용 수거 등을 먼저 챙겨주고 시간을 아껴준다는 체험담이 많다.",
-      "share": 60
-     },
-     {
-      "stance": "위험하거나 쓸모없다",
-      "logic": "이메일 등 민감한 데이터에 접근해 원치 않는 알림을 보내고, 선제 행동은 정렬 문제와 프라이버시 위험을 키운다는 입장이다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 68,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 128,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
    "discussion": "https://news.ycombinator.com/item?id=50747624",
-   "points": 563,
+   "points": 564,
    "comments": 203,
    "r": 0.36,
    "at": "2026-12-03",
@@ -2112,8 +2212,8 @@
    "title": "Prelude 9B open European model",
    "url": "https://openeurollm.eu/blog/prelude-announcement",
    "discussion": "https://news.ycombinator.com/item?id=50749376",
-   "points": 966,
-   "comments": 267,
+   "points": 976,
+   "comments": 269,
    "r": 0.28,
    "at": "2026-12-03",
    "topics": [],
@@ -2150,8 +2250,8 @@
    "title": "Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "discussion": "https://news.ycombinator.com/item?id=50755448",
-   "points": 974,
-   "comments": 239,
+   "points": 992,
+   "comments": 244,
    "r": 0.25,
    "at": "2026-12-04",
    "topics": [
@@ -2179,9 +2279,9 @@
    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
    "discussion": "https://news.ycombinator.com/item?id=50736464",
-   "points": 995,
-   "comments": 233,
-   "r": 0.23,
+   "points": 1000,
+   "comments": 237,
+   "r": 0.24,
    "at": "2026-12-02",
    "topics": [],
    "story_key": "url:lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
@@ -2209,8 +2309,8 @@
    "title": "Personal Finance in Claude",
    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
    "discussion": "https://news.ycombinator.com/item?id=50754549",
-   "points": 208,
-   "comments": 204,
+   "points": 212,
+   "comments": 208,
    "r": 0.98,
    "at": "2026-12-04",
    "topics": [
@@ -2264,6 +2364,48 @@
    "v": 3,
    "comments_at": 132,
    "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "discussion": "https://news.ycombinator.com/item?id=50769342",
+   "points": 221,
+   "comments": 143,
+   "r": 0.65,
+   "at": "2026-12-05",
+   "topics": [],
+   "story_key": "gh:openai/math",
+   "trust": [
+    "Latent Space"
+   ],
+   "trust_match": "link",
+   "summary_ko": "OpenAI가 매끄러운(smooth) 4차원 푸앵카레 추측을 반증했다는 PDF 프리프린트가 올라오자, 댓글에서는 미분기하 연구자들이 이 문제가 AI로 쉽게 풀리는 흐름의 일부라며 놀라지 않는다는 반응이 많았다. 일부는 4차원에서 반증이 나올 것이라고 봤던 동료들의 견해를 언급했고, 다른 쪽에서는 AI로 만든 증명이 인간의 증명과 달리 호기심을 떨어뜨린다는 우려를 제기했다. 기사 내용 자체보다는 AI 연구소의 수학 성과에 대한 기대와 피로감이 함께 드러난 스레드다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI가 만든 수학 성과를 가치 있는 진전으로 볼 것인가, 호기심을 해치는 현상으로 볼 것인가",
+    "consensus": "대부분 OpenAI의 성과 자체는 인정하지만, 이 분야 연구자들에게는 놀랍지 않은 결과라는 반응이 우세하다.",
+    "sides": [
+     {
+      "stance": "성과로서 긍정",
+      "logic": "미분기하 분야에서 AI로 큰 난제가 풀리는 흐름이 실제로 나타나고 있으며, 검증 가능한 결과라는 점에서 가치가 있다.",
+      "share": 65
+     },
+     {
+      "stance": "호기심 상실 우려",
+      "logic": "AI가 만든 결과는 인간의 탐구 동기와 흥미를 약화시키고, 발견이 대량생산되는 방향이 자유를 해칠 수 있다.",
+      "share": 35
+     }
+    ]
+   },
+   "n_comments_read": 28,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 143,
+   "model": "claude-haiku-5-5"
   }
  ],
  "models": [
@@ -2271,9 +2413,9 @@
    "layer": "hf",
    "title": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "trending": 4004,
-   "likes": 4409,
-   "downloads": 33535,
+   "trending": 4331,
+   "likes": 4819,
+   "downloads": 63617,
    "topics": [
     "모델릴리스"
    ],
@@ -2284,9 +2426,9 @@
    "layer": "hf",
    "title": "Amazon-FMR/Ergo",
    "url": "https://huggingface.co/Amazon-FMR/Ergo",
-   "trending": 1862,
-   "likes": 2257,
-   "downloads": 17772,
+   "trending": 1892,
+   "likes": 2303,
+   "downloads": 20274,
    "topics": [
     "모델릴리스"
    ],
@@ -2297,9 +2439,9 @@
    "layer": "hf",
    "title": "baidu/Unlimited-SVG",
    "url": "https://huggingface.co/baidu/Unlimited-SVG",
-   "trending": 1518,
-   "likes": 1826,
-   "downloads": 23118,
+   "trending": 1558,
+   "likes": 1872,
+   "downloads": 24016,
    "topics": [
     "모델릴리스"
    ],
@@ -2310,9 +2452,9 @@
    "layer": "hf",
    "title": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-   "trending": 1352,
-   "likes": 1474,
-   "downloads": 3578373,
+   "trending": 1492,
+   "likes": 1637,
+   "downloads": 7423061,
    "topics": [
     "모델릴리스"
    ],
@@ -2323,9 +2465,9 @@
    "layer": "hf",
    "title": "thinkingmachines/Inkling-2-Mini",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "trending": 772,
-   "likes": 3974,
-   "downloads": 326255,
+   "trending": 753,
+   "likes": 3970,
+   "downloads": 335645,
    "topics": [
     "모델릴리스"
    ],
@@ -2336,9 +2478,9 @@
    "layer": "hf",
    "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "trending": 491,
-   "likes": 1245,
-   "downloads": 1053547,
+   "trending": 470,
+   "likes": 1260,
+   "downloads": 1100607,
    "topics": [
     "모델릴리스"
    ],
@@ -2349,9 +2491,9 @@
    "layer": "hf",
    "title": "kandinskylab/Kandinsky-ImageSR-2.0",
    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-   "trending": 443,
-   "likes": 724,
-   "downloads": 8980,
+   "trending": 434,
+   "likes": 741,
+   "downloads": 9381,
    "topics": [
     "모델릴리스"
    ],
@@ -2362,9 +2504,9 @@
    "layer": "hf",
    "title": "ibm-granite/granite-docling-v2-2b",
    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-   "trending": 391,
-   "likes": 508,
-   "downloads": 9540,
+   "trending": 405,
+   "likes": 525,
+   "downloads": 10472,
    "topics": [
     "모델릴리스"
    ],
@@ -2375,9 +2517,9 @@
    "layer": "hf",
    "title": "google/cellgemma-e4b",
    "url": "https://huggingface.co/google/cellgemma-e4b",
-   "trending": 368,
-   "likes": 521,
-   "downloads": 11348,
+   "trending": 377,
+   "likes": 536,
+   "downloads": 12619,
    "topics": [
     "모델릴리스"
    ],
@@ -2388,9 +2530,9 @@
    "layer": "hf",
    "title": "Qwen/Qwen4-35B-A3B-FP8",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-   "trending": 311,
-   "likes": 451,
-   "downloads": 18379,
+   "trending": 325,
+   "likes": 469,
+   "downloads": 36015,
    "topics": [
     "모델릴리스"
    ],
@@ -2404,7 +2546,7 @@
    "title": "wrong-nebula/forma",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "url": "https://github.com/wrong-nebula/forma",
-   "stars": 7969,
+   "stars": 8815,
    "topics": [
     "에이전트",
     "개발도구"
@@ -2417,7 +2559,7 @@
    "title": "luka0x12/Lyra",
    "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipe",
    "url": "https://github.com/luka0x12/Lyra",
-   "stars": 1448,
+   "stars": 1585,
    "topics": [],
    "story_key": "gh:luka0x12/lyra",
    "one_line": "RTX 3060 Ti 한 대로 처음부터 학습한 3억 2600만 파라미터 디코더 전용 Transformer 모델로, 사전학습·SFT·추론 파이프라인을 포함한다."
@@ -2427,7 +2569,7 @@
    "title": "paipiange/uncensored-nsfw-ai-zh",
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1223,
+   "stars": 1243,
    "topics": [],
    "story_key": "gh:paipiange/uncensored-nsfw-ai-zh",
    "one_line": "무검열 NSFW AI 이미지·영상 생성 도구를 모아 소개하는 중국어(간체) 안내 저장소로, 18세 이상 대상 도구 54종과 모델 튜토리얼 8편을 담고 있다."
@@ -2437,29 +2579,27 @@
    "title": "MiniMax-AI/MiniMax-M4",
    "desc": "",
    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "stars": 924,
+   "stars": 991,
    "topics": [],
    "story_key": "gh:minimax-ai/minimax-m4",
    "one_line": "MiniMax-AI 조직의 MiniMax-M4 저장소로, 저장소 설명이 비어 있어 구체적인 기능은 확인할 수 없다."
   },
   {
    "layer": "github",
-   "title": "finiteloop/truss",
-   "desc": "Truss is a programming language designed for agent-written software",
-   "url": "https://github.com/finiteloop/truss",
-   "stars": 828,
-   "topics": [
-    "에이전트"
-   ],
-   "story_key": "gh:finiteloop/truss",
-   "one_line": "에이전트가 작성하는 소프트웨어를 위해 설계된 프로그래밍 언어 Truss입니다."
+   "title": "seeARMS/keystone",
+   "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+   "url": "https://github.com/seeARMS/keystone",
+   "stars": 930,
+   "topics": [],
+   "story_key": "gh:seearms/keystone",
+   "one_line": "UniFi Protect용 무료 오픈소스 가상 AI 키 및 AI 포트로, 로컬 모델로 자연어 검색과 이벤트 설명, 타사 카메라 감지를 제공하는 도구입니다."
   },
   {
    "layer": "github",
    "title": "NebuSec/ArtexPot",
    "desc": "Honeypots that hack the hacking agent back",
    "url": "https://github.com/NebuSec/ArtexPot",
-   "stars": 787,
+   "stars": 840,
    "topics": [
     "에이전트"
    ],
@@ -2468,10 +2608,22 @@
   },
   {
    "layer": "github",
+   "title": "finiteloop/truss",
+   "desc": "Truss is a programming language designed for agent-written software",
+   "url": "https://github.com/finiteloop/truss",
+   "stars": 831,
+   "topics": [
+    "에이전트"
+   ],
+   "story_key": "gh:finiteloop/truss",
+   "one_line": "에이전트가 작성하는 소프트웨어를 위해 설계된 프로그래밍 언어 Truss입니다."
+  },
+  {
+   "layer": "github",
    "title": "sarvarbekabdupattoyev/dictator-win",
    "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
    "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-   "stars": 751,
+   "stars": 756,
    "topics": [
     "에이전트"
    ],
@@ -2480,20 +2632,22 @@
   },
   {
    "layer": "github",
-   "title": "seeARMS/keystone",
-   "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-   "url": "https://github.com/seeARMS/keystone",
-   "stars": 733,
-   "topics": [],
-   "story_key": "gh:seearms/keystone",
-   "one_line": "UniFi Protect용 무료 오픈소스 가상 AI 키 및 AI 포트로, 로컬 모델로 자연어 검색과 이벤트 설명, 타사 카메라 감지를 제공하는 도구입니다."
+   "title": "openai/mcpfs",
+   "desc": "MCP Filesystem Tools",
+   "url": "https://github.com/openai/mcpfs",
+   "stars": 722,
+   "topics": [
+    "에이전트"
+   ],
+   "story_key": "gh:openai/mcpfs",
+   "one_line": "openai/mcpfs는 MCP 클라이언트가 파일 시스템을 읽고 다룰 수 있도록 돕는 MCP 파일 시스템 도구 모음이다."
   },
   {
    "layer": "github",
    "title": "mocasus/unprompted",
-   "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-",
+   "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto",
    "url": "https://github.com/mocasus/unprompted",
-   "stars": 653,
+   "stars": 670,
    "topics": [
     "에이전트"
    ],
@@ -2502,6 +2656,18 @@
   }
  ],
  "trust_recent": [
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "Quoting Lawrence Lessig",
+   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "at": "2026-12-05T06:14",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/5/lawrence-lessig",
+   "link_keys": [],
+   "is_roundup": false,
+   "one_line": "사이먼 윌리슨 블로그에 실린 로렌스 레시그의 인용문으로, 중요한 인물들이 남의 도움으로 글과 연설을 준비하면서도 일반인의 AI 사용만 비난하는 이중 잣대를 지적한다."
+  },
   {
    "layer": "trust",
    "source": "Simon Willison",
@@ -2800,35 +2966,19 @@
    ],
    "is_roundup": false,
    "one_line": "Simon Willison이 datasette-charts에 파이·도넛·선버스트·장미형 차트를 추가하는 플러그인 0.1a0 버전을 공개한 릴리스 노트다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "datasette-charts 0.5a0",
-   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-   "at": "2026-11-28T02:50",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Nov/28/datasette-charts",
-   "link_keys": [
-    "gh:datasette/datasette-charts",
-    "url:charts.datasette.io/gallery",
-    "url:lite.datasette.io/"
-   ],
-   "is_roundup": false,
-   "one_line": "Datasette용 차트 플러그인 datasette-charts 0.5a0 릴리스 소식으로, 달력 히트맵, 박스 플롯, 기간별 활성 레코드 시각화 세 가지 차트 유형을 추가했다."
   }
  ],
  "enriched": true,
- "enriched_at": "2026-12-05 04:10",
+ "enriched_at": "2026-12-05 13:57",
  "enriched_by": "claude-haiku-5-5",
  "enrich_usage": {
-  "calls": 5,
-  "in": 30725,
-  "out": 2373,
+  "calls": 6,
+  "in": 24640,
+  "out": 1806,
   "refusal": 0,
   "fail": 0,
   "model": "claude-haiku-5-5",
   "items": 3,
-  "cost_usd": 0.00426
+  "cost_usd": 0.00337
  }
 }
