@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06T06:22:36+09:00",
- "raw_generated_at": "2026-12-06T03:02:59+09:00",
+ "generated_at": "2026-12-07T06:30:00+09:00",
+ "raw_generated_at": "2026-12-07T02:56:13+09:00",
  "window": {
-  "from": "2026-12-06",
-  "to": "2026-12-16"
+  "from": "2026-12-07",
+  "to": "2026-12-17"
  },
  "events": [
   {
@@ -13,7 +13,7 @@
    "category": "경제지표",
    "title": "미국 3분기 노동생산성(수정치)",
    "importance": 3,
-   "why": "생산성·단위노동비용, 물가 압력 해석의 재료",
+   "why": "3분기 생산성·단위노동비용 수정치, 물가 판단 재료",
    "consensus": null,
    "previous": null,
    "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
@@ -27,26 +27,26 @@
    "category": "기업 행사",
    "title": "Nothing 첫 AI 기기 공개",
    "importance": 3,
-   "why": "화면 없는 AI 기기 첫 공개, 제품명·기능 미확인",
+   "why": "스크린 없는 첫 AI 기기, 가격·출시일은 미정",
    "consensus": null,
    "previous": null,
    "source": "https://digitaltrends.com/cool-tech/nothing-set-a-december-8-date-for-its-screenless-ai-device-and-note-taking-is-still-just-a-guess",
    "verified": true,
-   "note": "공개 날짜는 확인, 시각·방식은 미확인"
+   "note": "날짜는 여러 매체 확인, 시각·공개 형식 미정"
   },
   {
    "date": "2026-12-10",
    "time": "04:00",
    "region": "US",
    "category": "통화정책",
-   "title": "FOMC 금리 결정(12월 회의)",
+   "title": "FOMC 금리 결정(올해 마지막 회의)",
    "importance": 5,
-   "why": "11월 고용 감소 뒤 첫 결정, 점도표·성명 동시 공개",
+   "why": "올해 마지막 FOMC, 금리 결정과 점도표가 시장 분수령",
    "consensus": null,
-   "previous": "3.75~4.00%(10월 동결)",
+   "previous": null,
    "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "verified": true,
-   "note": "미 동부 12/9 14:00 발표 → KST 12/10 04:00"
+   "note": "미 동부 12/9 14:00 성명 → KST 12/10 04:00. 경제전망(SEP) 동시 공개"
   },
   {
    "date": "2026-12-10",
@@ -55,26 +55,12 @@
    "category": "실적",
    "title": "브로드컴 4분기·연간 실적",
    "importance": 4,
-   "why": "엔비디아 급락 뒤 AI 반도체 수요 점검",
-   "consensus": "EPS 3.89달러 · 매출 355.9억달러",
+   "why": "AI 반도체 수요 바로미터, 시장 기대치 점검",
+   "consensus": "EPS 예상 3.89달러 · 매출 예상 355.9억달러",
    "previous": null,
    "source": "https://finnhub.io/",
    "verified": true,
-   "note": "장 마감 후 발표(미 동부 12/9)"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "07:00",
-   "region": "US",
-   "category": "실적",
-   "title": "어도비 4분기·FY2026 실적",
-   "importance": 3,
-   "why": "생성형 AI 소프트웨어 수익화 성과 점검",
-   "consensus": null,
-   "previous": null,
-   "source": "https://finviz.com/news/428037/adobe-to-announce-q4-fy2026-earnings-results-on-dec-9-2026",
-   "verified": true,
-   "note": "미 동부 12/9 장 마감 후, 콜 17시(ET)"
+   "note": "미 동부 12/9 장 마감 후 → KST 12/10 06:05"
   },
   {
    "date": "2026-12-10",
@@ -83,12 +69,12 @@
    "category": "경제지표",
    "title": "미국 11월 소비자물가(CPI)",
    "importance": 5,
-   "why": "유가 하락 속 둔화 전망, 근원물가가 관건",
+   "why": "FOMC 직전 나오는 11월 물가, 연준 판단의 핵심",
    "consensus": null,
    "previous": null,
-   "source": "https://fred.stlouisfed.org/release?rid=10",
+   "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
    "verified": true,
-   "note": null
+   "note": "2025년 셧다운 여파로 조사 자료가 왜곡됐을 가능성 제기됨"
   },
   {
    "date": "2026-12-10",
@@ -97,7 +83,7 @@
    "category": "경제지표",
    "title": "미국 주간 신규 실업수당 청구",
    "importance": 3,
-   "why": "고용 둔화 여부를 보는 주간 고용 지표",
+   "why": "고용 시장 체력을 보는 주간 지표",
    "consensus": null,
    "previous": null,
    "source": "https://fred.stlouisfed.org/release?rid=180",
@@ -107,30 +93,58 @@
   {
    "date": "2026-12-10",
    "time": null,
+   "region": "US",
+   "category": "실적",
+   "title": "어도비 4분기·FY2026 실적",
+   "importance": 3,
+   "why": "AI 소프트웨어 수익화 점검, 4분기 실적 발표",
+   "consensus": null,
+   "previous": null,
+   "source": "https://finviz.com/news/428037/adobe-to-announce-q4-fy2026-earnings-results-on-dec-9-2026",
+   "verified": true,
+   "note": "미 동부 12/9 장 마감 후 발표 → KST 12/10, 정확한 시각 미확인"
+  },
+  {
+   "date": "2026-12-10",
+   "time": null,
    "region": "GLOBAL",
    "category": "기업 행사",
-   "title": "화웨이 글로벌 신제품 발표",
+   "title": "화웨이 글로벌 신제품 8종 공개",
    "importance": 3,
-   "why": "신제품 8종 일괄 공개 예정(보도자료 기준)",
+   "why": "화웨이 글로벌 신제품 8종 공개 행사",
    "consensus": null,
    "previous": null,
    "source": "https://www.prnewswire.com/il/news-releases/huawei-global-innovative-product-launch-set-for-december-10-featuring-eight-new-products-across-all-scenarios-302953795.html",
    "verified": true,
-   "note": "발표 시각 미확인"
+   "note": "이스탄불 행사, 이어폰(FreeBuds 7) 포함. 시각 미정"
   },
   {
    "date": "2026-12-11",
    "time": null,
    "region": "US",
    "category": "정책",
-   "title": "미국 연방정부 예산 시한",
+   "title": "미국 연방정부 임시예산 시한",
    "importance": 4,
-   "why": "넘기면 12일(동부)부터 셧다운 가능, 협상 진행 중",
+   "why": "임시예산 시한, 합의 실패 땐 셧다운 우려",
    "consensus": null,
    "previous": null,
-   "source": "https://newsweek.com/us-government-shutdown-december-deadline-12778991",
+   "source": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp",
    "verified": true,
-   "note": "미 동부 날짜 기준 시한, 실제 셧다운은 12/12 동부 0시 이후"
+   "note": "12/11 만료. 관세 인상안 협상과 맞물려 있음"
+  },
+  {
+   "date": "2026-12-14",
+   "time": null,
+   "region": "US",
+   "category": "실적",
+   "title": "오라클 2분기(FY2027) 실적",
+   "importance": 4,
+   "why": "AI 인프라 수요 점검, 2분기 실적 발표",
+   "consensus": "EPS 예상 1.93달러 · 매출 예상 217.5억달러",
+   "previous": null,
+   "source": "https://finnhub.io/",
+   "verified": true,
+   "note": "시각 미정. Finnhub와 StockTitan 모두 12/14로 확인"
   },
   {
    "date": "2026-12-15",
@@ -139,10 +153,10 @@
    "category": "경제지표",
    "title": "미국 11월 생산자물가(PPI)",
    "importance": 4,
-   "why": "도매물가 흐름, CPI 해석의 선행 지표",
+   "why": "생산자 단계 물가, CPI 흐름의 선행 신호",
    "consensus": null,
    "previous": null,
-   "source": "https://fred.stlouisfed.org/release?rid=46",
+   "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
    "verified": true,
    "note": null
   },
@@ -153,7 +167,7 @@
    "category": "경제지표",
    "title": "미국 11월 소매판매",
    "importance": 4,
-   "why": "소비 지출 흐름, 연준 금리 판단 재료",
+   "why": "11월 소비 지출 흐름, 연말 경기 판단 재료",
    "consensus": null,
    "previous": null,
    "source": "https://fred.stlouisfed.org/release?rid=9",
@@ -162,31 +176,44 @@
   },
   {
    "date": "2026-12-16",
+   "time": "23:15",
+   "region": "US",
+   "category": "경제지표",
+   "title": "미국 산업생산",
+   "importance": 3,
+   "why": "11월 제조·광공업 생산, 경기 흐름 확인",
+   "consensus": null,
+   "previous": null,
+   "source": "https://fred.stlouisfed.org/release?rid=13",
+   "verified": true,
+   "note": "미 동부 9:15 관행 시각"
+  },
+  {
+   "date": "2026-12-16",
    "time": null,
    "region": "KR",
    "category": "경제지표",
    "title": "국가데이터처 11월 고용동향",
    "importance": 3,
-   "why": "국내 취업자 수·실업률 흐름, 고용 둔화 여부 확인",
+   "why": "11월 취업자·실업률, 국내 고용 흐름",
    "consensus": null,
    "previous": null,
    "source": "https://mods.go.kr/lcofNewsPln.es?mid=a60303000000",
    "verified": true,
-   "note": "발표 시각 미확인"
+   "note": "통계공표일정 기준, 시각 미확인"
   }
  ],
  "notes": [
-  "미확정으로 뺌 — 관세청 12월 1~10일 수출입 잠정치(12/11 규칙): 2026년 12월분 발표 공지를 검색으로 못 찾음",
-  "미확정으로 뺌 — 12/10 주가지수 선물·옵션 동시만기(둘째 목요일 규칙): 거래소·증권사 공지를 확인 못 함",
-  "미확정으로 뺌 — 오라클 2분기 실적: 원자료 12/14(Finnhub, 시각 미정)와 추정 12/10이 엇갈리고 IR 공지 전",
-  "미확정으로 뺌 — 톨브라더스·시놉시스·에어로바이런먼트 12/7 장 마감 후: 실적 캘린더 사이트 1곳뿐",
-  "미확정으로 뺌 — 중국 11월 CPI·PPI·무역(12/9 추정): 국가통계국 공식 원문 확인 못 함",
-  "미확정으로 뺌 — OPEC+ 다음 회의 날짜, 반도체 232조 2단계 조치: 12월 날짜 근거 없음",
-  "확인 못 함 — 12월 국내 개발자 콘퍼런스(네이버·카카오·삼성·LG): 2026년 12월 일정 없음(LG AI 데브콘 9월, 카카오 10월 확인)",
-  "확인 못 함 — 반도체·AI 정부 발표(12/6·12/11), 국회 본회의 일정, 연준 연사 일정",
-  "확인 못 함 — 벡스코·코엑스 12월 개막 전시회 일정",
-  "창 밖이라 뺌 — 삼성 '더 퍼스트 룩' 1/4, 마이크론 12/18(KST), ECB 12/17, BOJ 12/18, 미 PCE 12/23, 한은 금통위 다음 1/14",
-  "주말 낀 주(12/6~7) 확정 일정이 적음 — 1면 3일(12/6~8)은 12/8 두 건뿐"
+  "미확정으로 뺌 — 관세청 12월 1~10일 수출입 잠정치(12/11 규칙): 발표 공지와 기사를 검색으로 못 찾음",
+  "미확정으로 뺌 — 12/10 주가지수 선물·옵션 동시만기(둘째 목요일 규칙): 거래소 공지 확인 못 함",
+  "미확정으로 뺌 — ECB 12/17 결정: 2026 일정을 확인하는 기사 없음(2025년 12월 기사만)",
+  "미확정으로 뺌 — 중국 11월 CPI·PPI·무역(12/9 추정): 국가통계국 원문 확인 못 함",
+  "미확정으로 뺌 — 미국 10월 무역수지(12/8): 3등급이라 제외",
+  "확인 못 함 — 12월 국내 개발자 콘퍼런스(네이버·카카오·삼성·LG): 12월 행사 없음. LG AI 데브콘 9월, 카카오 if 9월",
+  "확인 못 함 — 반도체·AI 정부 발표(12/7·12/12), 국회 일정, 연준 연사 일정, 벡스코·코엑스 12월 전시",
+  "창 밖이라 뺌 — 마이크론 실적 12/18 KST, BOJ 12/18, 재무 PCE 등",
+  "1면 3일(12/7~12/9) 확정 일정 2건뿐 — 주초 공백",
+  "원자료 DART 관심 종목 공시 0건, 나머지 출처는 정상"
  ],
- "searches": 28
+ "searches": 24
 }
