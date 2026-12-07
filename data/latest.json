@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 06:09",
+ "updated": "2026-12-07 13:06",
  "window_days": 3,
  "min_comments": 120,
  "counts": {
@@ -16,8 +16,8 @@
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "discussion": "https://news.ycombinator.com/item?id=50775641",
-   "points": 1209,
-   "comments": 808,
+   "points": 1224,
+   "comments": 817,
    "r": 0.67,
    "at": "2026-12-05",
    "topics": [],
@@ -58,8 +58,8 @@
    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://an.dywa.ng/ecc.html",
    "discussion": "https://news.ycombinator.com/item?id=50762585",
-   "points": 993,
-   "comments": 676,
+   "points": 996,
+   "comments": 677,
    "r": 0.68,
    "at": "2026-12-04",
    "topics": [
@@ -95,50 +95,12 @@
   },
   {
    "layer": "hn",
-   "title": "I quit big tech to build with AI",
-   "url": "https://drawsolve.com/blog/building-with-ai",
-   "discussion": "https://news.ycombinator.com/item?id=50754860",
-   "points": 875,
-   "comments": 494,
-   "r": 0.56,
-   "at": "2026-12-04",
-   "topics": [],
-   "story_key": "url:drawsolve.com/blog/building-with-ai",
-   "summary_ko": "작성자는 23년 경력 기계/제품설계 엔지니어로, 5개월간 AI로 공학 계산기 DrawSolve를 만들었다고 밝혔다. 댓글의 중심은 '결정만 남는 피로감'과 '에이전트 시대의 스캐폴딩 폐기'에 대한 공감이다. 또 AI가 일자리를 얼마나 대체할지, 1인 개발이 수익화될지에 대해서는 낙관과 회의가 엇갈렸다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "AI가 숙련된 일자리를 대체할 것인가, 아니면 역할을 바꿔 보완할 것인가",
-    "consensus": "댓글 대다수는 작성자의 '에이전트 작업은 잡일을 없애고 어려운 결정만 남긴다'는 체감에 공감하며, 도구의 한계와 워크플로우 설계의 중요성에 동의한다.",
-    "sides": [
-     {
-      "stance": "낮은 숙련 업무와 단순 반복 직무는 AI로 줄어들어 일자리가 실제로 위협받는다",
-      "logic": "기술적 노동이 AI에 흡수되면 남는 업무 풀이 줄어들고, 능력이 낮은 사람들이 경쟁에서 밀려난다는 주장",
-      "share": 45
-     },
-     {
-      "stance": "AI가 중간 작업을 맡고 사람은 방향 설정과 판단을 맡아 역할이 진화하며, 전체 일자리는 유지되거나 늘어난다",
-      "logic": "CAD 도입 때 엔지니어 수가 줄지 않고 늘었던 전례처럼, 레버리지가 새 직무와 산업을 만든다는 논리",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 100,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 431,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Intellectual Debt After Generative AI",
    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
    "discussion": "https://news.ycombinator.com/item?id=50757517",
-   "points": 714,
-   "comments": 481,
-   "r": 0.67,
+   "points": 717,
+   "comments": 486,
+   "r": 0.68,
    "at": "2026-12-04",
    "topics": [],
    "story_key": "url:noemamag.com/intellectual-debt-after-generative-ai",
@@ -171,11 +133,49 @@
   },
   {
    "layer": "hn",
+   "title": "Local models are good enough now",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "discussion": "https://news.ycombinator.com/item?id=50783316",
+   "points": 541,
+   "comments": 430,
+   "r": 0.79,
+   "at": "2026-12-06",
+   "topics": [],
+   "story_key": "url:potluria.com/blog/local-models-are-good-enough-now",
+   "summary_ko": "HN 댓글은 로컬 모델이 일부 작업에는 충분해졌다는 데 대체로 동의하지만, 클라우드 프런티어 모델을 대체할 수준은 아니라는 반응이 많다. 특히 Qwen 3.8/4 계열의 MoE 모델이 개인 코딩·요약 용도로 쓸 만하다는 경험담이 이어졌고, 반면 경제성(하드웨어 가격, 전기료)과 속도 문제로 대부분 프라이버시 목적 외에는 이득이 적다는 지적이 많았다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "로컬 모델이 클라우드 모델을 대신할 만큼 충분히 좋아졌는가",
+    "consensus": "대다수는 Qwen 계열 로컬 모델이 개인 코딩·요약 등 특정 작업엔 충분하지만, 프런티어 클라우드 모델 대비 품질·속도·비용 면에서 여전히 부족하다고 본다.",
+    "sides": [
+     {
+      "stance": "로컬 모델은 이미 충분히 좋다",
+      "logic": "Qwen 3.8/4 MoE 모델은 로컬에서 실사용 가능한 속도와 품질을 내고, 프라이버시와 통제권 측면에서 이점이 크다.",
+      "share": 45
+     },
+     {
+      "stance": "로컬 모델은 아직 프런티어 대비 부족하다",
+      "logic": "품질·속도·신뢰성이 클라우드 최신 모델에 못 미치고, 하드웨어와 전기 비용을 감안하면 경제성도 떨어진다.",
+      "share": 55
+     }
+    ]
+   },
+   "n_comments_read": 101,
+   "article_read": false,
+   "kr": [],
+   "v": 3,
+   "comments_at": 371,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "My OpenAI Dot made a discovery without me asking",
    "url": "https://echo.ls/dots-cwc/",
    "discussion": "https://news.ycombinator.com/item?id=50768834",
-   "points": 811,
-   "comments": 428,
+   "points": 813,
+   "comments": 429,
    "r": 0.53,
    "at": "2026-12-05",
    "topics": [],
@@ -209,49 +209,11 @@
   },
   {
    "layer": "hn",
-   "title": "Local models are good enough now",
-   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-   "discussion": "https://news.ycombinator.com/item?id=50783316",
-   "points": 437,
-   "comments": 371,
-   "r": 0.85,
-   "at": "2026-12-06",
-   "topics": [],
-   "story_key": "url:potluria.com/blog/local-models-are-good-enough-now",
-   "summary_ko": "HN 댓글은 로컬 모델이 일부 작업에는 충분해졌다는 데 대체로 동의하지만, 클라우드 프런티어 모델을 대체할 수준은 아니라는 반응이 많다. 특히 Qwen 3.8/4 계열의 MoE 모델이 개인 코딩·요약 용도로 쓸 만하다는 경험담이 이어졌고, 반면 경제성(하드웨어 가격, 전기료)과 속도 문제로 대부분 프라이버시 목적 외에는 이득이 적다는 지적이 많았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "로컬 모델이 클라우드 모델을 대신할 만큼 충분히 좋아졌는가",
-    "consensus": "대다수는 Qwen 계열 로컬 모델이 개인 코딩·요약 등 특정 작업엔 충분하지만, 프런티어 클라우드 모델 대비 품질·속도·비용 면에서 여전히 부족하다고 본다.",
-    "sides": [
-     {
-      "stance": "로컬 모델은 이미 충분히 좋다",
-      "logic": "Qwen 3.8/4 MoE 모델은 로컬에서 실사용 가능한 속도와 품질을 내고, 프라이버시와 통제권 측면에서 이점이 크다.",
-      "share": 45
-     },
-     {
-      "stance": "로컬 모델은 아직 프런티어 대비 부족하다",
-      "logic": "품질·속도·신뢰성이 클라우드 최신 모델에 못 미치고, 하드웨어와 전기 비용을 감안하면 경제성도 떨어진다.",
-      "share": 55
-     }
-    ]
-   },
-   "n_comments_read": 101,
-   "article_read": false,
-   "kr": [],
-   "v": 3,
-   "comments_at": 371,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
    "discussion": "https://news.ycombinator.com/item?id=50760520",
    "points": 620,
-   "comments": 354,
+   "comments": 356,
    "r": 0.57,
    "at": "2026-12-04",
    "topics": [],
@@ -329,12 +291,129 @@
   },
   {
    "layer": "hn",
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "discussion": "https://news.ycombinator.com/item?id=50787332",
+   "points": 526,
+   "comments": 314,
+   "r": 0.6,
+   "at": "2026-12-06",
+   "topics": [
+    "인프라·칩"
+   ],
+   "story_key": "url:newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "summary_ko": "댓글에서는 루트닉 상무장관이 엔비디아 칩 밀수 조사를 무마했다는 보도를 두고 부패와 이해충돌 의혹이 주로 거론됐다. 루트닉 가문이 엔비디아 관련 자산을 보유했다는 점과 행정부 전반의 측근 인사 문제가 함께 언급됐다. 중국에 칩을 파는 것이 국가안보에 실질적 위험인지에 대해서는 의견이 엇갈렸다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 루트닉 장관과 행정부의 이해충돌과 부패를 의심하며 비판적이다."
+   },
+   "n_comments_read": 25,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 314,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Making open-source models reliable research assistants for mathematicians",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "discussion": "https://news.ycombinator.com/item?id=50784883",
+   "points": 822,
+   "comments": 298,
+   "r": 0.36,
+   "at": "2026-12-06",
+   "topics": [],
+   "story_key": "url:hy.tencent.ai/research/hymath",
+   "summary_ko": "댓글은 이 결과의 실질 가치보다 벤치마크 신뢰성과 비교 방식에 집중됐다. 다수는 LLM이 Lean을 시행착오 피드백 루프로 써서 푸는 만큼 모델 지능보다 토큰과 시간 투입의 문제라고 보며, 일부는 '65개'가 총 해결 수인지(52+13) 헷갈린다고 지적했다. 또 중국 모델을 경쟁사 하네스와 판정 모델로 평가한 설계를 두고 공정한 평가라는 의견과 자기 모델 성능을 낮게 드러낸 역설적 행위라는 의견이 맞섰다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "경쟁사 하네스·판정 모델을 쓴 평가 설계가 공정한가",
+    "consensus": "결과의 정직성은 높이 평가되지만 벤치마크 지표와 문제 난이도, 결과 정리 방식에 대한 의구심이 많다.",
+    "sides": [
+     {
+      "stance": "공정하고 정직한 평가다",
+      "logic": "경쟁사 하네스와 판정 모델을 써서 자기에게 불리한 조건에서 측정했고, 약한 결과까지 공개한 점이 드물다는 의견이다.",
+      "share": 45
+     },
+     {
+      "stance": "부적절한 설정이며 결과가 과장됐을 수 있다",
+      "logic": "경쟁사 도구로 돌리고 상대 모델을 판정자로 쓰면서 자사 모델이 절반 수준인 결과를 내놓는 건 이상하고, 오픈웨이트 모델은 벤치마크에 맞춰 튜닝됐다는 의견이다.",
+      "share": 35
+     },
+     {
+      "stance": "결과 자체가 수학 추론 능력의 척도로 부적절하다",
+      "logic": "증명 능력이 일반 추론 능력을 잘 보여주지 않고, 지표 자체를 신뢰하기 어렵다는 의견이다.",
+      "share": 20
+     }
+    ]
+   },
+   "n_comments_read": 37,
+   "article_read": false,
+   "kr": [],
+   "v": 3,
+   "comments_at": 239,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "LLM UI smells and how to avoid them",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "discussion": "https://news.ycombinator.com/item?id=50783703",
+   "points": 826,
+   "comments": 290,
+   "r": 0.35,
+   "at": "2026-12-06",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "gh:birep/bb865b2799d3f86d55fde62d7911afbb",
+   "summary_ko": "LLM이 만든 UI의 '냄새'(모노스페이스 아이브로, 펄싱 배지, 보라색 그라데이션, 이모지, 과장된 카피, 카드 중첩)를 정리한 가이드에 대해 댓글에서는 이것이 AI 특유의 문제만은 아니고 애플 등 사람 디자이너도 오래전부터 해왔다는 지적이 나왔다. 또 반대로 이런 패턴이 일정한 사용성 기준선을 만들어 주니 꼭 나쁘지만은 않다는 의견과, 디자인 취향을 직접 지정하면 해결된다는 의견이 이어졌다. 글 자체가 LLM이 쓴 것 같다는 비판도 많았다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "LLM이 만든 UI의 획일적 디자인 문제는 취향 개입으로 해결 가능한가, 아니면 근본적으로 AI 생성 방식의 한계인가",
+    "consensus": "대체로 LLM 특유의 장식 과잉과 문맥 누출 카피에 공감하지만, 이 문제를 어떻게 볼지와 글쓴이의 글 품질을 두고 의견이 나뉜다.",
+    "sides": [
+     {
+      "stance": "취향과 디자인 방향을 직접 지정하면 충분히 피할 수 있다",
+      "logic": "모델에 미학과 대상 사용자를 먼저 정해 주고 감사 기준을 쓰면 평균형 디자인을 벗어날 수 있다는 주장",
+      "share": 45
+     },
+     {
+      "stance": "AI 생성 UI는 평균으로 수렴하므로 사람이 직접 그리거나 설계해야 한다",
+      "logic": "LLM은 평균으로 회귀하기 때문에 사람의 고유한 판단 없이는 슬롭을 벗어나기 어렵다는 주장",
+      "share": 35
+     },
+     {
+      "stance": "이런 패턴은 AI 이전부터 사람이 만든 것이라 문제의 원인이 AI만은 아니다",
+      "logic": "애플 등 기업 디자인과 과거 유행처럼 사람도 같은 장식을 과용해 왔다는 주장",
+      "share": 20
+     }
+    ]
+   },
+   "n_comments_read": 101,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 227,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Anthropic is not living up to its ideals",
    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
    "discussion": "https://news.ycombinator.com/item?id=50777628",
-   "points": 396,
-   "comments": 276,
-   "r": 0.7,
+   "points": 402,
+   "comments": 286,
+   "r": 0.71,
    "at": "2026-12-05",
    "topics": [],
    "story_key": "url:lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
@@ -367,41 +446,12 @@
   },
   {
    "layer": "hn",
-   "title": "Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "discussion": "https://news.ycombinator.com/item?id=50755448",
-   "points": 1024,
-   "comments": 247,
-   "r": 0.24,
-   "at": "2026-12-04",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:qwen/qwen4-35b-a3b",
-   "summary_ko": "Qwen4-35B-A3B 공개에 대해 댓글에서는 로컬 실행 성능과 속도에 대한 호평이 주류를 이뤘다. 맥북·RTX 6000 등에서 100 토큰/초 안팎이 나온다는 실측과 Unsloth 양자화 배포가 화제였고, 'A3B 구조라 노트북에서도 돌아간다'는 평가가 많았다. 반면 코딩 실사용에서는 Qwen3.8-Flash-Next보다 지시 이행과 복잡한 작업 수행이 아쉽다는 의견이 있었고, 벤치마크 점수 차이가 크지 않다는 회의론도 함께 나왔다.",
-   "is_event": true,
-   "kr_query": "큐원 4 35B A3B 공개",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 로컬 환경에서의 빠른 속도와 높은 효율을 높이 평가하지만, 실제 코딩·복잡한 에이전트 작업에서는 이전 모델 대비 확실한 우위가 아니라는 신중한 반응이다."
-   },
-   "n_comments_read": 53,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 167,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Claude still falls for old jailbreak exploits",
    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
    "discussion": "https://news.ycombinator.com/item?id=50764475",
-   "points": 406,
-   "comments": 243,
-   "r": 0.6,
+   "points": 408,
+   "comments": 248,
+   "r": 0.61,
    "at": "2026-12-04",
    "topics": [
     "모델릴리스",
@@ -442,151 +492,95 @@
   },
   {
    "layer": "hn",
-   "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
-   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "discussion": "https://news.ycombinator.com/item?id=50784883",
-   "points": 623,
-   "comments": 239,
-   "r": 0.38,
+   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+   "discussion": "https://news.ycombinator.com/item?id=50784182",
+   "points": 340,
+   "comments": 194,
+   "r": 0.57,
    "at": "2026-12-06",
    "topics": [],
-   "story_key": "url:hy.tencent.ai/research/hymath",
-   "summary_ko": "댓글은 이 결과의 실질 가치보다 벤치마크 신뢰성과 비교 방식에 집중됐다. 다수는 LLM이 Lean을 시행착오 피드백 루프로 써서 푸는 만큼 모델 지능보다 토큰과 시간 투입의 문제라고 보며, 일부는 '65개'가 총 해결 수인지(52+13) 헷갈린다고 지적했다. 또 중국 모델을 경쟁사 하네스와 판정 모델로 평가한 설계를 두고 공정한 평가라는 의견과 자기 모델 성능을 낮게 드러낸 역설적 행위라는 의견이 맞섰다.",
+   "story_key": "url:twitter.com/ns123abc/status/2128911006709457268",
+   "summary_ko": "OpenAI CFO 사라 프라이어가 광고 연간 매출 런레이트 30억 달러가 '하루치 매출을 연환산한 수치'라고 밝힌 영상을 두고 댓글이 갈렸다. 한쪽은 영상 전체를 보면 그녀가 한정 조건을 명시했고 WSJ가 맥락을 빼고 보도했다며 과장 비판이 과하다고 봤다. 다른 쪽은 사이버 먼데이 같은 특수일을 연환산한 것 자체가 숫자 부풀리기이며, 같은 수치를 맥락 없이 WSJ에 준 점이 전체 ARR 지표의 신뢰성을 떨어뜨린다고 봤다. 다수는 이 방식을 조롱하는 분위기였다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "경쟁사 하네스·판정 모델을 쓴 평가 설계가 공정한가",
-    "consensus": "결과의 정직성은 높이 평가되지만 벤치마크 지표와 문제 난이도, 결과 정리 방식에 대한 의구심이 많다.",
+    "axis": "CFO의 하루치 연환산 발언은 맥락상 정당한 설명인가, 아니면 투자자를 오도한 수치 부풀리기인가",
+    "consensus": "댓글 대다수는 하루 매출을 연환산한 방식을 조롱하며 ARR 수치의 신뢰성을 의심하고, 다만 영상 맥락을 근거로 과도한 비난은 경계하는 목소리도 일부 있다.",
     "sides": [
      {
-      "stance": "공정하고 정직한 평가다",
-      "logic": "경쟁사 하네스와 판정 모델을 써서 자기에게 불리한 조건에서 측정했고, 약한 결과까지 공개한 점이 드물다는 의견이다.",
-      "share": 45
+      "stance": "정당한 설명이며 과장 비판은 과하다",
+      "logic": "영상에서 CFO가 하루치를 연환산한 것임을 명시했고 한 달 뒤 안정화를 전제로 말했으니, 기사화 과정에서 맥락이 빠졌을 뿐이라는 논리.",
+      "share": 30
      },
      {
-      "stance": "부적절한 설정이며 결과가 과장됐을 수 있다",
-      "logic": "경쟁사 도구로 돌리고 상대 모델을 판정자로 쓰면서 자사 모델이 절반 수준인 결과를 내놓는 건 이상하고, 오픈웨이트 모델은 벤치마크에 맞춰 튜닝됐다는 의견이다.",
-      "share": 35
-     },
-     {
-      "stance": "결과 자체가 수학 추론 능력의 척도로 부적절하다",
-      "logic": "증명 능력이 일반 추론 능력을 잘 보여주지 않고, 지표 자체를 신뢰하기 어렵다는 의견이다.",
-      "share": 20
+      "stance": "수치 부풀리기이며 신뢰성에 문제가 있다",
+      "logic": "사이버 먼데이 같은 특수일을 연환산하는 것은 평균이 아니므로 오도적이며, 맥락 없이 WSJ에 같은 수치를 준 점이 전체 ARR 지표를 의심하게 만든다는 논리.",
+      "share": 70
      }
     ]
    },
-   "n_comments_read": 37,
+   "n_comments_read": 58,
    "article_read": false,
    "kr": [],
    "v": 3,
-   "comments_at": 239,
+   "comments_at": 170,
    "model": "claude-haiku-5-5"
   },
   {
    "layer": "hn",
-   "title": "LLM UI Smells and How to Avoid Them",
-   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "discussion": "https://news.ycombinator.com/item?id=50783703",
-   "points": 488,
-   "comments": 227,
-   "r": 0.47,
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "discussion": "https://news.ycombinator.com/item?id=50787397",
+   "points": 208,
+   "comments": 194,
+   "r": 0.93,
    "at": "2026-12-06",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "gh:birep/bb865b2799d3f86d55fde62d7911afbb",
-   "summary_ko": "LLM이 만든 UI의 '냄새'(모노스페이스 아이브로, 펄싱 배지, 보라색 그라데이션, 이모지, 과장된 카피, 카드 중첩)를 정리한 가이드에 대해 댓글에서는 이것이 AI 특유의 문제만은 아니고 애플 등 사람 디자이너도 오래전부터 해왔다는 지적이 나왔다. 또 반대로 이런 패턴이 일정한 사용성 기준선을 만들어 주니 꼭 나쁘지만은 않다는 의견과, 디자인 취향을 직접 지정하면 해결된다는 의견이 이어졌다. 글 자체가 LLM이 쓴 것 같다는 비판도 많았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "LLM이 만든 UI의 획일적 디자인 문제는 취향 개입으로 해결 가능한가, 아니면 근본적으로 AI 생성 방식의 한계인가",
-    "consensus": "대체로 LLM 특유의 장식 과잉과 문맥 누출 카피에 공감하지만, 이 문제를 어떻게 볼지와 글쓴이의 글 품질을 두고 의견이 나뉜다.",
-    "sides": [
-     {
-      "stance": "취향과 디자인 방향을 직접 지정하면 충분히 피할 수 있다",
-      "logic": "모델에 미학과 대상 사용자를 먼저 정해 주고 감사 기준을 쓰면 평균형 디자인을 벗어날 수 있다는 주장",
-      "share": 45
-     },
-     {
-      "stance": "AI 생성 UI는 평균으로 수렴하므로 사람이 직접 그리거나 설계해야 한다",
-      "logic": "LLM은 평균으로 회귀하기 때문에 사람의 고유한 판단 없이는 슬롭을 벗어나기 어렵다는 주장",
-      "share": 35
-     },
-     {
-      "stance": "이런 패턴은 AI 이전부터 사람이 만든 것이라 문제의 원인이 AI만은 아니다",
-      "logic": "애플 등 기업 디자인과 과거 유행처럼 사람도 같은 장식을 과용해 왔다는 주장",
-      "share": 20
-     }
-    ]
-   },
-   "n_comments_read": 101,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 227,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Personal Finance in Claude",
-   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "discussion": "https://news.ycombinator.com/item?id=50754549",
-   "points": 215,
-   "comments": 213,
-   "r": 0.99,
-   "at": "2026-12-04",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "trust": [
-    "AI Supremacy"
-   ],
-   "trust_match": "link",
-   "summary_ko": "Anthropic이 Claude에 개인 재무 기능(Personal Finance)을 베타로 내놓자, 댓글에서는 은행 데이터를 AI에 넘기는 것에 대한 강한 우려가 주를 이뤘다. 특히 Plaid를 거치는 연결 구조, 민감한 소비 정보가 기업에 쌓이는 문제, 읽기 전용이라도 '당분간'일 뿐이라는 지적이 많았다. 반면 기존 가계부 앱(YNAB, Actual Budget, Monarch 등)에 LLM을 붙여 CSV나 로컬 스크립트로 분석하는 방식이 더 낫다는 대안 제시가 이어졌고, 일부는 AI 질의 편의성 자체는 유용하다고 평가했다.",
+   "topics": [],
+   "story_key": "url:reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+   "summary_ko": "HN 댓글은 NSA가 AI 기반 암호 연구에 제한을 검토한다는 보도에 대체로 비판적이다. 미국 연구자만 묶으면 중국 등 해외 연구는 계속되어 오히려 국가안보에 해가 된다는 주장이 많고, 이를 NSA가 이미 알고 있는 암호 약점을 숨기려는 시도로 보는 의견도 많다. 반면 PQC 취약점을 미리 찾을 시간을 벌려는 목적일 수 있다는 해석, 그리고 NSA의 권한 자체가 불분명하다는 법적 문제 제기도 함께 나온다.",
    "is_event": true,
-   "kr_query": "앤트로픽 클로드 개인 재무 기능",
+   "kr_query": "NSA AI 암호 연구 제한 검토",
    "debate": {
     "split": true,
-    "axis": "은행·카드 데이터를 Claude에 연결하는 것이 편리한 재무 도구인가, 아니면 프라이버시상 받아들이기 어려운 위험인가",
-    "consensus": "댓글 대다수는 재무 데이터를 외부 AI에 연결하는 데 회의적이며, 가계부 앱이나 로컬 도구에 LLM을 붙이는 방식을 선호한다.",
+    "axis": "NSA의 AI 암호 연구 제한이 정당한 안보 조치인가, 아니면 역효과를 낳는 조치인가",
+    "consensus": "댓글 대다수는 NSA의 AI 암호 연구 제한 검토에 회의적이며, 해외 경쟁국은 멈추지 않을 것이고 미국만 불리해진다는 반응이 지배적이다.",
     "sides": [
      {
-      "stance": "민감한 금융·소비 데이터를 외부 AI 기업에 맡기는 것은 위험하다",
-      "logic": "읽기 전용이라도 기업이 소비 패턴과 생활 프로필을 쌓을 수 있고, 권한이 나중에 확대될 수 있으며, Plaid를 통한 연결 자체를 신뢰하기 어렵다는 논리다.",
-      "share": 70
+      "stance": "제한은 역효과이며 국가안보를 해친다",
+      "logic": "중국 등은 규제와 무관하게 연구를 계속하므로 미국 연구자만 묶이면 취약점 발견과 대응이 늦어진다.",
+      "share": 60
      },
      {
-      "stance": "AI로 재무를 질의·분석하는 것은 실용적이고 유용하다",
-      "logic": "자연어로 지출을 묻고 중복 결제나 구독을 찾아내는 것이 기존 앱보다 편리하며, 가계부 데이터를 CSV로 주고 분석하는 방식으로 이미 쓰고 있다는 경험담이 근거다.",
-      "share": 30
+      "stance": "제한은 NSA가 이미 아는 암호 약점을 감추거나 독점하려는 것이다",
+      "logic": "AI가 약점을 찾아내는 것을 막아 NSA가 기존 취약점을 계속 악용하려 한다는 의도로 해석한다.",
+      "share": 25
      }
     ]
    },
-   "n_comments_read": 63,
-   "article_read": true,
+   "n_comments_read": 66,
+   "article_read": false,
    "kr": [
     {
-     "t": "\"이달 내 소비 습관은?\"…앤트로픽, 클로드에 '재무 서비스' 추가",
-     "u": "https://zdnet.co.kr/view/?no=20261106093335",
-     "d": "Fri, 06 Nov 2026",
+     "t": "美 NSA, AI 암호 해독 연구 규제 추진…AI 기업들 암호 연구 중단",
+     "u": "https://www.chosun.com/economy/tech_it/2026/12/07/B3YRIXG42VEVDPCMUVPJZUY6DM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "d": "Mon, 07 Dec 2026",
      "why": [
       "Claude 판정"
      ]
     },
     {
-     "t": "내 통장 들여다보는 클로드…앤트로픽, 개인 재무 관리 기능 선봬",
-     "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=713280",
-     "d": "Fri, 06 Nov 2026",
+     "t": "美안보국, 'AI 암호 연구' 규제 추진…앤트로픽·구글 등 이미 중단",
+     "u": "https://www.mt.co.kr/world/2026/12/07/2026120710064597944",
+     "d": "Mon, 07 Dec 2026",
      "why": [
       "Claude 판정"
      ]
     }
    ],
    "v": 3,
-   "comments_at": 132,
+   "comments_at": 194,
    "model": "claude-haiku-5-5"
   },
   {
@@ -637,40 +631,31 @@
   },
   {
    "layer": "hn",
-   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-   "discussion": "https://news.ycombinator.com/item?id=50784182",
-   "points": 314,
-   "comments": 170,
-   "r": 0.54,
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "discussion": "https://news.ycombinator.com/item?id=50779419",
+   "points": 585,
+   "comments": 180,
+   "r": 0.31,
    "at": "2026-12-06",
-   "topics": [],
-   "story_key": "url:twitter.com/ns123abc/status/2128911006709457268",
-   "summary_ko": "OpenAI CFO 사라 프라이어가 광고 연간 매출 런레이트 30억 달러가 '하루치 매출을 연환산한 수치'라고 밝힌 영상을 두고 댓글이 갈렸다. 한쪽은 영상 전체를 보면 그녀가 한정 조건을 명시했고 WSJ가 맥락을 빼고 보도했다며 과장 비판이 과하다고 봤다. 다른 쪽은 사이버 먼데이 같은 특수일을 연환산한 것 자체가 숫자 부풀리기이며, 같은 수치를 맥락 없이 WSJ에 준 점이 전체 ARR 지표의 신뢰성을 떨어뜨린다고 봤다. 다수는 이 방식을 조롱하는 분위기였다.",
+   "topics": [
+    "에이전트"
+   ],
+   "story_key": "url:hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "summary_ko": "이 글은 에이전트 메모리를 요약 저장 대신 불변 이벤트 로그에 대한 SQL·FTS 검색으로 푸는 실험 보고서다. 댓글에서는 긴 컨텍스트와 자동 메모리를 줄이고 원본 로그를 보존하자는 실용적 의견이 많았고, 메모리가 모델 가중치 안에 들어가야 한다는 주장과 검색 기반 접근의 한계를 지적하는 의견도 함께 나왔다. 댓글 반응은 대체로 원본 보존과 최소 컨텍스트 주입 쪽으로 기울어 있다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
-    "split": true,
-    "axis": "CFO의 하루치 연환산 발언은 맥락상 정당한 설명인가, 아니면 투자자를 오도한 수치 부풀리기인가",
-    "consensus": "댓글 대다수는 하루 매출을 연환산한 방식을 조롱하며 ARR 수치의 신뢰성을 의심하고, 다만 영상 맥락을 근거로 과도한 비난은 경계하는 목소리도 일부 있다.",
-    "sides": [
-     {
-      "stance": "정당한 설명이며 과장 비판은 과하다",
-      "logic": "영상에서 CFO가 하루치를 연환산한 것임을 명시했고 한 달 뒤 안정화를 전제로 말했으니, 기사화 과정에서 맥락이 빠졌을 뿐이라는 논리.",
-      "share": 30
-     },
-     {
-      "stance": "수치 부풀리기이며 신뢰성에 문제가 있다",
-      "logic": "사이버 먼데이 같은 특수일을 연환산하는 것은 평균이 아니므로 오도적이며, 맥락 없이 WSJ에 같은 수치를 준 점이 전체 ARR 지표를 의심하게 만든다는 논리.",
-      "share": 70
-     }
-    ]
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 자동 메모리 기능이 노이즈를 만든다며 원본 로그 보존과 최소 컨텍스트 주입을 선호하고, 자신의 메모리 도구나 문서 구조를 공유하는 실사용 경험담이 주를 이룬다."
    },
-   "n_comments_read": 58,
-   "article_read": false,
+   "n_comments_read": 69,
+   "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 170,
+   "comments_at": 132,
    "model": "claude-haiku-5-5"
   },
   {
@@ -678,9 +663,9 @@
    "title": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://mistral.ai/products/vibe/",
    "discussion": "https://news.ycombinator.com/item?id=50774578",
-   "points": 476,
+   "points": 482,
    "comments": 161,
-   "r": 0.34,
+   "r": 0.33,
    "at": "2026-12-05",
    "topics": [
     "모델릴리스",
@@ -728,7 +713,7 @@
    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
    "discussion": "https://news.ycombinator.com/item?id=50769342",
-   "points": 256,
+   "points": 259,
    "comments": 160,
    "r": 0.62,
    "at": "2026-12-05",
@@ -767,39 +752,10 @@
   },
   {
    "layer": "hn",
-   "title": "The bitter lesson for agent memory",
-   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-   "discussion": "https://news.ycombinator.com/item?id=50779419",
-   "points": 508,
-   "comments": 158,
-   "r": 0.31,
-   "at": "2026-12-06",
-   "topics": [
-    "에이전트"
-   ],
-   "story_key": "url:hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-   "summary_ko": "이 글은 에이전트 메모리를 요약 저장 대신 불변 이벤트 로그에 대한 SQL·FTS 검색으로 푸는 실험 보고서다. 댓글에서는 긴 컨텍스트와 자동 메모리를 줄이고 원본 로그를 보존하자는 실용적 의견이 많았고, 메모리가 모델 가중치 안에 들어가야 한다는 주장과 검색 기반 접근의 한계를 지적하는 의견도 함께 나왔다. 댓글 반응은 대체로 원본 보존과 최소 컨텍스트 주입 쪽으로 기울어 있다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 자동 메모리 기능이 노이즈를 만든다며 원본 로그 보존과 최소 컨텍스트 주입을 선호하고, 자신의 메모리 도구나 문서 구조를 공유하는 실사용 경험담이 주를 이룬다."
-   },
-   "n_comments_read": 69,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 132,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "An OS with no threads: The Actor Model",
    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
    "discussion": "https://news.ycombinator.com/item?id=50758542",
-   "points": 358,
+   "points": 359,
    "comments": 157,
    "r": 0.44,
    "at": "2026-12-04",
@@ -834,10 +790,39 @@
   },
   {
    "layer": "hn",
+   "title": "Data centers in space don't work",
+   "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+   "discussion": "https://news.ycombinator.com/item?id=50789257",
+   "points": 98,
+   "comments": 155,
+   "r": 1.58,
+   "at": "2026-12-07",
+   "topics": [
+    "인프라·칩"
+   ],
+   "story_key": "url:postquantum.com/quantum-computing/quantum-ai-data-centers-space",
+   "summary_ko": "HN 댓글은 우주 데이터센터 아이디어에 대체로 회의적이다. 열 방출(복사만 가능한 진공 환경)과 방열판 면적 문제를 근거로 실현 불가능하다는 의견이 많고, 이를 머스크 주식 띄우기나 투자 열기용 서사로 보는 시선도 다수다. 반면 고온 반도체·기술적으로는 가능하다는 반론, 그리고 실험해 봐야 안다는 입장도 소수 있다. 글이 AI로 쓰였다는 의심도 여러 차례 제기됐다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 우주 데이터센터가 열역학·경제성 측면에서 현실성이 없고 투자 열기나 주가 부풀리기 성격이 강하다고 본다."
+   },
+   "n_comments_read": 47,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 155,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
    "discussion": "https://news.ycombinator.com/item?id=50760716",
-   "points": 271,
+   "points": 272,
    "comments": 152,
    "r": 0.56,
    "at": "2026-12-04",
@@ -891,63 +876,31 @@
  "by_debate": [
   {
    "layer": "hn",
-   "title": "Personal Finance in Claude",
-   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "discussion": "https://news.ycombinator.com/item?id=50754549",
-   "points": 215,
-   "comments": 213,
-   "r": 0.99,
-   "at": "2026-12-04",
+   "title": "Data centers in space don't work",
+   "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+   "discussion": "https://news.ycombinator.com/item?id=50789257",
+   "points": 98,
+   "comments": 155,
+   "r": 1.58,
+   "at": "2026-12-07",
    "topics": [
-    "모델릴리스"
+    "인프라·칩"
    ],
-   "story_key": "url:claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "trust": [
-    "AI Supremacy"
-   ],
-   "trust_match": "link",
-   "summary_ko": "Anthropic이 Claude에 개인 재무 기능(Personal Finance)을 베타로 내놓자, 댓글에서는 은행 데이터를 AI에 넘기는 것에 대한 강한 우려가 주를 이뤘다. 특히 Plaid를 거치는 연결 구조, 민감한 소비 정보가 기업에 쌓이는 문제, 읽기 전용이라도 '당분간'일 뿐이라는 지적이 많았다. 반면 기존 가계부 앱(YNAB, Actual Budget, Monarch 등)에 LLM을 붙여 CSV나 로컬 스크립트로 분석하는 방식이 더 낫다는 대안 제시가 이어졌고, 일부는 AI 질의 편의성 자체는 유용하다고 평가했다.",
-   "is_event": true,
-   "kr_query": "앤트로픽 클로드 개인 재무 기능",
+   "story_key": "url:postquantum.com/quantum-computing/quantum-ai-data-centers-space",
+   "summary_ko": "HN 댓글은 우주 데이터센터 아이디어에 대체로 회의적이다. 열 방출(복사만 가능한 진공 환경)과 방열판 면적 문제를 근거로 실현 불가능하다는 의견이 많고, 이를 머스크 주식 띄우기나 투자 열기용 서사로 보는 시선도 다수다. 반면 고온 반도체·기술적으로는 가능하다는 반론, 그리고 실험해 봐야 안다는 입장도 소수 있다. 글이 AI로 쓰였다는 의심도 여러 차례 제기됐다.",
+   "is_event": false,
+   "kr_query": "",
    "debate": {
-    "split": true,
-    "axis": "은행·카드 데이터를 Claude에 연결하는 것이 편리한 재무 도구인가, 아니면 프라이버시상 받아들이기 어려운 위험인가",
-    "consensus": "댓글 대다수는 재무 데이터를 외부 AI에 연결하는 데 회의적이며, 가계부 앱이나 로컬 도구에 LLM을 붙이는 방식을 선호한다.",
-    "sides": [
-     {
-      "stance": "민감한 금융·소비 데이터를 외부 AI 기업에 맡기는 것은 위험하다",
-      "logic": "읽기 전용이라도 기업이 소비 패턴과 생활 프로필을 쌓을 수 있고, 권한이 나중에 확대될 수 있으며, Plaid를 통한 연결 자체를 신뢰하기 어렵다는 논리다.",
-      "share": 70
-     },
-     {
-      "stance": "AI로 재무를 질의·분석하는 것은 실용적이고 유용하다",
-      "logic": "자연어로 지출을 묻고 중복 결제나 구독을 찾아내는 것이 기존 앱보다 편리하며, 가계부 데이터를 CSV로 주고 분석하는 방식으로 이미 쓰고 있다는 경험담이 근거다.",
-      "share": 30
-     }
-    ]
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 우주 데이터센터가 열역학·경제성 측면에서 현실성이 없고 투자 열기나 주가 부풀리기 성격이 강하다고 본다."
    },
-   "n_comments_read": 63,
+   "n_comments_read": 47,
    "article_read": true,
-   "kr": [
-    {
-     "t": "\"이달 내 소비 습관은?\"…앤트로픽, 클로드에 '재무 서비스' 추가",
-     "u": "https://zdnet.co.kr/view/?no=20261106093335",
-     "d": "Fri, 06 Nov 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    },
-    {
-     "t": "내 통장 들여다보는 클로드…앤트로픽, 개인 재무 관리 기능 선봬",
-     "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=713280",
-     "d": "Fri, 06 Nov 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
+   "kr": [],
    "v": 3,
-   "comments_at": 132,
+   "comments_at": 155,
    "model": "claude-haiku-5-5"
   },
   {
@@ -992,6 +945,61 @@
    ],
    "v": 3,
    "comments_at": 198,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "discussion": "https://news.ycombinator.com/item?id=50787397",
+   "points": 208,
+   "comments": 194,
+   "r": 0.93,
+   "at": "2026-12-06",
+   "topics": [],
+   "story_key": "url:reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+   "summary_ko": "HN 댓글은 NSA가 AI 기반 암호 연구에 제한을 검토한다는 보도에 대체로 비판적이다. 미국 연구자만 묶으면 중국 등 해외 연구는 계속되어 오히려 국가안보에 해가 된다는 주장이 많고, 이를 NSA가 이미 알고 있는 암호 약점을 숨기려는 시도로 보는 의견도 많다. 반면 PQC 취약점을 미리 찾을 시간을 벌려는 목적일 수 있다는 해석, 그리고 NSA의 권한 자체가 불분명하다는 법적 문제 제기도 함께 나온다.",
+   "is_event": true,
+   "kr_query": "NSA AI 암호 연구 제한 검토",
+   "debate": {
+    "split": true,
+    "axis": "NSA의 AI 암호 연구 제한이 정당한 안보 조치인가, 아니면 역효과를 낳는 조치인가",
+    "consensus": "댓글 대다수는 NSA의 AI 암호 연구 제한 검토에 회의적이며, 해외 경쟁국은 멈추지 않을 것이고 미국만 불리해진다는 반응이 지배적이다.",
+    "sides": [
+     {
+      "stance": "제한은 역효과이며 국가안보를 해친다",
+      "logic": "중국 등은 규제와 무관하게 연구를 계속하므로 미국 연구자만 묶이면 취약점 발견과 대응이 늦어진다.",
+      "share": 60
+     },
+     {
+      "stance": "제한은 NSA가 이미 아는 암호 약점을 감추거나 독점하려는 것이다",
+      "logic": "AI가 약점을 찾아내는 것을 막아 NSA가 기존 취약점을 계속 악용하려 한다는 의도로 해석한다.",
+      "share": 25
+     }
+    ]
+   },
+   "n_comments_read": 66,
+   "article_read": false,
+   "kr": [
+    {
+     "t": "美 NSA, AI 암호 해독 연구 규제 추진…AI 기업들 암호 연구 중단",
+     "u": "https://www.chosun.com/economy/tech_it/2026/12/07/B3YRIXG42VEVDPCMUVPJZUY6DM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "d": "Mon, 07 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "美안보국, 'AI 암호 연구' 규제 추진…앤트로픽·구글 등 이미 중단",
+     "u": "https://www.mt.co.kr/world/2026/12/07/2026120710064597944",
+     "d": "Mon, 07 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
+   "v": 3,
+   "comments_at": 194,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1045,9 +1053,9 @@
    "title": "Local models are good enough now",
    "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
    "discussion": "https://news.ycombinator.com/item?id=50783316",
-   "points": 437,
-   "comments": 371,
-   "r": 0.85,
+   "points": 541,
+   "comments": 430,
+   "r": 0.79,
    "at": "2026-12-06",
    "topics": [],
    "story_key": "url:potluria.com/blog/local-models-are-good-enough-now",
@@ -1083,9 +1091,9 @@
    "title": "Anthropic is not living up to its ideals",
    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
    "discussion": "https://news.ycombinator.com/item?id=50777628",
-   "points": 396,
-   "comments": 276,
-   "r": 0.7,
+   "points": 402,
+   "comments": 286,
+   "r": 0.71,
    "at": "2026-12-05",
    "topics": [],
    "story_key": "url:lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
@@ -1121,8 +1129,8 @@
    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://an.dywa.ng/ecc.html",
    "discussion": "https://news.ycombinator.com/item?id=50762585",
-   "points": 993,
-   "comments": 676,
+   "points": 996,
+   "comments": 677,
    "r": 0.68,
    "at": "2026-12-04",
    "topics": [
@@ -1158,11 +1166,49 @@
   },
   {
    "layer": "hn",
+   "title": "Intellectual Debt After Generative AI",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "discussion": "https://news.ycombinator.com/item?id=50757517",
+   "points": 717,
+   "comments": 486,
+   "r": 0.68,
+   "at": "2026-12-04",
+   "topics": [],
+   "story_key": "url:noemamag.com/intellectual-debt-after-generative-ai",
+   "summary_ko": "이 에세이는 AI 사용으로 인한 '지적 부채'가 이해 없이 결과물만 쌓이는 문제를 다룬다. 댓글에서는 AI가 기술 부채만큼 사고력도 깎아먹는다는 우려와, 도구를 잘 쓰면 상위 추상화에 집중할 수 있다는 반론이 오갔다. 다만 사고력 저하를 '쓰지 않으면 잃는다'는 상식으로 받아들이기보다 실제 데이터가 필요하다는 지적도 함께 나왔다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI 사용이 개발자의 사고력과 전문성을 실제로 떨어뜨리는가",
+    "consensus": "댓글 대다수는 AI에 의존할수록 이해와 전문성이 약해질 위험이 있다는 데 공감하면서도, 그 위험을 어떻게 관리할지에 대해서는 의견이 나뉜다.",
+    "sides": [
+     {
+      "stance": "사고력과 전문성이 실제로 약해진다",
+      "logic": "이해 없이 결과물만 받아들이면 기술 판단 능력과 취향이 무뎌지며, 나중에 시스템을 유지보수할 사람이 남지 않는다는 우려다.",
+      "share": 60
+     },
+     {
+      "stance": "상위 수준의 일에 집중하게 되는 것이라 문제가 아니다",
+      "logic": "반복적인 구현은 AI에 맡기고 아키텍처나 의사결정에 시간을 쓰면 되므로, 사고력이 다른 방향으로 옮겨갈 뿐이라는 입장이다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 70,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 360,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "discussion": "https://news.ycombinator.com/item?id=50775641",
-   "points": 1209,
-   "comments": 808,
+   "points": 1224,
+   "comments": 817,
    "r": 0.67,
    "at": "2026-12-05",
    "topics": [],
@@ -1200,48 +1246,10 @@
   },
   {
    "layer": "hn",
-   "title": "Intellectual Debt After Generative AI",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "discussion": "https://news.ycombinator.com/item?id=50757517",
-   "points": 714,
-   "comments": 481,
-   "r": 0.67,
-   "at": "2026-12-04",
-   "topics": [],
-   "story_key": "url:noemamag.com/intellectual-debt-after-generative-ai",
-   "summary_ko": "이 에세이는 AI 사용으로 인한 '지적 부채'가 이해 없이 결과물만 쌓이는 문제를 다룬다. 댓글에서는 AI가 기술 부채만큼 사고력도 깎아먹는다는 우려와, 도구를 잘 쓰면 상위 추상화에 집중할 수 있다는 반론이 오갔다. 다만 사고력 저하를 '쓰지 않으면 잃는다'는 상식으로 받아들이기보다 실제 데이터가 필요하다는 지적도 함께 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "AI 사용이 개발자의 사고력과 전문성을 실제로 떨어뜨리는가",
-    "consensus": "댓글 대다수는 AI에 의존할수록 이해와 전문성이 약해질 위험이 있다는 데 공감하면서도, 그 위험을 어떻게 관리할지에 대해서는 의견이 나뉜다.",
-    "sides": [
-     {
-      "stance": "사고력과 전문성이 실제로 약해진다",
-      "logic": "이해 없이 결과물만 받아들이면 기술 판단 능력과 취향이 무뎌지며, 나중에 시스템을 유지보수할 사람이 남지 않는다는 우려다.",
-      "share": 60
-     },
-     {
-      "stance": "상위 수준의 일에 집중하게 되는 것이라 문제가 아니다",
-      "logic": "반복적인 구현은 AI에 맡기고 아키텍처나 의사결정에 시간을 쓰면 되므로, 사고력이 다른 방향으로 옮겨갈 뿐이라는 입장이다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 70,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 360,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
    "discussion": "https://news.ycombinator.com/item?id=50769342",
-   "points": 256,
+   "points": 259,
    "comments": 160,
    "r": 0.62,
    "at": "2026-12-05",
@@ -1283,9 +1291,9 @@
    "title": "Claude still falls for old jailbreak exploits",
    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
    "discussion": "https://news.ycombinator.com/item?id=50764475",
-   "points": 406,
-   "comments": 243,
-   "r": 0.6,
+   "points": 408,
+   "comments": 248,
+   "r": 0.61,
    "at": "2026-12-04",
    "topics": [
     "모델릴리스",
@@ -1326,11 +1334,40 @@
   },
   {
    "layer": "hn",
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "discussion": "https://news.ycombinator.com/item?id=50787332",
+   "points": 526,
+   "comments": 314,
+   "r": 0.6,
+   "at": "2026-12-06",
+   "topics": [
+    "인프라·칩"
+   ],
+   "story_key": "url:newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "summary_ko": "댓글에서는 루트닉 상무장관이 엔비디아 칩 밀수 조사를 무마했다는 보도를 두고 부패와 이해충돌 의혹이 주로 거론됐다. 루트닉 가문이 엔비디아 관련 자산을 보유했다는 점과 행정부 전반의 측근 인사 문제가 함께 언급됐다. 중국에 칩을 파는 것이 국가안보에 실질적 위험인지에 대해서는 의견이 엇갈렸다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 루트닉 장관과 행정부의 이해충돌과 부패를 의심하며 비판적이다."
+   },
+   "n_comments_read": 25,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 314,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
    "discussion": "https://news.ycombinator.com/item?id=50760520",
    "points": 620,
-   "comments": 354,
+   "comments": 356,
    "r": 0.57,
    "at": "2026-12-04",
    "topics": [],
@@ -1364,40 +1401,40 @@
   },
   {
    "layer": "hn",
-   "title": "I quit big tech to build with AI",
-   "url": "https://drawsolve.com/blog/building-with-ai",
-   "discussion": "https://news.ycombinator.com/item?id=50754860",
-   "points": 875,
-   "comments": 494,
-   "r": 0.56,
-   "at": "2026-12-04",
+   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+   "discussion": "https://news.ycombinator.com/item?id=50784182",
+   "points": 340,
+   "comments": 194,
+   "r": 0.57,
+   "at": "2026-12-06",
    "topics": [],
-   "story_key": "url:drawsolve.com/blog/building-with-ai",
-   "summary_ko": "작성자는 23년 경력 기계/제품설계 엔지니어로, 5개월간 AI로 공학 계산기 DrawSolve를 만들었다고 밝혔다. 댓글의 중심은 '결정만 남는 피로감'과 '에이전트 시대의 스캐폴딩 폐기'에 대한 공감이다. 또 AI가 일자리를 얼마나 대체할지, 1인 개발이 수익화될지에 대해서는 낙관과 회의가 엇갈렸다.",
+   "story_key": "url:twitter.com/ns123abc/status/2128911006709457268",
+   "summary_ko": "OpenAI CFO 사라 프라이어가 광고 연간 매출 런레이트 30억 달러가 '하루치 매출을 연환산한 수치'라고 밝힌 영상을 두고 댓글이 갈렸다. 한쪽은 영상 전체를 보면 그녀가 한정 조건을 명시했고 WSJ가 맥락을 빼고 보도했다며 과장 비판이 과하다고 봤다. 다른 쪽은 사이버 먼데이 같은 특수일을 연환산한 것 자체가 숫자 부풀리기이며, 같은 수치를 맥락 없이 WSJ에 준 점이 전체 ARR 지표의 신뢰성을 떨어뜨린다고 봤다. 다수는 이 방식을 조롱하는 분위기였다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "AI가 숙련된 일자리를 대체할 것인가, 아니면 역할을 바꿔 보완할 것인가",
-    "consensus": "댓글 대다수는 작성자의 '에이전트 작업은 잡일을 없애고 어려운 결정만 남긴다'는 체감에 공감하며, 도구의 한계와 워크플로우 설계의 중요성에 동의한다.",
+    "axis": "CFO의 하루치 연환산 발언은 맥락상 정당한 설명인가, 아니면 투자자를 오도한 수치 부풀리기인가",
+    "consensus": "댓글 대다수는 하루 매출을 연환산한 방식을 조롱하며 ARR 수치의 신뢰성을 의심하고, 다만 영상 맥락을 근거로 과도한 비난은 경계하는 목소리도 일부 있다.",
     "sides": [
      {
-      "stance": "낮은 숙련 업무와 단순 반복 직무는 AI로 줄어들어 일자리가 실제로 위협받는다",
-      "logic": "기술적 노동이 AI에 흡수되면 남는 업무 풀이 줄어들고, 능력이 낮은 사람들이 경쟁에서 밀려난다는 주장",
-      "share": 45
+      "stance": "정당한 설명이며 과장 비판은 과하다",
+      "logic": "영상에서 CFO가 하루치를 연환산한 것임을 명시했고 한 달 뒤 안정화를 전제로 말했으니, 기사화 과정에서 맥락이 빠졌을 뿐이라는 논리.",
+      "share": 30
      },
      {
-      "stance": "AI가 중간 작업을 맡고 사람은 방향 설정과 판단을 맡아 역할이 진화하며, 전체 일자리는 유지되거나 늘어난다",
-      "logic": "CAD 도입 때 엔지니어 수가 줄지 않고 늘었던 전례처럼, 레버리지가 새 직무와 산업을 만든다는 논리",
-      "share": 40
+      "stance": "수치 부풀리기이며 신뢰성에 문제가 있다",
+      "logic": "사이버 먼데이 같은 특수일을 연환산하는 것은 평균이 아니므로 오도적이며, 맥락 없이 WSJ에 같은 수치를 준 점이 전체 ARR 지표를 의심하게 만든다는 논리.",
+      "share": 70
      }
     ]
    },
-   "n_comments_read": 100,
-   "article_read": true,
+   "n_comments_read": 58,
+   "article_read": false,
    "kr": [],
    "v": 3,
-   "comments_at": 431,
+   "comments_at": 170,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1405,7 +1442,7 @@
    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
    "discussion": "https://news.ycombinator.com/item?id=50760716",
-   "points": 271,
+   "points": 272,
    "comments": 152,
    "r": 0.56,
    "at": "2026-12-04",
@@ -1457,49 +1494,11 @@
   },
   {
    "layer": "hn",
-   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-   "discussion": "https://news.ycombinator.com/item?id=50784182",
-   "points": 314,
-   "comments": 170,
-   "r": 0.54,
-   "at": "2026-12-06",
-   "topics": [],
-   "story_key": "url:twitter.com/ns123abc/status/2128911006709457268",
-   "summary_ko": "OpenAI CFO 사라 프라이어가 광고 연간 매출 런레이트 30억 달러가 '하루치 매출을 연환산한 수치'라고 밝힌 영상을 두고 댓글이 갈렸다. 한쪽은 영상 전체를 보면 그녀가 한정 조건을 명시했고 WSJ가 맥락을 빼고 보도했다며 과장 비판이 과하다고 봤다. 다른 쪽은 사이버 먼데이 같은 특수일을 연환산한 것 자체가 숫자 부풀리기이며, 같은 수치를 맥락 없이 WSJ에 준 점이 전체 ARR 지표의 신뢰성을 떨어뜨린다고 봤다. 다수는 이 방식을 조롱하는 분위기였다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "CFO의 하루치 연환산 발언은 맥락상 정당한 설명인가, 아니면 투자자를 오도한 수치 부풀리기인가",
-    "consensus": "댓글 대다수는 하루 매출을 연환산한 방식을 조롱하며 ARR 수치의 신뢰성을 의심하고, 다만 영상 맥락을 근거로 과도한 비난은 경계하는 목소리도 일부 있다.",
-    "sides": [
-     {
-      "stance": "정당한 설명이며 과장 비판은 과하다",
-      "logic": "영상에서 CFO가 하루치를 연환산한 것임을 명시했고 한 달 뒤 안정화를 전제로 말했으니, 기사화 과정에서 맥락이 빠졌을 뿐이라는 논리.",
-      "share": 30
-     },
-     {
-      "stance": "수치 부풀리기이며 신뢰성에 문제가 있다",
-      "logic": "사이버 먼데이 같은 특수일을 연환산하는 것은 평균이 아니므로 오도적이며, 맥락 없이 WSJ에 같은 수치를 준 점이 전체 ARR 지표를 의심하게 만든다는 논리.",
-      "share": 70
-     }
-    ]
-   },
-   "n_comments_read": 58,
-   "article_read": false,
-   "kr": [],
-   "v": 3,
-   "comments_at": 170,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "My OpenAI Dot made a discovery without me asking",
    "url": "https://echo.ls/dots-cwc/",
    "discussion": "https://news.ycombinator.com/item?id=50768834",
-   "points": 811,
-   "comments": 428,
+   "points": 813,
+   "comments": 429,
    "r": 0.53,
    "at": "2026-12-05",
    "topics": [],
@@ -1533,12 +1532,93 @@
   },
   {
    "layer": "hn",
-   "title": "LLM UI Smells and How to Avoid Them",
+   "title": "An OS with no threads: The Actor Model",
+   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "discussion": "https://news.ycombinator.com/item?id=50758542",
+   "points": 359,
+   "comments": 157,
+   "r": 0.44,
+   "at": "2026-12-04",
+   "topics": [],
+   "story_key": "url:timdbg.com/posts/dbgos-actor-model",
+   "summary_ko": "댓글에서는 액터 모델이 공유 상태와 락을 없애 동시성 버그를 줄인다는 점에는 대체로 공감하면서도, 실질적 한계에 대한 회의가 많았다. 협력적 멀티태스킹으로 되돌아간다는 지적, 무한 루프나 긴 연산을 어떻게 다룰지, 백프레셔와 OOM, 디버깅의 어려움이 주로 거론됐다. 한편 Erlang/BEAM, Midori, QP, Hubris 등 기존 사례를 들어 이미 검증된 접근이라는 반응도 많았고, 이 글이 새롭다는 평가와 익숙한 주제라는 평가가 맞섰다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "선점형 없는 협력적 실행 모델이 범용 OS에서 실용적인가",
+    "consensus": "액터 모델의 격리와 메시지 전달의 장점에는 공감하지만, 선점 부재와 긴 연산 처리, 백프레셔, 디버깅 등 실사용 한계에 대한 우려가 많다.",
+    "sides": [
+     {
+      "stance": "범용 OS로는 어렵다, 협력적 멀티태스킹의 한계가 크다",
+      "logic": "긴 연산이나 재귀 알고리즘은 양보 지점을 수동으로 넣어야 하고, 한 프로세스가 시간 예산을 어기면 전체가 흔들리며, 범용 앱 생태계와 맞지 않는다는 주장이다.",
+      "share": 55
+     },
+     {
+      "stance": "특정 목적의 OS나 임베디드 환경에서는 유용하다",
+      "logic": "네이티브 앱을 단일 툴체인으로 빌드하고 나머지는 VM으로 격리하는 설계라면 목적 특화 시스템에서 충분히 쓸 만하다는 주장이다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 74,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 139,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Making open-source models reliable research assistants for mathematicians",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "discussion": "https://news.ycombinator.com/item?id=50784883",
+   "points": 822,
+   "comments": 298,
+   "r": 0.36,
+   "at": "2026-12-06",
+   "topics": [],
+   "story_key": "url:hy.tencent.ai/research/hymath",
+   "summary_ko": "댓글은 이 결과의 실질 가치보다 벤치마크 신뢰성과 비교 방식에 집중됐다. 다수는 LLM이 Lean을 시행착오 피드백 루프로 써서 푸는 만큼 모델 지능보다 토큰과 시간 투입의 문제라고 보며, 일부는 '65개'가 총 해결 수인지(52+13) 헷갈린다고 지적했다. 또 중국 모델을 경쟁사 하네스와 판정 모델로 평가한 설계를 두고 공정한 평가라는 의견과 자기 모델 성능을 낮게 드러낸 역설적 행위라는 의견이 맞섰다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "경쟁사 하네스·판정 모델을 쓴 평가 설계가 공정한가",
+    "consensus": "결과의 정직성은 높이 평가되지만 벤치마크 지표와 문제 난이도, 결과 정리 방식에 대한 의구심이 많다.",
+    "sides": [
+     {
+      "stance": "공정하고 정직한 평가다",
+      "logic": "경쟁사 하네스와 판정 모델을 써서 자기에게 불리한 조건에서 측정했고, 약한 결과까지 공개한 점이 드물다는 의견이다.",
+      "share": 45
+     },
+     {
+      "stance": "부적절한 설정이며 결과가 과장됐을 수 있다",
+      "logic": "경쟁사 도구로 돌리고 상대 모델을 판정자로 쓰면서 자사 모델이 절반 수준인 결과를 내놓는 건 이상하고, 오픈웨이트 모델은 벤치마크에 맞춰 튜닝됐다는 의견이다.",
+      "share": 35
+     },
+     {
+      "stance": "결과 자체가 수학 추론 능력의 척도로 부적절하다",
+      "logic": "증명 능력이 일반 추론 능력을 잘 보여주지 않고, 지표 자체를 신뢰하기 어렵다는 의견이다.",
+      "share": 20
+     }
+    ]
+   },
+   "n_comments_read": 37,
+   "article_read": false,
+   "kr": [],
+   "v": 3,
+   "comments_at": 239,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "LLM UI smells and how to avoid them",
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "discussion": "https://news.ycombinator.com/item?id=50783703",
-   "points": 488,
-   "comments": 227,
-   "r": 0.47,
+   "points": 826,
+   "comments": 290,
+   "r": 0.35,
    "at": "2026-12-06",
    "topics": [
     "모델릴리스"
@@ -1578,93 +1658,12 @@
   },
   {
    "layer": "hn",
-   "title": "An OS with no threads: The Actor Model",
-   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-   "discussion": "https://news.ycombinator.com/item?id=50758542",
-   "points": 358,
-   "comments": 157,
-   "r": 0.44,
-   "at": "2026-12-04",
-   "topics": [],
-   "story_key": "url:timdbg.com/posts/dbgos-actor-model",
-   "summary_ko": "댓글에서는 액터 모델이 공유 상태와 락을 없애 동시성 버그를 줄인다는 점에는 대체로 공감하면서도, 실질적 한계에 대한 회의가 많았다. 협력적 멀티태스킹으로 되돌아간다는 지적, 무한 루프나 긴 연산을 어떻게 다룰지, 백프레셔와 OOM, 디버깅의 어려움이 주로 거론됐다. 한편 Erlang/BEAM, Midori, QP, Hubris 등 기존 사례를 들어 이미 검증된 접근이라는 반응도 많았고, 이 글이 새롭다는 평가와 익숙한 주제라는 평가가 맞섰다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "선점형 없는 협력적 실행 모델이 범용 OS에서 실용적인가",
-    "consensus": "액터 모델의 격리와 메시지 전달의 장점에는 공감하지만, 선점 부재와 긴 연산 처리, 백프레셔, 디버깅 등 실사용 한계에 대한 우려가 많다.",
-    "sides": [
-     {
-      "stance": "범용 OS로는 어렵다, 협력적 멀티태스킹의 한계가 크다",
-      "logic": "긴 연산이나 재귀 알고리즘은 양보 지점을 수동으로 넣어야 하고, 한 프로세스가 시간 예산을 어기면 전체가 흔들리며, 범용 앱 생태계와 맞지 않는다는 주장이다.",
-      "share": 55
-     },
-     {
-      "stance": "특정 목적의 OS나 임베디드 환경에서는 유용하다",
-      "logic": "네이티브 앱을 단일 툴체인으로 빌드하고 나머지는 VM으로 격리하는 설계라면 목적 특화 시스템에서 충분히 쓸 만하다는 주장이다.",
-      "share": 30
-     }
-    ]
-   },
-   "n_comments_read": 74,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 139,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
-   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "discussion": "https://news.ycombinator.com/item?id=50784883",
-   "points": 623,
-   "comments": 239,
-   "r": 0.38,
-   "at": "2026-12-06",
-   "topics": [],
-   "story_key": "url:hy.tencent.ai/research/hymath",
-   "summary_ko": "댓글은 이 결과의 실질 가치보다 벤치마크 신뢰성과 비교 방식에 집중됐다. 다수는 LLM이 Lean을 시행착오 피드백 루프로 써서 푸는 만큼 모델 지능보다 토큰과 시간 투입의 문제라고 보며, 일부는 '65개'가 총 해결 수인지(52+13) 헷갈린다고 지적했다. 또 중국 모델을 경쟁사 하네스와 판정 모델로 평가한 설계를 두고 공정한 평가라는 의견과 자기 모델 성능을 낮게 드러낸 역설적 행위라는 의견이 맞섰다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "경쟁사 하네스·판정 모델을 쓴 평가 설계가 공정한가",
-    "consensus": "결과의 정직성은 높이 평가되지만 벤치마크 지표와 문제 난이도, 결과 정리 방식에 대한 의구심이 많다.",
-    "sides": [
-     {
-      "stance": "공정하고 정직한 평가다",
-      "logic": "경쟁사 하네스와 판정 모델을 써서 자기에게 불리한 조건에서 측정했고, 약한 결과까지 공개한 점이 드물다는 의견이다.",
-      "share": 45
-     },
-     {
-      "stance": "부적절한 설정이며 결과가 과장됐을 수 있다",
-      "logic": "경쟁사 도구로 돌리고 상대 모델을 판정자로 쓰면서 자사 모델이 절반 수준인 결과를 내놓는 건 이상하고, 오픈웨이트 모델은 벤치마크에 맞춰 튜닝됐다는 의견이다.",
-      "share": 35
-     },
-     {
-      "stance": "결과 자체가 수학 추론 능력의 척도로 부적절하다",
-      "logic": "증명 능력이 일반 추론 능력을 잘 보여주지 않고, 지표 자체를 신뢰하기 어렵다는 의견이다.",
-      "share": 20
-     }
-    ]
-   },
-   "n_comments_read": 37,
-   "article_read": false,
-   "kr": [],
-   "v": 3,
-   "comments_at": 239,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://mistral.ai/products/vibe/",
    "discussion": "https://news.ycombinator.com/item?id=50774578",
-   "points": 476,
+   "points": 482,
    "comments": 161,
-   "r": 0.34,
+   "r": 0.33,
    "at": "2026-12-05",
    "topics": [
     "모델릴리스",
@@ -1712,8 +1711,8 @@
    "title": "The bitter lesson for agent memory",
    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
    "discussion": "https://news.ycombinator.com/item?id=50779419",
-   "points": 508,
-   "comments": 158,
+   "points": 585,
+   "comments": 180,
    "r": 0.31,
    "at": "2026-12-06",
    "topics": [
@@ -1735,35 +1734,6 @@
    "v": 3,
    "comments_at": 132,
    "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "discussion": "https://news.ycombinator.com/item?id=50755448",
-   "points": 1024,
-   "comments": 247,
-   "r": 0.24,
-   "at": "2026-12-04",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:qwen/qwen4-35b-a3b",
-   "summary_ko": "Qwen4-35B-A3B 공개에 대해 댓글에서는 로컬 실행 성능과 속도에 대한 호평이 주류를 이뤘다. 맥북·RTX 6000 등에서 100 토큰/초 안팎이 나온다는 실측과 Unsloth 양자화 배포가 화제였고, 'A3B 구조라 노트북에서도 돌아간다'는 평가가 많았다. 반면 코딩 실사용에서는 Qwen3.8-Flash-Next보다 지시 이행과 복잡한 작업 수행이 아쉽다는 의견이 있었고, 벤치마크 점수 차이가 크지 않다는 회의론도 함께 나왔다.",
-   "is_event": true,
-   "kr_query": "큐원 4 35B A3B 공개",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 로컬 환경에서의 빠른 속도와 높은 효율을 높이 평가하지만, 실제 코딩·복잡한 에이전트 작업에서는 이전 모델 대비 확실한 우위가 아니라는 신중한 반응이다."
-   },
-   "n_comments_read": 53,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 167,
-   "model": "claude-haiku-5-5"
   }
  ],
  "reddit_top": [],
@@ -1773,8 +1743,8 @@
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "discussion": "https://news.ycombinator.com/item?id=50775641",
-   "points": 1209,
-   "comments": 808,
+   "points": 1224,
+   "comments": 817,
    "r": 0.67,
    "at": "2026-12-05",
    "topics": [],
@@ -1812,71 +1782,10 @@
   },
   {
    "layer": "hn",
-   "title": "Personal Finance in Claude",
-   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "discussion": "https://news.ycombinator.com/item?id=50754549",
-   "points": 215,
-   "comments": 213,
-   "r": 0.99,
-   "at": "2026-12-04",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "trust": [
-    "AI Supremacy"
-   ],
-   "trust_match": "link",
-   "summary_ko": "Anthropic이 Claude에 개인 재무 기능(Personal Finance)을 베타로 내놓자, 댓글에서는 은행 데이터를 AI에 넘기는 것에 대한 강한 우려가 주를 이뤘다. 특히 Plaid를 거치는 연결 구조, 민감한 소비 정보가 기업에 쌓이는 문제, 읽기 전용이라도 '당분간'일 뿐이라는 지적이 많았다. 반면 기존 가계부 앱(YNAB, Actual Budget, Monarch 등)에 LLM을 붙여 CSV나 로컬 스크립트로 분석하는 방식이 더 낫다는 대안 제시가 이어졌고, 일부는 AI 질의 편의성 자체는 유용하다고 평가했다.",
-   "is_event": true,
-   "kr_query": "앤트로픽 클로드 개인 재무 기능",
-   "debate": {
-    "split": true,
-    "axis": "은행·카드 데이터를 Claude에 연결하는 것이 편리한 재무 도구인가, 아니면 프라이버시상 받아들이기 어려운 위험인가",
-    "consensus": "댓글 대다수는 재무 데이터를 외부 AI에 연결하는 데 회의적이며, 가계부 앱이나 로컬 도구에 LLM을 붙이는 방식을 선호한다.",
-    "sides": [
-     {
-      "stance": "민감한 금융·소비 데이터를 외부 AI 기업에 맡기는 것은 위험하다",
-      "logic": "읽기 전용이라도 기업이 소비 패턴과 생활 프로필을 쌓을 수 있고, 권한이 나중에 확대될 수 있으며, Plaid를 통한 연결 자체를 신뢰하기 어렵다는 논리다.",
-      "share": 70
-     },
-     {
-      "stance": "AI로 재무를 질의·분석하는 것은 실용적이고 유용하다",
-      "logic": "자연어로 지출을 묻고 중복 결제나 구독을 찾아내는 것이 기존 앱보다 편리하며, 가계부 데이터를 CSV로 주고 분석하는 방식으로 이미 쓰고 있다는 경험담이 근거다.",
-      "share": 30
-     }
-    ]
-   },
-   "n_comments_read": 63,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "\"이달 내 소비 습관은?\"…앤트로픽, 클로드에 '재무 서비스' 추가",
-     "u": "https://zdnet.co.kr/view/?no=20261106093335",
-     "d": "Fri, 06 Nov 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    },
-    {
-     "t": "내 통장 들여다보는 클로드…앤트로픽, 개인 재무 관리 기능 선봬",
-     "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=713280",
-     "d": "Fri, 06 Nov 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 132,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
    "discussion": "https://news.ycombinator.com/item?id=50769342",
-   "points": 256,
+   "points": 259,
    "comments": 160,
    "r": 0.62,
    "at": "2026-12-05",
@@ -1919,8 +1828,8 @@
    "layer": "hf",
    "title": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "trending": 5064,
-   "likes": 5765,
+   "trending": 5170,
+   "likes": 5921,
    "downloads": 102783,
    "topics": [
     "모델릴리스"
@@ -1932,8 +1841,8 @@
    "layer": "hf",
    "title": "Amazon-FMR/Ergo",
    "url": "https://huggingface.co/Amazon-FMR/Ergo",
-   "trending": 1999,
-   "likes": 2478,
+   "trending": 2010,
+   "likes": 2502,
    "downloads": 22534,
    "topics": [
     "모델릴리스"
@@ -1945,8 +1854,8 @@
    "layer": "hf",
    "title": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-   "trending": 1858,
-   "likes": 2072,
+   "trending": 1931,
+   "likes": 2163,
    "downloads": 11246009,
    "topics": [
     "모델릴리스"
@@ -1958,8 +1867,8 @@
    "layer": "hf",
    "title": "baidu/Unlimited-SVG",
    "url": "https://huggingface.co/baidu/Unlimited-SVG",
-   "trending": 1710,
-   "likes": 2462,
+   "trending": 1747,
+   "likes": 2507,
    "downloads": 25432,
    "topics": [
     "모델릴리스"
@@ -1971,8 +1880,8 @@
    "layer": "hf",
    "title": "thinkingmachines/Inkling-2-Mini",
    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "trending": 658,
-   "likes": 4015,
+   "trending": 629,
+   "likes": 4031,
    "downloads": 350195,
    "topics": [
     "모델릴리스"
@@ -1984,8 +1893,8 @@
    "layer": "hf",
    "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "trending": 546,
-   "likes": 1049,
+   "trending": 581,
+   "likes": 1117,
    "downloads": 1876298,
    "topics": [
     "모델릴리스"
@@ -1995,10 +1904,23 @@
   },
   {
    "layer": "hf",
+   "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "trending": 440,
+   "likes": 574,
+   "downloads": 0,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:ista-daslab/qwen4-35b-a3b-gsq-rco-gguf",
+   "one_line": "이름으로 보아 ISTA-DASLab이 공개한 Qwen 계열 35B(활성 3B) MoE 모델의 GGUF 양자화 버전으로 보이나, 세부 사양과 인기도는 확인하지 못했습니다."
+  },
+  {
+   "layer": "hf",
    "title": "google/cellgemma-e4b",
    "url": "https://huggingface.co/google/cellgemma-e4b",
-   "trending": 417,
-   "likes": 618,
+   "trending": 430,
+   "likes": 637,
    "downloads": 14517,
    "topics": [
     "모델릴리스"
@@ -2008,23 +1930,10 @@
   },
   {
    "layer": "hf",
-   "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "trending": 389,
-   "likes": 1324,
-   "downloads": 1163594,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:prism-ml/ternary-bonsai-2.5-27b-gguf",
-   "one_line": "prism-ml이 공개한 27B 규모의 삼진법(Ternary) 가중치 GGUF 양자화 모델로, 경량 추론용으로 알려져 있다."
-  },
-  {
-   "layer": "hf",
    "title": "Qwen/Qwen4-35B-A3B-FP8",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-   "trending": 374,
-   "likes": 545,
+   "trending": 380,
+   "likes": 554,
    "downloads": 62978,
    "topics": [
     "모델릴리스"
@@ -2034,16 +1943,16 @@
   },
   {
    "layer": "hf",
-   "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "trending": 350,
-   "likes": 415,
-   "downloads": 0,
+   "title": "google/medgemma-2-26B-A4B-it",
+   "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+   "trending": 301,
+   "likes": 470,
+   "downloads": 5446,
    "topics": [
     "모델릴리스"
    ],
-   "story_key": "hf:ista-daslab/qwen4-35b-a3b-gsq-rco-gguf",
-   "one_line": "이름으로 보아 ISTA-DASLab이 공개한 Qwen 계열 35B(활성 3B) MoE 모델의 GGUF 양자화 버전으로 보이나, 세부 사양과 인기도는 확인하지 못했습니다."
+   "story_key": "hf:google/medgemma-2-26b-a4b-it",
+   "one_line": "구글이 공개한 의료 특화 멀티모달 모델로, 총 260억 파라미터 규모의 지시 튜닝(it) 버전이다. 세부 사양은 확인이 필요하다."
   }
  ],
  "new_repos": [
@@ -2052,7 +1961,7 @@
    "title": "wrong-nebula/forma",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "url": "https://github.com/wrong-nebula/forma",
-   "stars": 11077,
+   "stars": 11478,
    "topics": [
     "에이전트",
     "개발도구"
@@ -2065,7 +1974,7 @@
    "title": "openai/mcpfs",
    "desc": "MCP Filesystem Tools",
    "url": "https://github.com/openai/mcpfs",
-   "stars": 2488,
+   "stars": 2620,
    "topics": [
     "에이전트"
    ],
@@ -2077,29 +1986,17 @@
    "title": "luka0x12/Lyra",
    "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipe",
    "url": "https://github.com/luka0x12/Lyra",
-   "stars": 1709,
+   "stars": 1739,
    "topics": [],
    "story_key": "gh:luka0x12/lyra",
    "one_line": "RTX 3060 Ti 한 대로 처음부터 학습한 3억 2600만 파라미터 디코더 전용 Transformer 모델로, 사전학습·SFT·추론 파이프라인을 포함한다."
   },
   {
    "layer": "github",
-   "title": "ibelick/skills",
-   "desc": "Making things with agents.",
-   "url": "https://github.com/ibelick/skills",
-   "stars": 1616,
-   "topics": [
-    "에이전트"
-   ],
-   "story_key": "gh:ibelick/skills",
-   "one_line": "ibelick/skills는 'Making things with agents'라는 설명을 가진 GitHub 저장소로, 에이전트 관련 스킬을 모아 둔 것으로 보이나 구체적인 기능은 설명에 나와 있지 않습니다."
-  },
-  {
-   "layer": "github",
    "title": "okimesem1983/blender-ai-mcp-addon",
    "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI a",
    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-   "stars": 1577,
+   "stars": 1579,
    "topics": [
     "모델릴리스",
     "에이전트",
@@ -2113,7 +2010,7 @@
    "title": "paipiange/uncensored-nsfw-ai-zh",
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1289,
+   "stars": 1295,
    "topics": [],
    "story_key": "gh:paipiange/uncensored-nsfw-ai-zh",
    "one_line": "무검열 NSFW AI 이미지·영상 생성 도구를 모아 소개하는 중국어(간체) 안내 저장소로, 18세 이상 대상 도구 54종과 모델 튜토리얼 8편을 담고 있다."
@@ -2123,7 +2020,7 @@
    "title": "seeARMS/keystone",
    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "url": "https://github.com/seeARMS/keystone",
-   "stars": 1182,
+   "stars": 1213,
    "topics": [],
    "story_key": "gh:seearms/keystone",
    "one_line": "UniFi Protect용 무료 오픈소스 가상 AI 키 및 AI 포트로, 로컬 모델로 자연어 검색과 이벤트 설명, 타사 카메라 감지를 제공하는 도구입니다."
@@ -2133,37 +2030,64 @@
    "title": "MiniMax-AI/MiniMax-M4",
    "desc": "",
    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "stars": 1101,
+   "stars": 1124,
    "topics": [],
    "story_key": "gh:minimax-ai/minimax-m4",
    "one_line": "MiniMax-AI 조직의 MiniMax-M4 저장소로, 저장소 설명이 비어 있어 구체적인 기능은 확인할 수 없다."
   },
   {
    "layer": "github",
-   "title": "NebuSec/ArtexPot",
-   "desc": "Honeypots that hack the hacking agent back",
-   "url": "https://github.com/NebuSec/ArtexPot",
-   "stars": 1009,
+   "title": "xikhar/pixelcore",
+   "desc": "An Agent Skill for making pixel art games and animations",
+   "url": "https://github.com/xikhar/pixelcore",
+   "stars": 961,
    "topics": [
     "에이전트"
    ],
-   "story_key": "gh:nebusec/artexpot",
-   "one_line": "해킹 에이전트를 역으로 공격하는 허니팟을 만드는 보안 도구로, 공격자 자동화 도구에 되돌아가는 대응을 목표로 한다."
+   "story_key": "gh:xikhar/pixelcore",
+   "one_line": "픽셀 아트 게임과 애니메이션을 만들기 위한 에이전트 스킬(Agent Skill)로, AI 에이전트가 픽셀 아트 제작 작업을 수행하도록 돕는 도구입니다."
   },
   {
    "layer": "github",
-   "title": "finiteloop/truss",
-   "desc": "Truss is a programming language designed for agent-written software",
-   "url": "https://github.com/finiteloop/truss",
-   "stars": 856,
+   "title": "DimitriFourny/vibeOS",
+   "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+   "url": "https://github.com/DimitriFourny/vibeOS",
+   "stars": 780,
+   "topics": [
+    "개발도구"
+   ],
+   "story_key": "gh:dimitrifourny/vibeos",
+   "one_line": "Rust로 처음부터 작성한 arm64용 운영체제로, 데스크톱 환경을 포함하며 README에 따르면 LLM이 전부 작성했고 외부 의존성 없이 커널 크기는 739 KiB입니다."
+  },
+  {
+   "layer": "github",
+   "title": "sarvarbekabdupattoyev/dictator-win",
+   "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+   "stars": 757,
    "topics": [
     "에이전트"
    ],
-   "story_key": "gh:finiteloop/truss",
-   "one_line": "에이전트가 작성하는 소프트웨어를 위해 설계된 프로그래밍 언어 Truss입니다."
+   "story_key": "gh:sarvarbekabdupattoyev/dictator-win",
+   "one_line": "Windows PC에서 동작하는 AI 에이전트 도구로, 음성으로 말한 내용을 어떤 앱에든 타이핑해 주며 모델 선택과 텔레그램 연동 규칙을 사용자가 정할 수 있다."
   }
  ],
  "trust_recent": [
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+   "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+   "at": "2026-12-06T21:40",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/6/datasette-apps",
+   "link_keys": [
+    "gh:datasette/datasette-apps",
+    "yt:nOL3aDkAjZg"
+   ],
+   "is_roundup": false,
+   "one_line": "Simon Willison이 2026년 12월 6일 공개한 Datasette Apps 소개 글로, Datasette 안에서 HTML·JavaScript 앱을 만들어 데이터를 조회하는 방법을 다룬다."
+  },
   {
    "layer": "trust",
    "source": "Simon Willison",
@@ -2459,34 +2383,19 @@
    ],
    "is_roundup": false,
    "one_line": "Simon Willison이 Anthropic 구독 할당량 사용률을 주간 진행률 백분율과 비교하기 위해 만든 간단한 도구를 소개하는 2026년 11월 30일 블로그 글이다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-   "at": "2026-11-29T23:58",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Nov/29/lennys-podcast",
-   "link_keys": [
-    "url:lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
-    "yt:izuAcwXLDso"
-   ],
-   "is_roundup": false,
-   "one_line": "Simon Willison이 Lenny's Podcast에 두 번째로 출연해, 코딩 에이전트 확산 이후 소프트웨어 엔지니어링의 변화와 엔지니어의 역할을 논의한 내용을 정리한 글이다."
   }
  ],
  "enriched": true,
- "enriched_at": "2026-12-06 21:09",
+ "enriched_at": "2026-12-07 04:07",
  "enriched_by": "claude-haiku-5-5",
  "enrich_usage": {
-  "calls": 5,
-  "in": 38647,
-  "out": 3115,
+  "calls": 6,
+  "in": 29292,
+  "out": 1702,
   "refusal": 0,
   "fail": 0,
   "model": "claude-haiku-5-5",
-  "items": 4,
-  "cost_usd": 0.00542
+  "items": 3,
+  "cost_usd": 0.00378
  }
 }
