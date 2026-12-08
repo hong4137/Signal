@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08 17:04",
+ "updated": "2026-12-09 01:06",
  "window_days": 3,
  "min_comments": 120,
  "counts": {
   "hn": 17,
   "reddit": 0,
   "hf": 15,
-  "github": 11,
+  "github": 12,
   "trust": 100
  },
  "reddit_mode": "none",
@@ -16,9 +16,9 @@
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "discussion": "https://news.ycombinator.com/item?id=50775641",
-   "points": 1249,
+   "points": 1253,
    "comments": 832,
-   "r": 0.67,
+   "r": 0.66,
    "at": "2026-12-05",
    "topics": [],
    "story_key": "url:anthropic.com/news/joint-statement-cryptography",
@@ -55,12 +55,50 @@
   },
   {
    "layer": "hn",
+   "title": "Local models are good enough now",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "discussion": "https://news.ycombinator.com/item?id=50783316",
+   "points": 637,
+   "comments": 501,
+   "r": 0.79,
+   "at": "2026-12-06",
+   "topics": [],
+   "story_key": "url:potluria.com/blog/local-models-are-good-enough-now",
+   "summary_ko": "HN 댓글은 로컬 모델이 일부 작업에는 충분해졌다는 데 대체로 동의하지만, 클라우드 프런티어 모델을 대체할 수준은 아니라는 반응이 많다. 특히 Qwen 3.8/4 계열의 MoE 모델이 개인 코딩·요약 용도로 쓸 만하다는 경험담이 이어졌고, 반면 경제성(하드웨어 가격, 전기료)과 속도 문제로 대부분 프라이버시 목적 외에는 이득이 적다는 지적이 많았다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "로컬 모델이 클라우드 모델을 대신할 만큼 충분히 좋아졌는가",
+    "consensus": "대다수는 Qwen 계열 로컬 모델이 개인 코딩·요약 등 특정 작업엔 충분하지만, 프런티어 클라우드 모델 대비 품질·속도·비용 면에서 여전히 부족하다고 본다.",
+    "sides": [
+     {
+      "stance": "로컬 모델은 이미 충분히 좋다",
+      "logic": "Qwen 3.8/4 MoE 모델은 로컬에서 실사용 가능한 속도와 품질을 내고, 프라이버시와 통제권 측면에서 이점이 크다.",
+      "share": 45
+     },
+     {
+      "stance": "로컬 모델은 아직 프런티어 대비 부족하다",
+      "logic": "품질·속도·신뢰성이 클라우드 최신 모델에 못 미치고, 하드웨어와 전기 비용을 감안하면 경제성도 떨어진다.",
+      "share": 55
+     }
+    ]
+   },
+   "n_comments_read": 101,
+   "article_read": false,
+   "kr": [],
+   "v": 3,
+   "comments_at": 371,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "NSA weighing restrictions on AI-powered cryptography work",
    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
    "discussion": "https://news.ycombinator.com/item?id=50787397",
-   "points": 475,
+   "points": 477,
    "comments": 498,
-   "r": 1.05,
+   "r": 1.04,
    "at": "2026-12-06",
    "topics": [],
    "story_key": "url:reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
@@ -114,49 +152,11 @@
   },
   {
    "layer": "hn",
-   "title": "Local models are good enough now",
-   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-   "discussion": "https://news.ycombinator.com/item?id=50783316",
-   "points": 630,
-   "comments": 494,
-   "r": 0.78,
-   "at": "2026-12-06",
-   "topics": [],
-   "story_key": "url:potluria.com/blog/local-models-are-good-enough-now",
-   "summary_ko": "HN 댓글은 로컬 모델이 일부 작업에는 충분해졌다는 데 대체로 동의하지만, 클라우드 프런티어 모델을 대체할 수준은 아니라는 반응이 많다. 특히 Qwen 3.8/4 계열의 MoE 모델이 개인 코딩·요약 용도로 쓸 만하다는 경험담이 이어졌고, 반면 경제성(하드웨어 가격, 전기료)과 속도 문제로 대부분 프라이버시 목적 외에는 이득이 적다는 지적이 많았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "로컬 모델이 클라우드 모델을 대신할 만큼 충분히 좋아졌는가",
-    "consensus": "대다수는 Qwen 계열 로컬 모델이 개인 코딩·요약 등 특정 작업엔 충분하지만, 프런티어 클라우드 모델 대비 품질·속도·비용 면에서 여전히 부족하다고 본다.",
-    "sides": [
-     {
-      "stance": "로컬 모델은 이미 충분히 좋다",
-      "logic": "Qwen 3.8/4 MoE 모델은 로컬에서 실사용 가능한 속도와 품질을 내고, 프라이버시와 통제권 측면에서 이점이 크다.",
-      "share": 45
-     },
-     {
-      "stance": "로컬 모델은 아직 프런티어 대비 부족하다",
-      "logic": "품질·속도·신뢰성이 클라우드 최신 모델에 못 미치고, 하드웨어와 전기 비용을 감안하면 경제성도 떨어진다.",
-      "share": 55
-     }
-    ]
-   },
-   "n_comments_read": 101,
-   "article_read": false,
-   "kr": [],
-   "v": 3,
-   "comments_at": 371,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
    "discussion": "https://news.ycombinator.com/item?id=50787332",
-   "points": 750,
-   "comments": 423,
+   "points": 759,
+   "comments": 424,
    "r": 0.56,
    "at": "2026-12-06",
    "topics": [
@@ -181,12 +181,50 @@
   },
   {
    "layer": "hn",
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "discussion": "https://news.ycombinator.com/item?id=50796504",
+   "points": 448,
+   "comments": 400,
+   "r": 0.89,
+   "at": "2026-12-07",
+   "topics": [],
+   "story_key": "hn:50796504",
+   "summary_ko": "댓글에서는 'AI 활용 능력'이 실재하느냐를 두고 대체로 의견이 모이지만, 그 능력의 실체를 두고는 입장이 엇갈린다. 한쪽은 도메인 지식·글쓰기·문제 정의 능력이 결과를 좌우하며 AI 고유의 기술은 금방 익혀지거나 하네스가 흡수해 사라질 것이라고 본다. 다른 쪽은 에이전트 감독·검증 장치·컨텍스트 설계 같은 실제 기술이 있어 같은 도구를 써도 성과 격차가 크다고 반박한다. 다만 '도구 특정 기술은 일시적이다'라는 데에는 양측 대부분이 동의한다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI 활용 능력이 결과 품질을 가르는 독립적 기술인가, 도메인 지식과 소통 능력으로 환원되는가",
+    "consensus": "댓글 대다수는 도메인 지식과 명확한 요구 정의가 핵심이며, 특정 도구의 워크플로 기술은 모델이 발전하면서 빠르게 무의미해진다는 데 대체로 동의한다.",
+    "sides": [
+     {
+      "stance": "AI 고유 기술은 실재하며 격차가 크다",
+      "logic": "에이전트 감독, 검증 장치 설정, 컨텍스트 큐레이션, 모델 한계 인식 등은 경험으로 쌓이는 실제 기술이며 같은 도구에서도 결과 차이를 만든다.",
+      "share": 45
+     },
+     {
+      "stance": "AI 고유 기술은 미미하며 도메인 지식과 소통이 본질이다",
+      "logic": "좋은 결과는 문제를 명확히 정의하고 결과물의 오류를 알아채는 도메인 지식과 글쓰기 능력에서 나오며, 워크플로 기술은 하네스가 흡수해 곧 사라진다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 101,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 400,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "LLM UI smells and how to avoid them",
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "discussion": "https://news.ycombinator.com/item?id=50783703",
-   "points": 1107,
-   "comments": 350,
-   "r": 0.32,
+   "points": 1125,
+   "comments": 354,
+   "r": 0.31,
    "at": "2026-12-06",
    "topics": [
     "모델릴리스"
@@ -233,8 +271,8 @@
    "title": "Making open-source models reliable research assistants for mathematicians",
    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
    "discussion": "https://news.ycombinator.com/item?id=50784883",
-   "points": 975,
-   "comments": 341,
+   "points": 977,
+   "comments": 345,
    "r": 0.35,
    "at": "2026-12-06",
    "topics": [],
@@ -311,50 +349,12 @@
   },
   {
    "layer": "hn",
-   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-   "url": "https://news.ycombinator.com/item?id=50796504",
-   "discussion": "https://news.ycombinator.com/item?id=50796504",
-   "points": 310,
-   "comments": 279,
-   "r": 0.9,
-   "at": "2026-12-07",
-   "topics": [],
-   "story_key": "hn:50796504",
-   "summary_ko": "댓글에서는 AI 활용 능력이 실재하는지를 두고 대체로 '기술보다 도메인 지식과 모델 성능이 결과를 좌우한다'는 쪽에 공감하는 반응이 많았다. 다만 '무엇이 가능한지 알고 계속 밀어붙이는 능력', '명확한 스펙과 범위 설정', '에이전트 행동 패턴을 읽고 가드레일을 두는 능력' 등을 AI 스킬로 꼽는 목소리도 적지 않았고, 워크플로 자체의 효과는 모델이 발전하면서 금방 흡수돼 사라진다는 의견이 이를 뒷받침했다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "AI 활용 능력이 결과물 품질을 실질적으로 좌우하는 별도의 스킬인가, 아니면 도메인 지식과 모델 성능으로 대부분 설명되는가",
-    "consensus": "댓글 전반은 도메인 지식과 모델 성능이 품질을 주로 결정하며, 특정 워크플로나 도구 숙련은 빠르게 무의미해진다는 쪽에 기울어 있다.",
-    "sides": [
-     {
-      "stance": "AI 스킬은 실재하며 중요하다",
-      "logic": "무엇이 가능한지 알고 과감히 시도하는 능력, 작업 범위와 제약을 명확히 설정하는 능력, 에이전트의 실수 패턴을 읽고 가드레일을 두는 능력은 결과 차이를 만든다.",
-      "share": 35
-     },
-     {
-      "stance": "AI 스킬은 얕고 곧 사라진다",
-      "logic": "워크플로와 프롬프트 기법은 모델이 발전하면 흡수되거나 무용해지며, 실질적 차이는 도메인 전문성과 글쓰기·사고력에서 나온다.",
-      "share": 55
-     }
-    ]
-   },
-   "n_comments_read": 101,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 182,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Data centers in space don't work",
    "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
    "discussion": "https://news.ycombinator.com/item?id=50789257",
-   "points": 131,
-   "comments": 228,
-   "r": 1.74,
+   "points": 132,
+   "comments": 233,
+   "r": 1.77,
    "at": "2026-12-07",
    "topics": [
     "인프라·칩"
@@ -381,9 +381,9 @@
    "title": "The bitter lesson for agent memory",
    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
    "discussion": "https://news.ycombinator.com/item?id=50779419",
-   "points": 699,
-   "comments": 206,
-   "r": 0.29,
+   "points": 702,
+   "comments": 208,
+   "r": 0.3,
    "at": "2026-12-06",
    "topics": [
     "에이전트"
@@ -410,7 +410,7 @@
    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
    "discussion": "https://news.ycombinator.com/item?id=50784182",
-   "points": 359,
+   "points": 363,
    "comments": 199,
    "r": 0.55,
    "at": "2026-12-06",
@@ -445,62 +445,12 @@
   },
   {
    "layer": "hn",
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "url": "https://mistral.ai/products/vibe/",
-   "discussion": "https://news.ycombinator.com/item?id=50774578",
-   "points": 487,
-   "comments": 169,
-   "r": 0.35,
-   "at": "2026-12-05",
-   "topics": [
-    "모델릴리스",
-    "에이전트"
-   ],
-   "story_key": "url:mistral.ai/products/vibe",
-   "summary_ko": "HN 댓글은 미스트랄의 Vibe 출시보다 모델 성능과 가성비에 더 집중했다. 일상 개발에는 충분하고 유럽 기반이라 쓸 만하다는 쪽과, 최신 프론티어 모델에 한참 뒤처진다는 쪽이 맞섰다. 'Le Chat'이 Vibe로 바뀐 리브랜딩 혼란과 Linux 미지원, 서드파티 하네스 제한에 대한 불만도 함께 나왔다.",
-   "is_event": true,
-   "kr_query": "미스트랄 바이브 출시 코딩 에이전트",
-   "debate": {
-    "split": true,
-    "axis": "미스트랄 모델이 프론티어 모델과 실사용에서 충분히 경쟁력이 있는가",
-    "consensus": "댓글 대다수는 미스트랄 모델이 최상위 모델보다는 떨어지지만 일상 코딩에는 쓸 만하고 가성비가 좋다고 본다. 리브랜딩 혼란과 제품 페이지의 모호함, 하네스 정책에 대한 불만도 적지 않다.",
-    "sides": [
-     {
-      "stance": "프론티어와 근접하거나 일상 작업엔 충분하다",
-      "logic": "일반 개발 작업엔 최상위 모델이 필요 없고, 저렴한 요금과 유럽 데이터 주권 측면의 이점이 크다고 본다.",
-      "share": 65
-     },
-     {
-      "stance": "여전히 프론티어 모델에 한참 뒤처진다",
-      "logic": "최신 모델 대비 1~2년 격차가 있고, 과하게 자기 판단으로 구현을 밀어붙이는 등 실사용 품질이 부족하다고 본다.",
-      "share": 35
-     }
-    ]
-   },
-   "n_comments_read": 46,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "미스트랄, '바이브' 통해 원격 에이전트·미스트랄 미디엄 3.5 출시",
-     "u": "https://www.aitimes.com/news/articleView.html?idxno=210097",
-     "d": "Tue, 05 May 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 121,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
    "url": "https://twitter.com/game00dev/status/2129709935953076495",
    "discussion": "https://news.ycombinator.com/item?id=50788769",
-   "points": 585,
-   "comments": 163,
-   "r": 0.28,
+   "points": 598,
+   "comments": 164,
+   "r": 0.27,
    "at": "2026-12-06",
    "topics": [
     "모델릴리스"
@@ -538,9 +488,9 @@
    "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
    "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
    "discussion": "https://news.ycombinator.com/item?id=50788570",
-   "points": 307,
-   "comments": 133,
-   "r": 0.43,
+   "points": 310,
+   "comments": 138,
+   "r": 0.45,
    "at": "2026-12-06",
    "topics": [
     "모델릴리스"
@@ -578,9 +528,9 @@
    "title": "The Flattening of Culture Enters the A.I. Era",
    "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
    "discussion": "https://news.ycombinator.com/item?id=50795092",
-   "points": 161,
-   "comments": 129,
-   "r": 0.8,
+   "points": 168,
+   "comments": 138,
+   "r": 0.82,
    "at": "2026-12-07",
    "topics": [],
    "story_key": "url:newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
@@ -616,8 +566,8 @@
    "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
    "url": "https://www.cnas.org/publications/reports/sovereign-agents",
    "discussion": "https://news.ycombinator.com/item?id=50790538",
-   "points": 151,
-   "comments": 125,
+   "points": 156,
+   "comments": 129,
    "r": 0.83,
    "at": "2026-12-07",
    "topics": [
@@ -654,6 +604,46 @@
    "kr": [],
    "v": 3,
    "comments_at": 123,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Local LLM Development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "discussion": "https://news.ycombinator.com/item?id=50806994",
+   "points": 84,
+   "comments": 129,
+   "r": 1.54,
+   "at": "2026-12-08",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:blog.klabbet.com/2026/12/07/local-llm-development-is-here",
+   "summary_ko": "원문은 로컬 모델 Qwen4 35B A3B가 유료 프런티어 모델(GPT)을 대체할 수 있는지 벤치마크한 글이고, 댓글은 이를 두고 로컬 모델이 실무에 충분하다는 쪽과 프런티어 모델이 여전히 필요하다는 쪽이 맞섰다. 많은 댓글이 로컬 모델은 요구사항을 세세히 명시하고 가드레일을 갖춘 워크플로에서만 쓸 만하다고 봤고, 프라이버시와 비용 측면의 이점에 공감하는 목소리도 많았다. 다만 구독료가 $100~200 수준이라 로컬 전환 이득이 작다는 반론과, 원문 필자가 로컬을 택한 이유 자체를 의심하는 댓글도 적지 않았다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "로컬 LLM이 실무 코딩에서 프런티어 모델을 대체할 만큼 충분한가",
+    "consensus": "로컬 모델은 요구사항을 세세히 명시하고 검증 장치를 갖춘 상황에서만 실용적이라는 데 대체로 의견이 모여 있다.",
+    "sides": [
+     {
+      "stance": "로컬 모델로 충분하며 프라이버시·자율성 가치가 크다",
+      "logic": "Qwen 계열이 일상 개발에 쓸 만해졌고, 코드·데이터 보호와 공급자 종속 회피라는 이점이 비용 차이보다 크다는 주장이다.",
+      "share": 45
+     },
+     {
+      "stance": "프런티어 모델이 여전히 필요하고 로컬은 장난감 수준이다",
+      "logic": "로컬 모델은 추측 능력과 복잡한 작업에서 크게 뒤지며, 구독료가 싸고 실수 수정 비용이 더 크므로 유료 모델이 경제적이라는 주장이다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 59,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 129,
    "model": "claude-haiku-5-5"
   },
   {
@@ -703,9 +693,9 @@
    "title": "Data centers in space don't work",
    "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
    "discussion": "https://news.ycombinator.com/item?id=50789257",
-   "points": 131,
-   "comments": 228,
-   "r": 1.74,
+   "points": 132,
+   "comments": 233,
+   "r": 1.77,
    "at": "2026-12-07",
    "topics": [
     "인프라·칩"
@@ -729,12 +719,52 @@
   },
   {
    "layer": "hn",
+   "title": "Local LLM Development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "discussion": "https://news.ycombinator.com/item?id=50806994",
+   "points": 84,
+   "comments": 129,
+   "r": 1.54,
+   "at": "2026-12-08",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:blog.klabbet.com/2026/12/07/local-llm-development-is-here",
+   "summary_ko": "원문은 로컬 모델 Qwen4 35B A3B가 유료 프런티어 모델(GPT)을 대체할 수 있는지 벤치마크한 글이고, 댓글은 이를 두고 로컬 모델이 실무에 충분하다는 쪽과 프런티어 모델이 여전히 필요하다는 쪽이 맞섰다. 많은 댓글이 로컬 모델은 요구사항을 세세히 명시하고 가드레일을 갖춘 워크플로에서만 쓸 만하다고 봤고, 프라이버시와 비용 측면의 이점에 공감하는 목소리도 많았다. 다만 구독료가 $100~200 수준이라 로컬 전환 이득이 작다는 반론과, 원문 필자가 로컬을 택한 이유 자체를 의심하는 댓글도 적지 않았다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "로컬 LLM이 실무 코딩에서 프런티어 모델을 대체할 만큼 충분한가",
+    "consensus": "로컬 모델은 요구사항을 세세히 명시하고 검증 장치를 갖춘 상황에서만 실용적이라는 데 대체로 의견이 모여 있다.",
+    "sides": [
+     {
+      "stance": "로컬 모델로 충분하며 프라이버시·자율성 가치가 크다",
+      "logic": "Qwen 계열이 일상 개발에 쓸 만해졌고, 코드·데이터 보호와 공급자 종속 회피라는 이점이 비용 차이보다 크다는 주장이다.",
+      "share": 45
+     },
+     {
+      "stance": "프런티어 모델이 여전히 필요하고 로컬은 장난감 수준이다",
+      "logic": "로컬 모델은 추측 능력과 복잡한 작업에서 크게 뒤지며, 구독료가 싸고 실수 수정 비용이 더 크므로 유료 모델이 경제적이라는 주장이다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 59,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 129,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "NSA weighing restrictions on AI-powered cryptography work",
    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
    "discussion": "https://news.ycombinator.com/item?id=50787397",
-   "points": 475,
+   "points": 477,
    "comments": 498,
-   "r": 1.05,
+   "r": 1.04,
    "at": "2026-12-06",
    "topics": [],
    "story_key": "url:reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
@@ -791,29 +821,29 @@
    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "url": "https://news.ycombinator.com/item?id=50796504",
    "discussion": "https://news.ycombinator.com/item?id=50796504",
-   "points": 310,
-   "comments": 279,
-   "r": 0.9,
+   "points": 448,
+   "comments": 400,
+   "r": 0.89,
    "at": "2026-12-07",
    "topics": [],
    "story_key": "hn:50796504",
-   "summary_ko": "댓글에서는 AI 활용 능력이 실재하는지를 두고 대체로 '기술보다 도메인 지식과 모델 성능이 결과를 좌우한다'는 쪽에 공감하는 반응이 많았다. 다만 '무엇이 가능한지 알고 계속 밀어붙이는 능력', '명확한 스펙과 범위 설정', '에이전트 행동 패턴을 읽고 가드레일을 두는 능력' 등을 AI 스킬로 꼽는 목소리도 적지 않았고, 워크플로 자체의 효과는 모델이 발전하면서 금방 흡수돼 사라진다는 의견이 이를 뒷받침했다.",
+   "summary_ko": "댓글에서는 'AI 활용 능력'이 실재하느냐를 두고 대체로 의견이 모이지만, 그 능력의 실체를 두고는 입장이 엇갈린다. 한쪽은 도메인 지식·글쓰기·문제 정의 능력이 결과를 좌우하며 AI 고유의 기술은 금방 익혀지거나 하네스가 흡수해 사라질 것이라고 본다. 다른 쪽은 에이전트 감독·검증 장치·컨텍스트 설계 같은 실제 기술이 있어 같은 도구를 써도 성과 격차가 크다고 반박한다. 다만 '도구 특정 기술은 일시적이다'라는 데에는 양측 대부분이 동의한다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "AI 활용 능력이 결과물 품질을 실질적으로 좌우하는 별도의 스킬인가, 아니면 도메인 지식과 모델 성능으로 대부분 설명되는가",
-    "consensus": "댓글 전반은 도메인 지식과 모델 성능이 품질을 주로 결정하며, 특정 워크플로나 도구 숙련은 빠르게 무의미해진다는 쪽에 기울어 있다.",
+    "axis": "AI 활용 능력이 결과 품질을 가르는 독립적 기술인가, 도메인 지식과 소통 능력으로 환원되는가",
+    "consensus": "댓글 대다수는 도메인 지식과 명확한 요구 정의가 핵심이며, 특정 도구의 워크플로 기술은 모델이 발전하면서 빠르게 무의미해진다는 데 대체로 동의한다.",
     "sides": [
      {
-      "stance": "AI 스킬은 실재하며 중요하다",
-      "logic": "무엇이 가능한지 알고 과감히 시도하는 능력, 작업 범위와 제약을 명확히 설정하는 능력, 에이전트의 실수 패턴을 읽고 가드레일을 두는 능력은 결과 차이를 만든다.",
-      "share": 35
+      "stance": "AI 고유 기술은 실재하며 격차가 크다",
+      "logic": "에이전트 감독, 검증 장치 설정, 컨텍스트 큐레이션, 모델 한계 인식 등은 경험으로 쌓이는 실제 기술이며 같은 도구에서도 결과 차이를 만든다.",
+      "share": 45
      },
      {
-      "stance": "AI 스킬은 얕고 곧 사라진다",
-      "logic": "워크플로와 프롬프트 기법은 모델이 발전하면 흡수되거나 무용해지며, 실질적 차이는 도메인 전문성과 글쓰기·사고력에서 나온다.",
-      "share": 55
+      "stance": "AI 고유 기술은 미미하며 도메인 지식과 소통이 본질이다",
+      "logic": "좋은 결과는 문제를 명확히 정의하고 결과물의 오류를 알아채는 도메인 지식과 글쓰기 능력에서 나오며, 워크플로 기술은 하네스가 흡수해 곧 사라진다.",
+      "share": 40
      }
     ]
    },
@@ -821,7 +851,7 @@
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 182,
+   "comments_at": 400,
    "model": "claude-haiku-5-5"
   },
   {
@@ -829,8 +859,8 @@
    "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
    "url": "https://www.cnas.org/publications/reports/sovereign-agents",
    "discussion": "https://news.ycombinator.com/item?id=50790538",
-   "points": 151,
-   "comments": 125,
+   "points": 156,
+   "comments": 129,
    "r": 0.83,
    "at": "2026-12-07",
    "topics": [
@@ -874,9 +904,9 @@
    "title": "The Flattening of Culture Enters the A.I. Era",
    "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
    "discussion": "https://news.ycombinator.com/item?id=50795092",
-   "points": 161,
-   "comments": 129,
-   "r": 0.8,
+   "points": 168,
+   "comments": 138,
+   "r": 0.82,
    "at": "2026-12-07",
    "topics": [],
    "story_key": "url:newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
@@ -912,9 +942,9 @@
    "title": "Local models are good enough now",
    "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
    "discussion": "https://news.ycombinator.com/item?id=50783316",
-   "points": 630,
-   "comments": 494,
-   "r": 0.78,
+   "points": 637,
+   "comments": 501,
+   "r": 0.79,
    "at": "2026-12-06",
    "topics": [],
    "story_key": "url:potluria.com/blog/local-models-are-good-enough-now",
@@ -988,9 +1018,9 @@
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "discussion": "https://news.ycombinator.com/item?id=50775641",
-   "points": 1249,
+   "points": 1253,
    "comments": 832,
-   "r": 0.67,
+   "r": 0.66,
    "at": "2026-12-05",
    "topics": [],
    "story_key": "url:anthropic.com/news/joint-statement-cryptography",
@@ -1030,8 +1060,8 @@
    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
    "discussion": "https://news.ycombinator.com/item?id=50787332",
-   "points": 750,
-   "comments": 423,
+   "points": 759,
+   "comments": 424,
    "r": 0.56,
    "at": "2026-12-06",
    "topics": [
@@ -1059,7 +1089,7 @@
    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
    "discussion": "https://news.ycombinator.com/item?id=50784182",
-   "points": 359,
+   "points": 363,
    "comments": 199,
    "r": 0.55,
    "at": "2026-12-06",
@@ -1097,9 +1127,9 @@
    "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
    "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
    "discussion": "https://news.ycombinator.com/item?id=50788570",
-   "points": 307,
-   "comments": 133,
-   "r": 0.43,
+   "points": 310,
+   "comments": 138,
+   "r": 0.45,
    "at": "2026-12-06",
    "topics": [
     "모델릴리스"
@@ -1177,8 +1207,8 @@
    "title": "Making open-source models reliable research assistants for mathematicians",
    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
    "discussion": "https://news.ycombinator.com/item?id=50784883",
-   "points": 975,
-   "comments": 341,
+   "points": 977,
+   "comments": 345,
    "r": 0.35,
    "at": "2026-12-06",
    "topics": [],
@@ -1217,62 +1247,12 @@
   },
   {
    "layer": "hn",
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "url": "https://mistral.ai/products/vibe/",
-   "discussion": "https://news.ycombinator.com/item?id=50774578",
-   "points": 487,
-   "comments": 169,
-   "r": 0.35,
-   "at": "2026-12-05",
-   "topics": [
-    "모델릴리스",
-    "에이전트"
-   ],
-   "story_key": "url:mistral.ai/products/vibe",
-   "summary_ko": "HN 댓글은 미스트랄의 Vibe 출시보다 모델 성능과 가성비에 더 집중했다. 일상 개발에는 충분하고 유럽 기반이라 쓸 만하다는 쪽과, 최신 프론티어 모델에 한참 뒤처진다는 쪽이 맞섰다. 'Le Chat'이 Vibe로 바뀐 리브랜딩 혼란과 Linux 미지원, 서드파티 하네스 제한에 대한 불만도 함께 나왔다.",
-   "is_event": true,
-   "kr_query": "미스트랄 바이브 출시 코딩 에이전트",
-   "debate": {
-    "split": true,
-    "axis": "미스트랄 모델이 프론티어 모델과 실사용에서 충분히 경쟁력이 있는가",
-    "consensus": "댓글 대다수는 미스트랄 모델이 최상위 모델보다는 떨어지지만 일상 코딩에는 쓸 만하고 가성비가 좋다고 본다. 리브랜딩 혼란과 제품 페이지의 모호함, 하네스 정책에 대한 불만도 적지 않다.",
-    "sides": [
-     {
-      "stance": "프론티어와 근접하거나 일상 작업엔 충분하다",
-      "logic": "일반 개발 작업엔 최상위 모델이 필요 없고, 저렴한 요금과 유럽 데이터 주권 측면의 이점이 크다고 본다.",
-      "share": 65
-     },
-     {
-      "stance": "여전히 프론티어 모델에 한참 뒤처진다",
-      "logic": "최신 모델 대비 1~2년 격차가 있고, 과하게 자기 판단으로 구현을 밀어붙이는 등 실사용 품질이 부족하다고 본다.",
-      "share": 35
-     }
-    ]
-   },
-   "n_comments_read": 46,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "미스트랄, '바이브' 통해 원격 에이전트·미스트랄 미디엄 3.5 출시",
-     "u": "https://www.aitimes.com/news/articleView.html?idxno=210097",
-     "d": "Tue, 05 May 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 121,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "LLM UI smells and how to avoid them",
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "discussion": "https://news.ycombinator.com/item?id=50783703",
-   "points": 1107,
-   "comments": 350,
-   "r": 0.32,
+   "points": 1125,
+   "comments": 354,
+   "r": 0.31,
    "at": "2026-12-06",
    "topics": [
     "모델릴리스"
@@ -1319,9 +1299,9 @@
    "title": "The bitter lesson for agent memory",
    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
    "discussion": "https://news.ycombinator.com/item?id=50779419",
-   "points": 699,
-   "comments": 206,
-   "r": 0.29,
+   "points": 702,
+   "comments": 208,
+   "r": 0.3,
    "at": "2026-12-06",
    "topics": [
     "에이전트"
@@ -1348,9 +1328,9 @@
    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
    "url": "https://twitter.com/game00dev/status/2129709935953076495",
    "discussion": "https://news.ycombinator.com/item?id=50788769",
-   "points": 585,
-   "comments": 163,
-   "r": 0.28,
+   "points": 598,
+   "comments": 164,
+   "r": 0.27,
    "at": "2026-12-06",
    "topics": [
     "모델릴리스"
@@ -1391,9 +1371,9 @@
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "discussion": "https://news.ycombinator.com/item?id=50775641",
-   "points": 1249,
+   "points": 1253,
    "comments": 832,
-   "r": 0.67,
+   "r": 0.66,
    "at": "2026-12-05",
    "topics": [],
    "story_key": "url:anthropic.com/news/joint-statement-cryptography",
@@ -1433,9 +1413,9 @@
    "title": "NSA weighing restrictions on AI-powered cryptography work",
    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
    "discussion": "https://news.ycombinator.com/item?id=50787397",
-   "points": 475,
+   "points": 477,
    "comments": 498,
-   "r": 1.05,
+   "r": 1.04,
    "at": "2026-12-06",
    "topics": [],
    "story_key": "url:reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
@@ -1492,9 +1472,9 @@
    "title": "LLM UI smells and how to avoid them",
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "discussion": "https://news.ycombinator.com/item?id=50783703",
-   "points": 1107,
-   "comments": 350,
-   "r": 0.32,
+   "points": 1125,
+   "comments": 354,
+   "r": 0.31,
    "at": "2026-12-06",
    "topics": [
     "모델릴리스"
@@ -1542,9 +1522,9 @@
    "layer": "hf",
    "title": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "trending": 5642,
-   "likes": 6614,
-   "downloads": 133411,
+   "trending": 5789,
+   "likes": 6770,
+   "downloads": 155467,
    "topics": [
     "모델릴리스"
    ],
@@ -1555,9 +1535,9 @@
    "layer": "hf",
    "title": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-   "trending": 2149,
-   "likes": 2536,
-   "downloads": 14430809,
+   "trending": 2227,
+   "likes": 2595,
+   "downloads": 17046819,
    "topics": [
     "모델릴리스"
    ],
@@ -1568,9 +1548,9 @@
    "layer": "hf",
    "title": "Amazon-FMR/Ergo",
    "url": "https://huggingface.co/Amazon-FMR/Ergo",
-   "trending": 2077,
-   "likes": 2689,
-   "downloads": 27306,
+   "trending": 2097,
+   "likes": 2678,
+   "downloads": 31798,
    "topics": [
     "모델릴리스"
    ],
@@ -1579,24 +1559,11 @@
   },
   {
    "layer": "hf",
-   "title": "baidu/Unlimited-SVG",
-   "url": "https://huggingface.co/baidu/Unlimited-SVG",
-   "trending": 845,
-   "likes": 2755,
-   "downloads": 28491,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:baidu/unlimited-svg",
-   "one_line": "바이두가 공개한 Hugging Face 모델로, 다양한 SVG 벡터 그래픽 생성을 목표로 하는 모델입니다. 세부 크기와 구조는 확인이 필요합니다."
-  },
-  {
-   "layer": "hf",
    "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "trending": 722,
-   "likes": 1502,
-   "downloads": 3389710,
+   "trending": 766,
+   "likes": 1560,
+   "downloads": 4287411,
    "topics": [
     "모델릴리스"
    ],
@@ -1607,9 +1574,9 @@
    "layer": "hf",
    "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "trending": 675,
-   "likes": 903,
-   "downloads": 491350,
+   "trending": 739,
+   "likes": 936,
+   "downloads": 951905,
    "topics": [
     "모델릴리스"
    ],
@@ -1618,11 +1585,37 @@
   },
   {
    "layer": "hf",
+   "title": "baidu/Unlimited-SVG",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "trending": 696,
+   "likes": 2755,
+   "downloads": 30993,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:baidu/unlimited-svg",
+   "one_line": "바이두가 공개한 Hugging Face 모델로, 다양한 SVG 벡터 그래픽 생성을 목표로 하는 모델입니다. 세부 크기와 구조는 확인이 필요합니다."
+  },
+  {
+   "layer": "hf",
+   "title": "thinkingmachines/Inkling-2-Mini",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "trending": 473,
+   "likes": 4073,
+   "downloads": 382728,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:thinkingmachines/inkling-2-mini",
+   "one_line": "thinkingmachines가 올린 Inkling-2 소형(Mini) 모델로 표기되어 있으나, 세부 사양은 확인되지 않습니다."
+  },
+  {
+   "layer": "hf",
    "title": "google/cellgemma-e4b",
    "url": "https://huggingface.co/google/cellgemma-e4b",
-   "trending": 455,
-   "likes": 722,
-   "downloads": 16530,
+   "trending": 464,
+   "likes": 702,
+   "downloads": 18170,
    "topics": [
     "모델릴리스"
    ],
@@ -1633,9 +1626,9 @@
    "layer": "hf",
    "title": "CohereLabs/cohere-transcribe-2.0",
    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-   "trending": 271,
-   "likes": 308,
-   "downloads": 10,
+   "trending": 355,
+   "likes": 393,
+   "downloads": 3334,
    "topics": [
     "모델릴리스"
    ],
@@ -1646,27 +1639,14 @@
    "layer": "hf",
    "title": "openbmb/MiniCPM5-15B-A2.5B",
    "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-   "trending": 256,
-   "likes": 997,
-   "downloads": 16940,
+   "trending": 263,
+   "likes": 984,
+   "downloads": 22164,
    "topics": [
     "모델릴리스"
    ],
    "story_key": "hf:openbmb/minicpm5-15b-a2.5b",
    "one_line": "OpenBMB가 공개한 약 15B 파라미터급 경량 언어 모델로, 범용 텍스트 생성과 대화에 쓰이는 MiniCPM 계열 모델입니다."
-  },
-  {
-   "layer": "hf",
-   "title": "thinkingmachines/Inkling-2-Mini",
-   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "trending": 256,
-   "likes": 4616,
-   "downloads": 368402,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:thinkingmachines/inkling-2-mini",
-   "one_line": "thinkingmachines가 올린 Inkling-2 소형(Mini) 모델로 표기되어 있으나, 세부 사양은 확인되지 않습니다."
   }
  ],
  "new_repos": [
@@ -1675,7 +1655,7 @@
    "title": "wrong-nebula/sculta",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "url": "https://github.com/wrong-nebula/sculta",
-   "stars": 13186,
+   "stars": 13596,
    "topics": [
     "에이전트",
     "개발도구"
@@ -1688,7 +1668,7 @@
    "title": "MiniMax-AI/MFlashKV",
    "desc": "",
    "url": "https://github.com/MiniMax-AI/MFlashKV",
-   "stars": 1976,
+   "stars": 2236,
    "topics": [],
    "story_key": "gh:minimax-ai/mflashkv",
    "one_line": "MiniMax-AI가 공개한 저장소로, 저장소 설명이 제공되지 않아 정확한 기능은 확인할 수 없습니다."
@@ -1698,7 +1678,7 @@
    "title": "luka0x12/Lyra",
    "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipe",
    "url": "https://github.com/luka0x12/Lyra",
-   "stars": 1843,
+   "stars": 1863,
    "topics": [],
    "story_key": "gh:luka0x12/lyra",
    "one_line": "RTX 3060 Ti 한 대로 처음부터 학습한 3억 2600만 파라미터 디코더 전용 Transformer 모델로, 사전학습·SFT·추론 파이프라인을 포함한다."
@@ -1708,7 +1688,7 @@
    "title": "xikhar/pixelcore",
    "desc": "An Agent Skill for making pixel art games and animations",
    "url": "https://github.com/xikhar/pixelcore",
-   "stars": 1650,
+   "stars": 1855,
    "topics": [
     "에이전트"
    ],
@@ -1717,20 +1697,10 @@
   },
   {
    "layer": "github",
-   "title": "MiniMax-AI/MiniMax-M4",
-   "desc": "",
-   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "stars": 1205,
-   "topics": [],
-   "story_key": "gh:minimax-ai/minimax-m4",
-   "one_line": "MiniMax-AI 조직의 MiniMax-M4 저장소로, 저장소 설명이 비어 있어 구체적인 기능은 확인할 수 없다."
-  },
-  {
-   "layer": "github",
    "title": "atomsprout/vphone-windows",
    "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
    "url": "https://github.com/atomsprout/vphone-windows",
-   "stars": 1110,
+   "stars": 1226,
    "topics": [
     "인프라·칩"
    ],
@@ -1739,10 +1709,20 @@
   },
   {
    "layer": "github",
+   "title": "MiniMax-AI/MiniMax-M4",
+   "desc": "",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "stars": 1221,
+   "topics": [],
+   "story_key": "gh:minimax-ai/minimax-m4",
+   "one_line": "MiniMax-AI 조직의 MiniMax-M4 저장소로, 저장소 설명이 비어 있어 구체적인 기능은 확인할 수 없다."
+  },
+  {
+   "layer": "github",
    "title": "datawhalechina/how-agentic",
    "desc": "📚 《从零开始设计智能体》",
    "url": "https://github.com/datawhalechina/how-agentic",
-   "stars": 1019,
+   "stars": 1154,
    "topics": [
     "에이전트"
    ],
@@ -1751,10 +1731,22 @@
   },
   {
    "layer": "github",
+   "title": "sai2fast/zword",
+   "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "url": "https://github.com/sai2fast/zword",
+   "stars": 1009,
+   "topics": [
+    "에이전트"
+   ],
+   "story_key": "gh:sai2fast/zword",
+   "one_line": "AI 에이전트를 위해 만든 리버스 엔지니어링 엔진으로, 바이너리 전체를 빠르게 디컴파일하고 답변마다 원본 바이트를 근거로 제시하는 도구입니다."
+  },
+  {
+   "layer": "github",
    "title": "DimitriFourny/vibeOS",
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
    "url": "https://github.com/DimitriFourny/vibeOS",
-   "stars": 877,
+   "stars": 892,
    "topics": [
     "개발도구"
    ],
@@ -1763,22 +1755,10 @@
   },
   {
    "layer": "github",
-   "title": "sarvarbekabdupattoyev/dictator-win",
-   "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an inte",
-   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-   "stars": 819,
-   "topics": [
-    "에이전트"
-   ],
-   "story_key": "gh:sarvarbekabdupattoyev/dictator-win",
-   "one_line": "Windows PC에서 동작하는 AI 에이전트 도구로, 음성으로 말한 내용을 어떤 앱에든 타이핑해 주며 모델 선택과 텔레그램 연동 규칙을 사용자가 정할 수 있다."
-  },
-  {
-   "layer": "github",
    "title": "nvdriver/nvdriver-windows",
    "desc": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
    "url": "https://github.com/nvdriver/nvdriver-windows",
-   "stars": 798,
+   "stars": 860,
    "topics": [
     "인프라·칩",
     "개발도구"
@@ -2123,16 +2103,16 @@
   }
  ],
  "enriched": true,
- "enriched_at": "2026-12-08 08:05",
+ "enriched_at": "2026-12-08 16:07",
  "enriched_by": "claude-haiku-5-5",
  "enrich_usage": {
-  "calls": 1,
-  "in": 414,
-  "out": 105,
+  "calls": 3,
+  "in": 26236,
+  "out": 1736,
   "refusal": 0,
   "fail": 0,
   "model": "claude-haiku-5-5",
-  "items": 0,
-  "cost_usd": 9e-05
+  "items": 2,
+  "cost_usd": 0.00349
  }
 }
