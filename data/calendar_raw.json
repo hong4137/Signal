@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T06:25:01+09:00",
+ "generated_at": "2026-12-10T02:15:44+09:00",
  "window": {
-  "from": "2026-12-09",
-  "to": "2026-12-21"
+  "from": "2026-12-10",
+  "to": "2026-12-22"
  },
  "sources": {
   "FRED": {
@@ -11,7 +11,7 @@
   },
   "Finnhub": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "DART": {
    "ok": true,
@@ -19,21 +19,21 @@
   },
   "네이버뉴스": {
    "ok": true,
-   "count": 275,
+   "count": 268,
    "per_query": {
-    "nv-nextweek": 9,
-    "nv-thisweek": 21,
+    "nv-nextweek": 10,
+    "nv-thisweek": 19,
     "nv-weekly": 1,
     "nv-ir": 30,
     "nv-bok": 2,
     "nv-stats": 0,
     "nv-export": 30,
     "nv-policy": 30,
-    "nv-ipo": 28,
+    "nv-ipo": 30,
     "nv-us": 30,
     "nv-fomc": 30,
     "nv-event": 30,
-    "nv-devconf": 21,
+    "nv-devconf": 13,
     "nv-keynote": 11,
     "nv-unpacked": 2
    }
@@ -88,18 +88,6 @@
    "importance": 5,
    "detail": "FOMC December 8-9* (마지막 날 14:00 ET 성명)",
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-  },
-  {
-   "src": "Finnhub",
-   "kind": "event",
-   "date": "2026-12-10",
-   "time": "06:05",
-   "region": "US",
-   "title": "브로드컴 4분기 실적",
-   "importance": 4,
-   "detail": "AVGO · 장 마감 후 · EPS 예상 3.89달러 · 매출 예상 355.9억달러",
-   "consensus": "EPS 예상 3.89달러 · 매출 예상 355.9억달러",
-   "url": "https://finnhub.io/"
   },
   {
    "src": "FRED",
@@ -216,6 +204,17 @@
  ],
  "filings": [],
  "news": [
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-nextweek",
+   "date": null,
+   "published": "2026-12-09 21:23",
+   "region": "KR",
+   "title": "SK하이닉스 '자사주 방파제' 곧 사라진다…“개미들, 누가 주가 받치나...",
+   "detail": "다음주 15일쯤 매입 물량 소진 전망 외국인 매도 받아낸 ‘핵심 주체’ 사라져 SK하이닉스의 약 20조원... 빠른 일정이다. 다만 실제 종료 시점은 주가와 매입 집행 속도에 따라 달라질 수 있다. 문제는 국내 증시의...",
+   "url": "https://www.etnews.com/20261209000527"
+  },
   {
    "src": "네이버뉴스",
    "kind": "news",
@@ -527,28 +526,6 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-thisweek",
-   "date": null,
-   "published": "2026-12-02 18:12",
-   "region": "KR",
-   "title": "美 젠슨황 청문회, 아직 '이변'은 없다…亞 증시 혼조[Asia마감]",
-   "detail": "(IPO) 일정이 불투명한 오픈AI를 포함한 AI 기업들의 자금 조달 능력에 대한 불안을 증시 악재로 짚었다.... 이번주 4만선을 회복한 뒤 소폭 조정을 받은 것으로 풀이된다. 중국 상하이종합지수는 0.40% 상승한 3667.76에...",
-   "url": "https://www.mt.co.kr/world/2026/12/02/2026120217111261081"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-thisweek",
-   "date": null,
-   "published": "2026-12-02 08:34",
-   "region": "KR",
-   "title": "[증시 포인트] 상승 출발 전망...외국인 순매수 연속성 주목",
-   "detail": "사진=연합뉴스  2일 국내증시는 상승 출발이 예상된다. 지난 밤 미 증시는 인공지능(AI) 관련주의 강세... 상황\"이라며 \"이번주 청문회 일정과 고용보고서 모두 중요한 변수\"라고 강조했다. 그는 \"긍정적으로...",
-   "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147777"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
    "query_id": "nv-weekly",
    "date": null,
    "published": "2026-12-05 11:26",
@@ -562,330 +539,330 @@
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 22:58",
+   "published": "2026-12-10 00:16",
    "region": "KR",
-   "title": "순천시 \"전통 제조업 넘어 방위산업·인공지능(AI) 날개 단다\"",
-   "detail": "순천시(시장 손훈모)는 12월 8일 정원워케이션센터에서 지역기업의 방위산업과 인공지능 전환(AX) 분야 진입을 돕기 위한 기업설명회를 성황리에 개최했다고 밝혔다. 이번 설명회는 급변하는 글로벌 산업 환경과 정부의...",
-   "url": "http://www.bizwnews.com/news/articleView.html?idxno=154565"
+   "title": "부산진해경자청, 인도네시아 투자유치…국내 복귀 기업 발굴",
+   "detail": "투자유치 설명회'를 개최했다고 9일 밝혔다. 현지 기업과의 지속적인 교류를 통해 잠재적인 투자 수요를 발굴하고 실질적인 투자로 연결하기 위한 행보다. 이번 행사는 인도네시아에 진출한 한국기업과 현지 기업을...",
+   "url": "http://www.newstown.co.kr/news/articleView.html?idxno=725072"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 22:38",
+   "published": "2026-12-09 20:30",
    "region": "KR",
-   "title": "RX Japan, ‘K-TRENDS TOKYO’ 설명회 개최…K-브랜드 일본 진출 교두보 ...",
-   "detail": "일본 전시 전문기업 RX Japan(대표 다나카 다케시)은 8일 서울 코엑스에서 국내 기업을 대상으로 ‘K-TRENDS TOKYO’ 참가 설명회를 개최했다. 이번 설명회에서는 오는 2027년 7월 9일부터 11일까지 일본 도쿄...",
-   "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/08/2026120880175.html"
+   "title": "이화의료원, 바이오헬스 산·학·연·병 협력 행사 개최",
+   "detail": "이화의료원은 지난 4일 이대서울병원에서 ‘2026년 Medi-Healthcare Cluster R&BD FAIR’를 개최했다고 밝혔다.... 스타트업 13곳은 기업설명회(IR)를 통해 보유 기술을 발표했다. 이 가운데 스키아가 NEXT UNICORN상...",
+   "url": "https://www.lawissue.co.kr/view.php?ud=202612092028321319204ead0791_12"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 21:16",
+   "published": "2026-12-09 20:04",
    "region": "KR",
-   "title": "12월 2주 주요 제조업 전망",
-   "detail": "합동 설명회 개최 - 기후에너지환경부·산업통상부·중소벤처기업부·관세청 등 관계부처와 유관기관이 7일 서울 강남구 포스코타워 역삼 이벤트홀에서 유럽연합(EU) 탄소국경조정제도(CBAM) 대응을 위한 2026년도...",
-   "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=41964"
+   "title": "IBK기업은행, 코스닥 상장사 50곳 참여한 기업설명회 개최",
+   "detail": "IBK기업은행이 코스닥 상장기업과 투자자 간 정보 교류를 확대하기 위한 기업설명회 행사를 열었다. 기업은행은 지난 8일부터 이틀간 서울 여의도 금융투자교육원에서 ‘제2회 IBK 코스닥 붐업 데이’를 개최했다고 9일...",
+   "url": "https://www.lawissue.co.kr/view.php?ud=202612092002045074204ead0791_12"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 19:04",
+   "published": "2026-12-09 19:22",
    "region": "KR",
-   "title": "[경제프리즘] 중소기업 새해는 12월 시작된다",
-   "detail": "연초에 개최되는 중소기업 지원사업 설명회에도 참여해 보길 권한다. 분야별 주요 정책과 달라지는 지원제도를 한자리에서 살펴보고, 지원기관 관계자와의 상담을 통해 기업에 필요한 정보를 얻을 수 있는 좋은 기회다....",
-   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261209.22019000692"
+   "title": "[오늘의 은행] IBK기업은행·KB국민은행·BNK경남은행",
+   "detail": "IBK기업은행은 중소기업인과 소상공인 42명을 대상으로 시상식을 개최하고, 코스닥 상장기업 50개사가 참여하는 기업설명회(IR) 행사를 통해 중소·벤처기업의 성장과 자본시장 접근성 강화를 지원했다. KB국민은행은...",
+   "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47013"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 18:16",
+   "published": "2026-12-09 18:38",
    "region": "KR",
-   "title": "[충남도소식] 화마 딛고 다시 서는 서천특화시장…재건축 첫 삽 외",
-   "detail": "안전기원식을 개최했다. 새 시장은 국·도·군비 등 432억원을 투입해 기존보다 약 1.5배 넓은 연면적 1만1144... ◇ 벤처투자 유치 목표 2배 달성…신규 투자 100억원 충남도가 벤처투자포럼과 기업설명회(IR) 컨설팅을 통해...",
-   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1433474"
+   "title": "[함께가자 우리ESG] 신한금융희망재단, 대학생 창업 공모전 'HERO IR' 개최",
+   "detail": "IR'을 개최했다고 9일 밝혔다. 신한 스퀘어브릿지 인천은 신한금융이 인천시, 인천스타트업파크와 손잡고... 이번 경연은 '2026 신한 스퀘어브릿지 인천 기업설명회(IR)·밋업 데이'의 세부 프로그램으로 꾸려졌으며...",
+   "url": "http://www.newslock.co.kr/news/articleView.html?idxno=142184"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 18:14",
+   "published": "2026-12-09 18:34",
    "region": "KR",
-   "title": "대문관세법인, ‘2027 관세조사 대비 자율심사제도 온라인 설명회’ 개...",
-   "detail": "설명회’를 개최한다고 8일 밝혔다. 이번 설명회는 정기 관세조사 대상군 안내를 받았거나 자율심사제도 활용을 검토 중인 기업의 수입·통관·재무 담당자와 임원을 대상으로 마련됐다. 두 회차 모두 동일한 커리큘럼으로...",
-   "url": "https://www.tfmedia.co.kr/news/article.html?no=209586"
+   "title": "대구시, 첨단기업 투자 유치 나서…규제 개선·맞춤 지원 추진",
+   "detail": "대구시는 8일 수성알파시티 내 SW(소프트웨어)융합기술지원센터에서 '2026년 잠재투자기업 초청 현장 투자설명회'를 개최했다. 설명회에서는 주요 산업단지별 입주 환경, 스마트공장 구축 지원사업, 대구시 투자 인센티브...",
+   "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093743"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 18:09",
+   "published": "2026-12-09 18:32",
    "region": "KR",
-   "title": "순천시, 방산·AI 산업 육성 위한 기업설명회 개최",
-   "detail": "순천시는 8일 정원워케이션센터에서 지역기업과 유관기관 관계자 등 50여 명이 참석한 가운데 기업설명회를 열었다. 이날 설명회에서는 순천시의 첨단산업 추진계획과 함께 한국방위산업진흥회, 한국로봇산업진흥원의...",
-   "url": "https://www.nocutnews.co.kr/news/6618941?utm_source=naver&utm_medium=article&utm_campaign=20261208180851"
+   "title": "부산진해경자청, 인니 자카르타서 투자유치 설명회",
+   "detail": "투자유치 설명회'를 개최했다고 9일 밝혔다. 이번 협약에 따라 두 기관은 부산진해경제자유구역의 투자환경과 인센티브 정보를 공유하고, 국내복귀 및 신규투자 수요기업 발굴, 투자상담 연계, 공동 투자설명회와 기업...",
+   "url": "https://www.fnnews.com/news/202612091831019631"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 17:38",
+   "published": "2026-12-09 18:26",
    "region": "KR",
-   "title": "순천시, 방산‧AI 전환 지원 기업설명회...산업동향·지원사업 공유",
-   "detail": "한강타임즈 백진아 기자 = 순천시(시장 손훈모)는 8일 정원워케이션센터에서 지역기업의 방산‧인공지능 전환(AX‧AI Transformation) 분야 진입 지원을 위한 기업설명회를 개최했다고 밝혔다. 이번 설명회는 급변하는...",
-   "url": "https://www.hg-times.com/news/articleView.html?idxno=307728"
+   "title": "IBK기업은행, '제2회 코스닥 붐업 데이' 개최…상장사 50곳 참여",
+   "detail": "IBK기업은행이 코스닥 상장기업과 투자자를 연결하는 기업설명회 행사를 성공적으로 마쳤습니다. IBK기업은행은 그제부터 이틀간 서울 여의도 금융투자교육원에서 개최한 '제2회 IBK 코스닥 붐업 데이'를 성황리에...",
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123840"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 17:32",
+   "published": "2026-12-09 18:10",
    "region": "KR",
-   "title": "순천시, 지역기업 방산 전환 지원 설명회 개최",
-   "detail": "순천시가 지역기업의 방산·인공지능 전환을 지원하기 위해 기업설명회를 열었습니다. 오늘(8) 정원워케이션센터에서 열린 설명회에는 지역기업과 유관기관 관계자 50여 명이 참여했으며, 방위산업 동향 및 지원사업...",
-   "url": "https://ysmbc.co.kr/NewsArticle/1549284"
+   "title": "[뱅크 NOW] IBK기업은행·MG새마을금고·카카오뱅크",
+   "detail": "연결하는 기업설명회(IR) 장을 마련해 코스닥 시장의 정보 비대칭을 해소하고 중소·벤처기업의 자본시장... IBK기업은행은 지난 8일부터 9일까지 이틀간 서울 여의도 금융투자교육원에서 개최한 '제2회 IBK 코스닥 붐업...",
+   "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196062"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 17:24",
+   "published": "2026-12-09 18:07",
    "region": "KR",
-   "title": "지정자문인 못 구해 코넥스 5곳 퇴출…코스닥 이전상장도 난항",
-   "detail": "지정자문인은 기업의 상장적격성 심사를 비롯해 상장 이후에도 공시 및 신고 업무 지원과 기업설명회(IR) 개최 지원, 기업현황보고서 작성, 유동성 공급 등의 업무를 지속 수행해야 한다. 자문수수료 외에 추가 수익을...",
-   "url": "https://www.newsway.co.kr/news/view?ud=2026120814010628158"
+   "title": "부산진해경자청 '2026 BJFEZ 금융권 초청 팸투어' 개최",
+   "detail": "투자설명회 진행 금융권 피투자기업 대상 유망 기업 발굴 및 상시 민간 투자유치 협력체계 구축... 팸투어'를 개최한다고 밝혔다. 이번 팸투어는 국내 주요 투자·자산 운용사 및 정책금융기관 관계자들에게 BJFEZ 핵심...",
+   "url": "http://www.gndomin.com/news/articleView.html?idxno=500314"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 17:13",
+   "published": "2026-12-09 18:06",
    "region": "KR",
-   "title": "코스닥 상장사 주주 대면 간담회, 연 1회 의무화 추진 [시그널]",
-   "detail": "코스닥 상장사가 연 1회 이상 기업설명회(IR)를 개최하는 방안이 추진 중인 가운데 주주를 대상으로 한 대면 간담회도 필수 절차로 자리 잡을 것으로 전망된다. 기업들이 상장 이후에도 주주와 실질적으로 소통할 수...",
-   "url": "https://www.sedaily.com/article/20124173?ref=naver"
+   "title": "부산진해경제자유구역청, 인니서 투자설명회 개최",
+   "detail": "투자유치 설명회'를 개최했다고 밝혔다. 이번 행사는 인도네시아에 진출한 한국기업과 현지 기업을 대상으로 부산진해경제자유구역의 우수한 투자환경을 소개하고, 국내복귀 및 신규투자 수요를 발굴하기 위해...",
+   "url": "http://www.gndomin.com/news/articleView.html?idxno=500410"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 17:10",
+   "published": "2026-12-09 18:04",
    "region": "KR",
-   "title": "순천시, 지역 기업 방위산업 진출·인공지능 전환 지원",
-   "detail": "전남광주통합특별시 순천시는 8일 정원워케이션센터에서 지역 기업과 유관기관 관계자 등 50여명이 참석한 가운데 방위산업 진입과 인공지능 전환을 지원하기 위한 기업설명회를 개최했다. 이번 설명회는 급변하는 산업...",
-   "url": "https://www.m-i.kr/news/articleView.html?idxno=2028600"
+   "title": "[현장] 동여의도 내 숨은 '진주' 아파트...2차 현설, DL이앤씨 등 3곳 참...",
+   "detail": "DL이앤씨 단독 참석이 예상됐던 여의도 진주아파트 현장설명회에 다수 기업이 등장, 최종 입찰사 윤곽은 내년으로 미뤄지게 됐다. 여의도 진주아파트 재건축 사업 조합이 9일 오후 개최한 두 번째 현설 결과, DL이앤씨...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=143477"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 17:00",
+   "published": "2026-12-09 18:00",
    "region": "KR",
-   "title": "투자 유치부터 해외 진출까지…과기부 ‘디지털 이노페스타’ 개최",
-   "detail": "특히 올해는 한국엔젤투자협회가 새로 합류해 국내외 벤처캐피털(VC)과 투자자를 초청하고, 기업들이 직접 사업을 소개하는 투자 유치 설명회(IR)를 마련했다. 이 밖에도 해외 전문가가 글로벌 시장 동향과 진출 전략을...",
-   "url": "https://www.donga.com/news/Economy/article/all/20261208/135161067/1"
+   "title": "대구시, AI·반도체 유망기업 투자유치 나서…기업 맞춤형 입지·투자 지...",
+   "detail": "잠재투자기업 초청 현장 투자설명회'를 개최했다고 9일 밝혔다. 이날 설명회에는 인공지능(AI)·소프트웨어(SW)과 로봇, 반도체 등 첨단산업 분야 13개 기업 임직원 40여명과 대구테크노파크, 대구경북경제자유구역청...",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=98394"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 17:00",
+   "published": "2026-12-09 18:00",
    "region": "KR",
-   "title": "[글로컬픽] 순천시, 지역 제조기업 방산·AI 전환 지원 나서",
-   "detail": "순천시는 8일 정원워케이션센터에서 손훈모 순천시장과 지역기업 및 유관기관 관계자 등 50여명이 참석한 가운데 ‘2026 방산 AX 분야 진입지원 기업설명회’를 개최했다.이번 설명회는 정부의 첨단산업 육성 정책과...",
-   "url": "https://news.mtn.co.kr/article/2026120816575810234"
+   "title": "두산에너빌리티, 체코 원전 기자재 공급 현지 협력 강화",
+   "detail": "투자유치 설명회’를 개최했다. 양 기관은 부산진해경제자유구역의 투자환경과 인센티브 정보를 공유하고 국내 복귀 및 신규 투자 수요기업 발굴과 투자상담 연계, 공동 설명회·기업 방문 등에 협력하기로 했다....",
+   "url": "https://www.kukinews.com/article/view/kuk202612090216?mtm_campaign=naver"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 16:56",
+   "published": "2026-12-09 17:45",
    "region": "KR",
-   "title": "한국능률협회컨설팅, ‘외국인 창업대전’ 개최…49개국 참여",
-   "detail": "매년 개최되고 있다. 올해 대회에는 49개국 출신 창업가 271명이 135개 팀을 구성해 참가를 신청했다. 서류평가와 멘토링을 거쳐 약 6.8대 1의 경쟁률을 뚫은 20개 팀이 본선에 진출했으며, 현장 IR(기업설명회)...",
-   "url": "https://www.joongang.co.kr/article/25485697"
+   "title": "AI·반도체부터 바이오까지…서남권 스타트업 15곳 한자리에",
+   "detail": "데모데이'를 개최했다고 9일 밝혔다. 이번 행사는 KDB 넥스트원 광주 1기 보육 프로그램에 참여한 서남권... 기업별 IR(투자설명회) 발표 이후에는 VC 심사역과 스타트업 대표 간 투자상담이 진행됐다. 투자자들은 참여...",
+   "url": "https://www.mt.co.kr/future/2026/12/09/2026120916503476262"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 16:56",
+   "published": "2026-12-09 17:44",
    "region": "KR",
-   "title": "순천의 미래는 방산·인공지능 분야에서···기업 설명회 개최",
-   "detail": "시는 8일 정원워케이션센터에서 지역기업의 방산·인공지능 전환(AX) 분야 진입 지원을 위한 기업설명회를 개최했다. 이번 설명회는 급변하는 산업환경과 정부의 첨단산업 육성정책에 대응하기 위해 마련됐다. 방산·AX...",
-   "url": "https://www.seoul.co.kr/news/publicnews/2026/12/08/20261208500257?wlog_tag3=naver"
+   "title": "기업은행, '참 좋은 중소기업·소상공인 대상' 시상",
+   "detail": "데이'도 개최했다. 알테오젠과 이오테크닉스를 비롯해 바이오·헬스케어와 반도체, 로봇, 우주항공 분야 코스닥 상장사 50곳이 참여해 기업설명회(IR)를 열었다. 참여 기업의 절반 이상은 IBK투자증권의 리서치 커버리지...",
+   "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269616"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 16:54",
+   "published": "2026-12-09 17:38",
    "region": "KR",
-   "title": "방산·AI 입고 미래산업 재편 나선 순천…기업 성장 재편 드라이브",
-   "detail": "순천시는 8일 정원워케이션센터에서 지역기업의 방산·AX 분야 진입을 지원하기 위한 기업설명회를 개최했다고 밝혔다. 이번 설명회는 급변하는 산업환경에 대응하고, 정부의 첨단산업 육성정책과 연계해 지역기업의...",
-   "url": "https://www.sedaily.com/article/20124227?ref=naver"
+   "title": "IBK기업은행, 코스닥 상장사 50곳 투자 유치 지원",
+   "detail": "데이'를 개최했다. 이번 행사는 코스닥 시장의 정보 비대칭을 해소하고 우량 중소·벤처기업에 대한... 참여기업들은 기업설명회(IR)를 통해 주력 기술과 향후 성장 전략을 소개했다. 행사에 참여한 한 기업 관계자는...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=143476"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 16:45",
+   "published": "2026-12-09 17:30",
    "region": "KR",
-   "title": "하나은행, 경기도 외투기업 퇴직연금 도입 지원…맞춤형 컨설팅 제공",
-   "detail": "하나은행은 협약식에 이어 외국인투자기업 임직원을 대상으로 '퇴직연금제도 변화와 외국인투자기업의 대응 전략'을 주제로 세미나도 개최했다. 향후 두 기관은 퇴직연금 설명회와 기업 현장을 직접 찾아가는 상담...",
-   "url": "https://thetracker.co.kr/View.aspx?No=4348870"
+   "title": "[오늘의 금융지주] 신한금융·하나금융·신한금융희망재단",
+   "detail": "신한금융희망재단은 대학생 예비창업자를 대상으로 창업 공모전을 개최하고 총 3000만원의 상금을 수여하며... 서류·대면 심사를 거쳐 본선에 진출한 10개 팀에는 기업설명회(IR) 고도화 워크숍과 전문가 멘토링, 모의...",
+   "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47004"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 16:42",
+   "published": "2026-12-09 17:12",
    "region": "KR",
-   "title": "순천시, '제조산업 고도화·미래경제 도약'... 방산·AX 기업설명회 성료",
-   "detail": "정원워케이션센터에서 기업설명회를 개최했다고 밝혔다. 이번 행사는 방산·AX 분야의 최신 산업동향과 정부 지원사업 정보를 지역 산업계와 신속히 공유함으로써 지역기업들의 신사업 참여 기회를 넓히고 본원적...",
-   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518586"
+   "title": "IBK기업은행, 중소·벤처기업 IR 지원…'코스닥 붐업 데이' 성료",
+   "detail": "IBK기업은행이 코스닥 시장의 정보 비대칭을 해소하고 중소·벤처기업의 자금조달 기반을 강화하기 위해 기업설명회(IR) 행사를 개최했다. IBK기업은행이 지난 8일부터 9일까지 이틀간 서울 여의도 금융투자교육원에서...",
+   "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321861"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 16:28",
+   "published": "2026-12-09 17:10",
    "region": "KR",
-   "title": "[금융권 풍향계] 우리은행, 우수고객 초청 ‘우리 W 세미나’ 개최 外",
-   "detail": "세미나를 개최했다고 8일 밝혔다. 이번 세미나는 2027년 경제와 금융시장 변화를 전망하고 고객들의... 양 기관은 퇴직연금제도 관련 설명회와 기업을 직접 찾아가는 상담 등 공동 지원 활동을 이어갈 계획이다....",
-   "url": "https://www.ekn.kr/web/view.php?key=20261208027260388"
+   "title": "[IBK기업은행] 중소기업 옴부즈만과 유공자 시상…코스닥 상장사 50개사...",
+   "detail": "IBK기업은행은 9일 중소기업 옴부즈만과 공동으로 '2026 참 좋은 중소기업·소상공인 대상' 시상식을 개최했... 참여기업의 절반 이상을 IBK투자증권의 기업 분석 대상으로 구성해 분석 정보와 기업설명회(IR)를...",
+   "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2409577"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 16:20",
+   "published": "2026-12-09 17:10",
    "region": "KR",
-   "title": "순천시, 제조기업 방산 진출·AI 전환 지원…전문기관 합동 설명회",
-   "detail": "순천시는 8일 정원워케이션센터에서 지역기업과 유관기관 관계자 등 50여명이 참석한 가운데 방위산업 및 산업 AX 분야 기업설명회를 개최했다고 밝혔다. 이번 행사는 정부의 첨단산업 육성정책과 산업환경 변화에 대응해...",
-   "url": "https://www.thepowernews.co.kr/view.php?ud=202612081602216482caa2b7671d_7"
+   "title": "세종시, 405억 규모 '행정수도 완성 펀드' 출범…자족기능 강화",
+   "detail": "세종시와 세종테크노파크는 7일 집현동 세종IT타워에서 '행정수도 완성 펀드 업무협약 및 기업설명회(IR) 밋업' 행사를 개최했다. 이날 행사에는 조상호 시장과 양현봉 세종테크노파크 원장, 김효숙·김동호·김창연...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2027875"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 16:12",
+   "published": "2026-12-09 17:02",
    "region": "KR",
-   "title": "하나은행, 경기도경제과학진흥원과 외국인투자기업 퇴직연금 지원 위한...",
-   "detail": "협약식에 이어 하나은행은 외국인투자기업 임직원을 대상으로 '퇴직연금제도 변화와 외국인투자기업의 대응 전략' 세미나도 개최했다. 앞으로 퇴직연금 설명회와 기업을 직접 방문하는 상담 등 공동 지원 활동을 확대해...",
-   "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126438"
+   "title": "IBK기업은행, '제2회 IBK 코스닥 붐업 데이' 성황리 마무리",
+   "detail": "기업설명회 행사를 성공적으로 마치며 중소·벤처기업의 자금조달 기반 강화에 힘을 보탰다. IBK기업은행은 지난 8일부터 이틀간 서울 여의도 금융투자교육원에서 개최한 제2회 IBK 코스닥 붐업 데이를 성황리에 마쳤다고...",
+   "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=6572"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 16:11",
+   "published": "2026-12-09 16:54",
    "region": "KR",
-   "title": "지역 제조기업 미래 먹거리 ‘방산·AI’서 찾는다…순천시, 기업설명회...",
-   "detail": "위한 기업설명회를 개최했다고 밝혔다. 이번 설명회는 급변하는 산업환경과 정부의 첨단산업 육성정책에 발맞춰 방산·AX 분야 최신 동향과 지원사업을 공유하고 지역기업의 참여 기회를 넓히기 위해 마련됐으며, 기업 및...",
-   "url": "https://sports.donga.com/region/article/all/20261208/135163003/1"
+   "title": "산업부·코트라, 도쿄서 반도체 투자유치 설명회…日 소부장 기업 100곳...",
+   "detail": "투자유치 설명회를 개최할 예정이다. 행사에는 산업부와 코트라, 전남광주통합특별시·충청북도·경상북도 등 지방자치단체와 일본 반도체 소부장 기업 100개사 등 150여 명이 참석한다. 이날 참석자들은 한국의 반도체...",
+   "url": "https://www.etoday.co.kr/news/view/2658964"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 16:06",
+   "published": "2026-12-09 16:54",
    "region": "KR",
-   "title": "[제약업계 소식] 12월 8일",
-   "detail": "올해 대회는 90개국에서 1만1000여명의 러너가 참가를 신청하며 역대 최대 규모로 개최됐으며, 파인드미... Forum'에서 기업설명회(IR) 발표에 참여했으며, 글로벌 투자기관과의 후속 논의를 거쳐 투자유치에 성공했다....",
-   "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241463"
+   "title": "IBK기업은행, '코스닥 붐업 데이' 성료…상장사 50개사·투자자 집결",
+   "detail": "기업설명회(IR) 행사를 열고 중소·벤처기업의 자본시장 접근성 확대를 지원했다. IBK기업은행은 지난 8일부터 9일까지 서울 여의도 금융투자교육원에서 개최한 '제2회 IBK 코스닥 붐업 데이'를 성료했다고 이날 밝혔다....",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329361"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 16:06",
+   "published": "2026-12-09 16:52",
    "region": "KR",
-   "title": "[통하는 충남] 서천특화시장 잿더미 3년 만에 재건축 첫 삽",
-   "detail": "공동연수’를 개최했다. 이번 연수는 의료 접근성이 낮은 농어촌 지역에서 주민들의 건강을 책임지고 있는... 충남 유망기업, 올해 신규 투자 100억 유치 성과 충남도가 올해 추진한 벤처투자포럼과 기업 설명회(IR)...",
-   "url": "https://www.kukinews.com/article/view/kuk202612080160?mtm_campaign=naver"
+   "title": "[금융권 이모저모]기업은행·중기 옴부즈만, 중소기업인·소상공인 42명...",
+   "detail": "/ 사진=IBK기업은행 ◇IBK기업은행, 코스닥 상장사 50곳 참여한 기업설명회 개최 IBK기업은행은 지난 8일부터 이틀간 서울 여의도 금융투자교육원에서 코스닥 상장기업과 투자자를 연결하는 '제2회 IBK 코스닥 붐업 데이'를...",
+   "url": "https://www.businessplus.kr/news/articleView.html?idxno=121227"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 16:05",
+   "published": "2026-12-09 16:46",
    "region": "KR",
-   "title": "순천시, 방산·AI로 미래산업 키운다…미래 첨단산업 육성",
-   "detail": "순천시는 8일 정원워케이션센터에서 지역기업과 관계 기관 관계자 등 50여 명이 참석한 가운데 방위산업 및 산업 AX 분야 기업설명회를 개최했다. 기업설명회는 지역기업의 방산시장 진입과 AI 기술 도입을 지원하고 관련...",
-   "url": "https://www.newsis.com/view/NISX20261208_0003900608"
+   "title": "램프 매각 추진 현대모비스, 기관에 경영전략 설명한다",
+   "detail": "9일 현대모비스는 한화투자증권이 후원하는 '코퍼레이트 데이'에 참가해 기업설명회(IR)를 개최한다고 공시했다. 설명회는 10일 오후 3시 국내 기관투자자를 대상으로 컨퍼런스콜 방식으로 진행한다. 회사는 최근...",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892228"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 16:00",
+   "published": "2026-12-09 16:38",
    "region": "KR",
-   "title": "순천시 \"지역기업 방산·인공지능 전환 진입 지원\"…설명회 개최",
-   "detail": "전남광주 순천시는 8일 정원워케이션센터에서 지역기업의 방산·인공지능 전환(AX) 분야 진입 지원을 위한 기업설명회를 개최했다. 설명회에서는 급변하는 산업환경과 정부의 육성정책 등에 대응해 최신 산업동향과...",
-   "url": "https://www.news1.kr/local/gwangju-jeonnam/6379999"
+   "title": "KT&G, 자사주 3600억원 소각…내년부터 4년간 5조원 주주환원",
+   "detail": "KT&G가 3분기 실적 공개 ‘기업설명회’와 향후 주주환원 계획 및 사업 전략을 설명하는 ‘Capital Markets Day’를 지난달 5일 개최했다. 사진은 방경만 KT&G 사장이 주주환원 계획을 발표하고 있는 모습. (사진=KT&G)...",
+   "url": "https://zdnet.co.kr/view/?no=20261209163207"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 15:56",
+   "published": "2026-12-09 16:38",
    "region": "KR",
-   "title": "기부로 태어난 세브란스 … 年 830억 후원 이끌어낸 저력",
-   "detail": "연세의료원이 지난 5월 개최한 후원 행사에는 600여명이 참석했다. 당시 금기창 연세의료원장이 의료원의... 기업이 투자자들에게 미래 사업계획을 설명하는 기업설명회(IR)를 연상케 한다. 모금 규모도 빠르게 커지고...",
-   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850283.html"
+   "title": "IBK기업은행, 코스닥 상장사 50곳과 투자자 연결…자금조달 기반 강화",
+   "detail": "IBK기업은행은 지난 8일부터 9일까지 이틀간 서울 여의도 금융투자교육원에서 개최한 '제2회 IBK 코스닥 붐업... 각 기업은 투자자 대상 기업설명회(IR)를 통해 주력 기술과 사업 경쟁력, 향후 성장 전략을 소개했다. 특히...",
+   "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216012"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 15:20",
+   "published": "2026-12-09 16:24",
    "region": "KR",
-   "title": "경남TP '태국 방산수출단' 138억 규모 수출상담 진행",
-   "detail": "사절단은 본격적인 현지 기업 방문에 앞서 '경남 방산기업 설명회 및 한·태 방산협력 세미나'를 개최했다. 세미나에서는 태국 방산시장 개요와 진출 전략을 공유했으며, 태국 국방기술연구소(DTI, Defence Technology...",
-   "url": "http://www.gnmaeil.com/news/articleView.html?idxno=600484"
+   "title": "[위클리오늘] 경기도, 싱가포르 투자유치 협약 7건 체결",
+   "detail": "유망 기업의 해외 투자유치와 아시아 시장 진출을 위한 '2차 싱가포르 투자유치 로드쇼'를 성공적으로 개최... 경기도는 현지 글로벌 벤처캐피털(VC) 및 파트너 기관을 대상으로 기업설명회(IR) 1회, 1:1 투자상담 75건...",
+   "url": "http://www.weeklytoday.com/news/articleView.html?idxno=805155"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-08 15:08",
+   "published": "2026-12-09 15:46",
    "region": "KR",
-   "title": "충남도, 벤처투자포럼 성과…지역기업 신규 투자 100억 원 유치",
-   "detail": "4∼10월 총 4차례 벤처투자포럼을 개최해 기업이 투자자에게 사업 모델과 성장 가능성을 소개할 기회를 마련했다. 기업과 투자자가 비공개로 심층 상담을 진행하는 개별 투자유치 설명회(클로즈드 IR)는 당초 계획보다...",
-   "url": "https://www.newstnt.com/news/articleView.html?idxno=732952"
+   "title": "공주시, 지역기업 근로환경 개선·생활안전 강화",
+   "detail": "공주여성경력온센터는 지난 4월 참여기업 설명회를 시작으로 기업별 취업규칙과 가족친화제도 운영규정... 전시회를 개최한다. 지난 8일 열린 개막행사에는 최 시장과 시의원, 프로그램 강사, 수강생 등이 참석해 한 해의...",
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=333442"
   },
   {
    "src": "네이버뉴스",
@@ -908,6 +885,17 @@
    "title": "外人 손 떼자 날아온 금통위 청구서…로컬은 '살살' 받는다",
    "detail": "3일 연합인포맥스에 따르면 국고채 3년물 금리는 민평 기준으로 전거래일 3.732%까지 올랐다. 금통위 하루 전... 이달 중순 선물 만기를 앞두고 대규모 포지션을 롤오버하는 대신 일부 정리에 나설 가능성이 제기된다....",
    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447844"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-export",
+   "date": null,
+   "published": "2026-12-09 09:48",
+   "region": "KR",
+   "title": "[금융 HOT 뉴스] 미래에셋 'TIGER AI전력기기 ETF', 개인 순매수 7143억원",
+   "detail": "회사가 제시한 관세청 수출입통계 잠정치상 11월 미국향 대형 유입식 변압기 수출액은 1억4000만 달러로 전년 동월 대비 131% 증가했다. 톤당 수출단가는 2만7800달러다. 글로벌 빅테크의 AI 데이터센터용 전력기기...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=154555"
   },
   {
    "src": "네이버뉴스",
@@ -1015,9 +1003,9 @@
    "date": null,
    "published": "2026-12-08 15:22",
    "region": "KR",
-   "title": "[뉴스워커_미래에셋자산운용] AI 전력기기에 개인 투자자 7143억원 순매...",
-   "detail": "관세청 수출입통계 잠정치에 따르면 11월 미국향 대형 유입식 변압기 수출액도 1억4000만달러로 전년 동월 대비 131% 늘었다. 정의현 미래에셋자산운용 ETF운용본부장은 \"전력기기 산업은 AI 데이터센터 증설과...",
-   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518522"
+   "title": "미래에셋운용 전력기기 ETF, 개인 순매수 7000억",
+   "detail": "관세청 수출입통계 잠정치에 따르면 11월 미국으로 수출된 대형 유입식 변압기 규모는 1억4000만달러로 지난해 같은 달보다 131% 늘었다. 톤당 수출단가는 2만7800달러를 기록했다. 글로벌 빅테크 기업들의 AI...",
+   "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669610"
   },
   {
    "src": "네이버뉴스",
@@ -1026,9 +1014,9 @@
    "date": null,
    "published": "2026-12-08 15:22",
    "region": "KR",
-   "title": "미래에셋운용 전력기기 ETF, 개인 순매수 7000억",
-   "detail": "관세청 수출입통계 잠정치에 따르면 11월 미국으로 수출된 대형 유입식 변압기 규모는 1억4000만달러로 지난해 같은 달보다 131% 늘었다. 톤당 수출단가는 2만7800달러를 기록했다. 글로벌 빅테크 기업들의 AI...",
-   "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669610"
+   "title": "[뉴스워커_미래에셋자산운용] AI 전력기기에 개인 투자자 7143억원 순매...",
+   "detail": "관세청 수출입통계 잠정치에 따르면 11월 미국향 대형 유입식 변압기 수출액도 1억4000만달러로 전년 동월 대비 131% 늘었다. 정의현 미래에셋자산운용 ETF운용본부장은 \"전력기기 산업은 AI 데이터센터 증설과...",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518522"
   },
   {
    "src": "네이버뉴스",
@@ -1092,9 +1080,9 @@
    "date": null,
    "published": "2026-12-08 11:16",
    "region": "KR",
-   "title": "미래에셋자산운용, 'TIGER 코리아AI전력기기TOP3플러스' 누적 개인 순매...",
-   "detail": "관세청 수출입통계 잠정치에 따르면 11월 미국으로 수출된 대형 유입식 변압기 수출액은 1억4000만달러로 전년 동월 대비 131% 증가했다. 톤당 수출단가는 2만7800달러로 집계됐다. 글로벌 빅테크 기업들의 AI...",
-   "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126404"
+   "title": "미래에셋 ‘TIGER 코리아AI전력기기TOP3플러스’ 누적 개인순매수 7천억...",
+   "detail": "또 관세청 수출입통계 잠정치에 따르면 11월 미국향 대형 유입식변압기 수출은 1억4000만달러로 전년동월 대비 131% 증가했으며, 톤당 수출단가는 2만7800달러로 집계됐습니다. 정의현 ETF운용본부장은...",
+   "url": "https://www.inthenews.co.kr/news/article.html?no=95616"
   },
   {
    "src": "네이버뉴스",
@@ -1103,9 +1091,9 @@
    "date": null,
    "published": "2026-12-08 11:16",
    "region": "KR",
-   "title": "미래에셋 ‘TIGER 코리아AI전력기기TOP3플러스’ 누적 개인순매수 7천억...",
-   "detail": "또 관세청 수출입통계 잠정치에 따르면 11월 미국향 대형 유입식변압기 수출은 1억4000만달러로 전년동월 대비 131% 증가했으며, 톤당 수출단가는 2만7800달러로 집계됐습니다. 정의현 ETF운용본부장은...",
-   "url": "https://www.inthenews.co.kr/news/article.html?no=95616"
+   "title": "미래에셋자산운용, 'TIGER 코리아AI전력기기TOP3플러스' 누적 개인 순매...",
+   "detail": "관세청 수출입통계 잠정치에 따르면 11월 미국으로 수출된 대형 유입식 변압기 수출액은 1억4000만달러로 전년 동월 대비 131% 증가했다. 톤당 수출단가는 2만7800달러로 집계됐다. 글로벌 빅테크 기업들의 AI...",
+   "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126404"
   },
   {
    "src": "네이버뉴스",
@@ -1231,343 +1219,475 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-export",
+   "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 09:09",
+   "published": "2026-12-09 23:09",
    "region": "KR",
-   "title": "미래에셋, 'TIGER 코리아AI전력기기TOP3플러스' 개인 순매수 7천억 돌파",
-   "detail": "관세청 수출입통계 잠정치에 따르면 지난 11월 미국향 대형 유입식 변압기 수출액은 1억4000만 달러로 전년 동월 대비 131% 급증했으며 t당 수출단가는 2만7800달러로 집계됐다. 글로벌 빅테크(대형 정보기술 기업)...",
-   "url": "https://view.asiae.co.kr/article/2026120809092464176"
+   "title": "이상일 용인특례시장, 국토부에 경강선 연장 신규사업 반영 촉구",
+   "detail": "반도체 국가산업단지 조성에 따른 교통대책으로 국토교통부가 2년 전 직접 제시한 연계 철도망이 이번... 근거는 국토부가 2024년 12월 26일 발표한 용인 반도체 국가산단 특화 조성계획이다. 당시 국토부는 국가산단과...",
+   "url": "http://www.newstown.co.kr/news/articleView.html?idxno=725088"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-09 06:00",
+   "published": "2026-12-09 18:00",
    "region": "KR",
-   "title": "[산업 직썰] 빚더미 에너지 공기업, 전력망·LNG 투자에 재무부담 이중...",
-   "detail": "개선 대책을 마련하고 있다\"고 밝혔다. 정부는 제11차 전력수급기본계획에서 2038년 최대 전력수요를 129.3GW로 전망하고, 반도체와 데이터센터 등에서 발생할 추가 수요를 16.7GW 반영했다. 전력망 확충이 국가 산업...",
-   "url": "https://www.ziksir.com/news/articleView.html?idxno=156180"
+   "title": "EU도 통상장벽 높인다…충청 주력산업 '초긴장'",
+   "detail": "다변화 대책을 발표할 예정이다. 수입쿼터 설정과 신규 관세 부과, 역내 기업 금융지원 등이 담길... 이 밖에도 환경규제 강화로 반도체산업은 포장재 교체 부담, 석유화학산업은 기존 플라스틱 원료 수요 감소...",
+   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1198554"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 19:52",
+   "published": "2026-12-09 17:18",
    "region": "KR",
-   "title": "[현장] 김성환 장관 \"폐열 포함된 물 에너지화는 자원 재활용과 같다\"",
-   "detail": "하수열·해수열·반도체 폐열·지역난방 연계 사업을 발굴하고 있다. 2030년 1GW 달성을 목표로... 고시 예정)을 추진하고 있다고 소개했다. 과제를 발표하고 있는 수자원공사. 사진=데일리한국 안희민 기자 수자원공사...",
-   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1433444"
+   "title": "처인구 50만명 시대 철길은?…이상일 용인시장, '경강선 연장' 신규사업...",
+   "detail": "이 시장은 국토부가 2024년 용인 반도체 국가산업단지 교통대책으로 경강선 등 연계 철도망 구축을... 확정·고시할 예정이다. 이 시장은 “국토교통부가 2024년 12월 경강선 연장과 관련해 발표한 내용은 용인시민에게 큰...",
+   "url": "https://www.etnews.com/20261209000470"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 19:30",
+   "published": "2026-12-09 17:02",
    "region": "KR",
-   "title": "호남 반도체산업단지, 구체적인 공정표로 답하라! / 강현구",
-   "detail": "광역교통대책, 전력·공업용수 공급계획, 관계기관 협의, 산업단지계획 심의·승인 등 수많은 절차가 선행돼야... 반도체산업단지는 발표만으로 만들어지지 않는다. 착공일, 준공일, 기업 입주 시점, 기반시설 공급계획을...",
-   "url": "http://www.kjdaily.com/article.php?aid=1796725566694852019"
+   "title": "정부, 사용후 배터리 유통기준 정비… 광양 세풍산단 850억원 투자 지원",
+   "detail": "(3차)'을 발표했다. 이번 대책에는 사용후 배터리 등 신산업의 사업화 기반을 마련하고, 이차전지·반도체... 운송·보관 기준은 산업통상부와 기후에너지환경부, 국토교통부가 2027년 상반기 공동 고시할 예정이다....",
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91168"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 18:05",
+   "published": "2026-12-09 16:45",
    "region": "KR",
-   "title": "이상일 시장 “시민 생활공간 연결 부족했던 용인, 과감히 교정할 것”",
-   "detail": "국토교통부가 발표한 국가산업단지 관련 자료에도 경강선 연장 노선이 포함된 만큼 JTX 사업 역시 추진... 협의할 예정이다. 반도체 산업단지 조성에 따른 지역 일자리 대책도 마련한다. 시는 용인반도체클러스터...",
-   "url": "https://view.asiae.co.kr/article/2026120818054161916"
+   "title": "인구 급감 화순…호남반도체 댐증축 발표 후 돌연 ‘급증’ 이유",
+   "detail": "호남 반도체 국가산업단지에 용수를 공급하기 위해 증축이 추진되는 동복댐의 수몰 예정지에서 인구가... 화순군도 수몰 예정지의 위장전입을 막기 위한 대책 마련에 나섰다. 관내 4곳에는 ‘위장전입, 불법행위로...",
+   "url": "https://www.joongang.co.kr/article/25486068"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 17:44",
+   "published": "2026-12-09 16:44",
    "region": "KR",
-   "title": "이상일 용인특례시장 \"시민이 살기 좋은 도시공간 조성…미진한 부분 교...",
-   "detail": "반도체 특화신도시, 송탄상수원보호구역 해제 등으로 교통 수요가 급증할 전망\"이라며 \"국토교통부 발표... 내년부터 달라지는 복지시책과 지역 일자리 대책도 점검했다. 시는 생계·의료급여 선정 기준 완화에 따른 신규...",
-   "url": "https://www.eroun.net/news/articleView.html?idxno=98167"
+   "title": "AI·반도체 등 16조 4000억 투자 신속 지원…규제·인프라 걸림돌 푼다",
+   "detail": "정부가 AI 데이터센터와 반도체·이차전지 등 총 16조 4000억 원 규모의 현장대기 투자 프로젝트가 신속히... 지원방안'을 발표했다. 1·2차 대책에 이어 순환자원·에코, 바이오 등 신산업 분야 인증·기준 도입 및 규제...",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977570&call_from=naver_news"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 16:36",
+   "published": "2026-12-09 16:28",
    "region": "KR",
-   "title": "美·EU 견제에도 中 11월 수출 30%↑…무역흑자 사상 최대 전망",
-   "detail": "실제 EU 집행위원회는 이번 주 반도체와 의약품 원료 등 핵심 품목의 특정 국가에 대한 의존도를 낮추기 위한 무역 대책인 'EU 공급망 다변화 구상(DiversifyEU)'을 발표할 예정이다. 중국뿐 아니라 미국과 인도 등에 집중된...",
-   "url": "https://www.newsis.com/view/NISX20261208_0003900426"
+   "title": "SK하이닉스 반도체 오·폐수 방류 반발…안성서 700명 시국미사",
+   "detail": "용인 반도체클러스터에서 발생하는 오·폐수의 고삼저수지 방류 문제를 둘러싸고 안성지역 주민과 농민들의... 이번 집회의 핵심 쟁점은 지난 4일 주민설명회에서 발표된 방류수 처리 대책이다. 당시 안성시와 SK하이닉스...",
+   "url": "https://www.kgnews.co.kr/news/article.html?no=923162"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 16:09",
+   "published": "2026-12-09 16:18",
    "region": "KR",
-   "title": "[현장] 어선에 따개비·해초 '덕지덕지'…염해 신음하는 섬진강",
-   "detail": "회복 대책과 섬진강유역환경청 설립 등을 요구할 예정이다. 강 위원장은 \"정부가 호남 반도체 클러스터 등을 발표하며 말로만 물을 내려보낸다고 할 것이 아니다\"며 \"하류로 얼마만큼의 물을 보낼 것인지 법안에...",
-   "url": "https://www.yna.co.kr/view/AKR20261208137600052?input=1195m"
+   "title": "이상일 용인시장, 경강선 연장 '추가검토 아닌 신규사업으로'…국토부 ...",
+   "detail": "국토부는 국민 의견 수렴과 철도산업위원회 심의 등을 거쳐 연내 계획을 최종 확정·고시할 예정이다. 이... 승인하면서 발표한 '용인 반도체 국가산단 특화 조성계획'이다. 당시 국토부는 국가산단과 이동읍...",
+   "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33776"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 15:58",
+   "published": "2026-12-09 16:16",
    "region": "KR",
-   "title": "기흥 집값 18% 뛰고 호남은 숙소 비상… 반도체가 바꾼 주거 지도",
-   "detail": "이주 대책이 현안으로 떠올랐다. 올해 용인 기흥구 아파트값이 18.3% 오르고 처인구 산단 내 아파트 청약이... 들어설 예정이다. 산단 안에 들어서는 '용인반도체클러스터 동일하이빌 파크밸리 2단지'는 이날까지...",
-   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733026"
+   "title": "정부, 배터리·데이터 규제 손질…16조 4000억 원 투자 지원",
+   "detail": "(3차)'을 발표했다. 지난 8월과 10월에 이어 세 번째로 마련한 기업투자 지원 대책으로 신산업 분야의 규제... 정부는 당진·울산 AI데이터센터와 충북 음성 차세대 전력반도체 파운드리, 경기 반도체 사업장 하수재이용...",
+   "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093661"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 12:56",
+   "published": "2026-12-09 16:15",
    "region": "KR",
-   "title": "중국 11월에도 수출 30.2% 고공행진…연간 최대 흑자 눈앞",
-   "detail": "인공지능(AI) 기술 발달로 중국산 반도체와 데이터 제품 등의 수요가 지속되고 있다. 무역흑자도... 종합 대책을 발표할 예정이라고도 보도했다. 로이터통신은 “(중국) 수요와 공급의 격차는 벌어졌으며 무역...",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=02837206645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+   "title": "이상일 용인시장 \"경강선 연장, 추가검토 아닌 신규사업으로 선정해야\"",
+   "detail": "이 시장은 지난해 12월 국토부가 발표한 '용인 반도체 국가산단 특화 조성계획'에 국가산단과 주민들의... 그러면서 경강선 연장이 지자체 차원의 요구가 아니라 국토부가 국가산단 교통대책으로 필요성을 밝힌...",
+   "url": "https://www.newspim.com/news/view/20261209001055"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 10:42",
+   "published": "2026-12-09 15:58",
    "region": "KR",
-   "title": "반도체 산업 성장의 그늘…방류수 안전은 누가 책임지나?",
-   "detail": "더구나 내년 2월 용인 반도체 클러스터의 처리 수급 방류가 예정되어 있는데요. 방류가 시작되기 전에 수질의 안전성을 충분히 점검하고 대책을 마련해야 할 것입니다. 우선 염소이온과 황산이온처럼 국내 관리 기준이...",
-   "url": "https://news.ifm.kr/news/articleView.html?idxno=486654"
+   "title": "정부, AI·반도체·배터리 16조 투자 지원..인프라가 속도 가른다",
+   "detail": "포쓰저널 김지훈 기자 삼성전자 평택캠퍼스 전경./사진=삼성전자 정부가 인공지능(AI)과 반도체, 이차전지 등... 투자 지원 대책 발표와 기업이 체감하는 사업 여건 개선 사이에 시차가 발생하는 이유다. 글로벌 시장에서...",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2123780"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 10:19",
+   "published": "2026-12-09 15:56",
    "region": "KR",
-   "title": "정부 계획안 첫 이름 올린 ‘경기국제공항’…본사업 제외에 갈 길은 첩...",
-   "detail": "전 발표된 제6차 계획보다 한 단계 진전된 성과로 평가하고 있다. 2021년 제6차 종합계획 당시에는 ‘경기남부... 도는 경기 남부 반도체 메가클러스터 조성과 바이오 등 첨단산업의 항공물류 수요 급증, 2035년으로 예상되는...",
-   "url": "https://www.segye.com/newsView/20261208505492?OutUrl=naver"
+   "title": "정부, AI 데이터센터·반도체 규제 풀어 16.4조원 투자 앞당긴다",
+   "detail": "지원방안을 발표했다. 순환자원·에코, 바이오 등 신산업의 사업화 기반을 조성하고 AI 데이터센터·반도체... 당진 석문산단은 예정 부지에 정보서비스업 입주가 불가능하고 용적률 250% 제한을 받고 있어, 정부는 내년...",
+   "url": "https://www.gokorea.kr/news/articleView.html?idxno=888724"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 08:26",
+   "published": "2026-12-09 15:52",
    "region": "KR",
-   "title": "[개장 전 주요 공시]롯데렌탈·코오롱티슈진·배럴·LIG D&A 등",
-   "detail": "규모 반도체 제조장비 공급계약 등 굵직한 임상·수주·자본 변동 공시도 이어졌다. 한익스프레스의 100억... 재발방지대책을 수립할 예정이다. 회사 측은 사망 원인 등 구체적인 사항을 확인 중이며, 향후...",
-   "url": "https://www.g-enews.com/view.php?ud=202612080819385251923c501012_1"
+   "title": "정부, 16.4조원 기업투자 길 터준다…AI·반도체·배터리 지원",
+   "detail": "발표했다. 이번 대책은 순환자원·에코, 바이오 등 신산업의 사업화 기반을 조성하고 AI 데이터센터·반도체... 고시할 예정이다. 또 현재 7곳인 거점수거센터 간 배터리 이관을 허용해 운영 효율성을 높인다. 사용후 배터리...",
+   "url": "https://www.kbsm.net/news/view.php?idx=545173"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 08:22",
+   "published": "2026-12-09 15:48",
    "region": "KR",
-   "title": "반도체 거점·전북대 이어 부안군 기본소득까지 탈락…전북서 '정부 정...",
-   "detail": "지난 6월 800조 원 규모의 서남권 반도체 생산거점 계획에 새만금은 포함되지 않았고, 9월에는 전북대가... 이 글에서 박 의원은 당초 11월 19일 께로 예정됐던 발표가 12월 3일로 미뤄졌고, 발표 당일에도 공지 시간이 거듭...",
-   "url": "https://www.pressian.com/pages/articles/2026120723524145611?utm_source=naver&utm_medium=search"
+   "title": "충남도, 미래 행정통합 전제로 공공기관 우선 배치 요구…박수현 지사 ...",
+   "detail": "정부의 제2차 수도권 공공기관 이전 계획 발표가 임박한 가운데 충남도가 미래 충남·대전 행정통합을 전제로... 있으며 반도체·디스플레이·미래 모빌리티 산업의 경쟁력을 높이기 위해 중소기업은행과...",
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=333451"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 06:54",
+   "published": "2026-12-09 15:31",
    "region": "KR",
-   "title": "[아빠 육아휴직 공시2년] ① 아빠 육아휴직의 마지막 장벽, 법도 돈도 아...",
-   "detail": "상장사 799곳 성적표 정부는 2024년 6월 '저출생 추세 반전을 위한 대책'을 발표하면서 일·가정 양립... (자료=뉴스버스) 같은 반도체인데 삼성전자는 14.4%까지 오른 반면 SK하이닉스는 2.8%→2.1%→2.0%(217명→162명...",
-   "url": "https://www.newsverse.kr/news/articleView.html?idxno=12170"
+   "title": "대통령도 우려한 용인 반도체 전력공급, 지금 검증해야",
+   "detail": "2023년 3월 15일 윤석열 전 대통령이 용인 국가산단을 발표하기 전까지, 산업단지 입지를 정할 때 따져야 할... 글로벌 반도체 업계 시황과 회사의 경영상황을 고려하여 결정할 예정\"이라고 밝혔다. 공장을 얼마나, 언제...",
+   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292860&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 05:53",
+   "published": "2026-12-09 15:21",
    "region": "KR",
-   "title": "‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다",
-   "detail": "삼성전자와 SK하이닉스 등 반도체주가 약세를 보인 가운데 이번주 예정된 미국 금리 이슈와 주요 지수 발표가 반도체 투자심리를 좌우할 전망이다. 7일 코스피는 전 거래일 대비 0.34% 내린 5223.94에 거래를 마쳤다. 이날...",
-   "url": "https://www.mk.co.kr/article/12228364"
+   "title": "온누리 구매한도 200만원으로...경유보조금 내년 3월까지 연장",
+   "detail": "인공지능(AI) 데이터센터와 반도체 등 16조 4000억 원 규모의 기업 투자를 지원하고 한국을 경유하는 우회... 방안을 발표했다. 우선 정부는 이달 31일까지 디지털 온누리상품권 특별 할인판매를 진행한다. 기존 7% 할인...",
+   "url": "https://www.sedaily.com/article/20124684?ref=naver"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-08 05:41",
+   "published": "2026-12-09 14:48",
    "region": "KR",
-   "title": "호남반도체 용수 확보 위한 수몰지역에 갑자기 인구 '폭증'…위장전입 ...",
-   "detail": "호남 반도체 클러스터 용수 확보를 위해 수몰 예정인 전남광주 화순군 동복댐 주변 지역의 전입 인구가... 특히 동복댐 증축에 따른 수몰 발표가 나온 7월에는 화순군 관내 11개 읍·면은 인구가 전부 감소했지만...",
-   "url": "https://www.pressian.com/pages/articles/2026120715413866342?utm_source=naver&utm_medium=search"
+   "title": "16.4조 기업투자 지원…AIDC·반도체 규제 푼다",
+   "detail": "정부가 인공지능 데이터센터(AIDC)·반도체·이차전지 등 첨단산업 분야의 16조4000억원 규모 투자를 촉진하기... 지원방안'을 발표했다. 정부는 산단에 조성되는 AIDC에 대한 입주 규제를 푼다. 현재 SK그룹 등은 충청권...",
+   "url": "https://www.ekn.kr/web/view.php?key=20261209020180909"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-07 21:01",
+   "published": "2026-12-09 14:40",
    "region": "KR",
-   "title": "[데일리안 오늘뉴스 종합] 서울중앙지법 단독·부장판사들, 조희대 탄핵...",
-   "detail": "다음 회의 날짜는 추후 의장단 협의를 거쳐 정할 예정이다. 이날 회의는 당초 예정된 오후 4시보다 35분 늦게... 전삼노가 반도체(DS)부문 특별경영성과급 지급금지 가처분 신청을 연내 추진한다. 내년도 임금·단체협약...",
-   "url": "https://www.dailian.co.kr/news/view/1724285/?sc=Naver"
+   "title": "당진ㆍ울산 AIDC 규제 풀고 인허가 단축…16.4조 투자 속도",
+   "detail": "반도체 공장 용수와 이차전지 재활용 업종 입주 문제도 함께 풀어 모두 16조4000억원 규모 투자에 속도를... (3차)'을 발표했다. 8월과 10월에 이은 세 번째 기업투자 지원 대책이다. 정부는 22개 경제 협ㆍ단체와 8개...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091405064440629"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-07 20:36",
+   "published": "2026-12-09 14:28",
    "region": "KR",
-   "title": "사천공항 세관·출입국 시설 설치…‘지방공항 살리기’ 시동",
-   "detail": "지역 항공 수요는 반도체, 피지컬AI, 데이터센터 등 메가 프로젝트와 연결하고, 소형 항공사업자 육성에... 소음피해도가 높은 지역에 대해 우선 지원대책을 마련한다. 노후화된 사천공항은 시설 현대화, 이동 동선 개선...",
-   "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1556931"
+   "title": "정부, AI 데이터센터·반도체 등 16.4조원 투자 지원…산단 규제 푼다",
+   "detail": "(3차)'을 발표했다. 이번 대책은 신산업 사업화 기반 조성과 현장 대기 중인 기업 투자 프로젝트의 조기... 마련할 예정이다. ♦︎AI 데이터센터·반도체·이차전지 투자 애로 해소 정부는 현장에서 대기 중인 총 16조4000억원...",
+   "url": "http://www.press9.kr/news/articleView.html?idxno=88021"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-07 19:52",
+   "published": "2026-12-09 14:24",
    "region": "KR",
-   "title": "반도체 용수 수요 증가…하수재이용수 공급 확대",
-   "detail": "<전남광주통합특별시의회 제공>전남광주통합특별시가 호남 반도체 국가산업단지 입주 예정 기업들의 용수... 확정될 예정이다. 이날 예결위에서는 용수 공급계획 변경에 따른 기존 수자원 관리대책과 지역사회 소통...",
-   "url": "http://www.kjdaily.com/article.php?aid=1796640061694780002"
+   "title": "16.4조원 기업투자 속도 낸다…AI 데이터센터·반도체 규제 개선",
+   "detail": "지원방안'을 발표했다. 이번 대책은 순환자원과 친환경 산업, 바이오 등 신산업의 사업화 기반을 조성하는 동시에 AI 데이터센터와 반도체, 이차전지 등 대규모 투자 사업의 추진 여건을 개선하는 것이 핵심이다. 가장 눈에...",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026120914173240952"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-07 19:32",
+   "published": "2026-12-09 14:21",
    "region": "KR",
-   "title": "[동북아 정세 브리핑] 중국 내년 내수 확대·고용 안정 중점…주하이 에...",
-   "detail": "<사진 신화사>중국공산당 중앙정치국이 7일 회의를 열어 내년도 경제정책 방향과 반부패 대책을 논의했다.... 미중 무역휴전 기간 만료를 앞두고 관세와 희토류 공급, 첨단 반도체 수출통제 등이 양국의 주요 현안으로...",
-   "url": "http://kor.theasian.asia/archives/424360"
+   "title": "\"삼성도 발표 당일 알았다\"…3대 메가 단초 용인 반도체 산단 '졸속' 정...",
+   "detail": "입주 예정 기업과 사전 조율도 없이, 졸속으로 발표한 게 또 확인됐다\"고 지적했다. 같은 시기 산업부는 용인 국가산단에 '시스템(비메모리) 반도체' 클러스터를 조성해 반도체공장(팹) 5기를 구축하겠다고 밝혔다. 그런데...",
+   "url": "https://www.pressian.com/pages/articles/2026120912350973183?utm_source=naver&utm_medium=search"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-07 17:00",
+   "published": "2026-12-09 14:02",
    "region": "KR",
-   "title": "정부, 2028년 방한객 3천만 시대 2년 앞당긴다…'지방공항 중심 5대 관광...",
-   "detail": "합동 대책을 발표했다. 이번 회의는 지난 10월 국가관광전략회의가 대통령 소속으로 격상된 이후 대통령이... K-컬처가 지난해 714억 6천만 달러(101조 7천억 원)의 수출액을 올리며 반도체와 자동차에 이은 대한민국 3대...",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3774786"
+   "title": "'반도체 쏠림' 내년 고용 개선 미미…소비 회복 효과 하반기부터",
+   "detail": "내년 취업자는 올해보다 증가폭이 클 예정이지만 경제성장률에 비해선 낮은 수준으로 나타날 전망이다.... 일자리 대책 효과가 조기에 실현될 경우 전망을 웃돌 가능성도 있다. 한국은행에 따르면 반도체·자동차·조선업...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03263606645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-07 16:01",
+   "published": "2026-12-09 13:54",
    "region": "KR",
-   "title": "박정성 통상본부장 \"美 25% 관세 크게 염려할 필요 없어\"",
-   "detail": "박 본부장은 \"301조 과잉생산 발표한 부분도 15% 주겠다고 약속한 부분이 핵심적인 부분 아닌가 싶다\"며 발표... 반도체 수출 호황에 따른 대미 무역흑자 확대와 관련해서는 미국이 지속적으로 제기해온 문제라고...",
-   "url": "https://www.nocutnews.co.kr/news/6618132?utm_source=naver&utm_medium=article&utm_campaign=20261207160054"
+   "title": "정부, 16.4조 투자 프로젝트 지원···AIDC·반도체 규제 완화",
+   "detail": "완화하고 반도체 생산시설의 공업용수 공급을 지원하는 등 총 16조4000억 원 규모의 기업 투자 조기 이행을 지원하는 내용의 '3차 현장중심 기업투자·혁신 지원방안'을 발표했다. 산업단지 입주 업종 제한을 완화하고...",
+   "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269599"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-07 16:00",
+   "published": "2026-12-09 13:02",
    "region": "KR",
-   "title": "박정성 통상본부장 \"美301조 관세 25% 인상 크게 우려 안 해…15% 합의 유...",
-   "detail": "이어 \"301조 과잉생산 조사 결과에서도 15%를 적용하겠다고 약속한 부분이 핵심\"이라며 \"발표 바로 전날까지... 미국의 반도체 투자 확대 요구와 관련해서는 기업의 자율적인 판단을 존중해야 한다는 입장을 재확인했다....",
-   "url": "https://view.asiae.co.kr/article/2026120716002594003"
+   "title": "산업현장 규제 혁파로 16.4조원 투자 물꼬…비상경제장관회의",
+   "detail": "충북 음성 상우산단 내 1조5000억원 규모 차세대 전력반도체 파운드리 구축에 필요한 용수 수요는 내년도... 6시 발표할 예정이다. 연말 골목상권 활성화를 위해 10일부터 31일까지 디지털 온누리상품권 10% 특별할인...",
+   "url": "https://www.naeil.com/news/read/611678?ref=naver"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-07 15:14",
+   "published": "2026-12-09 13:02",
    "region": "KR",
-   "title": "[단독] 평택 고덕산단 방류수 PFOA 3년 연속 검출…평택시 수질관리 위반...",
-   "detail": "이는 환경운동연합 등 환경단체가 지난 10월 19일 고덕산단 방류수에서 PFAS 17종이 검출됐다고 발표하기... ■ 산업 발전의 성과만큼 시민의 환경 안전도 보장돼야 평택의 반도체 산업은 지역경제와 국가 산업 경쟁력을...",
-   "url": "https://www.news2day.co.kr/article/20261205500015"
+   "title": "한국 거쳐 ‘우회수출’ 차단…수출 1조달러 시대 ‘통상 신뢰’ 지킨다",
+   "detail": "이번 대책에서 가장 눈에 띄는 대목은 ‘보세공장 경유형’ 우회덤핑 차단책이다. 보세공장은 외국 원재료를 관세 유보 상태로 반입해 제조·가공한 뒤 수출할 수 있는 제도다. 바이오(95%), 조선(95%), 반도체(94...",
+   "url": "https://www.naeil.com/news/read/611679?ref=naver"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-07 14:35",
+   "published": "2026-12-09 11:32",
    "region": "KR",
-   "title": "전남광주 숙원사업 5차 국가철도망 다수 반영…\"이제 첫 단추\"",
-   "detail": "예타 등 앞으로가 더 험난…4차 계획 포함 3개 사업도 지지부진 경제성 확보·재원 마련 대책 등 치밀한 전략... 신산업선은 호남 반도체 산업단지와 연계도 검토돼 노선 조정 여지가 크지만, 반도체 산단의 여객·물류 등...",
-   "url": "https://www.yna.co.kr/view/AKR20261207099400054?input=1195m"
+   "title": "정부, AI DC·반도체 16.4조 기업투자 속도전",
+   "detail": "(3차)’을 발표했다. 지난 8월과 10월에 이은 세 번째 대책이다. 정부는 22개 경제 협·단체와 8개 지방정부... 반도체·이차전지 사업에 필요한 기반시설도 지원한다. 충북 음성 상우산단에서는 공업용수 공급이 불확실해...",
+   "url": "https://biz.heraldcorp.com/article/10963848?ref=naver"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-07 10:22",
+   "published": "2026-12-09 11:28",
    "region": "KR",
-   "title": "LH 이성훈 사장, 주택공급 확대와 가격 안정 위한 과감한 투자 실행",
-   "detail": "이 사장은 \"주택공급 속도전과 국가 미래 성장동력의 핵심 기반인 반도체 산업단지 조성 등 국가적 핵심... 주거안정 대책도 이성훈 사장의 관심사다. 정부가 관계부처 합동으로 발표한 '공공매입임대 추진방안'에 따라...",
-   "url": "http://www.techholic.co.kr/news/articleView.html?idxno=223954"
+   "title": "AI·반도체 등 막혔던 투자 16.4조 투입",
+   "detail": "(3차)'을 발표했다. 현장중심 기업투자·혁신 지원방안은 기업이 현장에서 겪는 입지·인허가·기반시설 애로를 찾아 풀어 투자 시점을 앞당기는 범정부 대책이다. 이번 대책은 8월 13일과 10월 1일에 이은 세 번째다....",
+   "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367267"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-06 20:44",
+   "published": "2026-12-09 11:14",
    "region": "KR",
-   "title": "[전매TV] 한전 345kV 송전선로 설명회 진통…곡성 주민 반발",
-   "detail": "지난 4일 오전 10시 30분 전남광주통합특별시 곡성군 곡성읍 행정복지센터 2층에서 개최될 예정이었던... 광주·호남권 반도체산업의 전력 공급에 어떻게 연결되는지 명확한 설명을 요구했다. 한전 측은 신고흥 전력설비가...",
-   "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319459"
+   "title": "정부, 16조4,000억 기업투자 지원…AI·반도체 규제 완화",
+   "detail": "삼성전자 경기 반도체 팹의 하수 재이용 민간투자사업 인허가를 조속히 처리하고, 광양 세풍산단에는 이차전지 재활용 산업 입주 허용과 폐수처리용량 증설을 추진한다. 주환욱 재경부 정책조정관은 \"3차 대책의 현장...",
+   "url": "https://www.goodnews1.com/news/articleView.html?idxno=467219"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-06 15:52",
+   "published": "2026-12-09 11:06",
    "region": "KR",
-   "title": "장외투쟁 한 달 맞은 국힘..개혁신당과 공조로 외연 넓히나",
-   "detail": "방문해 반도체 생산시설 유치 필요성을 강조했다. 다만 한동훈 무소속 의원도 전날 경북 영주에서 별도의 초청 강연을 열고 \"합쳐야 이긴다\"며 국민의힘 복당 의지를 재차 드러냈다. 지난 4일 발표된 한국갤럽의 차기...",
-   "url": "https://www.fnnews.com/news/202612061503469950"
+   "title": "정부, 반도체·이차전지·AIDC 등 16.4조원 현장대기 프로젝트 신속 가동",
+   "detail": "앞서 정부는 지난 8월 13일과 10월 1일에도 1·2차 대책을 발표해 대규모 산업단지 내 공장 증설 별도 신규허가 허용, 협동로봇 안전기준 구체화, 내연·전기차 공장 전환 인·허가 원스톱 지원, 반도체 팹(FAB) 대상 전기...",
+   "url": "https://www.mtnews.net/news/articleView.html?idxno=26777"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-06 15:28",
+   "published": "2026-12-09 11:04",
    "region": "KR",
-   "title": "[인터뷰] 최운백 대구 경제부시장 “지금이 골든타임”…제조업 AI 전환...",
-   "detail": "최 부시장은 비상경제대책회의에서 “기업들이 솔직하게 얘기하더라”며 AI 도입으로 채용을 줄인다는 일부... 공장 신·증설과 함께 정보기술(IT), 디자인, 반도체 설계 분야에 주목하고 있다. 최근 대구에 들어온 기업...",
-   "url": "https://www.kbmaeil.com/article/20261206500505"
+   "title": "정부, 16.4조 투자 빗장 푼다…AI·반도체 속도전",
+   "detail": "(3차)'을 발표했다. 투자 프로젝트 지원과 함께 미래 성장산업의 사업화 기반도 확충한다. 사용후 배터리의... 등이 예정된 일정에 맞춰 이뤄지는지에 달려 있다. AI 데이터센터와 반도체 생산시설처럼 투자 규모가 큰...",
+   "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200734"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-policy",
+   "query_id": "nv-ipo",
    "date": null,
-   "published": "2026-12-06 13:56",
+   "published": "2026-12-09 16:26",
    "region": "KR",
-   "title": "[아주사설│기본·원칙·상식] 칩플레이션에 식비 부담까지... 지갑 닫는...",
-   "detail": "아주경제 AI를 활용해 제작한 이미지 [챗GPT] 국가데이터처가 발표한 11월 소비자물가 상승률이 전년 동월... 반도체 수급에 원재료비 상승 등 품목별 요인까지 겹치면서 가계가 교체 비용 부담을 느끼는 범위가 넓어졌다....",
-   "url": "https://www.ajunews.com/view/20261206133845408"
+   "title": "해킹 손실 미반영한 이나인페이, 희망 공모가 유지 적정성은",
+   "detail": "일반청약을 1월 19~20일로 미뤘다. 당초 수요예측은 이달 7~11일, 청약은 16~17일이었다. 반면 희망 공모가... 같은 시기 상장 일정을 옮긴 다른 공모 기업은 희망가를 낮췄다. KB증권이 대표주관을 맡은...",
+   "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723626"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-09 16:18",
+   "region": "KR",
+   "title": "허선호 미래에셋증권 대표, AI·맞춤형 UI '플랫폼 승부수' 통했다",
+   "detail": "글로벌 투자 확대 전략에 발맞춰 나스닥 프라이빗 마켓(NPM)을 통한 미국 비상장주식 시세 정보도 제공한다.... 공모주 투자 플래너에서는 기업별 청약 일정과 공모 관련 정보를 한눈에 파악할 수 있다. 여러 기업 청약...",
+   "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260938"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-09 16:10",
+   "region": "KR",
+   "title": "공모주 한파 속 인터엑스·다비오 상장 강행···엔키화이트햇이 변곡...",
+   "detail": "씨아이에스케미칼, 태석광학, 범한메카텍, 이나인페이는 당초 이달 수요예측과 공모청약을 진행할 예정이었으나 내년 1월로 일정이 미뤄졌다. 인터엑스와 다비오가 공모조건을 대폭 낮추면서까지 상장을...",
+   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425671"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-09 15:58",
+   "region": "KR",
+   "title": "[IPO X레이] 이나인페이, 돌발 해킹 사고에 기업 공개 '빨간불'",
+   "detail": "/편집자주 코스닥 상장을 추진하는 소액해외송금업체 이나인페이가 8일 정정 증권신고서를 내고 공모 일정을 내년 1월로 미뤘다. 수요예측은 1월 8~14일, 청약은 19~20일, 납입은 22일이다. 지난달 26일 서버 침해로...",
+   "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33771"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-09 15:08",
+   "region": "KR",
+   "title": "[Invest]수요예측 마치고도 한 달 새 8곳 공모 철회…리벨리온 등 IPO 대...",
+   "detail": "않아 일정을 취소한 뒤 수요예측을 다시 거쳐 코스닥에 상장했다. 올해는 한 달이 채 안 되는 기간에 지난해 연간 건수의 두 배가 넘는 기업이 청약을 앞두고 공모를 접었다.투자은행(IB) 업계에 따르면 최근...",
+   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980142.html"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-09 14:34",
+   "region": "KR",
+   "title": "연말 IPO 한파에 공모 철회 속출…기업 자금조달 '빨간불'",
+   "detail": "마더스제약이 상장 계획을 철회했다. 수요예측까지 마친 기업들이 일반투자자 청약을 앞두고 잇따라... 이유로 상장 일정을 중단했다. 공모 철회가 잇따르는 배경에는 신규 상장 종목들의 부진한 성적표가 자리 잡고...",
+   "url": "https://www.mediapen.com/news/view/1143525"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-09 14:19",
+   "region": "KR",
+   "title": "코스닥 '유동성 가뭄'에 IPO 한파…한 달여 새 8곳 공모 철회",
+   "detail": "금융업계에 따르면 지난달 IPO 기관 수요예측 평균 경쟁률은 635대 1, 일반 청약 평균 경쟁률은 626대 1로... 이달 들어서도 이노보테라퓨틱스와 마더스제약이 상장 일정을 취소하면서 공모 철회 기업은 8곳으로 늘었다....",
+   "url": "https://www.newspim.com/news/view/20261209000526"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-09 13:48",
+   "region": "KR",
+   "title": "이나인페이, 보안사고 여파에 IPO 일정 내년 1월로 연기",
+   "detail": "(IPO) 일정을 내년 1월로 연기했다. 이나인페이는 지난 8일 정정 증권신고서를 제출했다고 9일 밝혔다. 기관투자자 대상 수요예측은 내년 1월 8~14일, 일반투자자 대상 공모주 청약은 1월 19~20일 진행된다. 코스닥 상장은 1월...",
+   "url": "https://www.newstopkorea.com/ko-kr/articles/49617"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-09 12:04",
+   "region": "KR",
+   "title": "IPO 일감 가뭄에도 인재 확보…불황기 증권사들의 '역발상'",
+   "detail": "상장 철회와 공모 일정 연기로 주관 실적이 부진한 상황에서도 향후 시장 회복에 대비해 영업력을... 공모주 청약을 위해 계좌를 개설한 투자자를 장기 위탁매매(브로커리지) 고객으로 유치하거나 반환된...",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026120911062104534"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-09 11:30",
+   "region": "KR",
+   "title": "한전 하나에 1조 넘게 증발한 전남광주 증시…대한조선은 시총 3위로 '껑...",
+   "detail": "지난달 전남광주통합특별시 상장사 몸값이 한 달 새 1조 3566억원 줄었다. 감소분의 92%가 한국전력 한... 공모 청약을 앞두고 있고, 광양의 CIS케미칼은 공모 일정을 내년 1월로 미뤘다. 한국거래소...",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000091463"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-09 11:12",
+   "region": "KR",
+   "title": "따따블 가면 얼마 벌까?…'다비오' 공모주 청약, 오늘부터",
+   "detail": "공간정보 인공지능(AI) 기업 다비오가 코스닥 상장을 위한 일반투자자 공모주 청약 일정에 돌입했다. 확정 공모가는 희망 범위(1만 2300원~1만 6600원) 하단을 밑도는 1만원으로 결정됐으며, 총 공모 금액은 85억원...",
+   "url": "https://www.wikitree.co.kr/articles/1181650"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-09 11:02",
+   "region": "KR",
+   "title": "[BIO톡]﻿디티앤씨알오, 자력 유상증자 97% 달성 外 바이젠셀·아이진",
+   "detail": "신주는 12월 24일 코스닥시장에 상장될 예정이다. 이번 청약은 외부 재무적 투자자나 최대주주, 계열사의... 확보하려고 일정을 앞당길 수 있는 소액공모를 택했다고 밝혔다. 박채규 회장은 \"증자에 참여한 투자자와...",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890082"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-09 10:38",
+   "region": "KR",
+   "title": "이나인페이, 보안사고 여파에 IPO 일정 내년 1월로 연기",
+   "detail": "해외송금업체 이나인페이가 보안사고 여파로 코스닥 상장을 위한 공모 일정을 내년 1월로 연기했다. 회사... 이에 따라 기관투자자 대상 수요예측은 내년 1월 8~14일, 일반투자자 대상 공모주 청약은 같은 달 19~20일로...",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=645333"
   },
   {
    "src": "네이버뉴스",
@@ -1759,123 +1879,123 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-07 14:41",
+   "published": "2026-12-09 15:54",
    "region": "KR",
-   "title": "'흑자 제약사' 마더스제약도 공모 철회…올해 8곳째",
-   "detail": "마더스제약이 일반청약을 하루 앞두고 코스닥 상장을 위한 공모를 철회했다. 기관투자자 대상 수요예측을... 일반청약 등 남은 공모 일정을 취소했다. 당초 지난달 27일부터 이달 3일까지 기관 수요예측을 거쳐 이날...",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=02604326645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+   "title": "“美 금리 인상 전망에 뒷걸음질”…코스피 1.27% 하락, 5300선 내줘",
+   "detail": "간밤 뉴욕증시가 반등했음에도 미국 반도체주가 부진한 모습을 보인 데다 미국의 기준금리 결정을... 이날 서울 외환시장에서 원·달러 환율은 오후 3시30분 기준 전 거래일 대비 0.3원 내린 1319.9원에 주간...",
+   "url": "https://www.ddaily.co.kr/page/view/2026120915480502015"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-07 14:36",
+   "published": "2026-12-09 14:18",
    "region": "KR",
-   "title": "[IPO 돋보기] '매출 2000억' 마더스제약마저 상장 철회…제약·바이오 IP...",
-   "detail": "잔여 일정을 취소한다’고 밝혔다. 당초 마더스제약은 8일부터 이틀간 일반투자자 대상 공모주 청약을 진행할 예정이었다. 이번 상장 철회로 제약바이오 업계에는 적지 않은 충격을 줄 것으로 전망된다. 실제...",
-   "url": "https://www.news2day.co.kr/article/20261207500124"
+   "title": "[심층분석] 오전 11시 마이크론도 움직인다…나스닥 23시간 거래, 코스피...",
+   "detail": "밤사이 뉴욕증시에서 나스닥종합지수가 올랐지만 마이크론과 엔비디아는 하락했고, 국내 개장 직후... 달라질 전망이다. ◇ 증권사 3곳 첫날 주간거래대금 18% 증가…순매수 추이 주목 나스닥 야간 거래가 시작된 7일...",
+   "url": "https://www.goodkyung.com/news/articleView.html?idxno=294332"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-07 14:29",
+   "published": "2026-12-09 13:12",
    "region": "KR",
-   "title": "연말 공모주 한파에…마더스제약, 코스닥 상장 철회",
-   "detail": "코스닥 상장 공모를 철회했다. 7일 금융감독원 전자공시시스템에 따르면 마더스제약은 이날... 회사는 \"회사의 가치를 적절히 평가받기 어려운 측면 등 제반 여건을 고려해 공동대표주관회사와 협의 하에 잔여 일정...",
-   "url": "https://www.hankyung.com/article/2026120741596"
+   "title": "비트코인 흔든 암호 공포, 보안주 미래는",
+   "detail": "뉴욕증시에선 이튿날 인터넷 인프라와 보안 서비스를 제공하는 클라우드플레어도 두 자릿수 상승률을... 것으로 전망했다. 팔로알토네트웍스는 기업의 네트워크와 클라우드, 사내 기기를 보호하는 제품을 한데 묶어...",
+   "url": "https://www.naeil.com/news/read/611785?ref=naver"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-07 13:09",
+   "published": "2026-12-09 11:28",
    "region": "KR",
-   "title": "흑자 제약사도 못 넘은 공모주 한파… 마더스제약, 코스닥 상장 철회",
-   "detail": "기관 수요예측에서 희망 공모가 밴드 하단을 밑도는 주문이 몰리자 8일 일반청약을 하루 앞두고 잔여 일정을 모두 접었다. 실적 기반 일반상장에 나선 흑자 제약사마저 기관 문턱을 넘지 못했다. 7일 금융감독원...",
-   "url": "https://biz.chosun.com/stock/market_trend/2026/12/07/M47MUSDIPNGXPDSQDKWD2XCMLY/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+   "title": "코스피 5200선, FOMC 경계감에 하락 출발…외국인·기관 '팔자'",
+   "detail": "앞서 8일(현지시간) 미국 뉴욕증시 3대 지수는 3거래일 만에 반등했다. 연준의 기준금리 결정을 앞둔... 시장에서는 연준이 기준금리를 0.25%포인트 인상할 것으로 전망하는 가운데 향후 통화정책 방향을 가늠할...",
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91131"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-07 11:56",
+   "published": "2026-12-09 09:56",
    "region": "KR",
-   "title": "기술이전 실적만으론 부족했다 … 깐깐해진 바이오 IPO 몸값 평가",
-   "detail": "공모주 청약을 사흘 앞둔 지난 4일 공모를 철회했다. 글로벌 제약사 사노피와 최대 1조4000억원 규모의 기술이전 계약을 체결한 아델도 지난달 20일 기관투자자 대상 수요예측을 마친 뒤 상장 일정을 취소했다....",
-   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750139.html"
+   "title": "환율, FOMC 경계 속 1320원대 초반 상승…반도체주 약세에 외국인 이탈 ...",
+   "detail": "이날 오전 7시 기준 환율은 전장 주간거래 종가(1320.2원) 대비 1.2원 내린 1319.0원에 거래됐다. 미국... 8일(현지시간) 뉴욕증시는 소프트웨어와 보안 관련 기술주를 중심으로 저가 매수세가 유입되며 3거래일 만에...",
+   "url": "https://www.ajunews.com/view/20261209091930639"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-07 11:50",
+   "published": "2026-12-09 09:18",
    "region": "KR",
-   "title": "[공모주 캘린더] 12월 둘째 주 공모주 청약 4곳…마더스제약·다비오·인...",
-   "detail": "잇따라 청약 일정을 진행할 예정이다. 엔키화이트햇은 코스닥시장 상장을 앞두고 있다. 청약 일정과... ◇ 청약 증거금 환불 일정도 관심 이번 주 공모주 시장에서는 청약 일정과 증거금 환불일의 중복 여부도...",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633894"
+   "title": "[뉴욕 마켓 브리핑](9일)",
+   "detail": "*12월 8일(현지시간) - 뉴욕증시 : 다우 0.63%↑ S&P500 0.48%↑ 나스닥 0.84%↑ 필리지수 0.27%↓ - 미 국채... 미국의 견조한 성장 전망과 연준의 매파적 기조가 달러를 지지했지만, FOMC 금리 결정과 향후 정책...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448684"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-07 10:51",
+   "published": "2026-12-09 07:33",
    "region": "KR",
-   "title": "이번주 공모주 청약, 마더스제약·다비오 등 4개사 나선다",
-   "detail": "공모 철회와 일정 연기가 잇따르는 가운데 이번 주 기업공개(IPO) 시장에서 마더스제약 등 4곳이 일반청약에 나선다. 최대 2436억원을 공모하는 범한메카텍을 비롯해 7곳이 기관 수요예측을 진행하고, 청약...",
-   "url": "http://www.joseilbo.com/news/news_read.php?uid=581225&class=53&grp="
+   "title": "[마켓 프리뷰] 美반도체 급락에도 버텨낸 코스피…비반도체 순환매",
+   "detail": "달러·원, 주간거래 5.8원 상승…1320.2원 마감 - '주가 누르기 방지법' 통과…자사주 관련 종목 매수세... 오늘(9일)은 또 우리 증시가 어떻게 움직일지, 전망과 함께 투자 전략 부탁드립니다. - 뉴욕증시, 반도체 약세 속...",
+   "url": "https://biz.sbs.co.kr/article_hub/20000351594?division=NAVER"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-07 10:42",
+   "published": "2026-12-09 07:30",
    "region": "KR",
-   "title": "바이오 기업에 더 혹독한 IPO 한파",
-   "detail": "장 일정을 미추는 기업들이 속출하는 모양새다 7일 금융투자업계에 따르면 이노보테라퓨틱스와 상장... 잔여 일정을 취소하기로 했다\"고 설명했다. 지난달 일반 청약을 앞두고 공모를 포기한 에스에프씨·아델...",
-   "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367127"
+   "title": "[KFT 모닝 브리프] 2026.12.09 — 오늘 꼭 알아야 할 국내외 경제뉴스",
+   "detail": "간밤 뉴욕증시는 소프트웨어주가 이끌어 나흘 만에 반등했고, 시장은 FOMC 결과를 기다리고 있다. 오늘의... ♣수치·데이터: 원/달러 1,320.2원(주간거래 종가 기준, +5.8원), 국고채 5년 3.730% / FOMC 25bp 인상 확률 95...",
+   "url": "https://www.fntimes.com/html/view.php?ud=202612090711548662141825007d_18"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-07 09:54",
+   "published": "2026-12-09 07:30",
    "region": "KR",
-   "title": "[증권 Pick] 이번주 IPO 일정 모아보기...12월 7~11일",
-   "detail": "일반청약에서도 1조8360억원의 증거금이 모였다. 당초 이번 주 청약을 예정했던 AI 신약개발 기업 이노보테라퓨틱스는 지난 4일 공모 철회신고서를 제출했다. 태석광학도 수요예측 일정을 내년으로 연기했다.",
-   "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212651"
+   "title": "[넥스트-샷] 시스코 5.76% '펄쩍'···AI가 만든 공포, 보안주에 돈 된 ...",
+   "detail": "국내 시장 전망 9일 국내 증시는 뉴욕의 기술주 반등과 엔비디아의 약세를 함께 반영할 전망입니다. 전날... 원·달러 환율은 8일 오후 3시30분 주간 거래에서 전일보다 5.8원 오른 1320.2원을 기록했습니다. 오늘 오전...",
+   "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262109"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-07 05:00",
+   "published": "2026-12-09 07:17",
    "region": "KR",
-   "title": "[IPO 워치] 엔키화이트햇 코스닥 입성…일반청약 4곳",
-   "detail": "엔키화이트햇 11일 상장…청약 증거금 1.8조 마더스제약·인터엑스·다비오·데스틴파워 청약 수요예측 7곳... 여건을 고려해 잔여 공모 일정을 취소했다고 밝혔다. 이에 따라 당초 7~8일 예정됐던 일반청약도 무산됐다.",
-   "url": "https://www.news2day.co.kr/article/20261206500032"
+   "title": "[오늘 증시 전망] 코스피 5,300선 회복했지만 외국인 1조원 매도…오늘...",
+   "detail": "2원으로 오후 3시 30분 주간 거래를 마쳤다. 최근 원화 강세가 이어졌지만 미국의 금리 결정을 앞둔... 9일 국내 증시 전망…5,300선 유지보다 외국인 매도 완화가 관건 9일 국내 증시는 전날의 강한 반등과 미국 뉴욕증시...",
+   "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101613"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-07 00:18",
+   "published": "2026-12-09 06:48",
    "region": "KR",
-   "title": "[공모주 일정] 이노보테라퓨틱스·마더스제약 등 청약",
-   "detail": "이번 주 수요예측과 일반청약을 진행하는 기업은 모두 코스닥 상장을 추진하고 있다. 신규 상장 예정 기업은 없다. ◇ 기관 수요예측 일정 ▲ 데스틴파워 = 코스닥, 희망 공모가 8천∼1만1천원, 수요예측 12월 2...",
-   "url": "http://www.kjdaily.com/article.php?aid=1796570198694533276"
+   "title": "테슬라, 시총 2,230억 달러 증발…스페이스X 합병 무산에 투자심리 급랭",
+   "detail": "테슬라는 지난 7일 뉴욕증시에서 전 거래일 대비 약 10.4% 급락한 368.12달러에 거래를 마쳤다. 이튿날 오전에도 한때 3%가량 추가 하락하면서 주간 낙폭이 약 13%까지 확대됐다. 합병 협상이 무산된 핵심 배경은 기업가치...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=850877"
   },
   {
    "src": "네이버뉴스",
@@ -2089,453 +2209,332 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-07 15:57",
+   "published": "2026-12-10 02:08",
    "region": "KR",
-   "title": "원·달러 환율, 8.3원 내린 1314.4원… 2년 2개월 만에 최저",
-   "detail": "미 달러화 대비 원화 환율(원·달러 환율)은 7일 오후 3시 30분 1314.4원으로 주간 거래를 마쳤다. 직전 거래일... 있다는 전망도 나온다. 특히 이날 밤 열리는 뉴욕 증시가 부진하면 글로벌에서 위험 자산인 원화가 약세를...",
-   "url": "https://biz.chosun.com/policy/policy_sub/2026/12/07/YQJ5J3J7SBHA7NBBOAB6TLIAPY/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-07 13:31",
-   "region": "KR",
-   "title": "엔비디아 고점서 43% 빠졌는데…美 증시 금리 인상 부담까지",
-   "detail": "지난 4일 뉴욕증시에서 다우존스산업평균지수는 0.77%, 스탠더드앤드푸어스(S&P)500지수는 1.47%, 나스닥종합지수는 2.37% 각각 하락했다. 주간 기준으로도 나스닥지수만 0.2% 상승했을 뿐 나머지 두 지수는 주중 상승분을...",
-   "url": "https://www.newsis.com/view/NISX20261207_0003898604"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-07 10:34",
-   "region": "KR",
-   "title": "[오늘증시] 코스피 5000선 위태위태…오픈AI·엔비디아 '겹악재'",
-   "detail": "■ 美 나스닥 2.37%↓…반도체지수 6.40% 급락 지난주 마지막 거래일인 4일(현지시간) 뉴욕증시는 AI... 주간 기준으로는 다우지수(-0.03%)와 S&P500지수(-0.01%)가 보합권에 머물렀으며 나스닥지수는 0.24% 상승했다....",
-   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821062"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-07 10:00",
-   "region": "KR",
-   "title": "환율, 1310원대 중반 하락…美 고용 쇼크에 달러 약세",
-   "detail": "이날 오전 7시 기준 환율은 전 거래일 주간거래 종가(1322.7원)보다 4.5원 내린 1318.2원에 거래됐다. 지난주... 같은 날 뉴욕증시는 인공지능(AI) 관련 악재가 잇따르면서 3대 지수가 일제히 하락했다. 다우존스30...",
-   "url": "https://www.ajunews.com/view/20261207092731497"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-07 09:55",
-   "region": "KR",
-   "title": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령",
-   "detail": "이번 주 뉴욕증시에서 투자자들은 미국 연방준비제도(Fed·연준)의 올해 마지막 기준금리 결정과 주요 반도체 기업 실적에 주목할 전망이다. 6일(현지 시간) 야후파이낸스에 따르면 지난주 미국 고용지표가 예상 밖으로...",
-   "url": "https://www.newsis.com/view/NISX20261207_0003897986"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-07 09:45",
-   "region": "KR",
-   "title": "코스피 1.9% 상승 출발 뒤 하락 전환…코스닥도 보합",
-   "detail": "지난 금요일 미국 뉴욕증시 3대지수가 급락한 가운데, 이번 주 미 연방공개시장위원회(FOMC) 금리... 높아질 전망\"이라고 내다봤다. 주간 코스피지수 예상 범위로는 4950~5450p를 제시했다. 코스닥지수도 전장보다...",
-   "url": "https://www.nocutnews.co.kr/news/6617805?utm_source=naver&utm_medium=article&utm_campaign=20261207095635"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-07 09:44",
-   "region": "KR",
-   "title": "코스피, 장 초반 5300선 돌파 후 상승폭 반납…5250선서 등락",
-   "detail": "잇따르면서 뉴욕증시가 급락한 가운데 국내 증시도 장 초반 변동성을 보이고 있다. 한국거래소에... AI 산업을 대표하는 기업들의 실적과 사업 전망에 대한 우려가 기술주 전반으로 번진 것으로 풀이된다. 한편...",
-   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90927"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-07 09:29",
-   "region": "KR",
-   "title": "달러·원 환율, 1316원대 하락…美 고용 부진에 달러 약세",
-   "detail": "7일 오전 9시 21분 서울외환시장에서 달러·원 환율은 전 거래일 오후 3시 30분 주간 거래 종가(1322.70원)... 25%p 인상 전망은 유지됐다. 고용 부진에 뉴욕증시 기술주 급락까지 겹치면서 안전자산인 미 국채에...",
-   "url": "https://www.news1.kr/finance/market-exr/6377940"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-07 09:20",
-   "region": "KR",
-   "title": "[뉴욕 마켓 브리핑](7일)",
-   "detail": "*12월4일(현지시간) -뉴욕증시 : 다우 0.77%↓ S&P500 1.47%↓ 나스닥 2.37%↓ -미 국채 10년물 금리 : 전... 다만 위험회피 심리에 힘입어 달러인덱스는 주간 기준 6주 연속 상승하며 약 2년 만에 최장기...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448265"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-07 09:06",
-   "region": "KR",
-   "title": "AI주 불안에 연준 변수까지⋯美 증시, 산타 랠리 시험대 [뉴욕인사이트...",
-   "detail": "것으로 전망된다. 지난주 뉴욕증시는 극심한 장중 롤러코스터 장세를 보였지만 주간 기준으로는 보합권에서 마감했다. 다우존스30산업평균지수와 S&P500지수는 각각 0.03%, 0.01% 하락하고, 나스닥종합지수는 0.24...",
-   "url": "https://www.etoday.co.kr/news/view/2657475"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-07 08:40",
-   "region": "KR",
-   "title": "AI 겹악재에 나스닥 2.37% 급락...이번 주 FOMC 촉각",
-   "detail": "지난주 뉴욕증시가 인공지능(AI) 관련 악재가 잇따르며 하락세로 거래를 마쳤다. 엔비디아의 분기보고서... 주간 기준으로는 다우지수와 S&P500지수가 약보합세를 나타냈으며 나스닥지수는 0.2% 상승했다. 주 후반...",
-   "url": "https://www.newstopkorea.com/ko-kr/articles/49543"
+   "title": "비트코인 5만달러 탈환…FOMC 앞두고 저점 반등",
+   "detail": "결정을 앞두고 급반등했다. 10일 오전 2시 기준 코인360에 따르면, 비트코인(BTC)은 5만737달러로 +9.41... 연방준비제도(연준)는 10일 오전 4시(한국시간) 연방공개시장위원회(FOMC) 결과를 발표하고, 4시30분...",
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721809"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-09 06:17",
+   "published": "2026-12-10 01:12",
    "region": "KR",
-   "title": "[금/유가] 중동발 공급 차질 우려에 유가 상승...연준 회의 경계감 속 금...",
-   "detail": "3주 최고치 부근 유지 국제 금값이 연방준비제도(Fed·연준)의 올해 마지막 통화정책 결정을 앞두고 소폭... 시장의 관심은 10일과 11일 열리는 연준의 올해 마지막 연방공개시장위원회(FOMC) 회의에 집중되고 있다....",
-   "url": "https://www.newspim.com/news/view/20261209000038"
+   "title": "트럼프, FOMC 직전 연준 이사들에 직접 이메일…\"금리 내려라\"",
+   "detail": "도널드 트럼프 미국 대통령이 연방준비제도(Fed·연준)의 금리 결정을 앞두고 연준 이사들에게 직접 이메일을 보내 금리 인하를 요구한 것으로 드러났다. 그동안 트럼프 대통령은 공개 발언과 소셜미디어로 연준을...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01125046645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-09 06:15",
+   "published": "2026-12-10 00:52",
    "region": "KR",
-   "title": "[속보] 기술주 반등에 나스닥 0.84% ↑…FOMC 앞두고 관망",
-   "detail": "기술주 반등에 나스닥 0.84% ↑…FOMC 앞두고 관망",
-   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090005&t=NN"
+   "title": "\"트럼프, 금리 낮추라고 연준 이사들에 이메일\"",
+   "detail": "도널드 트럼프 미국 대통령이 연방준비제도의 기준금리 결정을 앞두고 연준 이사들에게 직접 이메일을 보내... 연준은 9일 올해 마지막 연방공개시장위원회(FOMC) 회의를 열어 기준금리를 결정합니다. 직전 10월 회의에서는...",
+   "url": "https://www.ytn.co.kr/_ln/0104_202612100052298487"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-09 06:10",
+   "published": "2026-12-10 00:46",
    "region": "KR",
-   "title": "[속보]기술주 반등에 나스닥 0.8%↑…FOMC 앞두고 관망",
-   "detail": "결정을 앞두고 관망세가 짙었다. 사진=로이터 8일(현지시간) 뉴욕증권거래소(NYSE)에서... 시장의 관심은 9일 끝나는 연방공개시장위원회(FOMC)에 쏠려 있다. 연방기금금리 선물시장은 연준이 기준금리를 0.25%포인트...",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=01390726645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+   "title": "미 국채가, 트럼프 금리 인하 압박 속 강세…FOMC 대기",
+   "detail": "FOMC 정례회의 결과 발표를 앞두고 트럼프 대통령 측의 금리 인하 압박이 한층 거세지면서 채권시장의 경계감도 높아졌다. 주요 외신은 트럼프 대통령의 측근인 나탈리 하프 보좌관이 지난 주말 연방준비제도(Fed...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448829"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-09 06:10",
+   "published": "2026-12-10 00:36",
    "region": "KR",
-   "title": "[뉴욕증시-1보] 반도체 비껴간 매수세…3대 지수 동반 강세 마감",
-   "detail": "뉴욕증권거래소[연합뉴스 사진 제공] 연방공개시장위원회(FOMC) 회의 결과 발표를 하루 앞두고 경계감이 이어지는 가운데 기술주 내에서 뚜렷한 차별화가 나타났다. 엔비디아를 비롯한 반도체주가 약세를...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448635"
+   "title": "12월 미국 기준금리 발표일, 한국 시간 언제?",
+   "detail": "미국 연방준비제도(Fed·연준)는 9일(현지시각) 올해 마지막 연방공개시장위원회(FOMC) 정례회의를 마치고... / 뉴스1국내 외환시장은 연준 발표를 하루 앞두고 큰 움직임 없이 거래를 마쳤다. 지난 9일 서울...",
+   "url": "https://www.wikitree.co.kr/articles/1181820"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-09 06:04",
+   "published": "2026-12-10 00:25",
    "region": "KR",
-   "title": "[속보] FOMC 앞둔 뉴욕증시 3대지수, 기술주 반등에 일제히 상승 마감",
-   "detail": "연방공개시장위원회(FOMC) 회의 결과 발표를 하루 앞두고 경계감이 이어지는 가운데 기술주 중에서도 소프트웨어 관련주가 강세를 보였습니다. 현지시간 8일(미국 동부시간) 뉴욕증권거래소(NYSE)에서...",
-   "url": "https://biz.sbs.co.kr/article_hub/20000351586?division=NAVER"
+   "title": "트럼프, Fed 이사들에게 이메일로 금리 인하 요구",
+   "detail": "도널드 트럼프 미국 대통령이 미 연방준비제도(Fed)의 올해 마지막 연방공개시장위원회(FOMC) 정례회의를 앞두고 백악관 측근을 통해 Fed 이사들에게 직접 금리 인하를 요구한 것으로 전해졌다. Fed의 기준금리 인상이...",
+   "url": "https://view.asiae.co.kr/article/2026121000253900052"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-09 06:00",
+   "published": "2026-12-10 00:24",
    "region": "KR",
-   "title": "[금융 직썰] FOMC와 '네 마녀의 날'이 겹쳤다…코스피, '수급 뇌관' 터지...",
-   "detail": "◇선물·옵션 만기 겹치며 수급 변동 확대 FOMC 결과에 따른 투자심리 변화와 별개로 국내 증시는 선물·옵션 동시 만기일이라는 수급 변수도 앞두고 있다. 이른바 네 마녀의 날에는 주가지수 선물과 옵션, 개별주식 선물과...",
-   "url": "https://www.ziksir.com/news/articleView.html?idxno=156195"
+   "title": "美 금리 인상 확률 95%에도…뉴욕증시 3대 지수 일제히 상승",
+   "detail": "미국 뉴욕증시의 3대 지수가 9일(현지 시간) 연방준비제도(Fed·연준)의 올해 마지막 기준금리 결정을 앞두고... 연준은 이날 이틀간의 연방공개시장위원회(FOMC) 회의를 마무리하고 오후 2시(한국 시간 10일 오전 4시)...",
+   "url": "https://www.newsis.com/view/NISX20261209_0003902775"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-09 06:00",
+   "published": "2026-12-10 00:22",
    "region": "KR",
-   "title": "오락가락 코스피…굵직한 이벤트 앞두고 관망심리 강화",
-   "detail": "미국 연방공개시장위원회(FOMC)의 금리 결정을 비롯해 국내외 주요 이벤트를 앞두고 투자자들의 관망심리가 짙어지는 모습이다. 9일 한국거래소에 따르면 전날 코스피는 104.47포인트(2.00%) 오른 5328.41에 거래를 마쳤다....",
-   "url": "https://www.newsis.com/view/NISX20261208_0003900774"
+   "title": "S&P500에 가려진 AI 투자 충격…\"테슬라 주가 26% 더 떨어질 수도\" [박신...",
+   "detail": "연방공개시장위원회(FOMC) 정례회의를 앞두고 백악관이 Fed 이사들에게 직접 이메일을 보낸 것은 이례적입니다. 트럼프 대통령은 트루스소셜을 통해 미국이 세계에서 가장 낮은 금리를 유지해야 한다고 주장했습니다....",
+   "url": "https://www.hankyung.com/article/202612100414i"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-09 05:52",
+   "published": "2026-12-10 00:21",
    "region": "KR",
-   "title": "美 국채금리 소폭 상승…연준 올해 마지막 금리 결정 앞두고 관망세",
-   "detail": "미국 국채금리가 연방준비제도(연준)의 올해 마지막 통화정책 결정을 앞두고 소폭 상승했다. 시장은... 연준은 이날 이틀간의 연방공개시장위원회(FOMC) 정례회의에 돌입했다. 시카고상품거래소(CME) 페드워치에...",
-   "url": "https://www.news1.kr/world/usa-canada/6380427"
+   "title": "美 주택 거래 15% 급감…공급 부족에도 집값 하락",
+   "detail": "도널드 트럼프 미국 대통령의 고위 참모는 이날 연방공개시장위원회(FOMC) 회의를 앞두고 연준 이사들에게 주택시장 활성화를 위해 금리를 인하할 것을 촉구하는 서한을 보냈다.",
+   "url": "https://www.fnnews.com/news/202612100013135626"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-09 04:38",
+   "published": "2026-12-10 00:20",
    "region": "KR",
-   "title": "[뉴욕 금가격] FOMC 앞두고 관망 모드…0.4%대 상승",
-   "detail": "연합뉴스 자료사진 국제 금 가격은 미국 연방준비제도(연준ㆍFed)의 통화정책 결정을 하루 앞두고... 다음 날로 다가온 올해 마지막 연방공개시장위원회(FOMC) 결정을 확인하고 가자는 관망세가 강한 분위기다. 25bp...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448631"
+   "title": "뉴욕증시, 반도체주 강세에 상승 전환…마이크론 9% 급등",
+   "detail": "브로드컴은 장 마감 후 실적 발표를 앞두고 1.11% 상승했다. 반면 마이크로소프트는 2.69% 하락했다. 테슬라는 2.02%, 애플은 0.37%, 메타는 0.39% 내렸다. 시장의 관심은 이날부터 이틀간 열리는 올해 마지막 FOMC에...",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102929"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-09 01:10",
+   "published": "2026-12-10 00:17",
    "region": "KR",
-   "title": "미국 금리 발표시간 한국시간은?…트럼프 '대폭 인하' 압박, FOMC 점도표...",
-   "detail": "미국 금리 발표시간을 앞두고 글로벌 금융시장의 긴장감이 높아지고 있다. 미국 연방준비제도(Fed·연준)의 올해 마지막 정례 연방공개시장위원회(FOMC) 금리 결정은 한국시간으로 12월 10일 오전 4시 공개될 예정이다....",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=634580"
+   "title": "[뉴욕증시]Fed 금리 인상 전망 속 일제히 상승세",
+   "detail": "9일(현지시간) 미국의 3대 지수는 장 초반 올해 마지막 연방공개시장위원회(FOMC) 정례회의 결과를 앞두고 일제히 상승세다. 시장에서는 연방준비제도(Fed)의 기준금리 인상을 기정사실로 한 가운데 내년 통화정책...",
+   "url": "https://view.asiae.co.kr/article/2026121000174697573"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-09 00:26",
+   "published": "2026-12-10 00:06",
    "region": "KR",
-   "title": "코스피 2.00% 반등 5,328…LG에너지솔루션 7.5%·에코프로비엠 11.5% 상승",
-   "detail": "시장은 오는 10일 미국 연방공개시장위원회(FOMC)의 기준금리 결정과 브로드컴 실적 발표, 선물·옵션 동시 만기일 등을 앞두고 있어 당분간 변동성 장세가 이어질 전망이다. [※ 본 기사는 시장 동향을...",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=634513"
+   "title": "두산에너빌리티 주가 흐름 '이목'…코스피는 5300선 '하회'",
+   "detail": "미국 연방공개시장위원회(FOMC) 금리 결정과 주요 기술기업 실적 발표 등 굵직한 일정을 하루 앞두고 경계감이 커지면서 반도체 대형주를 중심으로 지수가 밀렸다. 두산에너빌리티는 이날 체코 원전 사업의 현지...",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=634889"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-09 00:06",
+   "published": "2026-12-10 00:00",
    "region": "KR",
-   "title": "오늘의 금값시세(12월 9일자) 금값 상승 이어가나 \"중국 금보유 3위 우뚝...",
-   "detail": "골드바, 금값 시세 (사진=국제뉴스DB) 연준의 금리 발표와 미국 인플레이션 데이터 발표를 앞두고... 한국금거래소에 따르면, 美 FOMC의 금리 인상 발표 경계감 속 2027년을 향한 금리 흐름 관망세에 국제금값...",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776322"
+   "title": "\"AI 버블 터진 게 아니라 바람 빠지는 중\"…FOMC 이후 증시 전망은",
+   "detail": "진민아 인턴 기자 = 미국 연방공개시장위원회(FOMC)를 앞두고 증시가 관망세를 보이는 가운데, 회의 이후 단기적인 '산타랠리'가 나타날 수 있다는 전망이 나왔다. 인공지능(AI) 관련주 역시 버블 붕괴보다는 높아진 기대가...",
+   "url": "https://www.newsis.com/view/NISX20261209_0003901543"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-09 00:00",
+   "published": "2026-12-09 23:48",
    "region": "KR",
-   "title": "\"아직은 반도체 시간 아니다\"…FOMC 앞둔 증시, 보안·데이터센터 SI주 ...",
-   "detail": "장인혜 인턴 기자 = 미국 연방공개시장위원회(FOMC) 회의를 앞두고 코스피가 5100선을 지키며 횡보하면 수요일 오후 매수에 나서되, 반도체보다 보안주와 데이터센터 관련주를 주목해야 한다는 증시 분석이 나왔다. 지난 7일...",
-   "url": "https://www.newsis.com/view/NISX20261208_0003899720"
+   "title": "미국증시 FOMC 앞 혼조…마이크론 7% 가까이 급등",
+   "detail": "연방공개시장위원회(FOMC)의 기준금리 결정을 앞두고 장전 약세를 보였던 반도체주가 반등하면서 기술주 내부의 흐름이 달라졌다. 9일 오전 9시 43분(미 동부시간) 기준 S&P500 지수는 0.06% 상승한 7,261.12...",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297608"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-09 00:00",
+   "published": "2026-12-09 23:45",
    "region": "KR",
-   "title": "\"버블 붕괴가 아니라 바람 빠지는 과정\"…FOMC 앞두고 관망세 짙어진 증...",
-   "detail": "연방공개시장위원회(FOMC) 결과와 엔비디아 실적 발표 등 주요 이벤트를 확인하며 대응해야 한다는 지적도 제기된다. 8일 유튜브 채널 '삼프로TV'에 출연한 박병창 MP파트너스 대표는\"목요일 새벽 FOMC 회의 결과와 제롬...",
-   "url": "https://www.newsis.com/view/NISX20261208_0003899761"
+   "title": "[뉴욕개장] 3대 지수 모두 하락 출발…FOMC 경계감",
+   "detail": "미국 뉴욕증시가 9일(현지시간) 연방준비제도(Fed)의 통화정책 발표를 앞두고 경계감이 확대되며 하락... 이런 가운데 엔비디아는 분기 보고서 제출을 앞두고 3%대 상승 출발했다. 한편 연준은 한국시간으로...",
+   "url": "https://www.news1.kr/world/usa-canada/6381814"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-08 23:56",
+   "published": "2026-12-09 23:40",
    "region": "KR",
-   "title": "뉴욕증시, FOMC·엔비디아 보고서 시한 앞두고 숨 고르기",
-   "detail": "이벤트를 앞두고 개장 전 선물 시장의 강세를 온전히 이어가지 못한 채 제한적인 오름폭을 나타내고... 연방공개시장위원회(FOMC) 정례회의에서 기준금리를 4.00~4.25%로 25bp(1bp=0.01%포인트) 인상할 가능성이 95...",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776325"
+   "title": "“삼전닉스, 지금은 꽉 붙들어야?”…전문가가 꼽은 매도 시점은",
+   "detail": "FOMC 앞두고 반도체 약세...코스피 하락 마감 박종연 IBK연금보험 증권운용부장은 지난 8일 유튜브 채널 ‘부읽남TV_내집마련부터건물주까지’에 공개된 영상을 통해 삼성전자와 SK하이닉스의 주가 전망과 최근 국내...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04965926645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-08 23:50",
+   "published": "2026-12-09 23:36",
    "region": "KR",
-   "title": "[뉴욕증시]FOMC 앞두고 기술주 반등…일제히 ↑",
-   "detail": "연방공개시장위원회(FOMC) 정례회의에 주목하고 있다. 뉴욕증시에서 오전 9시40분 현재 다우지수는 전... 국제 금값은 미국 연방준비제도(Fed)의 기준금리 결정을 앞두고 보합권에서 움직이고 있다. 금 현물 가격은...",
-   "url": "https://view.asiae.co.kr/article/2026120810382893006"
+   "title": "미 달러화 약보합…기술주 약세 속 FOMC 경계",
+   "detail": "달러는 기술주 약세 속 연방공개시장위원회(FOMC) 정례회의 결과를 앞두고 주로 보합권에서 등락하고 있다. 연합인포맥스(화면번호 6411)에 따르면 9일 오전 7시 26분 현재(이하 미 동부시간) 뉴욕 외환시장에서 주요...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448827"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-08 23:45",
+   "published": "2026-12-09 23:18",
    "region": "KR",
-   "title": "암호붕괴 공포에도… 비트코인 폭락하자 2배 넘게 더 샀다",
-   "detail": "심수빈 키움증권 연구원은 “이번 주 미 연방준비제도(Fed·연준)의 연방공개시장위원회(FOMC)와 경제전망, 미국 11월 소비자물가 발표 등 주요 매크로 이벤트를 앞두고 있다”며 “상장지수펀드(ETF)를 통한 자금흐름도...",
-   "url": "https://www.kmib.co.kr/article/20261208502122"
+   "title": "미국 연준(Fed), 금리 점도표 개편 가능성…통화정책 소통 방식 변화 주...",
+   "detail": "올해 마지막 연방공개시장위원회(FOMC)를 앞두고 미국 중앙은행의 통화정책 전달 체계가 중대한 전환점을 맞고 있다. 9일(현지시간) 로이터통신에 따르면 케빈 워시 연준 의장이 통화정책 소통 체계의 개혁을 추진하면서...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=851034"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-08 23:42",
+   "published": "2026-12-09 23:16",
    "region": "KR",
-   "title": "엔비디아, 반등 시동…나흘간 이어진 매도세 진정되나",
-   "detail": "8일 로이터통신에 따르면 엔비디아는 정규장 개장을 앞두고 시간외 거래에서 1.5%가량 상승했다. AP통신이... 금융시장에서는 이번 연방공개시장위원회(FOMC)에서 기준금리가 0.25%포인트 인상될 가능성에 무게를 두고...",
-   "url": "https://www.jemin.com/news/articleView.html?idxno=850872"
+   "title": "달러-원, 뉴욕장서 1,320원 초반대 거래",
+   "detail": "이후에는 시장은 올해 마지막 연방공개시장위원회(FOMC)를 앞두고 보합권에서 횡보했다. 꾸준히 출회하는 수출업체 네고물량과 외국인의 달러선물 순매도가 달러-원 환율 하락재료로 작용했다. 런던장과...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448825"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-08 22:01",
+   "published": "2026-12-09 22:48",
    "region": "KR",
-   "title": "뉴욕증시 프리뷰, AI 관련주 반등에 주가 선물 상승…연준 내년 금리 경...",
-   "detail": "다만 미국 연방준비제도(Fed·연준)의 올해 마지막 통화정책 결정을 앞두고 투자자들의 경계감은... 연방공개시장위원회(FOMC) 회의에 쏠리고 있다. 시카고상품거래소(CME) 페드워치에 따르면 연방기금금리 선물시장에...",
-   "url": "https://www.newspim.com/news/view/20261208001215"
+   "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"",
+   "detail": "▲ 도널드 트럼프 미국 대통령 도널드 트럼프 미국 대통령이 연방준비제도의 기준금리 결정을 앞두고 연준... 연준은 9일 올해 마지막 연방공개시장위원회(FOMC) 회의를 열어 기준금리를 결정할 예정입니다. 직전 10월...",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885751&plink=ORI&cooper=NAVER"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-08 20:48",
+   "published": "2026-12-09 22:47",
    "region": "KR",
-   "title": "[미국증시 전망] 나스닥 선물 반등…엔비디아·FOMC가 좌우할 상승 지속...",
-   "detail": "다만 FOMC를 앞두고 적극적인 위험자산 매수에 나서기 어려운 만큼 정규장 초반의 상승세가 장 후반까지 이어질지는 지켜봐야 한다. 미국증시 정규장은 한국시간 8일 오후 11시 30분 개장한다. FOMC 금리 결정과...",
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296829"
+   "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...엔비디아 공시 시한·中 AI 신...",
+   "detail": "브로드컴은 실적 발표를 앞두고 개장 전 거래에서 약세를 나타내고 있다. 시장은 브로드컴의 4분기 매출과... ◆ 연준 오늘 금리 결정…내년 추가 긴축 경로에 촉각 이날 예정된 미국 연방공개시장위원회(FOMC)의 올해...",
+   "url": "https://www.newspim.com/news/view/20261209001265"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-08 20:00",
+   "published": "2026-12-09 22:42",
    "region": "KR",
-   "title": "[코인 시황] 비트코인, 연준 긴축·기업 매도·보안 위협 '삼중고'…내년...",
-   "detail": "결정을 앞두고 투자자들의 경계감이 이어지는 모습이다. 상장기업들의 잇따른 비트코인 처분과... 시장의 관심은 오는 9일(현지시간) 발표되는 연방공개시장위원회(FOMC) 회의 결과에 쏠리고 있다. 연준의 25bp(1bp=0.01...",
-   "url": "https://www.newspim.com/news/view/20261208001180"
+   "title": "트럼프, 연준 이사들에 이메일…“세계서 가장 낮은 금리 유지해야”",
+   "detail": "도널드 트럼프 미국 대통령이 연방준비제도(Fed·연준)의 올해 마지막 기준금리 결정을 앞두고 연준... 연준은 9일 올해 마지막 연방공개시장위원회(FOMC) 회의에서 기준금리를 결정한다. 지난 10월 회의에서는 기준금리를...",
+   "url": "https://www.joongang.co.kr/article/25486137"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-08 18:54",
+   "published": "2026-12-09 22:22",
    "region": "KR",
-   "title": "[채권-마감] 호주 등 대외금리·주가 영향에 강세…국고 3년 2.2bp↓",
-   "detail": "오전 중반 호주중앙은행(RBA)의 금리 결정 회의를 앞두고 호주 국채 금리가 하락하자 국고채도 영향 받는... 이후에는 오는 10일 새벽에 공개될 12월 연방공개시장위원회(FOMC) 대기 모드가 이어질 것으로 전망했다....",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448609"
+   "title": "[마켓인사이드] 연준 FOMC 결정 이후가 더 중요…2027년 통화정책 방향에...",
+   "detail": "12월 9일(현지시간) FOMC, 기준금리 0.25%포인트 인상 전망 우세…인플레이션 고착화에 추가 긴축 가능성도 부상, 케빈 워시 의장의 기자회견과 점도표가 시장 향방 결정 연준의 12월 FOMC를 앞두고 도널드 트럼프 대통령은...",
+   "url": "https://www.news2day.co.kr/article/20261209500419"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-08 18:50",
+   "published": "2026-12-09 22:17",
    "region": "KR",
-   "title": "[베트남 증시] 美 연준 금리 결정 기다리며 '신중', 하락...MCH는 하한가...",
-   "detail": "미국 연방준비제도(연준)의 금리 결정 발표를 앞두고 투자 심리가 신중해진 것으로 풀이된다. 호찌민... 연준은 현지 시각으로 8일 올해 마지막 연방공개시장위원회(FOMC) 정례회의에 돌입해 9일 기준금리 결정과...",
-   "url": "https://www.newspim.com/news/view/20261208001175"
+   "title": "[마감 시황] 코스피, FOMC 경계감에 5223.94 마감…외국인·기관 동반 매...",
+   "detail": "코스피가 미국 연방공개시장위원회(FOMC)의 올해 마지막 기준금리 결정을 앞두고 변동성 장세를 이어가다 약보합으로 마감했다. 미국의 고용지표 부진에도 추가 금리 인상 가능성이 제기되는 가운데 인공지능(AI)...",
+   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750375"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-08 18:30",
+   "published": "2026-12-09 22:10",
    "region": "KR",
-   "title": "'美 FOMC 경계감' 원·달러 환율, 5.8원 오른 1320.2원...외인 코스피 1조...",
-   "detail": "연방공개시장위원회(FOMC) 회의를 앞두고 위험회피 심리가 커지며, 원·달러 환율이 1320원대로 상승 마감했다. 수입업체의 저가 달러 매수와 외국인의 국내 주식 순매도가 반등에 힘을 보탠 것으로 풀이된다. 하락...",
-   "url": "https://www.betanews.net/article/view/beta202612080091"
+   "title": "뉴욕증시 프리마켓 '긴축 공포'…나스닥 선물 하락, 엔비디아·AMD·마이...",
+   "detail": "사진=뉴욕증시 CI 미국 뉴욕증시가 9일(현지시간) 연방준비제도(Fed·연준)의 통화정책 결정을 앞두고 개장... 시장 최대 관심사는 이날 예정된 연방공개시장위원회(FOMC) 회의 결과다. 금융시장에서는 연준이...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=851024"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-08 18:11",
+   "published": "2026-12-09 21:47",
    "region": "KR",
-   "title": "글로벌 주요국 긴축모드 '돌입'...긴축 장기화 '촉각'",
-   "detail": "우리 시간으로 10일 새벽 발표될 연방공개시장위원회(FOMC) 정례회의를 앞두고, 시장 참여자 전원이 기준금리 인상을 예상하고 있습니다. 그중 94.6%는 이번 회의에서 0.25%p 인상을 점치고 있습니다. 경제학자 45명을...",
-   "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080125&t=NNv"
+   "title": "트럼프, 연준 이사들에게 직접 메일···“미국이 세계에서 가장 낮은...",
+   "detail": "도널드 트럼프 미국 대통령이 연방준비제도(Fed·연준)의 기준금리 결정을 앞두고 연준 이사들에게... 연준은 오는 9일 올해 마지막 연방공개시장위원회(FOMC) 회의를 열어 기준금리를 결정한다. 시장은 연준이...",
+   "url": "https://www.khan.co.kr/article/202612092147001"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-08 17:48",
+   "published": "2026-12-09 21:42",
    "region": "KR",
-   "title": "FX스와프, 지준 수요에도 연말 달러 자금 수요에 하락",
-   "detail": "연말을 앞두고 바이셀(Buy & Sell) 롤오버 물량이 이어지는 가운데 금융기관들의 선제적인 달러 확보 움직임에 스와프포인트 전반이 하락 압력을 받고 있다. 미국 연방공개시장위원회(FOMC)를 앞둔 경계감도 이어지고...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448588"
+   "title": "\"美금리, 세계 최저여야\"…트럼프, 연준에 이메일 뛰웠다",
+   "detail": "미국 연방준비제도(Fed·연준)의 올해 마지막 기준금리 결정을 앞두고 도널드 트럼프 미국 대통령이 금리... 연준은 9일 올해 마지막 연방공개시장위원회(FOMC) 회의를 열고 기준금리를 결정한다. 지난 10월 회의에서는...",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090204&t=NN"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-08 17:32",
+   "published": "2026-12-09 21:16",
    "region": "KR",
-   "title": "삼전닉스 목표가 반토막 나더니…또 등장한 '반도체 고점론'",
-   "detail": "메모리 주가 향방은 9일 미국 기준금리를 결정하는 연방공개시장위원회(FOMC) 결과와 오는 17일 마이크론... 모건스탠리는 9일 케빈 워시 Fed 의장의 FOMC 기자회견에서 시장의 관측보다 덜 매파적인 발표가 나와...",
-   "url": "https://www.hankyung.com/article/2026120873551"
+   "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
+   "detail": "결정을 앞두고 연준 이사들에게 직접 이메일을 보내 미국이 세계에서 가장 낮은 금리를 유지해야 한다며... 연준은 9일 올해 마지막 연방공개시장위원회(FOMC) 회의를 열어 기준금리를 결정한다. 직전 10월 회의에서는...",
+   "url": "https://www.yna.co.kr/view/AKR20261209053551071?input=1195m"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-08 17:22",
+   "published": "2026-12-09 20:55",
    "region": "KR",
-   "title": "코스피, 장 초반 2% 하락 딛고 5328 마감",
-   "detail": "◆ FOMC 앞두고 원·달러 환율 1320원대로 상승 원·달러 환율은 미국 연방공개시장위원회(FOMC) 회의를 앞두고 경계감이 커진 가운데 상승했다. 오후 3시 30분 기준 전날보다 6원가량 오른 1320원대였다. 시장은 미국...",
-   "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55673"
+   "title": "뉴욕증시 프리뷰, 美 국채 수익률·주가지수 선물 동반 하락…연준 올해...",
+   "detail": "미국 연방준비제도(Fed·연준)의 올해 마지막 통화정책 결정을 앞두고 9일(현지시간) 미국 국채 수익률과... ◆ 연준 올해 두 번째 금리 인상 전망…점도표에 쏠린 눈 연준은 이날 이틀간의 연방공개시장위원회(FOMC)...",
+   "url": "https://www.newspim.com/news/view/20261209001245"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-08 17:18",
+   "published": "2026-12-09 20:30",
    "region": "KR",
-   "title": "미국 반도체 급락에도 코스피 2% 상승…오리온홀딩스·롯데지주 '불기둥...",
-   "detail": "양현경 iM증권 연구원은 FOMC와 브로드컴 실적 발표를 앞두고 코스피가 반등하더라도 외국인 매도세가 완화되는지 확인해야 상승의 지속성을 판단할 수 있다고 분석했다. 한지영 키움증권 연구원도 대형 이벤트를...",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512213"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-08 17:14",
-   "region": "KR",
-   "title": "우리금융지주 자본비율 선두로, 임종룡 증안펀드 부담에도 내년 총주주...",
-   "detail": "<우리금융그룹> 결산배당을 앞두고 원화 강세로 연말 자본비율 관리에 여유가 생긴 만큼 증권시장안정펀드... 연방공개시장위원회(FOMC) 결과에 따라 환율이 예상보다 이르게 1200원대에 진입할 수 있다고 봤다. 증안펀드...",
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453978"
+   "title": "[코인브리핑] 비트코인, 미 기준금리 결정 앞두고 6400만원대",
+   "detail": "비트코인(BTC)이 미국 연방준비제도(Fed·연준)의 기준금리 결정을 앞두고 2% 넘게 올라 전날에 이어... 연준은 10일 오전 4시(한국시간) 올해 마지막 연방공개시장위원회(FOMC)의 기준금리 결정 결과를 발표한다....",
+   "url": "https://www.asiatime.co.kr/article/20261209500475"
   },
   {
    "src": "네이버뉴스",
@@ -2841,9 +2840,9 @@
    "date": null,
    "published": "2026-12-03 09:32",
    "region": "KR",
-   "title": "삼성전자, '더 퍼스트 룩 2027' 개최…AI 기반 신제품·DX 사업 비전 공...",
-   "detail": "발표할 예정이다. 삼성전자가 이날 공개한 행사 초대장에는 영문 'i'를 중심으로 빛이 확산되는 모습을 형상화했다. AI 기술을 통해 사용자 경험을 확장한다는 의미와 함께 내년 출시할 AI 기반 TV 신제품의 새로운...",
-   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141364"
+   "title": "삼성전자, CES 앞서 TV∙가전∙모바일 통합 비전 공개…AI 신제품도 예고",
+   "detail": "비전과 신제품을 공개한다. TV와 생활가전, 모바일을 하나로 연결한 맞춤형 사용자 경험을 제시할 예정이다. 삼성전자는 내년 1월 4일 오후 7시(현지시간) 미국 라스베이거스 윈 호텔에서 단독 행사 '더 퍼스트 룩 2027...",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=191752"
   },
   {
    "src": "네이버뉴스",
@@ -2863,9 +2862,86 @@
    "date": null,
    "published": "2026-12-03 09:32",
    "region": "KR",
-   "title": "삼성전자, CES 앞서 TV∙가전∙모바일 통합 비전 공개…AI 신제품도 예고",
-   "detail": "비전과 신제품을 공개한다. TV와 생활가전, 모바일을 하나로 연결한 맞춤형 사용자 경험을 제시할 예정이다. 삼성전자는 내년 1월 4일 오후 7시(현지시간) 미국 라스베이거스 윈 호텔에서 단독 행사 '더 퍼스트 룩 2027...",
-   "url": "http://www.kdfnews.com/news/articleView.html?idxno=191752"
+   "title": "삼성전자, '더 퍼스트 룩 2027' 개최…AI 기반 신제품·DX 사업 비전 공...",
+   "detail": "발표할 예정이다. 삼성전자가 이날 공개한 행사 초대장에는 영문 'i'를 중심으로 빛이 확산되는 모습을 형상화했다. AI 기술을 통해 사용자 경험을 확장한다는 의미와 함께 내년 출시할 AI 기반 TV 신제품의 새로운...",
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141364"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-09 16:11",
+   "region": "KR",
+   "title": "투비소프트, AI 개발환경 혁신…내년 '넥사크로 K' 출시 [2027 금융IT혁신...",
+   "detail": "투비소프트가 인공지능(AI) 에이전트와 개발자가 협업하는 차세대 업무시스템 개발환경 구축에 나선다.... 서울에서 <디지털데일리>가 개최한 '2027년 전망, 금융 IT 이노베이션 콘퍼런스'에서 '개발도 에이전틱하게...",
+   "url": "https://www.ddaily.co.kr/page/view/2026120916074211030"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-09 13:36",
+   "region": "KR",
+   "title": "[카카오] 연말 기부 캠페인 '같이가치 연말 선물함' 진행 外",
+   "detail": "■ '모두콘 2026' 특별 트랙 운영…AI 산업 인사이트 공유 12일 이화여대서 개최…에이전틱 AI·생성형 콘텐츠·산업 AX 등 논의 카카오는 오는 12일 서울 이화여자대학교에서 열리는 AI·테크 콘퍼런스 '모두콘 2026'에서...",
+   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93491"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-09 13:10",
+   "region": "KR",
+   "title": "직원 한 명이 쓴 AI 토큰 비용 3000만원 ‘깜짝’…다우데이타가 꺼낸 해...",
+   "detail": "디지털데일리가 개최한 ‘2027년 전망, 금융 IT 이노베이션 콘퍼런스’에서 애플 온디바이스 AI를 주제로... 개발자들은 각자의 맥에 설치된 AI를 활용해 뱅킹 애플리케이션 등을 개발하고 있다는 게 윤 부장의 설명이다....",
+   "url": "https://www.ddaily.co.kr/page/view/2026120911470867304"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-09 12:42",
+   "region": "KR",
+   "title": "카카오, '모두콘 2026'서 AI 특별 세션 운영…산업별 활용 사례 공유",
+   "detail": "산업계와 학계 전문가 중심으로 진행해 온 논의를 개발자와 AI 업계 종사자 등으로 확대한다는 계획이다.... 모두콘은 국내 AI 커뮤니티 플랫폼 모두의연구소가 주최하는 AI·테크 콘퍼런스다. 2018년부터 매년 개최해...",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=156338"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-09 12:38",
+   "region": "KR",
+   "title": "카카오, 12일 이화여대서 '모두콘 2026' 개최'…일상 AI 포럼 1년간 논의...",
+   "detail": "과제를 개발자 및 AI 업계 종사자들과 공유한다. 카카오는 12월 12일 서울 이화여자대학교에서 열리는 AI·테크 콘퍼런스 '모두콘 2026'에서 '카카오 일상 AI 포럼'과 연계한 특별 세션을 운영한다. 모두콘은 국내 AI...",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=192020"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-09 11:34",
+   "region": "KR",
+   "title": "[IT는 지금] 업스테이지 '솔라 미니 4.5', 글로벌 소형 AI 모델 최상위권...",
+   "detail": "(AI)·테크 콘퍼런스 '모두콘 2026'에서 '카카오 일상 AI 포럼'과 연계한 특별 트랙을 운영한다고 9일 밝혔다.... 카카오는 이번 행사를 계기로 전문가 중심으로 진행해 온 포럼의 논의를 개발자와 산업계 전반으로...",
+   "url": "https://dealsite.co.kr/articles/174348"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-09 11:06",
+   "region": "KR",
+   "title": "[금융권 이모저모]한국투자증권, 비대면 간편 가입 MMW형 CMA 잔고 1000억...",
+   "detail": "참가자들은 해결할 업무 과제와 필요한 기능을 정한 뒤 개발자의 기술 지원을 받아 이틀간 에이전트를... 리더십 콘퍼런스'를 열고 글로벌 및 아시아 지역 주요 경영진 약 120명이 참석한 가운데 아시아 사업의 성장...",
+   "url": "https://www.businessplus.kr/news/articleView.html?idxno=121181"
   },
   {
    "src": "네이버뉴스",
@@ -2936,167 +3012,13 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-devconf",
+   "query_id": "nv-keynote",
    "date": null,
-   "published": "2026-12-02 23:36",
+   "published": "2026-12-09 19:06",
    "region": "KR",
-   "title": "'위쳐'의 나라 폴란드, 게임 강국을 넘어 유럽의 허브로",
-   "detail": "이 프로그램의 메인이 되었던 것은 폴란드 서부의 도시 포즈난에서 개최되는 게임 개발자 대상 콘퍼런스인 '게임 인더스트리 콘퍼런스'(GIC) 참가다. 같은 행사장에서는 같은 시기에 일반 게임 팬들도 참가할 수 있는...",
-   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=62685"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-02 17:01",
-   "region": "KR",
-   "title": "[AIx소프트웨이브 2026] 오픈소스 페스티벌, 개발자 대회 '역대 최다' 출...",
-   "detail": "페스티벌'을 개최했다. 올해로 8회째를 맞은 오픈소스 페스티벌에서는 2007년 시작된 오픈소스 개발자... 기술 콘퍼런스에서는 LG AI연구원, 뤼튼테크놀로지스, NHN클라우드, 로보티즈, 현대자동차 등이 AI 에이전트...",
-   "url": "https://www.etnews.com/20261202000404"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-02 16:59",
-   "region": "KR",
-   "title": "젠슨 황 리스크 벗어나려는 엔비디아, 스페이스X와 우주 데이터센터 협...",
-   "detail": "연례 개발자 콘퍼런스(GTC) 발표) “최근 경영 혼란과 수출 통제 강화에도 엔비디아 성장세는 꺾이지... 외부 콘퍼런스에선 AI 투자 사이클이 지속가능하다는 자신감을 드러냈다. 이날 미국 워싱턴DC에서 개최된 GTC는...",
-   "url": "https://weekly.donga.com/3/all/11/6486532/1"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-02 16:46",
-   "region": "KR",
-   "title": "젠슨황 빠진 엔비디아 GTC…우주용 슈퍼컴퓨터 공개",
-   "detail": "com 미국 워싱턴DC 로널드 레이건 빌딩 외부에 엔비디아 개발자 콘퍼런스 'GTC' 개최를 알리는 안내판이 설치돼 있다. [사진=로이터연합뉴스] 엔비디아가 1일(현지시간) 우주 데이터센터에 탑재할 소형 슈퍼컴퓨터를...",
-   "url": "https://www.ajunews.com/view/20261202163527025"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-02 14:58",
-   "region": "KR",
-   "title": "과기정통부, '오픈소스 페스티벌' 개최…AI 산업 혁신 모색",
-   "detail": "페스티벌'을 개최했다고 밝혔다. 올해로 8회째를 맞은 이번 행사는 오픈소스 개발자 대회 20주년을 기념해... 오픈소스 개발자 대회, 오픈소스 컨트리뷰션 아카데미 등 총 35점의 상을 수여했다. 기술 콘퍼런스에서는 LG...",
-   "url": "https://www.m-i.kr/news/articleView.html?idxno=2026285"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-02 13:34",
-   "region": "KR",
-   "title": "과기정통부, 2026 오픈소스 페스티벌 개최",
-   "detail": "페스티벌'을 개최했다. 올해로 8회째를 맞은 행사는 오픈소스 산업 발전 성과와 최신 기술 동향을 공유하고 기업·개발자 간 협력을 촉진하기 위해 마련됐다. 올해 20주년을 맞은 오픈소스 개발자 대회에는 624개팀...",
-   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719886"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-02 13:00",
-   "region": "KR",
-   "title": "과기부·NIPA, 오픈소스 페스티벌…에이전트·로봇 생태계 논의",
-   "detail": "과학기술정보통신부는 정보통신산업진흥원(NIPA)과 2일 서울 코엑스에서 '2026 오픈소스 페스티벌'을 개최했다. 올해 행사는 오픈소스 개발자 대회 20주년을 맞아 시상식과 기술 콘퍼런스, 산업계 협약식 등의 순서로...",
-   "url": "https://www.yna.co.kr/view/AKR20261202065900017?input=1195m"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-02 13:00",
-   "region": "KR",
-   "title": "AI 에이전트부터 휴머노이드까지…오픈소스로 산업 혁신 가속",
-   "detail": "과학기술정보통신부와 정보통신산업진흥원(NIPA)은 2일 서울 코엑스에서 '2026 오픈소스 페스티벌'을 개최했다. 올해로 8회째를 맞은 오픈소스 페스티벌은 산업 발전 성과와 최신 기술 동향을 공유하고 기업·개발자...",
-   "url": "https://www.news1.kr/it-science/general-science/6373231"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-02 13:00",
-   "region": "KR",
-   "title": "오픈소스 AI로 산업계 활용 성과 공유…과기정통부, 2026 오픈소스 페스...",
-   "detail": "코엑스에서 개최됐다. 올해 8회째인 오픈소스 페스티벌은 산업 발전 성과와 최신 기술 동향을 공유하고... 우수 개발자 시상식 △기술 콘퍼런스 △산업계 상생협력 협약식 및 성과교류회 △AI 커리어 부트캠프...",
-   "url": "https://www.mt.co.kr/tech/2026/12/02/2026120212143162377"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-02 13:00",
-   "region": "KR",
-   "title": "AI 시대 오픈소스 경쟁력 키운다…NIPA-현대차그룹 협력",
-   "detail": "오픈소스 개발자 대회 20주년을 맞아 개발 인재 양성 성과를 돌아보고 AI 시대 오픈소스 산업 발전 방향도 논의했다. 기술 콘퍼런스에서는 LG AI연구원이 '엑사원과 산업 특화 AI의 활용'을 주제로 기조강연을...",
-   "url": "https://zdnet.co.kr/view/?no=20261202111435"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-02 13:00",
-   "region": "KR",
-   "title": "한글 프로그램 없이 웹서 HWP 편집…오픈소스 개발자 대회 대상",
-   "detail": "페스티벌'을 개최했다. 최신 기술 동향과 산업계 성과를 공유하고 기업·개발자·커뮤니티의 교류를... 현대차그룹과 오픈소스 SW 협력…개발자 대회 출품 신기록 기술 콘퍼런스에서는 LG AI연구원이 자체 AI 모델...",
-   "url": "https://www.newsis.com/view/NISX20261202_0003892083"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-02 13:00",
-   "region": "KR",
-   "title": "[통신 풍향계] SKT '광고대상 AI 부문 대상'·KT '5G 기지국 드론 탐지' ...",
-   "detail": "개발자 대회에는 올해 331팀 738명이 작품을 제출해 역대 가장 많은 출품 팀 수를 기록했다. 기술 콘퍼런스에서는 LG AI연구원, 뤼튼테크놀로지스, NHN클라우드, 로보티즈, 현대자동차 등이 AI 에이전트와 휴머노이드...",
-   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905261"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-02 09:44",
-   "region": "KR",
-   "title": "펜타시큐리티, 개발자 콘퍼런스 '펜케이크 2026' 개최",
-   "detail": "공유하는 개발자 콘퍼런스를 개최한다. 펜타시큐리티는 4일 서울 여의도 FKI타워에서 제4회 개발자 콘퍼런스 '펜케이크(PENCAKE) 2026'을 개최한다고 2일 밝혔다. 올해 4회째를 맞는 펜케이크는 펜타시큐리티 개발...",
-   "url": "https://www.etnews.com/20261202000077"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-02 08:08",
-   "region": "KR",
-   "title": "AWS, 아테나부터 ‘덕DB’ 이식…분석 DB 패러다임 교체",
-   "detail": "AWS는 1일 미국 라스베이거스에서 개최한 연례 기술 콘퍼런스 ‘AWS 리인벤트 2026’에서 덕DB 기반 아마존... 데이터 분석의 실행 장소가 AI 에이전트의 등장과 함께 중앙집중형 데이터 플랫폼에서 개발자 애플리케이션...",
-   "url": "https://byline.network/?p=9004111222630019"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-02 08:08",
-   "region": "KR",
-   "title": "AWS, 수학으로 자율 AI 에이전트 통제한다",
-   "detail": "맷 가먼 AWS 최고경영자(CEO)는 1일(현지시간) 미국 라스베이거스에서 개최한 연례 기술 콘퍼런스 ‘AWS... 개발자는 AWS의 AI 개발 도구 키로와 앤트로픽의 클로드 코드, 오픈AI의 코덱스에서 그린라이트를 활용할 수 있다....",
-   "url": "https://byline.network/?p=9004111222630025"
+   "title": "[봇규의 헬로BOT] 피지컬 AI발 ‘파워’ 게임 ① | GPU는 ‘빽빽’하게,...",
+   "detail": "▲ 지난 6월 대만 타이베이에서 개막한 ‘엔비디아 GTC 타이베이 2026(NVIDIA GTC Taipei 2026)’ 키노트 무대에... 현재 출시 예정인 이 제품에는 가동 중 전력 변환 모듈을 교체할 수 있는 기술도 적용됐다. 다만 연산...",
+   "url": "https://www.hellot.net/news/article.html?no=117047"
   },
   {
    "src": "네이버뉴스",
@@ -3211,13 +3133,13 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-keynote",
+   "query_id": "nv-unpacked",
    "date": null,
-   "published": "2026-12-02 10:13",
+   "published": "2026-12-09 17:22",
    "region": "KR",
-   "title": "수장 빠진 엔비디아 개발자회의 GTC…참석자들 관심은 젠슨황에",
-   "detail": "이에 따라 이번 GTC는 이례적으로 황 CEO의 키노트를 건너뛴 것은 물론이고, 그의 참석 없이 치러질 가능성이 크다. 황 CEO가 없는 가운데서도 행사는 기술 발표와 시연 등으로 평소처럼 진행됐다. 참석자들은 이번...",
-   "url": "https://www.yna.co.kr/view/AKR20261202067200091?input=1195m"
+   "title": "[단독] 모두의AI 14일 일반 공개…‘에이전트 슈퍼위크’ 격돌",
+   "detail": "AI’ 언팩 이벤트를 개최한다. 모두의 AI 서비스를 대중에 공개하는 첫 행사다. 이 자리에서 SK텔레콤·카카오·KT 등 3개 컨소시엄이 AI 서비스의 콘셉트와 기능 등을 공개할 예정이다. 앞서...",
+   "url": "https://www.sedaily.com/article/20124779?ref=naver"
   },
   {
    "src": "네이버뉴스",
@@ -3229,17 +3151,6 @@
    "title": "갤럭시S27 프로·울트라, 카메라 어떻게 나올까",
    "detail": "맥스나 샤오미 18 프로 맥스 등 카메라 성능을 앞세운 중국 스마트폰과 비교하면 경쟁력이 떨어질 수 있다는 지적도 나온다. 삼성전자는 내년 초 개최하는 갤럭시 언팩 행사에서 갤럭시S27 시리즈를 공개할 예정이다.",
    "url": "https://zdnet.co.kr/view/?no=20261204101055"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-unpacked",
-   "date": null,
-   "published": "2026-12-02 18:10",
-   "region": "KR",
-   "title": "삼성 '갤럭시 S27' 수익성 승부수…일부 AI 기능 유료 전환한다",
-   "detail": "삼성전자는 2월 중순 미국 샌프란시스코에서 언팩 행사를 열 예정이다. 내년 2~3월경에는 애플이 '아이폰18... 애플은 그동안 매년 9월 신제품 발표 행사에서 아이폰 전 제품군을 공개했지만, 올해 하반기부터 '이원화...",
-   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905258"
   }
  ]
 }
