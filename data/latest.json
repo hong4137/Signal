@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-09 08:57",
+ "updated": "2026-12-09 16:33",
  "window_days": 3,
  "min_comments": 120,
  "counts": {
-  "hn": 17,
+  "hn": 18,
   "reddit": 0,
   "hf": 15,
   "github": 12,
@@ -13,11 +13,52 @@
  "by_volume": [
   {
    "layer": "hn",
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "discussion": "https://news.ycombinator.com/item?id=50809071",
+   "points": 825,
+   "comments": 555,
+   "r": 0.67,
+   "at": "2026-12-08",
+   "topics": [
+    "모델릴리스",
+    "인프라·칩"
+   ],
+   "story_key": "url:lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "summary_ko": "원문은 Knuth의 크리스마스 강연 '클로드와 컴퓨터 프로그래밍의 기술'을 직접 다루지 않고, 강연을 보고 잠든 필자가 Knuth의 노년과 AI가 그의 책에서 찾아낸 오류 보고 폭주를 회고한 에세이다. 댓글은 강연 내용보다 글의 초점과 제목(사실상 '죽음 임박'으로 읽힌다는 지적)에 대한 불만이 많았고, AI가 프로그래밍의 끝을 뜻하는지, 그리고 AI 낙관론에 대한 우려가 섞여 있었다. 일부는 Knuth가 AI 생성 오류 보고에 지친 상황과 AI 에이전트가 실제 새 오류를 찾아낸 사례를 함께 언급했다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "이 글이 Knuth와 AI의 이야기로서 가치가 있는가, 아니면 불필요하거나 잘못 포장된 글인가",
+    "consensus": "댓글 대다수는 Knuth에 대한 존경과 AI 시대 프로그래밍에 대한 복잡한 감정을 드러내면서도, 글이 강연 요약 없이 감상에 치우치고 제목이 오해를 부른다고 지적했다.",
+    "sides": [
+     {
+      "stance": "글은 Knuth에 대한 애틋하고 성찰적인 기록으로 가치가 있다",
+      "logic": "강연 요약이 아니라 한 시대의 전환점에서 대가를 바라본 감정적 기록이며, 프로그래머의 정체성 변화를 잘 담았다는 평가다.",
+      "share": 45
+     },
+     {
+      "stance": "강연 요약 없이 감상만 늘어놓았고 제목도 선정적이어서 쓸 이유가 불분명하다",
+      "logic": "필자가 내용을 이해하지 못한 채 쓴 글이고, 'Near The End'라는 제목은 Knuth가 죽어 가는 듯한 오해를 준다는 비판이다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 64,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 452,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Local models are good enough now",
    "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
    "discussion": "https://news.ycombinator.com/item?id=50783316",
-   "points": 640,
-   "comments": 503,
+   "points": 641,
+   "comments": 506,
    "r": 0.79,
    "at": "2026-12-06",
    "topics": [],
@@ -54,8 +95,8 @@
    "title": "NSA weighing restrictions on AI-powered cryptography work",
    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
    "discussion": "https://news.ycombinator.com/item?id=50787397",
-   "points": 478,
-   "comments": 499,
+   "points": 479,
+   "comments": 500,
    "r": 1.04,
    "at": "2026-12-06",
    "topics": [],
@@ -110,52 +151,11 @@
   },
   {
    "layer": "hn",
-   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "discussion": "https://news.ycombinator.com/item?id=50809071",
-   "points": 600,
-   "comments": 452,
-   "r": 0.75,
-   "at": "2026-12-08",
-   "topics": [
-    "모델릴리스",
-    "인프라·칩"
-   ],
-   "story_key": "url:lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "summary_ko": "원문은 Knuth의 크리스마스 강연 '클로드와 컴퓨터 프로그래밍의 기술'을 직접 다루지 않고, 강연을 보고 잠든 필자가 Knuth의 노년과 AI가 그의 책에서 찾아낸 오류 보고 폭주를 회고한 에세이다. 댓글은 강연 내용보다 글의 초점과 제목(사실상 '죽음 임박'으로 읽힌다는 지적)에 대한 불만이 많았고, AI가 프로그래밍의 끝을 뜻하는지, 그리고 AI 낙관론에 대한 우려가 섞여 있었다. 일부는 Knuth가 AI 생성 오류 보고에 지친 상황과 AI 에이전트가 실제 새 오류를 찾아낸 사례를 함께 언급했다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "이 글이 Knuth와 AI의 이야기로서 가치가 있는가, 아니면 불필요하거나 잘못 포장된 글인가",
-    "consensus": "댓글 대다수는 Knuth에 대한 존경과 AI 시대 프로그래밍에 대한 복잡한 감정을 드러내면서도, 글이 강연 요약 없이 감상에 치우치고 제목이 오해를 부른다고 지적했다.",
-    "sides": [
-     {
-      "stance": "글은 Knuth에 대한 애틋하고 성찰적인 기록으로 가치가 있다",
-      "logic": "강연 요약이 아니라 한 시대의 전환점에서 대가를 바라본 감정적 기록이며, 프로그래머의 정체성 변화를 잘 담았다는 평가다.",
-      "share": 45
-     },
-     {
-      "stance": "강연 요약 없이 감상만 늘어놓았고 제목도 선정적이어서 쓸 이유가 불분명하다",
-      "logic": "필자가 내용을 이해하지 못한 채 쓴 글이고, 'Near The End'라는 제목은 Knuth가 죽어 가는 듯한 오해를 준다는 비판이다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 64,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 452,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "url": "https://news.ycombinator.com/item?id=50796504",
    "discussion": "https://news.ycombinator.com/item?id=50796504",
-   "points": 477,
-   "comments": 430,
+   "points": 484,
+   "comments": 434,
    "r": 0.9,
    "at": "2026-12-07",
    "topics": [],
@@ -192,7 +192,7 @@
    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
    "discussion": "https://news.ycombinator.com/item?id=50787332",
-   "points": 761,
+   "points": 762,
    "comments": 425,
    "r": 0.56,
    "at": "2026-12-06",
@@ -221,7 +221,7 @@
    "title": "LLM UI smells and how to avoid them",
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "discussion": "https://news.ycombinator.com/item?id=50783703",
-   "points": 1131,
+   "points": 1140,
    "comments": 363,
    "r": 0.32,
    "at": "2026-12-06",
@@ -310,12 +310,52 @@
   },
   {
    "layer": "hn",
+   "title": "Local LLM development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "discussion": "https://news.ycombinator.com/item?id=50806994",
+   "points": 337,
+   "comments": 321,
+   "r": 0.95,
+   "at": "2026-12-08",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:blog.klabbet.com/2026/12/07/local-llm-development-is-here",
+   "summary_ko": "댓글은 로컬 LLM이 실무에서 쓸 만해졌다는 데 대체로 공감하지만, 그 전제 조건을 두고 의견이 나뉜다. 일부는 Qwen4 35B-A3B 같은 모델로 코딩·개인 데이터 처리를 충분히 한다고 보고 비용·프라이버시 측면의 이점을 강조한다. 반면 다른 쪽은 구독료가 여전히 저렴하고 로컬 모델은 잦은 수정이 필요해 실무 생산성이 떨어진다고 지적한다. 기사 속 '계획은 프론티어 모델, 구현은 로컬 모델' 제안에 대해서는 프라이버시 원칙과 어긋난다는 반론도 나왔다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "로컬 LLM이 실무 코딩에 비용 대비 충분한가",
+    "consensus": "로컬 모델 성능이 크게 올라 개인 작업에는 충분하다는 데 대체로 동의하지만, 정교한 요구사항 해석과 비용 계산을 두고는 의견이 갈린다.",
+    "sides": [
+     {
+      "stance": "로컬 모델로 충분하고 이득이 크다",
+      "logic": "프라이버시와 장기 비용 절감, 소유권을 강조하며 Qwen 계열이 실무 코딩과 개인 데이터 처리에 쓸 만하다고 본다.",
+      "share": 55
+     },
+     {
+      "stance": "프론티어 구독이 여전히 더 싸고 나은 선택이다",
+      "logic": "월 100~200달러 구독이 로컬 하드웨어 비용보다 저렴하고, 로컬 모델은 잦은 수정과 검증 비용을 늘린다고 본다.",
+      "share": 45
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 321,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
    "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
    "discussion": "https://news.ycombinator.com/item?id=50812001",
-   "points": 535,
-   "comments": 277,
-   "r": 0.52,
+   "points": 561,
+   "comments": 295,
+   "r": 0.53,
    "at": "2026-12-08",
    "topics": [],
    "story_key": "url:ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
@@ -348,46 +388,6 @@
   },
   {
    "layer": "hn",
-   "title": "Local LLM development is here?",
-   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-   "discussion": "https://news.ycombinator.com/item?id=50806994",
-   "points": 216,
-   "comments": 244,
-   "r": 1.13,
-   "at": "2026-12-08",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:blog.klabbet.com/2026/12/07/local-llm-development-is-here",
-   "summary_ko": "원문은 로컬 모델 Qwen4 35B A3B가 유료 프런티어 모델(GPT)을 대체할 수 있는지 벤치마크한 글이고, 댓글은 이를 두고 로컬 모델이 실무에 충분하다는 쪽과 프런티어 모델이 여전히 필요하다는 쪽이 맞섰다. 많은 댓글이 로컬 모델은 요구사항을 세세히 명시하고 가드레일을 갖춘 워크플로에서만 쓸 만하다고 봤고, 프라이버시와 비용 측면의 이점에 공감하는 목소리도 많았다. 다만 구독료가 $100~200 수준이라 로컬 전환 이득이 작다는 반론과, 원문 필자가 로컬을 택한 이유 자체를 의심하는 댓글도 적지 않았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "로컬 LLM이 실무 코딩에서 프런티어 모델을 대체할 만큼 충분한가",
-    "consensus": "로컬 모델은 요구사항을 세세히 명시하고 검증 장치를 갖춘 상황에서만 실용적이라는 데 대체로 의견이 모여 있다.",
-    "sides": [
-     {
-      "stance": "로컬 모델로 충분하며 프라이버시·자율성 가치가 크다",
-      "logic": "Qwen 계열이 일상 개발에 쓸 만해졌고, 코드·데이터 보호와 공급자 종속 회피라는 이점이 비용 차이보다 크다는 주장이다.",
-      "share": 45
-     },
-     {
-      "stance": "프런티어 모델이 여전히 필요하고 로컬은 장난감 수준이다",
-      "logic": "로컬 모델은 추측 능력과 복잡한 작업에서 크게 뒤지며, 구독료가 싸고 실수 수정 비용이 더 크므로 유료 모델이 경제적이라는 주장이다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 59,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 129,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Data centers in space don't work",
    "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
    "discussion": "https://news.ycombinator.com/item?id=50789257",
@@ -413,35 +413,6 @@
    "kr": [],
    "v": 3,
    "comments_at": 155,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "The bitter lesson for agent memory",
-   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-   "discussion": "https://news.ycombinator.com/item?id=50779419",
-   "points": 706,
-   "comments": 208,
-   "r": 0.29,
-   "at": "2026-12-06",
-   "topics": [
-    "에이전트"
-   ],
-   "story_key": "url:hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-   "summary_ko": "이 글은 에이전트 메모리를 요약 저장 대신 불변 이벤트 로그에 대한 SQL·FTS 검색으로 푸는 실험 보고서다. 댓글에서는 긴 컨텍스트와 자동 메모리를 줄이고 원본 로그를 보존하자는 실용적 의견이 많았고, 메모리가 모델 가중치 안에 들어가야 한다는 주장과 검색 기반 접근의 한계를 지적하는 의견도 함께 나왔다. 댓글 반응은 대체로 원본 보존과 최소 컨텍스트 주입 쪽으로 기울어 있다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 자동 메모리 기능이 노이즈를 만든다며 원본 로그 보존과 최소 컨텍스트 주입을 선호하고, 자신의 메모리 도구나 문서 구조를 공유하는 실사용 경험담이 주를 이룬다."
-   },
-   "n_comments_read": 69,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 132,
    "model": "claude-haiku-5-5"
   },
   {
@@ -480,6 +451,44 @@
    "kr": [],
    "v": 3,
    "comments_at": 170,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "I am curious about the anti-AI motivations",
+   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "discussion": "https://news.ycombinator.com/item?id=50812260",
+   "points": 105,
+   "comments": 198,
+   "r": 1.89,
+   "at": "2026-12-08",
+   "topics": [],
+   "story_key": "url:twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "summary_ko": "존 카맥의 트윗은 반AI 정서의 동기가 경제적 위협과 집단 연대 심리에서 나온다고 보며, 도구 발전의 대가는 불가피하다고 주장한다. 댓글에서는 이를 두고 카맥이 고소득·자산가라 노동 불안을 이해하지 못한다는 비판이 많았고, 저작권 침해, 데이터센터의 전기·환경 부담, 소수 기업에 대한 부의 집중을 반AI 근거로 든 반응이 다수였다. 반면 일부는 기술 발전의 역사적 선례를 들며 카맥 쪽 논리에 동의하기도 했으나, 전반적으로 카맥의 접근이 현실을 덜 본다는 평가가 우세했다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI 발전의 혜택과 대가를 사회가 감내해야 하는가, 아니면 반AI 정서는 정당한 우려인가",
+    "consensus": "댓글 전반은 카맥의 '진보의 대가'론이 부유층 시각이라며 반AI 정서를 경제·윤리 문제로 이해해야 한다는 쪽에 기울어 있다.",
+    "sides": [
+     {
+      "stance": "카맥 주장에 반대: 반AI 우려는 정당하다",
+      "logic": "저작권 없는 학습 데이터 사용, 데이터센터로 인한 전기요금·환경 부담, 생계 위협이 실재하며 이익은 소수에게만 간다는 근거.",
+      "share": 75
+     },
+     {
+      "stance": "카맥 주장에 동의: 도구 발전의 역사와 같은 흐름이다",
+      "logic": "문자, 사진, 고급언어 등 과거에도 같은 저항이 있었고 결국 품질과 생산성이 경쟁에서 이긴다는 근거.",
+      "share": 25
+     }
+    ]
+   },
+   "n_comments_read": 91,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 198,
    "model": "claude-haiku-5-5"
   },
   {
@@ -524,12 +533,50 @@
   },
   {
    "layer": "hn",
+   "title": "State of AI, 2026",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "discussion": "https://news.ycombinator.com/item?id=50810899",
+   "points": 425,
+   "comments": 147,
+   "r": 0.35,
+   "at": "2026-12-08",
+   "topics": [],
+   "story_key": "url:openrouter.ai/state-of-ai/2026",
+   "summary_ko": "댓글의 상당수는 이 보고서가 OpenRouter라는 한 플랫폼의 표본일 뿐이라 시장 전체로 일반화하기 어렵다고 지적했다. 한쪽에서는 OpenRouter가 전체 트래픽의 일부라도 규모가 상당하다고 평가했고, 다른 쪽에서는 구독 요금제 사용자가 빠진 API 중심 집계라 편향됐다고 봤다. 에이전트 분류 방식이 결과를 자기 정의대로 보여주는 순환 논리라는 비판도 있었다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "OpenRouter 데이터가 AI 시장 전체를 대표할 수 있는가",
+    "consensus": "보고서의 수치 자체보다 OpenRouter 표본의 대표성과 편향 문제에 대한 회의적 반응이 대체로 많다.",
+    "sides": [
+     {
+      "stance": "대표성 부족, 일반화 불가",
+      "logic": "개발자 중심 플랫폼이고 구독 요금제와 기업 직접 계약이 빠져 있어 시장 전체 결론은 과장이라는 주장.",
+      "share": 60
+     },
+     {
+      "stance": "규모 있는 의미 있는 표본",
+      "logic": "시장 전체 트래픽의 일부이긴 하나 여러 모델과 공급자를 아우르는 넓은 표본이라 추세 파악에는 가치가 있다는 주장.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 46,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 147,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "The Flattening of Culture Enters the A.I. Era",
    "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
    "discussion": "https://news.ycombinator.com/item?id=50795092",
-   "points": 168,
+   "points": 170,
    "comments": 147,
-   "r": 0.88,
+   "r": 0.86,
    "at": "2026-12-07",
    "topics": [],
    "story_key": "url:newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
@@ -650,8 +697,8 @@
    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
    "url": "https://cohere.com/blog/transcribe-2",
    "discussion": "https://news.ycombinator.com/item?id=50799662",
-   "points": 434,
-   "comments": 121,
+   "points": 439,
+   "comments": 125,
    "r": 0.28,
    "at": "2026-12-07",
    "topics": [
@@ -682,6 +729,44 @@
  "by_debate": [
   {
    "layer": "hn",
+   "title": "I am curious about the anti-AI motivations",
+   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "discussion": "https://news.ycombinator.com/item?id=50812260",
+   "points": 105,
+   "comments": 198,
+   "r": 1.89,
+   "at": "2026-12-08",
+   "topics": [],
+   "story_key": "url:twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "summary_ko": "존 카맥의 트윗은 반AI 정서의 동기가 경제적 위협과 집단 연대 심리에서 나온다고 보며, 도구 발전의 대가는 불가피하다고 주장한다. 댓글에서는 이를 두고 카맥이 고소득·자산가라 노동 불안을 이해하지 못한다는 비판이 많았고, 저작권 침해, 데이터센터의 전기·환경 부담, 소수 기업에 대한 부의 집중을 반AI 근거로 든 반응이 다수였다. 반면 일부는 기술 발전의 역사적 선례를 들며 카맥 쪽 논리에 동의하기도 했으나, 전반적으로 카맥의 접근이 현실을 덜 본다는 평가가 우세했다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI 발전의 혜택과 대가를 사회가 감내해야 하는가, 아니면 반AI 정서는 정당한 우려인가",
+    "consensus": "댓글 전반은 카맥의 '진보의 대가'론이 부유층 시각이라며 반AI 정서를 경제·윤리 문제로 이해해야 한다는 쪽에 기울어 있다.",
+    "sides": [
+     {
+      "stance": "카맥 주장에 반대: 반AI 우려는 정당하다",
+      "logic": "저작권 없는 학습 데이터 사용, 데이터센터로 인한 전기요금·환경 부담, 생계 위협이 실재하며 이익은 소수에게만 간다는 근거.",
+      "share": 75
+     },
+     {
+      "stance": "카맥 주장에 동의: 도구 발전의 역사와 같은 흐름이다",
+      "logic": "문자, 사진, 고급언어 등 과거에도 같은 저항이 있었고 결국 품질과 생산성이 경쟁에서 이긴다는 근거.",
+      "share": 25
+     }
+    ]
+   },
+   "n_comments_read": 91,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 198,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Data centers in space don't work",
    "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
    "discussion": "https://news.ycombinator.com/item?id=50789257",
@@ -711,51 +796,11 @@
   },
   {
    "layer": "hn",
-   "title": "Local LLM development is here?",
-   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-   "discussion": "https://news.ycombinator.com/item?id=50806994",
-   "points": 216,
-   "comments": 244,
-   "r": 1.13,
-   "at": "2026-12-08",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:blog.klabbet.com/2026/12/07/local-llm-development-is-here",
-   "summary_ko": "원문은 로컬 모델 Qwen4 35B A3B가 유료 프런티어 모델(GPT)을 대체할 수 있는지 벤치마크한 글이고, 댓글은 이를 두고 로컬 모델이 실무에 충분하다는 쪽과 프런티어 모델이 여전히 필요하다는 쪽이 맞섰다. 많은 댓글이 로컬 모델은 요구사항을 세세히 명시하고 가드레일을 갖춘 워크플로에서만 쓸 만하다고 봤고, 프라이버시와 비용 측면의 이점에 공감하는 목소리도 많았다. 다만 구독료가 $100~200 수준이라 로컬 전환 이득이 작다는 반론과, 원문 필자가 로컬을 택한 이유 자체를 의심하는 댓글도 적지 않았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "로컬 LLM이 실무 코딩에서 프런티어 모델을 대체할 만큼 충분한가",
-    "consensus": "로컬 모델은 요구사항을 세세히 명시하고 검증 장치를 갖춘 상황에서만 실용적이라는 데 대체로 의견이 모여 있다.",
-    "sides": [
-     {
-      "stance": "로컬 모델로 충분하며 프라이버시·자율성 가치가 크다",
-      "logic": "Qwen 계열이 일상 개발에 쓸 만해졌고, 코드·데이터 보호와 공급자 종속 회피라는 이점이 비용 차이보다 크다는 주장이다.",
-      "share": 45
-     },
-     {
-      "stance": "프런티어 모델이 여전히 필요하고 로컬은 장난감 수준이다",
-      "logic": "로컬 모델은 추측 능력과 복잡한 작업에서 크게 뒤지며, 구독료가 싸고 실수 수정 비용이 더 크므로 유료 모델이 경제적이라는 주장이다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 59,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 129,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "NSA weighing restrictions on AI-powered cryptography work",
    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
    "discussion": "https://news.ycombinator.com/item?id=50787397",
-   "points": 478,
-   "comments": 499,
+   "points": 479,
+   "comments": 500,
    "r": 1.04,
    "at": "2026-12-06",
    "topics": [],
@@ -810,11 +855,51 @@
   },
   {
    "layer": "hn",
+   "title": "Local LLM development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "discussion": "https://news.ycombinator.com/item?id=50806994",
+   "points": 337,
+   "comments": 321,
+   "r": 0.95,
+   "at": "2026-12-08",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:blog.klabbet.com/2026/12/07/local-llm-development-is-here",
+   "summary_ko": "댓글은 로컬 LLM이 실무에서 쓸 만해졌다는 데 대체로 공감하지만, 그 전제 조건을 두고 의견이 나뉜다. 일부는 Qwen4 35B-A3B 같은 모델로 코딩·개인 데이터 처리를 충분히 한다고 보고 비용·프라이버시 측면의 이점을 강조한다. 반면 다른 쪽은 구독료가 여전히 저렴하고 로컬 모델은 잦은 수정이 필요해 실무 생산성이 떨어진다고 지적한다. 기사 속 '계획은 프론티어 모델, 구현은 로컬 모델' 제안에 대해서는 프라이버시 원칙과 어긋난다는 반론도 나왔다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "로컬 LLM이 실무 코딩에 비용 대비 충분한가",
+    "consensus": "로컬 모델 성능이 크게 올라 개인 작업에는 충분하다는 데 대체로 동의하지만, 정교한 요구사항 해석과 비용 계산을 두고는 의견이 갈린다.",
+    "sides": [
+     {
+      "stance": "로컬 모델로 충분하고 이득이 크다",
+      "logic": "프라이버시와 장기 비용 절감, 소유권을 강조하며 Qwen 계열이 실무 코딩과 개인 데이터 처리에 쓸 만하다고 본다.",
+      "share": 55
+     },
+     {
+      "stance": "프론티어 구독이 여전히 더 싸고 나은 선택이다",
+      "logic": "월 100~200달러 구독이 로컬 하드웨어 비용보다 저렴하고, 로컬 모델은 잦은 수정과 검증 비용을 늘린다고 본다.",
+      "share": 45
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 321,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "url": "https://news.ycombinator.com/item?id=50796504",
    "discussion": "https://news.ycombinator.com/item?id=50796504",
-   "points": 477,
-   "comments": 430,
+   "points": 484,
+   "comments": 434,
    "r": 0.9,
    "at": "2026-12-07",
    "topics": [],
@@ -851,9 +936,9 @@
    "title": "The Flattening of Culture Enters the A.I. Era",
    "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
    "discussion": "https://news.ycombinator.com/item?id=50795092",
-   "points": 168,
+   "points": 170,
    "comments": 147,
-   "r": 0.88,
+   "r": 0.86,
    "at": "2026-12-07",
    "topics": [],
    "story_key": "url:newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
@@ -934,8 +1019,8 @@
    "title": "Local models are good enough now",
    "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
    "discussion": "https://news.ycombinator.com/item?id=50783316",
-   "points": 640,
-   "comments": 503,
+   "points": 641,
+   "comments": 506,
    "r": 0.79,
    "at": "2026-12-06",
    "topics": [],
@@ -972,9 +1057,9 @@
    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
    "discussion": "https://news.ycombinator.com/item?id=50809071",
-   "points": 600,
-   "comments": 452,
-   "r": 0.75,
+   "points": 825,
+   "comments": 555,
+   "r": 0.67,
    "at": "2026-12-08",
    "topics": [
     "모델릴리스",
@@ -1013,7 +1098,7 @@
    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
    "discussion": "https://news.ycombinator.com/item?id=50787332",
-   "points": 761,
+   "points": 762,
    "comments": 425,
    "r": 0.56,
    "at": "2026-12-06",
@@ -1080,9 +1165,9 @@
    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
    "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
    "discussion": "https://news.ycombinator.com/item?id=50812001",
-   "points": 535,
-   "comments": 277,
-   "r": 0.52,
+   "points": 561,
+   "comments": 295,
+   "r": 0.53,
    "at": "2026-12-08",
    "topics": [],
    "story_key": "url:ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
@@ -1198,10 +1283,48 @@
   },
   {
    "layer": "hn",
+   "title": "State of AI, 2026",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "discussion": "https://news.ycombinator.com/item?id=50810899",
+   "points": 425,
+   "comments": 147,
+   "r": 0.35,
+   "at": "2026-12-08",
+   "topics": [],
+   "story_key": "url:openrouter.ai/state-of-ai/2026",
+   "summary_ko": "댓글의 상당수는 이 보고서가 OpenRouter라는 한 플랫폼의 표본일 뿐이라 시장 전체로 일반화하기 어렵다고 지적했다. 한쪽에서는 OpenRouter가 전체 트래픽의 일부라도 규모가 상당하다고 평가했고, 다른 쪽에서는 구독 요금제 사용자가 빠진 API 중심 집계라 편향됐다고 봤다. 에이전트 분류 방식이 결과를 자기 정의대로 보여주는 순환 논리라는 비판도 있었다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "OpenRouter 데이터가 AI 시장 전체를 대표할 수 있는가",
+    "consensus": "보고서의 수치 자체보다 OpenRouter 표본의 대표성과 편향 문제에 대한 회의적 반응이 대체로 많다.",
+    "sides": [
+     {
+      "stance": "대표성 부족, 일반화 불가",
+      "logic": "개발자 중심 플랫폼이고 구독 요금제와 기업 직접 계약이 빠져 있어 시장 전체 결론은 과장이라는 주장.",
+      "share": 60
+     },
+     {
+      "stance": "규모 있는 의미 있는 표본",
+      "logic": "시장 전체 트래픽의 일부이긴 하나 여러 모델과 공급자를 아우르는 넓은 표본이라 추세 파악에는 가치가 있다는 주장.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 46,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 147,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "LLM UI smells and how to avoid them",
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "discussion": "https://news.ycombinator.com/item?id=50783703",
-   "points": 1131,
+   "points": 1140,
    "comments": 363,
    "r": 0.32,
    "at": "2026-12-06",
@@ -1243,35 +1366,6 @@
    "kr": [],
    "v": 3,
    "comments_at": 227,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "The bitter lesson for agent memory",
-   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-   "discussion": "https://news.ycombinator.com/item?id=50779419",
-   "points": 706,
-   "comments": 208,
-   "r": 0.29,
-   "at": "2026-12-06",
-   "topics": [
-    "에이전트"
-   ],
-   "story_key": "url:hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-   "summary_ko": "이 글은 에이전트 메모리를 요약 저장 대신 불변 이벤트 로그에 대한 SQL·FTS 검색으로 푸는 실험 보고서다. 댓글에서는 긴 컨텍스트와 자동 메모리를 줄이고 원본 로그를 보존하자는 실용적 의견이 많았고, 메모리가 모델 가중치 안에 들어가야 한다는 주장과 검색 기반 접근의 한계를 지적하는 의견도 함께 나왔다. 댓글 반응은 대체로 원본 보존과 최소 컨텍스트 주입 쪽으로 기울어 있다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 자동 메모리 기능이 노이즈를 만든다며 원본 로그 보존과 최소 컨텍스트 주입을 선호하고, 자신의 메모리 도구나 문서 구조를 공유하는 실사용 경험담이 주를 이룬다."
-   },
-   "n_comments_read": 69,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 132,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1319,8 +1413,8 @@
    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
    "url": "https://cohere.com/blog/transcribe-2",
    "discussion": "https://news.ycombinator.com/item?id=50799662",
-   "points": 434,
-   "comments": 121,
+   "points": 439,
+   "comments": 125,
    "r": 0.28,
    "at": "2026-12-07",
    "topics": [
@@ -1355,8 +1449,8 @@
    "title": "NSA weighing restrictions on AI-powered cryptography work",
    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
    "discussion": "https://news.ycombinator.com/item?id=50787397",
-   "points": 478,
-   "comments": 499,
+   "points": 479,
+   "comments": 500,
    "r": 1.04,
    "at": "2026-12-06",
    "topics": [],
@@ -1414,7 +1508,7 @@
    "title": "LLM UI smells and how to avoid them",
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "discussion": "https://news.ycombinator.com/item?id=50783703",
-   "points": 1131,
+   "points": 1140,
    "comments": 363,
    "r": 0.32,
    "at": "2026-12-06",
@@ -1463,8 +1557,8 @@
    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
    "url": "https://cohere.com/blog/transcribe-2",
    "discussion": "https://news.ycombinator.com/item?id=50799662",
-   "points": 434,
-   "comments": 121,
+   "points": 439,
+   "comments": 125,
    "r": 0.28,
    "at": "2026-12-07",
    "topics": [
@@ -1497,8 +1591,8 @@
    "layer": "hf",
    "title": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "trending": 5896,
-   "likes": 6979,
+   "trending": 6000,
+   "likes": 7160,
    "downloads": 155467,
    "topics": [
     "모델릴리스"
@@ -1510,8 +1604,8 @@
    "layer": "hf",
    "title": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-   "trending": 2285,
-   "likes": 2696,
+   "trending": 2336,
+   "likes": 2788,
    "downloads": 17046819,
    "topics": [
     "모델릴리스"
@@ -1523,8 +1617,8 @@
    "layer": "hf",
    "title": "Amazon-FMR/Ergo",
    "url": "https://huggingface.co/Amazon-FMR/Ergo",
-   "trending": 1558,
-   "likes": 2722,
+   "trending": 1258,
+   "likes": 2790,
    "downloads": 31798,
    "topics": [
     "모델릴리스"
@@ -1536,8 +1630,8 @@
    "layer": "hf",
    "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "trending": 809,
-   "likes": 1670,
+   "trending": 849,
+   "likes": 1783,
    "downloads": 4287411,
    "topics": [
     "모델릴리스"
@@ -1549,8 +1643,8 @@
    "layer": "hf",
    "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "trending": 796,
-   "likes": 1042,
+   "trending": 828,
+   "likes": 1119,
    "downloads": 951905,
    "topics": [
     "모델릴리스"
@@ -1562,8 +1656,8 @@
    "layer": "hf",
    "title": "baidu/Unlimited-SVG",
    "url": "https://huggingface.co/baidu/Unlimited-SVG",
-   "trending": 629,
-   "likes": 2817,
+   "trending": 542,
+   "likes": 2880,
    "downloads": 30993,
    "topics": [
     "모델릴리스"
@@ -1573,23 +1667,10 @@
   },
   {
    "layer": "hf",
-   "title": "thinkingmachines/Inkling-2-Mini",
-   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "trending": 421,
-   "likes": 4125,
-   "downloads": 382728,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:thinkingmachines/inkling-2-mini",
-   "one_line": "thinkingmachines가 올린 Inkling-2 소형(Mini) 모델로 표기되어 있으나, 세부 사양은 확인되지 않습니다."
-  },
-  {
-   "layer": "hf",
    "title": "CohereLabs/cohere-transcribe-2.0",
    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-   "trending": 387,
-   "likes": 460,
+   "trending": 431,
+   "likes": 547,
    "downloads": 3334,
    "topics": [
     "모델릴리스"
@@ -1599,10 +1680,23 @@
   },
   {
    "layer": "hf",
+   "title": "thinkingmachines/Inkling-2-Mini",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "trending": 398,
+   "likes": 4169,
+   "downloads": 382728,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:thinkingmachines/inkling-2-mini",
+   "one_line": "thinkingmachines가 올린 Inkling-2 소형(Mini) 모델로 표기되어 있으나, 세부 사양은 확인되지 않습니다."
+  },
+  {
+   "layer": "hf",
    "title": "openbmb/MiniCPM5-15B-A2.5B",
    "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-   "trending": 268,
-   "likes": 1029,
+   "trending": 274,
+   "likes": 1093,
    "downloads": 22164,
    "topics": [
     "모델릴리스"
@@ -1612,38 +1706,25 @@
   },
   {
    "layer": "hf",
-   "title": "black-forest-labs/flung-8b",
-   "url": "https://huggingface.co/black-forest-labs/flung-8b",
-   "trending": 260,
-   "likes": 388,
-   "downloads": 2890,
+   "title": "google/medgemma-2-E4B-it",
+   "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+   "trending": 268,
+   "likes": 533,
+   "downloads": 6873,
    "topics": [
     "모델릴리스"
    ],
-   "story_key": "hf:black-forest-labs/flung-8b",
-   "one_line": "Black Forest Labs 명의의 모델로 보이나, 크기·용도 등 세부 정보는 확인할 수 없어 소개를 드리기 어렵습니다."
+   "story_key": "hf:google/medgemma-2-e4b-it",
+   "one_line": "구글이 공개한 의료 특화 멀티모달 언어 모델로, 약 4B급 크기의 instruction-tuned 버전이다. 세부 사양은 공식 모델 카드를 확인해야 한다."
   }
  ],
  "new_repos": [
   {
    "layer": "github",
-   "title": "wrong-nebula/sculta",
-   "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "url": "https://github.com/wrong-nebula/sculta",
-   "stars": 13950,
-   "topics": [
-    "에이전트",
-    "개발도구"
-   ],
-   "story_key": "gh:wrong-nebula/sculta",
-   "one_line": "AI 에이전트를 위해 만든 순수 Rust 기반의 헤드리스 Blender 재구현 도구로, 3D B-rep 모델링 엔진과 CLI, MCP 서버를 함께 제공합니다."
-  },
-  {
-   "layer": "github",
    "title": "MiniMax-AI/MFlashKV",
    "desc": "",
    "url": "https://github.com/MiniMax-AI/MFlashKV",
-   "stars": 2357,
+   "stars": 2473,
    "topics": [],
    "story_key": "gh:minimax-ai/mflashkv",
    "one_line": "MiniMax-AI가 공개한 저장소로, 저장소 설명이 제공되지 않아 정확한 기능은 확인할 수 없습니다."
@@ -1653,7 +1734,7 @@
    "title": "xikhar/pixelcore",
    "desc": "An Agent Skill for making pixel art games and animations",
    "url": "https://github.com/xikhar/pixelcore",
-   "stars": 1938,
+   "stars": 2082,
    "topics": [
     "에이전트"
    ],
@@ -1662,32 +1743,22 @@
   },
   {
    "layer": "github",
-   "title": "luka0x12/Lyra",
-   "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipe",
-   "url": "https://github.com/luka0x12/Lyra",
-   "stars": 1873,
-   "topics": [],
-   "story_key": "gh:luka0x12/lyra",
-   "one_line": "RTX 3060 Ti 한 대로 처음부터 학습한 3억 2600만 파라미터 디코더 전용 Transformer 모델로, 사전학습·SFT·추론 파이프라인을 포함한다."
-  },
-  {
-   "layer": "github",
-   "title": "atomsprout/vphone-windows",
-   "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-   "url": "https://github.com/atomsprout/vphone-windows",
-   "stars": 1284,
+   "title": "RitOnchain/awesome-claude-trading",
+   "desc": "Curated list of awesome Claude trading resources.",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "stars": 1734,
    "topics": [
-    "인프라·칩"
+    "모델릴리스"
    ],
-   "story_key": "gh:atomsprout/vphone-windows",
-   "one_line": "x86-64 Windows에서 iOS를 창 형태의 앱으로 실행하는 도구로, QEMU 기반 가상 아이폰을 Vulkan으로 GPU 렌더링한다."
+   "story_key": "gh:ritonchain/awesome-claude-trading",
+   "one_line": "Claude를 활용한 트레이딩 관련 자료를 모아 놓은 큐레이션 목록 저장소입니다."
   },
   {
    "layer": "github",
    "title": "sai2fast/zword",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "url": "https://github.com/sai2fast/zword",
-   "stars": 1251,
+   "stars": 1524,
    "topics": [
     "에이전트"
    ],
@@ -1696,20 +1767,22 @@
   },
   {
    "layer": "github",
-   "title": "MiniMax-AI/MiniMax-M4",
-   "desc": "",
-   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "stars": 1226,
-   "topics": [],
-   "story_key": "gh:minimax-ai/minimax-m4",
-   "one_line": "MiniMax-AI 조직의 MiniMax-M4 저장소로, 저장소 설명이 비어 있어 구체적인 기능은 확인할 수 없다."
+   "title": "atomsprout/vphone-windows",
+   "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+   "url": "https://github.com/atomsprout/vphone-windows",
+   "stars": 1370,
+   "topics": [
+    "인프라·칩"
+   ],
+   "story_key": "gh:atomsprout/vphone-windows",
+   "one_line": "x86-64 Windows에서 iOS를 창 형태의 앱으로 실행하는 도구로, QEMU 기반 가상 아이폰을 Vulkan으로 GPU 렌더링한다."
   },
   {
    "layer": "github",
    "title": "datawhalechina/how-agentic",
    "desc": "📚 《从零开始设计智能体》",
    "url": "https://github.com/datawhalechina/how-agentic",
-   "stars": 1166,
+   "stars": 1251,
    "topics": [
     "에이전트"
    ],
@@ -1718,10 +1791,20 @@
   },
   {
    "layer": "github",
+   "title": "MiniMax-AI/MiniMax-M4",
+   "desc": "",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "stars": 1245,
+   "topics": [],
+   "story_key": "gh:minimax-ai/minimax-m4",
+   "one_line": "MiniMax-AI 조직의 MiniMax-M4 저장소로, 저장소 설명이 비어 있어 구체적인 기능은 확인할 수 없다."
+  },
+  {
+   "layer": "github",
    "title": "nvdriver/nvdriver-windows",
    "desc": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
    "url": "https://github.com/nvdriver/nvdriver-windows",
-   "stars": 915,
+   "stars": 982,
    "topics": [
     "인프라·칩",
     "개발도구"
@@ -1731,10 +1814,20 @@
   },
   {
    "layer": "github",
+   "title": "shengshu-ai/Vidu-S3",
+   "desc": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+   "url": "https://github.com/shengshu-ai/Vidu-S3",
+   "stars": 981,
+   "topics": [],
+   "story_key": "gh:shengshu-ai/vidu-s3",
+   "one_line": "실시간 상호작용, 편집, 코드 기반 게임 제작을 지원하는 Vidu S3의 오픈소스 저장소입니다."
+  },
+  {
+   "layer": "github",
    "title": "DimitriFourny/vibeOS",
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
    "url": "https://github.com/DimitriFourny/vibeOS",
-   "stars": 904,
+   "stars": 920,
    "topics": [
     "개발도구"
    ],
@@ -1743,6 +1836,66 @@
   }
  ],
  "trust_recent": [
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "datasette 1.0a48",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+   "at": "2026-12-09T05:52",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/9/datasette",
+   "link_keys": [
+    "gh:simonw/datasette",
+    "url:docs.datasette.io/en/latest/configuration.html",
+    "url:docs.datasette.io/en/latest/sql_queries.html",
+    "yt:bCYrY5N1Rzo"
+   ],
+   "is_roundup": false,
+   "one_line": "Datasette 1.0a48 릴리스 소개로, 테이블 필터 폼 자동완성, 제한된 API 토큰 UI 개선, 드래그앤드롭 데이터 가져오기, CORS 도메인 설정 등 새 기능을 정리한 글이다."
+  },
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+   "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+   "at": "2026-12-09T04:01",
+   "topics": [
+    "개발도구"
+   ],
+   "story_key": "url:simonwillison.net/2026/Dec/9/dbshare-town",
+   "link_keys": [
+    "gh:bluesky-social/proposals",
+    "gh:mine-cetinkaya-rundel/nycsquirrels18",
+    "url:atp.readthedocs.io/en/latest/models/com/atproto/sync/getBlob",
+    "url:atproto.com/",
+    "url:atproto.com/blog/the-spaces-public-beta-is-now-live",
+    "url:atproto.com/guides/spaces",
+    "url:atproto.com/specs/repository",
+    "url:dbshare.town/",
+    "url:dbshare.town/@simonwillison.net/3n46v7zz7ud2d",
+    "url:dbshare.town/client-metadata.json",
+    "url:denise.dreamwidth.org/91757.html",
+    "url:lite.datasette.io/",
+    "url:tools.simonwillison.net/cors-fetch"
+   ],
+   "is_roundup": false,
+   "one_line": "Alex Garcia의 dbshare.town이 SQLite 데이터베이스를 AT Protocol과 Bluesky의 PDS에 저장해 공유하는 방식을 소개하고, Datasette Lite와 연동되는 점과 CORS 허용이 활용 가능성을 높인다는 주장을 다룬다."
+  },
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "The Datasette JSON API (Datasette Advent Day 8)",
+   "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+   "at": "2026-12-08T23:58",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/8/the-datasette-json-api",
+   "link_keys": [
+    "url:docs.datasette.io/en/latest/json_api.html",
+    "yt:bCYrY5N1Rzo"
+   ],
+   "is_roundup": false,
+   "one_line": "Datasette 1.0 알파의 JSON API를 읽기와 쓰기 양면에서 영상으로 소개하며, 데이터 수정에 필요한 새 API 키 생성 인터페이스를 함께 보여주는 링크 글이다."
+  },
   {
    "layer": "trust",
    "source": "Simon Willison",
@@ -1773,6 +1926,20 @@
    ],
    "is_roundup": false,
    "one_line": "Anthropic이 사용 정책을 바꿔, Claude로 널리 쓰이는 암호를 깨는 새로운 방법을 개발하거나 그 보안의 바탕이 되는 수학 문제를 푸는 행위를 금지한다는 내용을 인용한 글이다."
+  },
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "datasette 0.65.7",
+   "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+   "at": "2026-12-08T03:34",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/8/datasette",
+   "link_keys": [
+    "gh:simonw/datasette"
+   ],
+   "is_roundup": false,
+   "one_line": "Datasette 0.65.7 릴리스 소식으로, 비쓰기 캔드 쿼리에 POST 요청을 보낼 때 발생하던 예외를 수정했다는 짧은 변경 내역을 담고 있다."
   },
   {
    "layer": "trust",
@@ -2017,76 +2184,19 @@
    ],
    "is_roundup": false,
    "one_line": "datasette-graphql 3.1a0 릴리스 소식으로, 인증된 사용자로 GraphQL 쿼리를 실행하고 GraphiQL을 4.1.2로 올리며 Datasette 1.0a47 이상을 요구한다는 변경점을 정리한다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "Quoting Matthew Prince",
-   "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-   "at": "2026-12-03T05:06",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Dec/3/matthew-prince",
-   "link_keys": [],
-   "is_roundup": false,
-   "one_line": "Simon Willison이 2026년 12월 3일 기록한 Cloudflare CEO Matthew Prince의 인용문으로, 암호 체계를 양자내성(post-quantum) 표준으로 서둘러 옮겨야 한다는 주장을 담고 있다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "Datasette Charts: Datasette Advent Day 2",
-   "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-   "at": "2026-12-02T23:59",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Dec/2/datasette-charts",
-   "link_keys": [
-    "url:charts.datasette.io/",
-    "yt:gRBVV3mzfgA"
-   ],
-   "is_roundup": false,
-   "one_line": "Simon Willison이 Datasette의 새 플러그인 Datasette Charts를 소개하며, 데이터 형태에 맞춰 차트를 자동 추천하는 기능과 iNaturalist 펠리컨 데이터 시연 영상을 다룬 글이다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "datasette 1.0a47",
-   "url": "https://simonwillison.net/2026/Dec/2/datasette/",
-   "at": "2026-12-02T20:09",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Dec/2/datasette",
-   "link_keys": [
-    "gh:simonw/datasette"
-   ],
-   "is_roundup": false,
-   "one_line": "Datasette 1.0a47 알파 릴리스 노트로, 역방향 다대일 관계 표시, 드래그로 열 순서 변경, 템플릿 기반 관련 행 라벨 설정 등 새 기능을 설명한다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-   "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-   "at": "2026-12-01T23:59",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
-   "link_keys": [
-    "url:docs.datasette.io/en/latest/changelog.html",
-    "url:inaturalist.org/home",
-    "yt:_M0VqicJWqA"
-   ],
-   "is_roundup": false,
-   "one_line": "Datasette 1.0a46에 추가된 대용량 CSV 가져오기 기능을 소개하는 어드벤트 달력 첫날 글로, 브라우저에서 스트리밍 파싱해 배치로 전송하는 방식을 설명한다."
   }
  ],
  "enriched": true,
- "enriched_at": "2026-12-08 23:58",
+ "enriched_at": "2026-12-09 07:33",
  "enriched_by": "claude-haiku-5-5",
  "enrich_usage": {
-  "calls": 5,
-  "in": 31384,
-  "out": 2336,
+  "calls": 6,
+  "in": 43175,
+  "out": 2525,
   "refusal": 0,
   "fail": 0,
   "model": "claude-haiku-5-5",
   "items": 3,
-  "cost_usd": 0.00431
+  "cost_usd": 0.00558
  }
 }
