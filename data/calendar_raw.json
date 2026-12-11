@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-11T11:41:12+09:00",
+ "generated_at": "2026-12-12T00:15:46+09:00",
  "window": {
-  "from": "2026-12-11",
-  "to": "2026-12-23"
+  "from": "2026-12-12",
+  "to": "2026-12-24"
  },
  "sources": {
   "FRED": {
    "ok": true,
-   "count": 9
+   "count": 10
   },
   "Finnhub": {
    "ok": true,
@@ -19,23 +19,23 @@
   },
   "네이버뉴스": {
    "ok": true,
-   "count": 250,
+   "count": 251,
    "per_query": {
-    "nv-nextweek": 10,
-    "nv-thisweek": 19,
+    "nv-nextweek": 11,
+    "nv-thisweek": 18,
     "nv-weekly": 1,
     "nv-ir": 30,
-    "nv-bok": 0,
+    "nv-bok": 1,
     "nv-stats": 0,
     "nv-export": 30,
     "nv-policy": 30,
     "nv-ipo": 30,
     "nv-us": 30,
-    "nv-fomc": 29,
-    "nv-event": 8,
-    "nv-devconf": 19,
-    "nv-keynote": 12,
-    "nv-unpacked": 2
+    "nv-fomc": 28,
+    "nv-event": 7,
+    "nv-devconf": 21,
+    "nv-keynote": 13,
+    "nv-unpacked": 1
    }
   },
   "FOMC": {
@@ -44,14 +44,6 @@
   }
  },
  "rule_candidates": [
-  {
-   "date": "2026-12-11",
-   "time": "09:00",
-   "region": "KR",
-   "title": "12월 1~10일 수출입 잠정치(관세청)",
-   "importance": 4,
-   "rule": "매월 11일 — 휴일이면 다음 평일일 수 있음"
-  },
   {
    "date": "2026-12-17",
    "time": "22:30",
@@ -192,10 +184,43 @@
    "importance": 5,
    "detail": "Personal Income and Outlays (미 동부 2026-12-23 08:30 관행 시각)",
    "url": "https://fred.stlouisfed.org/release?rid=54"
+  },
+  {
+   "src": "FRED",
+   "kind": "event",
+   "date": "2026-12-24",
+   "time": "22:30",
+   "region": "US",
+   "title": "미국 주간 신규 실업수당 청구",
+   "importance": 3,
+   "detail": "Unemployment Insurance Weekly Claims Report (미 동부 2026-12-24 08:30 관행 시각)",
+   "url": "https://fred.stlouisfed.org/release?rid=180"
   }
  ],
  "filings": [],
  "news": [
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-nextweek",
+   "date": null,
+   "published": "2026-12-11 16:19",
+   "region": "KR",
+   "title": "\"이대로 연말까지 버텨야 하나\"…코스피 5% 급락, 다음 주가 고비",
+   "detail": "간밤 뉴욕 증시에 이어 국내 증시로 AI 관련 종목 매도세가 확산하며 지수를 끌어내렸다. 10일(현지시간)... 다음 주에는 AI 투자와 금리 방향을 가늠할 일정이 이어진다. 14일(현지시간) 오라클이 회계연도 2분기(9...",
+   "url": "https://www.mt.co.kr/stock/2026/12/11/2026121116074878068"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-nextweek",
+   "date": null,
+   "published": "2026-12-11 13:26",
+   "region": "KR",
+   "title": "“다음주 국내 증시 반등 모색…외국인 수급 복귀가 관건”<유안타證>",
+   "detail": "[사진=챗GPT] [뉴스투데이=김선아 기자] 다음 주(12월14일~18일) 국내 증시가 주요 대외 이벤트를 소화하며... 오는 2028년부터 일정 요건에 해당하는 주가순자산비율(PBR) 0.8배 미만 상장주식의 상속·증여 평가방식이...",
+   "url": "https://www.news2day.co.kr/article/20261211500154"
+  },
   {
    "src": "네이버뉴스",
    "kind": "news",
@@ -294,17 +319,6 @@
    "title": "삼전닉스 개미들 비명…'오픈AI 악재'에 다시 급락",
    "detail": "한편 다음 주에는 미국 소비자물가지수 발표와 연방공개시장위원회(FOMC) 회의, 브로드컴 실적 발표 등 국내외 증시에 영향을 미칠 주요 일정이 예정돼 있다. 이 연구원은 \"다음주 FOMC를 앞둔 추가 긴축 경계감까지...",
    "url": "https://www.fnnews.com/news/202612042218276530"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-nextweek",
-   "date": null,
-   "published": "2026-12-04 08:53",
-   "region": "KR",
-   "title": "[어제장 오늘장] 외국인·기관 쌍끌이 매수…코스피 '6일의 질주'",
-   "detail": "오늘 일정입니다. 오늘 미국의 11월 고용보고서 발표됩니다. 다음주 FOMC를 앞두고 투자심리를 좌우할 주요 변수로 꼽힙니다. 밤사이 뉴욕증시, 비트코인 논란 속에 반도체주는 강세로 마감했습니다. 국내 프리마켓...",
-   "url": "https://biz.sbs.co.kr/article_hub/20000350798?division=NAVER"
   },
   {
    "src": "네이버뉴스",
@@ -507,17 +521,6 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-thisweek",
-   "date": null,
-   "published": "2026-12-04 16:42",
-   "region": "KR",
-   "title": "[증시 인사이트] \"오전엔 천국 오후엔 지옥\"…코스피, 급등락 계속 될까",
-   "detail": "'증시 인사이트' - 이성웅 글로원파트너스 이사, 오현진 루체인베스트 팀장 오늘(4일) 장 초반만 해도 이번주 내내 이어온 흐름이 이어지나 싶었는데, 오전 11시를 넘어서자 상승분 반납을 넘어 낙폭을 더 키웠던 우리...",
-   "url": "https://biz.sbs.co.kr/article_hub/20000350932?division=NAVER"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
    "query_id": "nv-weekly",
    "date": null,
    "published": "2026-12-05 11:26",
@@ -525,6 +528,171 @@
    "title": "나스닥 야간 거래 '익영업일 매매일' 함정…환율 1300원대 급락 속 서학...",
    "detail": "거래 주간은 28일(월)·29일(화)·30일(수)·31일(목) 나흘간 이어진다. 미국 증시와 결제 시스템은 12월 31일... 세무 캘린더와 원화 환산 손익의 함정도 함께 키웠다. 단순한 수익률 계산을 넘어 결제일 시차, 증권사별...",
    "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065573926605397"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-11 21:28",
+   "region": "KR",
+   "title": "미국발 ‘수입자 요건 강화’ 1월초 예고… aT, 수출기업 대응 설명회",
+   "detail": "이달 16일 농림축산식품부와 함께 수출기업 대상 설명회를 개최한다. 미 관세국경보호청(CBP)은 지난 11월 수입자 요건 강화 규정을 공표했다. 이 규정은 미국 내 수입자 자격 기준을 명확히 하고, 외국 수입자가 미국의...",
+   "url": "https://www.metroseoul.co.kr/article/20261211500422"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-11 17:14",
+   "region": "KR",
+   "title": "[현장] \"실질적 투자 지원체계 구축\"…방산기업 육성에 투자기관 협력",
+   "detail": "방산기업 IR 데모데이 Counter Defense'를 11일 개최했다. 대드론 기술부터 인공지능(AI) 기반 사이버보안까지... 기업설명회(IR)는 1부와 2부로 나눠 진행됐다. 첫 번째 세션에서는 △비스타컴 △트루니어 △바이에너지...",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=758945"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-11 17:06",
+   "region": "KR",
+   "title": "[현장] 27개국 한인 벤처네트워크 'INKE'…K벤처 해외진출 힘싣는다",
+   "detail": "정기총회를 개최했다. 구기도 총회장(㈜아하 대표)과 박호선 글로벌 회장(몽골 울란바타르 지부)을 비롯해... 국내 기업의 투자설명회 참여, 현지 실증기관을 활용한 기술 검증 프로그램 등을 추진하는 방안을 제안했다....",
+   "url": "https://www.dongponews.net/news/articleView.html?idxno=62238"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-11 16:58",
+   "region": "KR",
+   "title": "[컴투스 미래전략] 제우스 흥행 발판… PC·콘솔·AI로 영역 확대",
+   "detail": "파이널을 개최했다. 올해 열 번째 대회는 지난달 14일 서울 강서구 KBS아레나에서 열렸으며 각 권역에서... 컴투스는 올해 6월 공개한 기업설명회(IR) 자료에서 AI를 활용한 게임 제작 전략을 구체화했다. 게임 속 공간과...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086473"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-11 16:44",
+   "region": "KR",
+   "title": "[르포] 실험실에서 시장으로, 성장한 기업은 다시 후배 지원…‘한양대...",
+   "detail": "한양대 창업지원단은 발표형 기업설명회(IR) 대신 사전 신청을 토대로 창업기업과 투자사 16곳을 연결했다.... 선배 창업기업의 성공 사례를 공유하고 스타트업의 투자유치를 돕는 포럼을 연간 5회 개최하는 한편...",
+   "url": "https://it.donga.com/110119/"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-11 16:32",
+   "region": "KR",
+   "title": "[의료기기업계 소식] 12월 11일",
+   "detail": "■ 아이빔테크놀로지, 11일 '2026년 온라인 기업설명회' 개최 아이빔테크놀로지가 투자자와의 소통 강화에 나선다. 아이빔테크놀로지(대표 김필한)는 11일 오전 10시부터 11시까지 1시간 동안 한국IR협의회 주관으로...",
+   "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241548"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-11 16:16",
+   "region": "KR",
+   "title": "중진공, ‘KSC Day’ 개최…스타트업 해외 진출·투자 유치 지원",
+   "detail": "입주기업과 해외 진출을 희망하는 스타트업·중소벤처기업을 대상으로 'KSC Day'를 개최했다고 밝혔다. 이번... 투자 유치 설명회에서는 신한벤처투자가 해외 투자 유치를 준비하는 기업을 대상으로 기업설명회(IR) 전략을...",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612110192"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-11 15:10",
+   "region": "KR",
+   "title": "코스닥 IR 의무화 추진…개인 투자자도 정보 접근 가능할까",
+   "detail": "한국거래소가 코스닥 상장사의 기업설명회(IR) 개최 의무 확대를 추진하고 있다. 현재 신규 상장 후 2년간 적용되는 IR 개최 의무를 상장 유지 기간 전체로 확대해 기업과 투자자 간 소통을 강화하겠다는 취지다. IR에 직접...",
+   "url": "https://www.newspim.com/news/view/20261211000181"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-11 14:48",
+   "region": "KR",
+   "title": "경과원, 경기·대만 기업 17곳 연결…투자·기술협력 모색",
+   "detail": "지난해 공동 투자설명회에는 도내 기업 10개사와 대만 기업 14개사, 국내외 투자사 7곳이 참여했다. 이 가운데 도내 기업 6개사가 투자사와 후속 미팅을 진행했다. 김현곤 경과원장은 “기업 간 교류가 일회성 만남에...",
+   "url": "https://www.metroseoul.co.kr/article/20261211500170"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-11 14:44",
+   "region": "KR",
+   "title": "대기업의 '난제'에 스타트업이 '해법'을 내놓다… 한국형 오픈이노베이...",
+   "detail": "정기포럼을 개최하고, 대기업과 스타트업 간 실질적인 협력 방안과 글로벌 창업... 특히 이번 기업설명회는 단순한 기술 소개를 넘어 국내 대·중견기업과...",
+   "url": "http://www.breaknews.com/1259121"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-11 14:20",
+   "region": "KR",
+   "title": "경기도경제과학진흥원, '2026 경기-대만 비즈니스 커넥트' 개최",
+   "detail": "한편, 경과원과 스타트업 아일랜드 타이완의 교류는 올해로 3년째로 지난해에는 양 기관이 공동 개최한 'INVEST 경기' 투자설명회에 도내 기업 10개 사와 대만기업 14개 사, 국내외 투자사 7곳 등이 참여해 도내 기업...",
+   "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043851"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-11 13:28",
+   "region": "KR",
+   "title": "\"협력사와 손 잡고 기술 국산화 성공\"…인천국제공항공사의 '상생협력'...",
+   "detail": "공사는 내부 계약 지침에 상생결제제도를 명문화하고 약정은행과 발행한도를 확대하는 한편, 자회사와 협력기업을 대상으로 설명회를 개최하는 등 2차 협력사까지 제도가 확산될 수 있도록 지원하고 있다.공사...",
+   "url": "https://news.mtn.co.kr/article/2026121113275783766"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-11 13:03",
+   "region": "KR",
+   "title": "[컴업 2026] 사회연대경제기업, 컴업서 투자기관 만나 사업 설명",
+   "detail": "커넥트'를 개최했다고 밝혔다. 컴업과 연계한 이번 행사는 아시아 각국의 사회연대경제 사례를 공유하는 'GSEF 아시아 임팩트 대화'와 국내 기업 투자설명회로 구성됐다. 첫 순서인 'GSEF 아시아 임팩트 대화'에서는...",
+   "url": "https://www.etnews.com/20261211000193"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-11 12:12",
+   "region": "KR",
+   "title": "BNK부산은행, 스타트업 33개사 성장 성과 공유…투자유치 지원 강화",
+   "detail": "데모데이'를 개최했다. 사진=BNK부산은행 제공 BNK부산은행이 지역 유망 스타트업의 성장 지원과 투자 연계를... 투자설명회를 통해 기업의 사업 아이디어와 기술력을 외부 투자자에게 알리고, 기업별 상황에 맞춘 금융...",
+   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93647"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-11 11:42",
+   "region": "KR",
+   "title": "BNK부산은행, ‘썸 인큐베이터 11기’ 데모데이…우수기업 3곳 시상",
+   "detail": "데모데이’를 개최했다고 11일 밝혔다. 행사에서는 썸 인큐베이터 11기에 참여한 33개 기업의 성장 성과를... 투자설명회를 열어 창업기업과 투자기관을 연결하고 개별 기업의 자금 사정에 맞춘 금융상담도...",
+   "url": "https://www.seoultimes.news/news/article.html?no=2000103384"
   },
   {
    "src": "네이버뉴스",
@@ -599,9 +767,9 @@
    "date": null,
    "published": "2026-12-11 09:26",
    "region": "KR",
-   "title": "아이빔테크놀로지, 11일 '2026년 온라인 기업설명회' 개최",
-   "detail": "아이빔테크놀로지는 11일 오전 10시부터 11시까지 1시간 동안 한국IR협의회 주관으로 '2026년 온라인 기업설명회(IR)'를 개최한다고 밝혔다. 이번 기업설명회는 회사 사업 내용에 대한 투자자의 이해를 높이기 위해...",
-   "url": "https://www.pharmnews.com/news/articleView.html?idxno=308855"
+   "title": "서부발전, 보유 기술 114건 중소기업에 무상 이전… 기술나눔으로 동반...",
+   "detail": "기술보증기금 등 전문기관과 협력해 기술사업화 설명회를 개최하고 기업별 맞춤형 상담을 진행하면서 중소기업의 기술 수요를 파악하고 이를 서부발전의 보유 기술과 연계하는 체계를 마련했다. 주목할 부분은 기술이전...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206061"
   },
   {
    "src": "네이버뉴스",
@@ -610,9 +778,9 @@
    "date": null,
    "published": "2026-12-11 09:26",
    "region": "KR",
-   "title": "서부발전, 보유 기술 114건 중소기업에 무상 이전… 기술나눔으로 동반...",
-   "detail": "기술보증기금 등 전문기관과 협력해 기술사업화 설명회를 개최하고 기업별 맞춤형 상담을 진행하면서 중소기업의 기술 수요를 파악하고 이를 서부발전의 보유 기술과 연계하는 체계를 마련했다. 주목할 부분은 기술이전...",
-   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206061"
+   "title": "아이빔테크놀로지, 11일 '2026년 온라인 기업설명회' 개최",
+   "detail": "아이빔테크놀로지는 11일 오전 10시부터 11시까지 1시간 동안 한국IR협의회 주관으로 '2026년 온라인 기업설명회(IR)'를 개최한다고 밝혔다. 이번 기업설명회는 회사 사업 내용에 대한 투자자의 이해를 높이기 위해...",
+   "url": "https://www.pharmnews.com/news/articleView.html?idxno=308855"
   },
   {
    "src": "네이버뉴스",
@@ -694,167 +862,244 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-bok",
    "date": null,
-   "published": "2026-12-10 21:42",
+   "published": "2026-12-11 17:10",
    "region": "KR",
-   "title": "[패트롤] 경기도-동두천시-양주시-의정부시-포천시",
-   "detail": "최종보고회'를 개최했다. 보고회에는 경기도 경제실장, 산업입지과장을 비롯해 노후산단 소재 시-군... 대상 설명회 및 산단 입주기업협의체 간담회(4월), 현장 심층조사(5~6월), 중간보고회(8월), 노후거점산단 후보지...",
-   "url": "https://www.ekn.kr/web/view.php?key=20261210023591703"
+   "title": "[공동락의 금리산책] 통화정책 반영하는 '시장금리' 계속 인상될까",
+   "detail": "이번 회의를 앞두고 시장은 이미 기준금리가 인상되는 것을 기정사실화했다. 2회 연속 인상 이후 이뤄진... 아울러 6개월 이후 기준금리 전망을 시사하는 금통위원들의 점도표 역시 금리 결정만큼이나 중요한 관전...",
+   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198201"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-10 20:38",
+   "published": "2026-12-11 23:12",
    "region": "KR",
-   "title": "부산국세청, 관내 이전기업 안착 지원 현장 소통 나서",
-   "detail": "가운데「기업지원제도 현장설명회」를 개최했다. 이번 설명회는 관내 이전기업이 세무상 어려움 없이 사업에 전념할 수 있도록 각종 기업지원제도와 조세특례제한법 상 세제혜택 등을 설명하고 이전기업의 세무상...",
-   "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000889"
+   "title": "삼성전자·SK하이닉스 급락에 전문가 투자 조언도 엇갈려",
+   "detail": "○ 반도체 수출은 244% 증가…그런데 주가는 왜 떨어지나 관세청이 11일 발표한 12월 1~10일 수출입 현황 잠정치에 따르면 반도체 수출액은 181억 달러로 전년 동기 대비 243.8% 증가했다. 같은 기간 기준 역대 최대 규모로...",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299197"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-10 18:46",
+   "published": "2026-12-11 19:51",
    "region": "KR",
-   "title": "산업부·코트라, 일본 반도체 소부장 기업 대상 투자설명회...전남광주...",
-   "detail": "산업통상부와 대한무역투자진흥공사(코트라)는 10일 오후 일본 콘래드 도쿄 호텔에서 '한일 반도체 투자 포럼'을 개최했다고 밝혔다. 산업부에 따르면 일본 반도체 소재·부품·장비 기업 관계자 등 150여 명이 참석한...",
-   "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448485"
+   "title": "12월 1~10일 수출·무역흑자 역대 최대… 반도체 비중 48%",
+   "detail": "11일 관세청에 따르면 이달 1~10일 수출액(통관 기준 잠정치)은 376억7000만달러로, 지난해 같은 기간보다 83.4%(171억3000만달러) 증가했다. 이는 1~10월 기준으로 역대 최대다. 수출 대기 중인 자동차들이...",
+   "url": "https://www.segye.com/newsView/20261211506118?OutUrl=naver"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-10 18:24",
+   "published": "2026-12-11 18:42",
    "region": "KR",
-   "title": "[HIT알공] 셀루메드 대표이사 횡령·배임 풍문 조회공시 요구",
-   "detail": "IR 일정 ① 에스티팜 = 12월 11일 오후 2시 한국IR협의회 후원으로 개인·기관투자자 대상 온라인 기업설명회(유튜브 생중계) 개최. 글로벌 RNA 치료제·CDMO 산업 동향과 주요 사업 현황 설명.",
-   "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81596"
+   "title": "[외환-마감] 롱스탑·네고 나오자 상승폭 축소…1,320원대로 복귀",
+   "detail": "관세청에 따르면 이달 1∼10일 수출액(통관 기준 잠정치)은 377억달러로 지난해 같은 기간보다 83.4% 증가했다. 월별 1∼10일 기준으로는 역대 최대 규모다. 품목별로는 반도체 수출이 181억2천300만달러로 전년보다 243.8...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449256"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-10 18:09",
+   "published": "2026-12-11 18:02",
    "region": "KR",
-   "title": "강원창조경제혁신센터, 연구개발특구 기술기업 6곳 투자유치 지원…직...",
-   "detail": "간담회'를 개최했다. 이날 행사에는 디지털헬스케어파트너스, 미래과학기술지주, 빅뱅엔젤스, 강쎈, 블루오션벤처스, 와이케이벤처스 등 6개 투자사가 참여했다. 기업설명회(IR)에서는 비노시스의 마이크로니들 기반...",
-   "url": "https://www.kado.net/news/articleView.html?idxno=2090653"
+   "title": "12월 초순 수출·무역흑자 나란히 역대 최대",
+   "detail": "▲관세청에 따르면 이달 1∼10일 수출액(통관 기준 잠정치)은 377억달러로, 지난해 같은 기간보다 83.4% 증가했다.(AI이미지)ⓒ데일리굿뉴스 반도체 수출이 폭발적으로 늘어나면서 12월 초순 수출액과...",
+   "url": "https://www.goodnews1.com/news/articleView.html?idxno=467362"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-10 17:28",
+   "published": "2026-12-11 17:56",
    "region": "KR",
-   "title": "체코 원전 새 시공사 선정 시동…신한울 3·4호기 때보다 입찰 자격 강화",
-   "detail": "마지막 설명회를 개최할 예정이다.앞서 한수원은 현대건설과 삼성물산, 대우건설 등 국내 원전 시공실적을 보유한 8개사 중 참석 기업을 대상으로 이달 3일까지 참가 신청과 사전 질의를 접수했고 사업 정보 제공을 위한...",
-   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004454"
+   "title": "\"반도체 244% 급증\"…12월 초 수출 377억 달러 '역대 최대'",
+   "detail": "11일 관세청에 따르면 이달 1∼10일 수출액(통관 기준 잠정치)은 377억 달러로, 지난해 같은 기간보다 83.4% 증가했다. 월별 1∼10일 기준으로는 역대 최대 규모다. 이전 최대 기록은 지난 9월 351억...",
+   "url": "https://www.jasm.co.kr/news/view/328077/?sc=Naver"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-10 17:07",
+   "published": "2026-12-11 17:46",
    "region": "KR",
-   "title": "VC협회, 글로벌 투자자·K스타트업 연결…투자 상담 123건",
-   "detail": "10일 VC협회는 지난 9일 서울 코엑스 스튜디오159에서 'K-Venture Investment Connect 2026' 둘째 날 행사를 개최했... 초기·딥테크·지역 우수기업 10곳은 국내외 투자자를 대상으로 기업설명회(IR)를 진행했다. 글로벌...",
-   "url": "https://www.hankyung.com/article/202612102572r"
+   "title": "수출 83% 뛰었는데 '검은 금요일'…AI 호황의 역설",
+   "detail": "◆ 수출은 사상 최대…증시는 5100선 붕괴 11일 관세청이 발표한 수출입 현황 잠정치에 따르면 이달 1~10일 수출액은 376억6800만달러로 전년 동기 대비 83.4% 증가했다. 월별 1~10일 기준 역대 최대 실적으로, 종전...",
+   "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200771"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-10 16:56",
+   "published": "2026-12-11 15:19",
    "region": "KR",
-   "title": "한·체코 두코바니 원전 완수 의지 재확인…원전기업 협력 강화",
-   "detail": "kr 체코 부총리 방한…4차 두코바니 점검회의 개최 내년 4월 현지 인허가 신청 확인…협력방안도 논의 공동선언문 발표…“당초 계획 완수 약속 재확인” 한수원, 신규 시공사 선정 입찰 사전 설명회 열기도 기업·단체...",
-   "url": "https://www.ekn.kr/web/view.php?key=20261210020311353"
+   "title": "12월 초순 수출액 377억 달러‥역대 최대",
+   "detail": "관세청은 지난 1일부터 10일까지 수출입현황 잠정치를 발표하고, 이 기간 수출액이 377억 달러로 지난해 같은 기간보다 83.4% 늘었다고 밝혔습니다. 특히 반도체 수출액이 지난해 같은 기간보다 243.8% 증가하며 역대...",
+   "url": "https://imnews.imbc.com/replay/2026/nw1400/article/6872731_36974.html"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-10 16:26",
+   "published": "2026-12-11 15:04",
    "region": "KR",
-   "title": "잡플래닛, 채용정보 넘어 업무공간까지…패스트파이브와 제휴",
-   "detail": "기업도 채용 설명회, 신규 입사자 교육, 포럼 등을 개최하거나 단기 영업 거점을 마련하는 데 활용할 수 있다. 앞서 잡코리아는 지난해 12월 31일 잡플래닛 인수를 완료했다. 올해 9월에는 잡코리아에 등록된 채용공고를...",
-   "url": "https://www.donga.com/news/Economy/article/all/20261210/135178083/2"
+   "title": "반도체 수출 뒷심 커지고 곳간 불어나고...내년도 GDP 대비 경상수지 20...",
+   "detail": "관세청이 11일 공개한 '12월 1~10일 수출입 현황(통관기준 잠정치)'에 따르면 이달 초순 수출액은 377억달러로 전년 동기 대비 83.4% 증가, 종전 최대치인 9월의 351억달러를 뛰어넘었다. 수입액(265억달러)은 28.7...",
+   "url": "https://www.updownnews.co.kr/news/articleView.html?idxno=320002"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-10 16:02",
+   "published": "2026-12-11 14:35",
    "region": "KR",
-   "title": "부산지방국세청, 지역 이전기업 정착 지원 나선다",
-   "detail": "기업지원제도 현장 설명회 개최 R&D 세액공제 사전심사제 등 안내 부산지방국세청은 10일 1층 강당에서 수도권 등 다른 지역에서 부산·울산·경남·제주로 이전한 기업 관계자 50여명을 대상으로 ‘기업지원제도 현장...",
-   "url": "https://www.taxtimes.co.kr/news/article.html?no=278195"
+   "title": "반도체 수출액 244% 급증…12월 초 '역대 최대' 경신",
+   "detail": "관세청은 이달 1일부터∼10일까지 통관 기준 잠정치 수출액이 377억 달러로 지난해 같은 기간보다 83.4% 증가했다고 밝혔습니다. 품목별로는 반도체 수출이 181억 2천300만 달러로 전년보다 243.8% 증가해 역대 최대 수출...",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888824&plink=ORI&cooper=NAVER"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-10 15:34",
+   "published": "2026-12-11 14:24",
    "region": "KR",
-   "title": "aT, 미국 수입자 요건 강화 대응… 농식품 수출기업 온라인 설명회 개최",
-   "detail": "수출기업 지원에 나선다. 농식품부와 aT는 오는 12월 16일 미국 수입자 요건 강화에 따른 통관 규정과 대응 방안을 안내하는 온라인 설명회를 개최한다고 밝혔다. 미국 관세국경보호청(CBP)은 지난 11월 수입자 자격...",
-   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329524"
+   "title": "12월 10일까지 수출 377억 달러, 전년동기비 83.4% 증가",
+   "detail": "관세청은 11일, 12월 1일~10일 기간의 수출입 현황 잠정치를 발표했다. 동기간 수출은 377억 달러로 전년동기대비 83.4% 증가, 수입은 265억 달러로 28.7% 증가했으며, 무역수지는 111억 달러 흑자를 기록했다고...",
+   "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000909"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-10 15:30",
+   "published": "2026-12-11 14:22",
    "region": "KR",
-   "title": "부산국세청, 지역 이전기업 안정적 정착 돕는다…세제혜택·세정지원 안...",
-   "detail": "부산지방국세청(청장 오상훈)은 10일 청사 1층 강당에서 부산·울산·경남·제주 지역으로 이전한 HMM, 흥아해운 등 기업 대표자와 임원, 실무자 50여명이 참석한 가운데 '기업지원제도 현장설명회'를 개최했다. 이번 설명회는...",
-   "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61522"
+   "title": "[ST PICK]12월 초 수출 377억달러 '역대 최대'…반도체 쏠림 심화",
+   "detail": "11일 관세청에 따르면 이달 1~10일 수출액(통관 기준 잠정치)은 377억달러로 전년 동기 대비 83.4% 증가했다. 월별 1~10일 기준 역대 최대 규모로, 종전 최고 기록인 지난 9월의 351억달러를 넘어섰다. 이 기간...",
+   "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51402"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-10 15:27",
+   "published": "2026-12-11 14:18",
    "region": "KR",
-   "title": "체코 원전 시공사 재선정…'협상 결렬' 대우·두산도 참석",
-   "detail": "한수원은 이번 설명회를 포함해 총 세 차례의 사전설명회를 개최할 예정이다. 2차 설명회는 체코 현지에서 진행해 기업들이 건설 예정 부지를 직접 둘러볼 수 있도록 하고, 3차 설명회에서는 입찰 준비에 필요한 세부...",
-   "url": "https://www.sisajournal.com/news/articleView.html?idxno=397119"
+   "title": "12월 초 수출 377억달러 '역대 최대'…반도체 비중 48.1%",
+   "detail": "11일 관세청이 발표한 수출입 현황 잠정치에 따르면 이달 1~10일 수출액은 377억달러로 전년 동기 대비 83.4% 증가했다. 수입액은 265억달러로 28.7% 늘었으며 무역수지는 111억달러 흑자를 기록했다. 수출 대기 중인...",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=192152"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-10 15:14",
+   "published": "2026-12-11 14:01",
    "region": "KR",
-   "title": "한수원, 체코 원전 시공사 재선정 착수… 대우건설 등 6곳 참석",
-   "detail": "사전설명회를 개최했다고 밝혔다. 한수원은 내년 7월 신규 시공사와 계약을 맺는 것을 목표로 하고 있다.... 사전설명회를 열 계획이다. 체코 현지에서 열리는 2차 설명회에서는 참여 기업들이 건설 예정 부지를 직접...",
-   "url": "https://www.viva100.com/article/20261210500901"
+   "title": "12월 초 수출·무역흑자 역대 최대…반도체가 수출 절반 삼켰다",
+   "detail": "11일 관세청에 따르면 이달 1일부터 10일까지 수출액은 통관 기준 잠정치로 377억달러를 기록했다. 지난해 같은 기간보다 83.4% 늘어난 규모로, 월별 1∼10일 기준 역대 최대다. 기존 최고 기록은 지난 9월의...",
+   "url": "https://www.kado.net/news/articleView.html?idxno=2090822"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-10 15:00",
+   "published": "2026-12-11 13:42",
    "region": "KR",
-   "title": "해운기업 부산에 뿌리내린다… 정착부터 성장까지 지원",
-   "detail": "해수부와 해진공 등 관계기관과 함께 내년 1분기 이전 선사 지원 정책 설명회를 개최하고 기업 수요에 맞춰 추가 지원 과제도 발굴할 계획이다. 해운기업의 부산 이전이 지역경제 성장으로 이어지려면 기업의 물리적인...",
-   "url": "https://www.kmib.co.kr/article/20261210500974"
+   "title": "12월 초 수출 377억달러 '역대 최대'...반도체 244% 급증",
+   "detail": "11일 관세청에 따르면 이달 1∼10일 수출액(통관 기준 잠정치)은 377억달러로, 지난해 같은 기간보다 83.4% 증가했다. 월별 1∼10일 기준으로는 역대 최대 규모다. 이전 최대 기록은 지난 9월 351억 달러였다....",
+   "url": "https://www.m-economynews.com/news/article.html?no=74303"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-export",
+   "date": null,
+   "published": "2026-12-11 13:37",
+   "region": "KR",
+   "title": "12월 초순 수출·무역수지 나란히 역대 최대 흑자",
+   "detail": "11일 관세청에 따르면 이달 1~10일 수출액(통관 기준 잠정치)은 377억 달러로, 지난해 같은 기간보다 83.4% 증가했다. 월별 1~10일 기준으로는 역대 최대 규모다. 이전 최대 기록은 지난 9월 351억 달러였다....",
+   "url": "https://www.nocutnews.co.kr/news/6620537?utm_source=naver&utm_medium=article&utm_campaign=20261211133625"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-export",
+   "date": null,
+   "published": "2026-12-11 13:30",
+   "region": "KR",
+   "title": "12월 초 수출 83% 늘어 역대 최대···반도체가 절반",
+   "detail": "11일 관세청이 발표한 통관 기준 잠정치에 따르면 이달 1~10일 수출액은 376억6800만달러로 지난해 같은 기간보다 83.4% 증가했다. 종전 최고치인 올해 9월 1~10일 실적(351억달러)을 넘어섰다. 조업일수는 8.5일로...",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=645573"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-export",
+   "date": null,
+   "published": "2026-12-11 12:56",
+   "region": "KR",
+   "title": "반도체 수출 3배 넘게 늘었다…12월 초순 수출 '역대 최대'",
+   "detail": "11일 관세청에 따르면 이달 1~10일 수출액(통관 기준 잠정치)은 377억달러로 전년 동기 대비 83.4% 증가했다. 이는 월별 1~10일 기준 역대 최대 규모다. 이 기간 조업일수는 8.5일로 지난해 같은 기간과 동일했다....",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026121112535328610"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-export",
+   "date": null,
+   "published": "2026-12-11 12:26",
+   "region": "KR",
+   "title": "12월 초순 수출 역대 최대…지난해 건설·청년 일자리는 감소",
+   "detail": "◇ 반도체 수출 181억달러…조업일수 같아도 수출 급증 11일 관세청이 발표한 수출입 잠정치에 따르면 12월 1∼10일 수출액은 376억6800만달러로 전년 동기보다 83.4% 증가했다. 월별 1∼10일 수출액으로는 역대...",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317520"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-export",
+   "date": null,
+   "published": "2026-12-11 12:14",
+   "region": "KR",
+   "title": "12월 초순 수출액 377억 달러‥역대 최대",
+   "detail": "관세청은 지난 1일부터 10일까지 수출입 현황 잠정치를 발표하고 이 기간 수출액이 377억 달러로 지난해 같은 기간보다 83.4% 늘었다고 밝혔습니다. 특히 반도체 수출액이 지난해 같은 기간보다 243.8% 증가하며 역대...",
+   "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6872692_36967.html"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-export",
+   "date": null,
+   "published": "2026-12-11 11:52",
+   "region": "KR",
+   "title": "12월 1~10일 수출 377억달러 역대 최대…반도체 243.8% ↑",
+   "detail": "관세청이 11일 발표한 '12월 1~10일 수출입 현황(통관 기준 잠정치)'에 따르면 이 기간 수출액은 376억6800만달러로 전년 동기 대비 83.4% 증가했다. 수입액은 265억3900만달러로 28.7% 늘었다. 조업일수는 8.5일로...",
+   "url": "https://news.tf.co.kr/read/economy/2399945.htm"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-export",
+   "date": null,
+   "published": "2026-12-11 11:46",
+   "region": "KR",
+   "title": "반도체 243.8% ↑… 12월 초순 수출 역대 최대",
+   "detail": "관세청이 11일 발표한 12월 1~10일 수출입 현황 잠정치에 따르면 수출은 376억6800만달러로 전년 동기 대비 83.4% 증가했다. 수입은 265억3900만달러로 28.7% 늘었으며 무역수지는 111억2900만달러 흑자를 기록했다....",
+   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2456115"
   },
   {
    "src": "네이버뉴스",
@@ -958,233 +1203,90 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-export",
+   "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-11 10:58",
+   "published": "2026-12-12 00:10",
    "region": "KR",
-   "title": "[그래픽] 월별 1~10일 수출 실적 추이",
-   "detail": "11일 관세청에 따르면 12월 1∼10일 수출액(통관 기준 잠정치)은 377억달러로, 2025년 같은 기간보다 83.4% 증가했다. 월별 1∼10일 기준으로는 역대 최대 규모다. 이전 최대 기록은 지난 9월 351억...",
-   "url": "https://www.yna.co.kr/view/GYH20261211000300044?input=1363m"
+   "title": "\"서울 전셋값 역대 최고·입주 물량은 '반토막'…전세 긴장 이어질 듯\"",
+   "detail": "그러면서 \"경기 남부 등 대장 지역은 반도체 산업 호황과 접근성 기대감으로 강세를 보였지만, 2027년 입주... 공급 대책 발표 때는 총가구 수보다 실제 착공 시기와 공사비 상승에 따른 분담금 규모를 보수적으로 따져봐야...",
+   "url": "https://www.newsis.com/view/NISX20261210_0003903289"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-export",
+   "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-11 10:44",
+   "published": "2026-12-11 17:07",
    "region": "KR",
-   "title": "12월 초순 수출 377억달러 '역대 최대'…반도체 243.8% 급증하며 견인",
-   "detail": "관세청이 11일 발표한 '2026년 12월 1일~10일 수출입 현황(잠정치)'에 따르면 이 기간 수출액은 376억6800만달러로 지난해 같은 기간(205억4000만달러)보다 83.4%(171억3000만달러) 급증했다. 이는 1~10일 집계 기준...",
-   "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89197"
+   "title": "DB하이텍, 정부·지자체의 '상생 파운드리팹' 투자제안 거절",
+   "detail": "거절하면서 대책이 필요해졌다. 8인치 파운드리는 70~180나노미터(nm) 등 성숙(레거시) 공정 칩 생산에 활용한다. 최근 수요가 커진 인공지능(AI) 반도체 부문에 미치는 영향은 작지만, 전력반도체(PMIC)...",
+   "url": "https://zdnet.co.kr/view/?no=20261211161850"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-export",
+   "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-11 10:42",
+   "published": "2026-12-11 17:02",
    "region": "KR",
-   "title": "12월 초 수출 377억달러 '역대 최대'…반도체 244% '껑충'",
-   "detail": "관세청이 11일 발표한 '12월 1~10일 수출입 현황(잠정치)'에 따르면 이 기간 수출액은 377억달러로 지난해 같은 기간보다 83.4% 증가한 것으로 집계됐습니다. 종전 최대치인 올해 9월 초순의 351억달러를...",
-   "url": "http://www.newstomato.com/ReadNews.aspx?no=1323844&inflow=N"
+   "title": "\"SK하이닉스 오·폐수 고삼저수지 직방류 결사반대\"···안성 농민·사...",
+   "detail": "참가자들은 성명을 통해 \"맑은 물 없이 농민의 생존권과 경작권은 존재할 수 없다\"며 반도체 방류수의 농토 및 하천 유입을 강하게 반대했다. 특히 추진위 측은 지난 4일 열린 주민설명회에서 관계기관이 제시한 대책을...",
+   "url": "https://www.smartbizn.com/news/articleView.html?idxno=162233"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-export",
+   "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-11 10:42",
+   "published": "2026-12-11 15:09",
    "region": "KR",
-   "title": "'반도체 훈풍'에 12월 초순 수출 377억달러…동기간 '역대 최대'",
-   "detail": "11일 관세청이 발표한 '2026년 12월 1~10일 수출입 현황(잠정치)'에 따르면, 이 기간 수출액은 377억달러(377억6천800만달러)로 집계됐다. 지난해 같은 기간 205억4천만달러보다 83.4%(171억3천만달러) 증가한 규모다....",
-   "url": "https://www.youthdaily.co.kr/news/article.html?no=231086"
+   "title": "[사설] 찬반 갈등만 키우는 원전 공론화, 정부가 중심 잡아야",
+   "detail": "권고안을 발표할 예정이다. 공론화위는 제12차 전력수급기본계획 수립을 앞두고 향후 원전 활용 방향에... 우리나라 역시 인공지능(AI)과 반도체 등 첨단산업의 성장에 따라 전력수요가 급증할 전망이다. 제12차 전기본...",
+   "url": "https://www.fnnews.com/news/202612111413227285"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-export",
+   "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-11 10:42",
+   "published": "2026-12-11 15:02",
    "region": "KR",
-   "title": "[수출 잠정치] 12월 1~10일 수출 333억 달러…반도체가 절반 가까이 채웠...",
-   "detail": "관세청의 10일 단위 수출 잠정치에 따르면 12월 1~10일 수출액은 332억8643만 달러로 지난해 같은 기간(205억3980만 달러)보다 62.1% 늘었다. 반도체 비중 49%…1년 새 23.3%p 높아져 품목별로는 반도체 수출이...",
-   "url": "https://www.tokenpost.kr/news/economy/453226"
+   "title": "현대차그룹·정부, 미래차 전환 생태계 조성에 8조5000억원 투입…전기...",
+   "detail": "이번 대책은 지난 2일 정부가 발표한 '전기차 산업 경쟁력 강화방안'의 후속 조치로, 내년부터 국내에서... 차량용 반도체·데이터·인공지능(AI) 등 신생태계 육성이 필수적이라며, 완성차와 부품사의 협력 의지가 미래차...",
+   "url": "https://www.widedaily.com/news/articleView.html?idxno=306269"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-export",
+   "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-11 10:38",
+   "published": "2026-12-11 13:02",
    "region": "KR",
-   "title": "12월 1~10일 수출·무역흑자 '역대 최대'···반도체가 견인",
-   "detail": "11일 관세청은 이달 1~10일 수출액이 통관 기준 잠정치로 377억 달러를 기록해 전년 동기 대비 83.4% 증가했다고 밝혔다. 이 기간 동안 조업일수는 8.5일로 일평균 수출액 44억3000만 달러를 기록했다. 이는 월별 1...",
-   "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269672"
+   "title": "[분양공고 톺아보기] '용인 반도체클러스터 라온프라이빗 파크원', 반경...",
+   "detail": "설치될 예정이다. 기준은 용인시가 7월 31일 고시한 용인 반도체클러스터 일반산업단지계획 11차 변경 승인... 2025년 10월 15일 발표된 주택시장 안정화 대책으로 잔금대출의 총부채원리금상환비율(DSR) 규제가 강화됐다....",
+   "url": "http://www.newskr.kr/news/articleView.html?idxno=108799"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-export",
+   "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-11 10:36",
+   "published": "2026-12-11 12:38",
    "region": "KR",
-   "title": "12월 초순 수출 377억달러…같은 기간 역대 최대",
-   "detail": "11일 관세청에 따르면 이달 1~10일 통관 기준 수출액(잠정치)은 376억6800만달러로 집계됐다. 지난해 같은 기간의 205억4000만달러보다 171억3000만달러(83.4%) 많다. 종전 2위 기록인 올해 9월 초순의 351억달러도...",
-   "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255941"
+   "title": "[영상] 젠슨 황 스캔들 후폭풍… 엔비디아 “칩 안 팔아요”",
+   "detail": "모델 발표. GPU 소유권을 직접 유지하면서 최종 사용자의 신원과 장비 위치를 확인, 정기적인 현장... 이번 대책, AI 칩의 중국 우회 유출을 막을 수 있을까요? #엔비디아 #젠슨황 #NVIDIA #베라루빈 #AI반도체 #GPU #중국...",
+   "url": "https://www.viva100.com/article/20261211500379"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-export",
+   "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-11 10:34",
+   "published": "2026-12-11 12:32",
    "region": "KR",
-   "title": "[종합] 12월 1~10일 수출액 377弗…반도체 243.8% 늘며 역대 최대실적 기...",
-   "detail": "관세청은 11일 12월 1~10일 수출입 현황(통관기준 잠정치)을 발표했다. 이 기간 수출은 377억 달러로 전년 동기보다 83.4%(171.3억 달러) 늘어 동기간 기준 역대 최대를 기록했다. 직전 최대는 지난 9월 1~10일의...",
-   "url": "https://www.ajunews.com/view/20261211100904224"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 10:32",
-   "region": "KR",
-   "title": "12월 초 수출 377억 달러·전년 比 83.4%↑…’반도체가 절반’",
-   "detail": "관세청, 12월 1일~10일 수출입 현황(잠정치) 발표 반도체 243.8% 급증…무역수지 111억 달러 흑자  올해 12월 초 수출이 반도체 호조에 힘입어 12월 1~10일 기준 역대 최대 실적을 기록했다. 관세청이 11일...",
-   "url": "https://www.tfmedia.co.kr/news/article.html?no=209663"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 10:32",
-   "region": "KR",
-   "title": "반도체 181억 달러 '역대 최대'…12월 초순 수출 83.4% 급증",
-   "detail": "관세청이 11일 발표한 '12월 1~10일 수출입 현황(잠정치)'에 따르면 이 기간 총수출액은 377억 달러로 집계됐다. 지난해 같은 기간보다 171억 달러(83.4%) 증가한 수치다. 이달 10일까지 조업일수는 8.5일로 전년과...",
-   "url": "https://news-s.kr/view.html?id=L2612111027320577"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 10:30",
-   "region": "KR",
-   "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-   "detail": "11일 관세청에 따르면 이달 1∼10일 수출액(통관 기준 잠정치)은 377억달러로, 지난해 같은 기간보다 83.4% 증가했다. 월별 1∼10일 기준으로는 역대 최대 규모다. 이전 최대 기록은 지난 9월 351억 달러였다....",
-   "url": "https://www.yna.co.kr/view/AKR20261211061100011?input=1195m"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 10:28",
-   "region": "KR",
-   "title": "12월 1~10일 수출 83.4% 증가... 반도체 비중 48.1%",
-   "detail": "11일 관세청에 따르면 이달 1∼10일 수출액(통관 기준 잠정치)은 377억달러로, 지난해 같은 기간보다 83.4% 증가했다.월별 1∼10일 기준으로는 역대 최대 규모다. 이전 최대 기록은 지난 9월 351억 달러였다.이...",
-   "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102740"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 10:28",
-   "region": "KR",
-   "title": "12월초 수출 50조원 넘기며 역대최대… 이번에도 반도체 맹활약",
-   "detail": "11일 관세청에 따르면 이달 1∼10일 수출액(통관 기준 잠정치)은 377억 달러(약 50조2000억원)로, 지난해 같은 기간보다 83.4% 증가했다. 월별 1∼10일 기준으로는 역대 최대 규모다. 이전 최대 기록은 지난...",
-   "url": "http://www.segyebiz.com/newsView/20261211505534?OutUrl=naver"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 10:28",
-   "region": "KR",
-   "title": "12월 초순 수출 역대 최대…반도체 수출 244%↑",
-   "detail": "관세청에 따르면 이달 1∼10일 수출액(통관 기준 잠정치)은 377억 달러로, 지난해 같은 기간보다 83.4% 늘었습니다. 월별 1∼10일 기준으로 지난 9월의 351억 달러를 넘어선 역대 최대입니다. 조업일수(8.5일)를...",
-   "url": "https://www.tjb.co.kr/news05/bodo/view/id/107152"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 10:24",
-   "region": "KR",
-   "title": "12월 초순 수출액 377억 달러 '역대 최대'‥무역수지 111억 달러 흑자",
-   "detail": "관세청은 지난 1일부터 10일까지 수출입 현황 잠정치를 발표하고, 이 기간 수출액은 377억 달러로 지난해 같은 기간보다 83.4% 늘었다고 밝혔습니다. 특히 반도체 수출액은 181억2천3백만 달러로, 지난해 같은...",
-   "url": "https://imnews.imbc.com/news/2026/econo/article/6872663_36932.html"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 10:22",
-   "region": "KR",
-   "title": "12월 초 수출 83% 급증 ‘역대 최대’…반도체 비중 절반 육박",
-   "detail": "11일 관세청이 발표한 수출입 현황을 보면 이달 1~10일 수출액(통관 기준 잠정치)은 377억달러로 지난해 같은 기간보다 83.4% 증가했다. 월별 1~10일 기준으로 역대 최대 규모로, 지난 9월 기록한 종전 최대치...",
-   "url": "https://www.khan.co.kr/article/202612111022001"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 10:12",
-   "region": "KR",
-   "title": "12월1~10일 수출 377억달러…전년비 83.4%↑",
-   "detail": "관세청이 11일 발표한 2026년 12월 1~10일 수출입 현황(잠정치)에 따르면, 수출은 377억달러로 전년 동기 대비 83.4% 증가했다. ○2026년 12월1~10일 수출입실적(통관기준 잠정치)(단위: 백만달러...",
-   "url": "https://www.taxtimes.co.kr/news/article.html?no=278206"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 10:08",
-   "region": "KR",
-   "title": "[종합] 반도체 수출 243.8% 폭증…12월 초 수출·무역흑자 나란히 역대 ...",
-   "detail": "11일 관세청은 이달 1~10일 수출액이 통관 기준 잠정치로 377억달러를 기록해 전년 동기 대비 83.4% 증가했다고 밝혔다. 이는 월별 1~10일 수출액 기준 역대 최대 규모로 종전 최고 기록인 지난 9월의 351억달러를...",
-   "url": "https://www.joongangenews.com/news/articleView.html?idxno=570508"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 10:04",
-   "region": "KR",
-   "title": "12월 초순 수출 377억 달러로 83.4%↑...반도체 수출 역대최대",
-   "detail": "관세청이 11일 발표한 12월 1일 ~ 10일 기간의 수출입 현황(잠정치)에 따르면, 수출은 377억 달러로 전년동기대비 83.4%(171억3천만 달러↑) 증가했고, 수입은 265억 달러로 28.7%(59.1억 달러↑) 늘었다. 이에...",
-   "url": "http://www.efnews.co.kr/news/articleView.html?idxno=134695"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 10:03",
-   "region": "KR",
-   "title": "12월 초 수출 377억달러 '역대 최대'…반도체 244% 급증(종합)",
-   "detail": "11일 관세청에 따르면 이달 1∼10일 수출액(통관 기준 잠정치)은 377억달러로, 지난해 같은 기간보다 83.4% 증가했다. 월별 1∼10일 기준으로는 역대 최대 규모다. 이전 최대 기록은 지난 9월 351억 달러였다....",
-   "url": "https://www.yna.co.kr/view/AKR20261211047051002?input=1195m"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 09:58",
-   "region": "KR",
-   "title": "12월 초 수출 377억 달러 역대 최대…반도체 244% 급증",
-   "detail": "관세청이 11일 발표한 ‘12월 1~10일 수출입 현황(잠정치)’에 따르면 이 기간 수출액은 377억 달러로 지난해 같은 기간보다 83.4% 늘었다. 종전 최대치인 올해 9월 초순의 351억 달러를 넘어섰다. 일평균 수출액도...",
-   "url": "https://www.joongang.co.kr/article/25486681"
+   "title": "앤트로픽, AI 재앙 위험 평가 상향…다리오 아모데이, 젠슨 황·저커버그...",
+   "detail": "AI 안전성 연구 비영리기관인 METR이 지난 11월 발표한 조사 결과도 주목받고 있다. 해당 연구에서는... 아모데이 CEO는 오는 13일 방송 예정인 미국 CBS 시사 프로그램 '60분(60 Minutes)'의 사전 공개 인터뷰에서 기존 반도체...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=851283"
   },
   {
    "src": "네이버뉴스",
@@ -1431,90 +1533,35 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-policy",
+   "query_id": "nv-ipo",
    "date": null,
-   "published": "2026-12-10 05:00",
+   "published": "2026-12-11 17:04",
    "region": "KR",
-   "title": "월 200만원 노렸나…곧 물 잠길 화순 마을, 느닷없는 인구증가",
-   "detail": "반면에 정부가 지난 6월 호남 반도체 팹(Fab) 용수 확충을 위해 동복댐 증축 계획을 공개한 뒤 수몰 예정지... 박흥환 동복댐 증축 연합대책 공동위원장은 “댐 증축 계획 발표 후 이사를 오지 않으면서 전입하는...",
-   "url": "https://www.joongang.co.kr/article/25486233"
+   "title": "[마켓 24시] 픽셀플러스, LG전자 로봇 '클로이드'에 센서 공급 外",
+   "detail": "신규 상장했다고 11일 밝혔다. 앞서 진행한 기관 수요예측에는 1920개 기관이 참여해 933.57대 1의 경쟁률을 기록했으며, 공모가는 희망밴드(1만3000~1만6500원) 최상단인 1만6500원으로 확정됐다. 일반청약 경쟁률은 523....",
+   "url": "https://news.dealsitetv.com/articles/179948"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-policy",
+   "query_id": "nv-ipo",
    "date": null,
-   "published": "2026-12-09 23:09",
+   "published": "2026-12-11 13:46",
    "region": "KR",
-   "title": "이상일 용인특례시장, 국토부에 경강선 연장 신규사업 반영 촉구",
-   "detail": "반도체 국가산업단지 조성에 따른 교통대책으로 국토교통부가 2년 전 직접 제시한 연계 철도망이 이번... 근거는 국토부가 2024년 12월 26일 발표한 용인 반도체 국가산단 특화 조성계획이다. 당시 국토부는 국가산단과...",
-   "url": "http://www.newstown.co.kr/news/articleView.html?idxno=725088"
+   "title": "엔키화이트햇, 코스닥 첫날 공모가의 3.22배",
+   "detail": "공모주 일반 청약은 12월 1~2일 진행됐고 납입일은 4일이었다. 회사는 기업의 외부 시스템에서 보안 취약 지점을 파악하고 보안 점검을 돕는 솔루션을 공급한다. 상장 직후 유통 가능한 물량과 의무보유확약...",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244643"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-policy",
+   "query_id": "nv-ipo",
    "date": null,
-   "published": "2026-12-09 18:00",
+   "published": "2026-12-11 13:23",
    "region": "KR",
-   "title": "EU도 통상장벽 높인다…충청 주력산업 '초긴장'",
-   "detail": "다변화 대책을 발표할 예정이다. 수입쿼터 설정과 신규 관세 부과, 역내 기업 금융지원 등이 담길... 이 밖에도 환경규제 강화로 반도체산업은 포장재 교체 부담, 석유화학산업은 기존 플라스틱 원료 수요 감소...",
-   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1198554"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-policy",
-   "date": null,
-   "published": "2026-12-09 17:18",
-   "region": "KR",
-   "title": "처인구 50만명 시대 철길은?…이상일 용인시장, '경강선 연장' 신규사업...",
-   "detail": "이 시장은 국토부가 2024년 용인 반도체 국가산업단지 교통대책으로 경강선 등 연계 철도망 구축을... 확정·고시할 예정이다. 이 시장은 “국토교통부가 2024년 12월 경강선 연장과 관련해 발표한 내용은 용인시민에게 큰...",
-   "url": "https://www.etnews.com/20261209000470"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-policy",
-   "date": null,
-   "published": "2026-12-09 17:02",
-   "region": "KR",
-   "title": "정부, 사용후 배터리 유통기준 정비… 광양 세풍산단 850억원 투자 지원",
-   "detail": "(3차)'을 발표했다. 이번 대책에는 사용후 배터리 등 신산업의 사업화 기반을 마련하고, 이차전지·반도체... 운송·보관 기준은 산업통상부와 기후에너지환경부, 국토교통부가 2027년 상반기 공동 고시할 예정이다....",
-   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91168"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-policy",
-   "date": null,
-   "published": "2026-12-09 16:45",
-   "region": "KR",
-   "title": "인구 급감 화순…호남반도체 댐증축 발표 후 돌연 ‘급증’ 이유",
-   "detail": "호남 반도체 국가산업단지에 용수를 공급하기 위해 증축이 추진되는 동복댐의 수몰 예정지에서 인구가... 화순군도 수몰 예정지의 위장전입을 막기 위한 대책 마련에 나섰다. 관내 4곳에는 ‘위장전입, 불법행위로...",
-   "url": "https://www.joongang.co.kr/article/25486068"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-policy",
-   "date": null,
-   "published": "2026-12-09 16:44",
-   "region": "KR",
-   "title": "AI·반도체 등 16조 4000억 투자 신속 지원…규제·인프라 걸림돌 푼다",
-   "detail": "정부가 AI 데이터센터와 반도체·이차전지 등 총 16조 4000억 원 규모의 현장대기 투자 프로젝트가 신속히... 지원방안'을 발표했다. 1·2차 대책에 이어 순환자원·에코, 바이오 등 신산업 분야 인증·기준 도입 및 규제...",
-   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977570&call_from=naver_news"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-policy",
-   "date": null,
-   "published": "2026-12-09 16:28",
-   "region": "KR",
-   "title": "SK하이닉스 반도체 오·폐수 방류 반발…안성서 700명 시국미사",
-   "detail": "용인 반도체클러스터에서 발생하는 오·폐수의 고삼저수지 방류 문제를 둘러싸고 안성지역 주민과 농민들의... 이번 집회의 핵심 쟁점은 지난 4일 주민설명회에서 발표된 방류수 처리 대책이다. 당시 안성시와 SK하이닉스...",
-   "url": "https://www.kgnews.co.kr/news/article.html?no=923162"
+   "title": "KTE도 IPO 공모 철회…몸값 깎아 강행해도 일반청약 '썰렁'",
+   "detail": "지난달 이후 아홉 번째 공모 철회다. 몸값을 크게 낮춰 상장을 강행한 기업들도 일반청약 경쟁률이 한... 회사는 \"최근 회사의 가치를 적절히 평가받기 어려운 측면 등 제반 여건을 고려해 남은 일정을 취소했다\"고...",
+   "url": "https://www.hankyung.com/article/202612102381r"
   },
   {
    "src": "네이버뉴스",
@@ -1816,35 +1863,134 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-08 16:22",
+   "published": "2026-12-11 19:22",
    "region": "KR",
-   "title": "인터엑스, 공모가 8000원 확정…이달 21일 코스닥 상장",
-   "detail": "인터엑스는 이 같은 시장 상황을 고려해 공모가를 낮추고 예정된 상장 일정을 유지하기로 했다. 상장을... 인터엑스는 오는 9~10일 일반투자자 대상 공모주 청약을 진행한 뒤 21일 코스닥에 상장할 예정이다. 상장...",
-   "url": "https://www.newspim.com/news/view/20261208001064"
+   "title": "뉴욕증시 프리뷰, AI 자금 조달 우려·연준 추가 긴축 전망에 선물 일제...",
+   "detail": "이번 주 들어 다우지수와 S&P500지수는 각각 3.2%, 3.4% 하락하며 2주 연속 주간 하락세를 기록할 전망이다. 나스닥종합지수는 이번 주 들어 3.5% 하락했으며 올해 상승폭은 불과 0.4%로 축소됐다. 뉴욕증권거래소(NYSE)의...",
+   "url": "https://www.newspim.com/news/view/20261211001067"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-08 16:14",
+   "published": "2026-12-11 18:17",
    "region": "KR",
-   "title": "인터엑스, 공모가 8000원 확정…공모시장 한파에도 코스닥 상장 '직진'",
-   "detail": "총 공모금액은 192억원, 공모가 기준 예상 시가총액은 약 1120억원이다. 인터엑스는 오는 9~10일 일반청약을... 가격으로 공모가를 정하고, 예정된 일정대로 상장을 추진하기로 했다. 상장으로 확보한 자금은 연구개발과...",
-   "url": "http://www.newsprime.co.kr/news/article.html?no=758294"
+   "title": "[코인 시황] 비트코인, 4만6000달러대로 후퇴…AI發 투매에 지갑 보안 우...",
+   "detail": "긴축 전망에 4만6000달러대로 밀리며 이틀 연속 하락세를 이어가고 있다. 뉴욕 증시에서 촉발된 기술주... 쿠프치케비치는 암호화폐 전체 시가총액의 주간 차트에서 향후 2~3주 이내에 '데드크로스(death cross)'가...",
+   "url": "https://www.newspim.com/news/view/20261211001017"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-08 14:52",
+   "published": "2026-12-11 18:09",
    "region": "KR",
-   "title": "[IPO 현장터치] 케이티이 “선박 전력제어 기술 기반 글로벌 데이터센터...",
-   "detail": "케이티이 IPO 일정 [표=챗GPT, 뉴스투데이] 케이티이는 희망 공모가 하단 기준 공모 순수입금 약 530억원... 일반투자자 대상 공모주 청약을 실시한다. 코스닥 상장 예정일은 오는 23일이며 대표주관사는 NH투자증권이다.",
-   "url": "https://www.news2day.co.kr/article/20261208500182"
+   "title": "AI 자금난 쇼크…'검은 금요일' 5천피 또 위태",
+   "detail": "간밤 뉴욕증시 3대 지수가 모두 하락한 영향인데요. 엔스케일이 데이터센터 건설을 중단하면서 AI 자금난... 삼성전자와 현대차그룹 등 대기업들이 내년 1월 CES에서 휴머노이드를 공개할 전망에, 로봇 부품주들이...",
+   "url": "https://biz.sbs.co.kr/article_hub/20000352317?division=NAVER"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-11 16:50",
+   "region": "KR",
+   "title": "코스피, 허리 필 새 없이 또 ‘검은 금요일’… 외국인 2.6조원 순매도",
+   "detail": "10일(현지시간) 뉴욕증시에서 다우존스30 산업평균지수는 전장보다 1586.58포인트(3.13%)내린 49,148.59에... 미국 연방준비제도(연준·Fed)가 내년 두 차례 더 금리를 올릴 것으로 전망되면서 시장 전반에 위험회피 선호...",
+   "url": "https://www.segye.com/newsView/20261211512410?OutUrl=naver"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-11 16:44",
+   "region": "KR",
+   "title": "[KDF 시황] 코스피 5%대 급락 5064.32 마감, 외국인 2조6909억원 순매도....",
+   "detail": "전날 뉴욕증시가 업종을 가리지 않고 크게 내린 영향이다. 이날 코스피는 전 거래일보다 286.77포인트(5.36... 허재환 유진투자증권 연구원은 미국 금융 주간지 배런스를 인용해, 미국 증시에서 모든 업종이 1% 이상...",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=192171"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-11 16:39",
+   "region": "KR",
+   "title": "코스피 또 5%대 폭락…5000대로 밀려 2주만에 최저치",
+   "detail": "미국 뉴욕증시 급락 여파로 국내 증시가 다시 크게 흔들렸다. 코스피가 11일 5% 넘게 떨어지며 2주 연속... 미국 증시 하락은 AI, 기술 업종에 국한되지 않고 훨씬 광범위하게 진행됐다\"며 \"(미 금융 주간지) 배런스에...",
+   "url": "https://www.kado.net/news/articleView.html?idxno=2090837"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-11 16:17",
+   "region": "KR",
+   "title": "코스피 5.36% 폭락, 5064선 마감…美 AI 자금조달 불안에 외국인 2.7조원...",
+   "detail": "이날 서울 외환시장에서 원·달러 환율은 오후 3시 30분 주간거래 종가 기준 전 거래일보다 6.5원 상승한... 10일(현지시간) 뉴욕증시에서 다우존스30산업평균지수는 3.13%, 스탠더드앤드푸어스(S&P)500지수는 2.91...",
+   "url": "https://www.ppss.kr/news/articleView.html?idxno=326190"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-11 16:13",
+   "region": "KR",
+   "title": "코스피 5.36% 급락, 5060선 후퇴…외국인 2.7조 '팔자'[시황종합]",
+   "detail": "간밤 뉴욕증시에서 다우지수는 3.13%, S&P500지수는 2.91%, 나스닥지수는 3.03% 하락했다. 필라델피아... 있다고 전망했다. 코스닥은 전 거래일보다 25.90포인트(3.53%) 내린 707.88에 마감했다. 외국인과 기관은 각각...",
+   "url": "https://www.news1.kr/finance/general-stock/6384240"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-11 15:55",
+   "region": "KR",
+   "title": "달러·원 환율, AI 투심 위축에 상승…반도체 네고에 1330원 하회(종합)",
+   "detail": "30분 주간 종가 대비 6.5원 오른 1327.7원에 거래 중이다. 이날 환율은 10.3원 오른 1331.5원에 출발했으나 반도체 수출업체의 네고(달러 매도) 물량이 유입되면서 상승 폭을 줄였다. 간밤 뉴욕 증시는 AI 업계의 자금난과...",
+   "url": "https://www.news1.kr/finance/market-exr/6384200"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-11 15:20",
+   "region": "KR",
+   "title": "월드 뉴스 브리프 (기준일시: 2026년 12월 11일 금요일 10:00)",
+   "detail": "뉴욕증시 3대 지수 급락…AI 관련 기업 자금조달 우려 확대 미국 뉴욕증시의 주요 주가지수가 인공지능(AI)... 미칠 전망이다. 4. 미국 신규 실업수당 청구 19만3,000건…시장 예상치 소폭 상회 미국의 주간 신규...",
+   "url": "http://www.ifs.or.kr/bbs/board.php?bo_table=globalnewsfocus&wr_id=557"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-11 13:40",
+   "region": "KR",
+   "title": "네타냐후 실각에 국제유가 하락…삼성전자·SK하이닉스 급락 속 수혜주...",
+   "detail": "두 유종 모두 주간 기준 약 3%의 하락을 향하고 있었다. 유가 하락에는 이스라엘 정권교체와 미국 하원의... 간밤 뉴욕증시에서 나스닥종합지수는 3.03%, 필라델피아 반도체지수는 4.69% 하락했다. 영국 AI 인프라 기업...",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298895"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-11 13:26",
+   "region": "KR",
+   "title": "개장 7분 만에 사이드카…코스피 4%대 급락에 5100선",
+   "detail": "간밤 뉴욕증시 급락의 여파로 11일 코스피가 장중 4% 넘게 떨어지며 단숨에 5100선까지 밀렸다. 미국에서... 미국 증시 하락은 AI, 기술 업종에 국한되지 않고 훨씬 광범위하게 진행됐다”며 “(미 금융 주간지) 배런스에...",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026121113251865354"
   },
   {
    "src": "네이버뉴스",
@@ -2047,134 +2193,35 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-11 07:17",
+   "published": "2026-12-11 18:20",
    "region": "KR",
-   "title": "AI 투자 불안·추가 긴축 우려에 급락…나스닥 3.03% 밀려 [뉴욕증시 브...",
-   "detail": "뉴욕증시 주요 지수가 일제히 급락했다. 미 중앙은행(Fed)의 추가 금리 인상 경계감과 인공지능(AI)... 주간 신규 실업수당 청구 건수는 19만3000건으로 시장 전망치(19만1000건)를 소폭 넘었다. 전날 기준금리를 0.25...",
-   "url": "https://www.hankyung.com/article/2026121132936"
+   "title": "트럼프에 선 긋는 ‘트럼프의 남자’…연준 의장과 대통령의 충돌 본격...",
+   "detail": "트럼프 대통령이 FOMC 회의를 앞두고 연준 이사들에게 직접 이메일을 보내 금리 인하를 압박했다. 워시 의장은 기자회견에서 연준 동료 이사들로부터 이메일에 대해 들었다고 시인했다. 다만 자신은 해당 이메일을 받지...",
+   "url": "https://www.mk.co.kr/article/12232298"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-11 07:00",
+   "published": "2026-12-11 12:02",
    "region": "KR",
-   "title": "[오늘 증시 전망] 코스피 5,350선 회복했지만 뉴욕증시 급락…11일 외국...",
-   "detail": "될 전망이다. 미국 뉴욕증시 급락…나스닥 3.03% 하락 10일(현지시간) 미국 뉴욕증시에서는 주요 주가지수가... 2원으로 주간 거래를 마쳤다. 미국의 금리 인상과 향후 추가 긴축 전망은 달러화 가치와 외국인 투자자금의...",
-   "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101667"
+   "title": "트럼프, 연준 금리 인상에 \"실망\"이라더니...케빈 워시 '감싸기'",
+   "detail": "연준은 9일 연방공개시장위원회(FOMC)에서 만장일치로 기준금리를 0.25%포인트 올렸다. 시장이 널리 예상한... -트럼프 대통령의 측근 나탈리 하프 보좌관이 금리 결정을 앞두고 연준 이사들에게 금리 인하를 요구하는...",
+   "url": "http://coinreaders.com/277911"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-11 06:56",
+   "published": "2026-12-11 12:00",
    "region": "KR",
-   "title": "AI 데이터센터 자금난 우려…뉴욕증시 일제히 3% 안팎 급락-[글로벌 마감...",
-   "detail": "뉴욕 증시 급락에 위험자산 회피 심리가 짙어지면서, 올해 저점 부근인 1,320원대에 머물던 환율이 단숨에 뛰어올랐습니다. (귀금속) 달러 강세는 귀금속 가격도 끌어내렸는데요. 연준의 매파적인 전망이 금의 투자...",
-   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110012&t=NN"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-11 06:36",
-   "region": "KR",
-   "title": "[뉴욕증시] 엔스케일·CPI 사이서 터진 '새우등'…3대 지수 3% 안팎↓",
-   "detail": "AI 자금난·'연준 풋' 실종에 무차별 투매…브로드컴만 나 홀로 강세 이재헌 특파원 = 뉴욕증시의 3대... 주간 신규 실업수당 청구 건수는 19만3천건으로 시장 예상치(19만1천건)를 소폭 상회했다. 전날 기준금리를...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449075"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-11 06:22",
-   "region": "KR",
-   "title": "[N2 모닝 경제 브리핑-12월 11일] 美 증시, 고물가·AI 투자 불안에 3대 ...",
-   "detail": "이날 뉴욕증시는 미국의 고물가에 따른 추가 금리 인상 우려와 인공지능(AI) 인프라 투자 불안이... 부위원장 주간업무회의(정부서울청사, 10시) [한국은행] - 부총재 한은-경상북도-iM뱅크 업무협약(MOU) 체결...",
-   "url": "https://www.news2day.co.kr/article/20261210500062"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-11 05:10",
-   "region": "KR",
-   "title": "미국 고용시장 버티기에 금리 인하 멀어지나…KB금융·통신주 주목",
-   "detail": "직전 주보다 1만2000건 증가했으며 시장 전망치인 19만2000건을 소폭 웃돌았다. 신규 실업수당 청구 건수는... 뉴욕증시에서는 이번 지표를 금리 인하 기대를 제한하는 요인으로 받아들일 가능성이 있다. 해고가 급증하지...",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513167"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-10 22:21",
-   "region": "KR",
-   "title": "뉴욕증시 프리뷰, 주가지수 선물 하락…연준 긴축·AI 데이터센터 자금...",
-   "detail": "10일(현지시간) 뉴욕 증시 개장을 앞두고 미국 주요 주가지수 선물이 일제히 하락하고 있다. 미국... 투자자들은 이날 발표되는 미국의 11월 소비자물가지수(CPI)와 주간 신규 실업수당 청구 건수에도 주목하고 있다....",
-   "url": "https://www.newspim.com/news/view/20261210001486"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-10 18:58",
-   "region": "KR",
-   "title": "[채권-마감] 코스피 상승·강세 되돌림…10년 선물 20틱↓",
-   "detail": "뉴욕증시가 막판 상승세로 돌아서고 국내증시가 강세로 출발하면서 위험선호 분위기가 짙었다. 연준은... 거용지표로 주간 신규 실업수당 청구건수도 발표된다. 채권딜러들은 이날 호가가 얇은 가운데 다소...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449043"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-10 17:40",
-   "region": "KR",
-   "title": "[증시 인싸잇] 美 반도체 훈풍에 코스피 반등... 장 중 5440 돌파",
-   "detail": "이날 국내 증시의 반등은 간밤 뉴욕증시에서 반도체 업종이 일제히 강세를 보인 것이 호재로 작용했다.... “금리 전망 및 AI 투자심리에 미칠 영향과 증시 변동성 확대 가능성에 유의할 필요가 있다”고...",
-   "url": "https://www.mediawatch.kr/news/article.html?no=262100"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-10 17:32",
-   "region": "KR",
-   "title": "코스피, 반도체株 강세에 5,350선 '회복'…원·달러 환율은 소폭 상승",
-   "detail": "이날 증시 상승은 지난 밤 뉴욕증시에서 나타난 미국 반도체주 강세가 주된 배경으로 작용했다.... 서울 외환시장에서 이날 달러 대비 원화 환율은 오후 3시 30분 기준 전 거래일보다 1.3원 오른 1천321.2원에 주간...",
-   "url": "https://www.youthdaily.co.kr/news/article.html?no=231064"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-10 16:36",
-   "region": "KR",
-   "title": "[오늘증시] 코스피, 하루 만에 반등하며 5350선 회복…반도체주 강세에...",
-   "detail": "간밤 뉴욕증시에서는 마이크론이 자사주 매입 제한 해제와 메모리 가격 상승 기대감에 11.11% 급등했다.... 시장 전망치를 웃도는 실적과 긍정적인 매출 가이던스를 내놓으며 AI 투자 기대감을 높였다....",
-   "url": "http://www.queen.co.kr/news/articleView.html?idxno=467783"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-10 16:30",
-   "region": "KR",
-   "title": "美 반도체주 훈풍에 코스피 1.7% 상승…5300선 회복 [MTN 마감시황]",
-   "detail": "2원에 주간 거래를 마쳤다.임정은 KB증권 연구원은 \"금일 밤 미국 11월 CPI 발표와 내일 새벽 젠슨 황의 미 하원 정보위원회 비공개 청문회가 예정돼 있다\"며 \"금리 전망 및 AI 투자심리에 미칠 영향과 증시...",
-   "url": "https://news.mtn.co.kr/article/2026121016282394691"
+   "title": "미국 뉴욕 증시 혼조…추가 금리 인상 전망에 시장 긴장",
+   "detail": "다우도 약 600포인트 밀리는 등 금리 결정 이후 투자심리가 위축됐다가 거래 종료를 앞두고 회복됐다. 이날 연준은 올해 마지막 연방공개시장위원회(FOMC) 정례회의에서 기준금리 목표 범위를 연 4.00~4.25%로 인상했다....",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635464"
   },
   {
    "src": "네이버뉴스",
@@ -2434,6 +2481,17 @@
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
+   "published": "2026-12-10 22:21",
+   "region": "KR",
+   "title": "뉴욕증시 프리뷰, 주가지수 선물 하락…연준 긴축·AI 데이터센터 자금...",
+   "detail": "10일(현지시간) 뉴욕 증시 개장을 앞두고 미국 주요 주가지수 선물이 일제히 하락하고 있다. 미국... 연방공개시장위원회(FOMC) 정례회의에서 시장 예상대로 기준금리를 25bp(1bp=0.01%포인트) 인상하고 내년 두 차례의...",
+   "url": "https://www.newspim.com/news/view/20261210001486"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-fomc",
+   "date": null,
    "published": "2026-12-10 19:46",
    "region": "KR",
    "title": "[인도 증시] 美 연준 추가 인상 예고에 하락 마감…IT주·릴라이언스 약...",
@@ -2443,57 +2501,13 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-fomc",
+   "query_id": "nv-event",
    "date": null,
-   "published": "2026-12-10 19:26",
+   "published": "2026-12-11 13:04",
    "region": "KR",
-   "title": "[亞증시-종합] 반도체주 강세에 대부분 상승…홍콩은 혼조",
-   "detail": "미쓰비시UFJ모건스탠리증권의 야마다 쓰토무 시장 애널리스트는 \"미국 연방공개시장위원회(FOMC) 등... 선물과 옵션의 만기가 겹치는 '메이저 SQ'를 앞두고, 해외 단기 투자자들의 투기적 매수세가 주가지수 선물...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449054"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-10 18:54",
-   "region": "KR",
-   "title": "교보증권 \"국내 채권시장 강보합\"…워시 완화 발언에 美국채 강세 연동",
-   "detail": "코스피는 FOMC와 주요 빅테크 실적 발표를 앞두고 경계감이 커진 가운데 외국인과 기관이 순매도에 나서며 약세를 보였다. 보고서는 매파적 점도표에도 워시 의장의 금융여건 긴축, 물가안정 강조에 따른 미국채 강세...",
-   "url": "https://www.asiatime.co.kr/article/20261210500426"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-10 18:24",
-   "region": "KR",
-   "title": "국고채 금리 대체로 상승…美 금리 인상·국내 증시 강세 영향",
-   "detail": "박준우 하나증권 연구원은 미국 연방공개시장위원회(FOMC) 이후 미 국채 금리가 하락했으나 아시아... 다음 주 화요일로 예정된 국채선물 월물 교체(롤오버)를 앞두고 채권시장의 변동성이 이어질 가능성도...",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635251"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-10 17:56",
-   "region": "KR",
-   "title": "[도쿄증시-마감] FOMC 소화하며 상승…닛케이 장중 한때 6만선 회복",
-   "detail": "미쓰비시UFJ모건스탠리증권의 야마다 쓰토무 시장 애널리스트는 \"미국 연방공개시장위원회(FOMC) 등... 선물과 옵션의 만기가 겹치는 '메이저 SQ'를 앞두고, 해외 단기 투자자들의 투기적 매수세가 주가지수 선물...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449027"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-10 17:44",
-   "region": "KR",
-   "title": "[채권마감] 최근 강세 되돌림, 레벨부담+증시 상승",
-   "detail": "관심을 모았던 미국 연방준비제도(Fed·연준) 연방공개시장위원회(FOMC)는 예상대로 정책금리를 25bp... 이달 중순 국채선물 월물 교체를 앞두고 롤오버도 계속됐다. 3선에서는 외국인이 17만7777계약 금융투자가...",
-   "url": "https://www.etoday.co.kr/news/view/2659563"
+   "title": "코스피 4% 급락에도 로봇주는 올랐다…레인보우로보틱스·두산로보틱스...",
+   "detail": "AI로 발전하고 있다는 점도 투자자들의 관심을 끄는 요인이다. 미래에셋증권 김주연 연구원은 CES에서 삼성전자 등 국내외 대기업들이 휴머노이드 로봇을 대거 공개할 예정이라는 점에 주목했다. 대기업들의 신제품...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513340"
   },
   {
    "src": "네이버뉴스",
@@ -2564,24 +2578,46 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-event",
+   "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-04 15:10",
+   "published": "2026-12-11 18:22",
    "region": "KR",
-   "title": "삼성전자, 내년 1월 4일 '더 퍼스트 룩 2027' 개최… AI 신제품 공개",
-   "detail": "인공지능(AI) 기반 신제품과 디바이스경험(DX) 부문 사업 방향을 공개한다. 4일 업계에 따르면 삼성전자는... CES 개막 이틀 전에 열리는 이번 행사는 내년으로 2회째를 맞는다. 삼성전자는 TV와 생활가전, 모바일 기기를...",
-   "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=363814"
+   "title": "[카카오] 광고 파트너사와 동반 성장 모색…'2026 파트너스 커넥트' 개최...",
+   "detail": "10일 개최했다. 지난 2024년 시작해 올해로 3회째를 맞은 이번 행사에는 공식 광고 파트너십 프로그램인 KPP... 지난 10월 개발자 콘퍼런스 'if(kakao)26'에서 옴니모달 AI 모델의 구성 요소 공개 계획을 발표한 이후 비전...",
+   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93657"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-event",
+   "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-04 00:30",
+   "published": "2026-12-11 17:40",
    "region": "KR",
-   "title": "삼성전자, CES 2027서 AI 신제품 공개…노태문 사장 비전 발표",
-   "detail": "각각 신제품과 사업 전략을 발표할 예정이다. 삼성전자는 이번 행사에서 AI 기술을 활용해 사용자의 생활 편의성을 높이는 혁신 제품을 대거 공개할 계획이다. 특히 TV와 가전, 모바일을 유기적으로 연결해 개인의...",
-   "url": "http://www.kjdaily.com/article.php?aid=1796311727694259276"
+   "title": "[TGA 2026] 올해의 게임은 역시나 'GTA 6'…8개 부문 석권",
+   "detail": "TGA와 GJA 외에도 미국 상호예술과학원(AIAS)의 디자인·혁신·소통·오락(DICE)상이 내년 2월, 미국 게임 개발자 콘퍼런스(GDC) 시상식이 3월, 영국 영화 텔레비전 예술 아카데미(BAFTA) 게임상 시상식이 4월 경 개최될...",
+   "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322009"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-11 15:22",
+   "region": "KR",
+   "title": "CJ온스타일, 직원이 AI 개발자 된다…업무 혁신 주도권 현장으로",
+   "detail": "CJ온스타일은 11일 서울 방배동 사옥에서 전사 AI 콘퍼런스 'AI CON 2026'을 개최한다. 지난해 첫 행사에서 AI 네이티브 기업으로의 전환을 선언한 데 이어 올해는 임직원이 직접 개발한 업무 개선 사례를 공유하고 이를...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065594011973412"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-11 10:50",
+   "region": "KR",
+   "title": "[산업소식] NC AI, K-뉴딜 아카데미 게임 개발 공모전",
+   "detail": "공모전'을 개최한다고 11일 밝혔다. 인공지능(AI) 인재 양성 프로그램인 'K-뉴딜 아카데미' 훈련생과... 영국 게임 개발자 콘퍼런스인 '디벨롭 컨퍼런스(Develop Conference)'가 주최하는 '디벨롭 스타 어워드(Develop:Star...",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2123970"
   },
   {
    "src": "네이버뉴스",
@@ -2773,24 +2809,24 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-devconf",
+   "query_id": "nv-keynote",
    "date": null,
-   "published": "2026-12-04 11:44",
+   "published": "2026-12-11 17:26",
    "region": "KR",
-   "title": "SKAI, KAIST와 제조 피지컬AI 컨퍼런스 개최… ABB 로보틱스·딜로이트 등...",
-   "detail": "콘퍼런스는 제조 피지컬AI 생태계의 세 축인 데이터·자율제조·교육으로 구성되며, SKAI의 합성데이터... 기조연설에 나서는 장영재 교수는 KAIST 다크팩토리 플랫폼 'KAIROS37'의 개발자로, '다크팩토리의 새로운 시각...",
-   "url": "https://gamefocus.co.kr/detail.php?number=181003"
+   "title": "기술·투자·글로벌 협력 한자리에…창업 열기 속 막 내린 '컴업 2026'(종...",
+   "detail": "사례를 발표했다. 내년에는 러쉬코리아가 글로벌기업 협업프로그램 '어라운드X'에 새롭게 합류하면서 참여 기업이 20개사로 확대될 예정이다. 이날 오후에는 APEC 스타트업 얼라이언스 출범 이후 첫 비즈니스 밋업도...",
+   "url": "https://www.news1.kr/industry/sb-founded/6384411"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-devconf",
+   "query_id": "nv-keynote",
    "date": null,
-   "published": "2026-12-04 07:20",
+   "published": "2026-12-11 14:00",
    "region": "KR",
-   "title": "'밀수·기밀·상무부 접촉' 줄줄이 시인…젠슨 황 '몰랐다' 해명 무색",
-   "detail": "주제로 개최한 공개 청문회에 출석했다. 이틀 전인 1일 하원 외교위원회 등이 주관한 비공개 녹취 증언에서... 전날 디올 면 재킷 차림으로 개발자 콘퍼런스에 올라 CEO직에서 잠시 물러났던 일을 소재로 농담을 던지던...",
-   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304924"
+   "title": "안지아 경복대 교수, 한국애니메이션학회 ‘우수논문상’ 수상",
+   "detail": "학술논문 발표와 시상식 순으로 진행됐다. '애니메이션, 경계를 넘다'를 주제로 열린 이번 학술대회는 영화... 감독의 키노트 강연('도전이 경험이 되다')을 비롯해 △이현선 닷밀 본부장의 초청 강연 △서원민...",
+   "url": "https://www.ekn.kr/web/view.php?key=20261211020252026"
   },
   {
    "src": "네이버뉴스",
@@ -2916,17 +2952,6 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-keynote",
-   "date": null,
-   "published": "2026-12-04 22:46",
-   "region": "KR",
-   "title": "[ICT 종합] 니콘이미징코리아 및 IPX 소식 외",
-   "detail": "리얼월드는 이 가운데 유일한 피지컬 AI 기업이자, 유일한 동아시아계 미국 기업으로, 키노트에서는... AWS CEO 기조연설은 글로벌 AI 산업의 주요 기술 발표가 집중되는 세션으로, 리인벤트에서 가장 중요한...",
-   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=62821"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
    "query_id": "nv-unpacked",
    "date": null,
    "published": "2026-12-09 17:22",
@@ -2934,17 +2959,6 @@
    "title": "[단독] 모두의AI 14일 일반 공개…‘에이전트 슈퍼위크’ 격돌",
    "detail": "AI’ 언팩 이벤트를 개최한다. 모두의 AI 서비스를 대중에 공개하는 첫 행사다. 이 자리에서 SK텔레콤·카카오·KT 등 3개 컨소시엄이 AI 서비스의 콘셉트와 기능 등을 공개할 예정이다. 앞서...",
    "url": "https://www.sedaily.com/article/20124779?ref=naver"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-unpacked",
-   "date": null,
-   "published": "2026-12-04 12:11",
-   "region": "KR",
-   "title": "갤럭시S27 프로·울트라, 카메라 어떻게 나올까",
-   "detail": "맥스나 샤오미 18 프로 맥스 등 카메라 성능을 앞세운 중국 스마트폰과 비교하면 경쟁력이 떨어질 수 있다는 지적도 나온다. 삼성전자는 내년 초 개최하는 갤럭시 언팩 행사에서 갤럭시S27 시리즈를 공개할 예정이다.",
-   "url": "https://zdnet.co.kr/view/?no=20261204101055"
   }
  ]
 }
