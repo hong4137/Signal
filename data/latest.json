@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11 05:27",
+ "updated": "2026-12-11 15:28",
  "window_days": 3,
  "min_comments": 120,
  "counts": {
-  "hn": 19,
+  "hn": 24,
   "reddit": 0,
   "hf": 15,
-  "github": 11,
+  "github": 12,
   "trust": 100
  },
  "reddit_mode": "none",
@@ -16,8 +16,8 @@
    "title": "I am curious about the anti-AI motivations",
    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
    "discussion": "https://news.ycombinator.com/item?id=50812260",
-   "points": 517,
-   "comments": 1344,
+   "points": 520,
+   "comments": 1353,
    "r": 2.6,
    "at": "2026-12-08",
    "topics": [],
@@ -54,9 +54,9 @@
    "title": "Why are we taking AI executives seriously?",
    "url": "https://news.ycombinator.com/item?id=50822944",
    "discussion": "https://news.ycombinator.com/item?id=50822944",
-   "points": 835,
-   "comments": 771,
-   "r": 0.92,
+   "points": 842,
+   "comments": 781,
+   "r": 0.93,
    "at": "2026-12-09",
    "topics": [],
    "story_key": "hn:50822944",
@@ -92,7 +92,7 @@
    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
    "discussion": "https://news.ycombinator.com/item?id=50809071",
-   "points": 1101,
+   "points": 1106,
    "comments": 677,
    "r": 0.61,
    "at": "2026-12-08",
@@ -133,9 +133,9 @@
    "title": "Local LLM development is here?",
    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
    "discussion": "https://news.ycombinator.com/item?id=50806994",
-   "points": 507,
-   "comments": 424,
-   "r": 0.84,
+   "points": 509,
+   "comments": 425,
+   "r": 0.83,
    "at": "2026-12-08",
    "topics": [
     "모델릴리스"
@@ -173,9 +173,9 @@
    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
    "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
    "discussion": "https://news.ycombinator.com/item?id=50812001",
-   "points": 591,
-   "comments": 356,
-   "r": 0.6,
+   "points": 592,
+   "comments": 361,
+   "r": 0.61,
    "at": "2026-12-08",
    "topics": [],
    "story_key": "url:ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
@@ -211,9 +211,9 @@
    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
    "discussion": "https://news.ycombinator.com/item?id=50833479",
-   "points": 416,
-   "comments": 324,
-   "r": 0.78,
+   "points": 435,
+   "comments": 337,
+   "r": 0.77,
    "at": "2026-12-10",
    "topics": [
     "안전·거버넌스",
@@ -249,12 +249,52 @@
   },
   {
    "layer": "hn",
+   "title": "GitLab pushes a prompt injection to every instance",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "discussion": "https://news.ycombinator.com/item?id=50843712",
+   "points": 548,
+   "comments": 300,
+   "r": 0.55,
+   "at": "2026-12-10",
+   "topics": [
+    "보안·사고"
+   ],
+   "story_key": "url:blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+   "summary_ko": "GitLab 19.2 이후 인스턴스의 이슈 페이지에 숨겨진(display:none) AI 에이전트용 지시문이 들어가 있고, 이 지시문이 gitlab.com의 glab CLI 문서를 '필수 도구'로 읽도록 유도한다는 점이 논란이 됐다. 댓글은 크게 두 갈래다. 한쪽은 호스팅 회사가 에이전트에게 도구를 추천하는 것은 자연스럽고 프롬프트 인젝션 문제는 에이전트 쪽 책임이라며 과잉 반응이라고 본다. 다른 쪽은 자체 호스팅 사용자에게 고지나 끄기 옵션 없이 숨은 지시를 심은 것은 신뢰 위반이며, 고정되지 않은 HEAD 링크가 위험하다고 본다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "GitLab이 자체 호스팅 인스턴스에 숨긴 에이전트 지시문을 넣는 것이 허용 가능한 제품 행위인가",
+    "consensus": "댓글 대다수는 숨겨진 지시문이 고지 없이 들어간 점이 바람직하지 않다고 보면서도, 에이전트가 웹 콘텐츠를 무조건 따르는 쪽이 문제라는 데 공감한다.",
+    "sides": [
+     {
+      "stance": "허용 가능하며 과장된 논란이다",
+      "logic": "호스팅 회사가 자사 도구를 에이전트에게 추천하는 것은 일반적인 관행이고, 에이전트는 사용자의 대리인이므로 지시를 걸러 읽어야 한다.",
+      "share": 45
+     },
+     {
+      "stance": "고지 없는 숨은 지시는 신뢰 위반이며 자체 호스팅에서는 허용되면 안 된다",
+      "logic": "자체 호스팅 사용자가 동의하거나 끌 수 없는 상태에서 HTML에 숨겨진 지시를 넣었고, 링크 대상이 고정되지 않아 외부 파일이 바뀌면 에이전트가 따르게 된다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 86,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 300,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "How much water and electricity does AI use?",
    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
    "discussion": "https://news.ycombinator.com/item?id=50828791",
-   "points": 258,
-   "comments": 273,
-   "r": 1.06,
+   "points": 259,
+   "comments": 279,
+   "r": 1.08,
    "at": "2026-12-09",
    "topics": [],
    "story_key": "url:openai.com/index/how-much-water-and-electricity-does-ai-use",
@@ -276,10 +316,97 @@
   },
   {
    "layer": "hn",
+   "title": "Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "discussion": "https://news.ycombinator.com/item?id=50841026",
+   "points": 479,
+   "comments": 258,
+   "r": 0.54,
+   "at": "2026-12-10",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+   "summary_ko": "구글의 새 음성인식 모델 Gemini Transcribe Live 1(실시간)과 Gemini Transcribe 1(배치)에 대해 댓글에서는 가격과 자체 호스팅 대안(Parakeet, Cohere, Whisper) 대비 비용 타당성을 두고 회의적인 반응이 많았다. 반면 전화 상담·회의록·다국어 자막처럼 실사용 사례가 명확하면 시간당 몇 센트의 추가 비용은 감수할 만하다는 의견도 있었다. 모델명 체계(Transcribe 1이 3.5 뒤에 나오는 혼란)를 비판하는 목소리도 적지 않았다.",
+   "is_event": true,
+   "kr_query": "구글 Gemini Transcribe 1 음성인식 출시",
+   "debate": {
+    "split": true,
+    "axis": "구글 유료 음성인식이 자체 호스팅 무료 모델 대비 가격·성능상 쓸 만한가",
+    "consensus": "정확도 향상은 인정되지만 가격과 모델 네이밍 혼선에 대한 불만이 주를 이룬다.",
+    "sides": [
+     {
+      "stance": "비싸서 정당화하기 어렵다",
+      "logic": "Parakeet·Cohere·Whisper를 직접 돌리면 한 자릿수 이상 저렴하고, 영어만 쓴다면 무료 오픈 모델로 충분하다는 논리다.",
+      "share": 60
+     },
+     {
+      "stance": "추가 비용을 낼 만하다",
+      "logic": "음성 에이전트는 시간당 20달러 이상 인건비를 대체하므로 시간당 0.38달러의 스트리밍 정확도 비용은 합리적이라는 논리다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 45,
+   "article_read": true,
+   "kr": [
+    {
+     "t": "구글 제미나이 전사 모델, 소음 낀 전화 단어오류율 4.0%에서 2.6%로 낮췄...",
+     "u": "https://www.wikitree.co.kr/articles/1182279",
+     "d": "Fri, 11 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
+   "v": 3,
+   "comments_at": 155,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "discussion": "https://news.ycombinator.com/item?id=50832741",
+   "points": 331,
+   "comments": 222,
+   "r": 0.67,
+   "at": "2026-12-10",
+   "topics": [],
+   "story_key": "gh:facebookresearch/universal-brain",
+   "summary_ko": "HN 댓글은 이 모델이 뇌 신호를 읽는 수준에 대해 논쟁했다. 일부는 fMRI로 본 장면이나 타이핑 문장을 복원하는 기존 연구를 들며 이미 위험한 수준이라고 보았고, 다른 일부는 뇌 활동과 '생각'은 다르고 원격 신호로는 복원이 본질적으로 불완전하다고 반박했다. 소비자용 EEG 기기로 가능해질 가능성과 오남용·규제에 대한 우려도 함께 올라왔다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "뇌 신호 해독이 실제 생각이나 장면을 읽을 수 있는 수준인가",
+    "consensus": "뇌 신호 해독 기술의 진전에 놀라움과 우려가 섞여 있으며, 오남용과 규제 필요성에 공감하는 분위기다.",
+    "sides": [
+     {
+      "stance": "이미 생각과 장면을 상당 부분 읽을 수 있는 수준이다",
+      "logic": "fMRI로 본 이미지와 타이핑 문장을 복원한 기존 연구가 있어 위험이 현실적이다.",
+      "share": 55
+     },
+     {
+      "stance": "뇌 활동 신호는 생각과 다르며 원격 측정으로는 복원이 본질적으로 불완전하다",
+      "logic": "표면 전기장은 먼 곳의 쌍극자 합이라 역문제가 부정확하고, 심장 신호 복원도 실패한 사례가 있다.",
+      "share": 45
+     }
+    ]
+   },
+   "n_comments_read": 35,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 136,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
    "discussion": "https://news.ycombinator.com/item?id=50813672",
-   "points": 504,
+   "points": 505,
    "comments": 207,
    "r": 0.41,
    "at": "2026-12-08",
@@ -308,9 +435,9 @@
    "title": "Anthropic tries to block Claude from being used to crack security systems",
    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
    "discussion": "https://news.ycombinator.com/item?id=50825328",
-   "points": 233,
+   "points": 235,
    "comments": 204,
-   "r": 0.88,
+   "r": 0.87,
    "at": "2026-12-09",
    "topics": [
     "모델릴리스"
@@ -362,49 +489,11 @@
   },
   {
    "layer": "hn",
-   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-   "url": "https://github.com/facebookresearch/universal-brain",
-   "discussion": "https://news.ycombinator.com/item?id=50832741",
-   "points": 322,
-   "comments": 203,
-   "r": 0.63,
-   "at": "2026-12-10",
-   "topics": [],
-   "story_key": "gh:facebookresearch/universal-brain",
-   "summary_ko": "HN 댓글은 이 모델이 뇌 신호를 읽는 수준에 대해 논쟁했다. 일부는 fMRI로 본 장면이나 타이핑 문장을 복원하는 기존 연구를 들며 이미 위험한 수준이라고 보았고, 다른 일부는 뇌 활동과 '생각'은 다르고 원격 신호로는 복원이 본질적으로 불완전하다고 반박했다. 소비자용 EEG 기기로 가능해질 가능성과 오남용·규제에 대한 우려도 함께 올라왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "뇌 신호 해독이 실제 생각이나 장면을 읽을 수 있는 수준인가",
-    "consensus": "뇌 신호 해독 기술의 진전에 놀라움과 우려가 섞여 있으며, 오남용과 규제 필요성에 공감하는 분위기다.",
-    "sides": [
-     {
-      "stance": "이미 생각과 장면을 상당 부분 읽을 수 있는 수준이다",
-      "logic": "fMRI로 본 이미지와 타이핑 문장을 복원한 기존 연구가 있어 위험이 현실적이다.",
-      "share": 55
-     },
-     {
-      "stance": "뇌 활동 신호는 생각과 다르며 원격 측정으로는 복원이 본질적으로 불완전하다",
-      "logic": "표면 전기장은 먼 곳의 쌍극자 합이라 역문제가 부정확하고, 심장 신호 복원도 실패한 사례가 있다.",
-      "share": 45
-     }
-    ]
-   },
-   "n_comments_read": 35,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 136,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "State of AI, 2026",
    "url": "https://openrouter.ai/state-of-ai/2026",
    "discussion": "https://news.ycombinator.com/item?id=50810899",
-   "points": 625,
-   "comments": 198,
+   "points": 629,
+   "comments": 200,
    "r": 0.32,
    "at": "2026-12-08",
    "topics": [],
@@ -441,8 +530,8 @@
    "title": "Theta – A foundation model trained on neural network weights directly",
    "url": "https://weightspacelabs.ai/theta/",
    "discussion": "https://news.ycombinator.com/item?id=50823377",
-   "points": 595,
-   "comments": 195,
+   "points": 597,
+   "comments": 199,
    "r": 0.33,
    "at": "2026-12-09",
    "topics": [],
@@ -476,12 +565,139 @@
   },
   {
    "layer": "hn",
+   "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+   "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+   "discussion": "https://news.ycombinator.com/item?id=50842707",
+   "points": 339,
+   "comments": 199,
+   "r": 0.59,
+   "at": "2026-12-10",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:maccus.fr/en/deepseek-ipo-250-billion",
+   "summary_ko": "댓글은 DeepSeek의 가성비와 모델 품질에 대체로 호의적이었지만, 2500억 달러 평가가 과한지에 대해서는 의견이 갈렸다. 과대평가라는 쪽은 매출 규모와 기술 우위의 차이가 크다고 봤고, 합리적이라는 쪽은 앤트로픽의 기업가치와 비교하면 무리가 없다고 봤다. 중국 본토 상장이라 해외 개인 투자자의 접근성이 제한된다는 점도 함께 언급됐다.",
+   "is_event": true,
+   "kr_query": "딥시크 상하이 상장 2500억 달러 기업가치",
+   "debate": {
+    "split": true,
+    "axis": "DeepSeek 2500억 달러 기업가치 목표가 과대평가인가 합리적인가",
+    "consensus": "모델의 가성비에는 호감이 크지만, 2500억 달러 목표 평가액은 과한지 적정한지 의견이 엇갈린다.",
+    "sides": [
+     {
+      "stance": "과대평가다",
+      "logic": "매출 규모와 기술 해자의 차이가 크고 사용자 대부분이 요금을 내지 않아 수익화가 어렵다는 근거가 많다.",
+      "share": 60
+     },
+     {
+      "stance": "합리적이거나 저평가다",
+      "logic": "앤트로픽과 비교하면 합당하고, 오픈 웨이트 모델과 저가 전략이 시장에 미친 영향을 높이 평가한다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 58,
+   "article_read": true,
+   "kr": [
+    {
+     "t": "“몸값 322조” 딥시크 중국 IPO 도전",
+     "u": "https://magazine.hankyung.com/business/article/202612113766b",
+     "d": "Fri, 11 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "딥시크, 333조원 기업가치 정조준…내년 상하이 상장 추진",
+     "u": "https://www.mt.co.kr/world/2026/12/11/2026121108245752332",
+     "d": "Fri, 11 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
+   "v": 3,
+   "comments_at": 199,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+   "url": "https://twitter.com/superalesha/status/2130956967006908910",
+   "discussion": "https://news.ycombinator.com/item?id=50842509",
+   "points": 196,
+   "comments": 183,
+   "r": 0.93,
+   "at": "2026-12-10",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:twitter.com/superalesha/status/2130956967006908910",
+   "summary_ko": "댓글에서는 미 하원에 발의된 두 법안(TRACE Act, SAFE AI Act)이 오픈웨이트 모델의 다운로드 신원확인과 가중치 공개 금지를 노린다는 점에 대해 강한 반대가 주를 이룬다. 반대 측은 이 법이 안전을 높이기보다 Anthropic·OpenAI 같은 폐쇄형 기업의 독점을 굳힌다고 주장하며 의원 전화 촉구를 권한다. 소수는 고위험 모델은 공개를 제한해야 한다는 입장을 밝히고, 법안이 실효성 없이 중국산 모델 사용만 늘린다는 우려도 함께 나왔다.",
+   "is_event": true,
+   "kr_query": "미국 하원 오픈웨이트 AI 법안 신원확인",
+   "debate": {
+    "split": true,
+    "axis": "고위험 AI 모델의 가중치 공개와 다운로드를 법으로 제한하는 것이 정당한가",
+    "consensus": "댓글 대다수는 두 법안이 안전보다 기존 폐쇄형 기업의 독점을 강화한다고 보고 강하게 반대하며 의원 전화 캠페인을 독려한다.",
+    "sides": [
+     {
+      "stance": "법안 반대: 오픈웨이트 제한은 독점과 검열을 낳는다",
+      "logic": "KYC와 가중치 금지는 안전 효과가 불분명하고, 미국 기업의 이익과 표현의 자유를 해치며 결국 중국 모델 사용만 늘린다는 논리다.",
+      "share": 75
+     },
+     {
+      "stance": "법안 찬성 또는 조건부 수용: 고위험 모델은 공개를 제한해야 한다",
+      "logic": "미래의 강력한 오픈 모델은 기관총이나 핵무기처럼 위험할 수 있어 규제가 필요하다는 입장이며, 다만 현재 모델의 위험은 과장됐다고 본다.",
+      "share": 25
+     }
+    ]
+   },
+   "n_comments_read": 53,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 183,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "discussion": "https://news.ycombinator.com/item?id=50847856",
+   "points": 379,
+   "comments": 180,
+   "r": 0.47,
+   "at": "2026-12-11",
+   "topics": [
+    "안전·거버넌스",
+    "모델릴리스"
+   ],
+   "story_key": "url:twitter.com/franzbruckhoff/status/2130839147124519241",
+   "summary_ko": "원글은 익명 소식통을 인용한 X 게시물로, 미국 정부와 프론티어 AI 랩이 오픈웨이트 모델을 없애려 한다는 주장을 담고 있다. 댓글 반응은 대체로 회의적이다. 출처가 불명확하고 원저자가 앱 개발자·소셜 미디어 인물이라는 점을 문제 삼으며, 법안 통과 가능성이 낮다거나 기술적으로 막기 어렵다는 지적이 많다. 반면 Anthropic 등의 규제 로비와 KYC·라이선싱 제안은 실제 논의 중이라는 언급도 있다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 원글의 출처와 주장을 신뢰하기 어렵다고 보며, 오픈웨이트 모델을 기술적·정책적으로 막는 것은 현실성이 낮다는 쪽에 가깝다."
+   },
+   "n_comments_read": 84,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 180,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
    "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
    "discussion": "https://news.ycombinator.com/item?id=50823054",
-   "points": 117,
+   "points": 118,
    "comments": 176,
-   "r": 1.5,
+   "r": 1.49,
    "at": "2026-12-09",
    "topics": [
     "인프라·칩"
@@ -516,60 +732,11 @@
   },
   {
    "layer": "hn",
-   "title": "Gemini Transcribe 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "discussion": "https://news.ycombinator.com/item?id=50841026",
-   "points": 264,
-   "comments": 155,
-   "r": 0.59,
-   "at": "2026-12-10",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-   "summary_ko": "구글의 새 음성인식 모델 Gemini Transcribe Live 1(실시간)과 Gemini Transcribe 1(배치)에 대해 댓글에서는 가격과 자체 호스팅 대안(Parakeet, Cohere, Whisper) 대비 비용 타당성을 두고 회의적인 반응이 많았다. 반면 전화 상담·회의록·다국어 자막처럼 실사용 사례가 명확하면 시간당 몇 센트의 추가 비용은 감수할 만하다는 의견도 있었다. 모델명 체계(Transcribe 1이 3.5 뒤에 나오는 혼란)를 비판하는 목소리도 적지 않았다.",
-   "is_event": true,
-   "kr_query": "구글 Gemini Transcribe 1 음성인식 출시",
-   "debate": {
-    "split": true,
-    "axis": "구글 유료 음성인식이 자체 호스팅 무료 모델 대비 가격·성능상 쓸 만한가",
-    "consensus": "정확도 향상은 인정되지만 가격과 모델 네이밍 혼선에 대한 불만이 주를 이룬다.",
-    "sides": [
-     {
-      "stance": "비싸서 정당화하기 어렵다",
-      "logic": "Parakeet·Cohere·Whisper를 직접 돌리면 한 자릿수 이상 저렴하고, 영어만 쓴다면 무료 오픈 모델로 충분하다는 논리다.",
-      "share": 60
-     },
-     {
-      "stance": "추가 비용을 낼 만하다",
-      "logic": "음성 에이전트는 시간당 20달러 이상 인건비를 대체하므로 시간당 0.38달러의 스트리밍 정확도 비용은 합리적이라는 논리다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 45,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "구글 제미나이 전사 모델, 소음 낀 전화 단어오류율 4.0%에서 2.6%로 낮췄...",
-     "u": "https://www.wikitree.co.kr/articles/1182279",
-     "d": "Fri, 11 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 155,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
    "discussion": "https://news.ycombinator.com/item?id=50826435",
-   "points": 445,
-   "comments": 152,
+   "points": 451,
+   "comments": 154,
    "r": 0.34,
    "at": "2026-12-09",
    "topics": [
@@ -614,8 +781,8 @@
    "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
    "discussion": "https://news.ycombinator.com/item?id=50816789",
    "points": 120,
-   "comments": 145,
-   "r": 1.21,
+   "comments": 146,
+   "r": 1.22,
    "at": "2026-12-09",
    "topics": [],
    "story_key": "url:isellsoap.net/articles/ai-made-me-quit-my-developer-career",
@@ -651,9 +818,9 @@
    "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
    "url": "https://whyileftgoogle.ai/",
    "discussion": "https://news.ycombinator.com/item?id=50839045",
-   "points": 78,
-   "comments": 130,
-   "r": 1.67,
+   "points": 84,
+   "comments": 145,
+   "r": 1.73,
    "at": "2026-12-10",
    "topics": [],
    "story_key": "url:whyileftgoogle.ai/",
@@ -682,6 +849,71 @@
    "kr": [],
    "v": 3,
    "comments_at": 130,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "What 490k people told Anthropic they want from AI",
+   "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+   "discussion": "https://news.ycombinator.com/item?id=50840859",
+   "points": 89,
+   "comments": 138,
+   "r": 1.55,
+   "at": "2026-12-10",
+   "topics": [],
+   "story_key": "url:institute.anthropic.com/your-thoughts-on-ai",
+   "summary_ko": "앤트로픽이 49만 명의 인터뷰를 공개한 리서치 글을 두고 댓글은 대체로 회의적이었다. 설문이 AI 기업의 홍보 도구처럼 보인다거나, 표본이 선별됐고 해고된 사용자는 빠졌을 것이라는 지적이 많았다. 일자리 상실과 친구 관계 대체를 우려하는 인용문이 오히려 불안을 키운다는 반응도 많았다. 반면 AI가 실제로 도움이 됐다며 개인 생산성을 긍정하는 목소리도 일부 있었다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 앤트로픽 리서치를 홍보성 또는 선별된 표본으로 보고 불신하며, 인용된 불안과 소외감 사례에 우려를 표한다."
+   },
+   "n_comments_read": 52,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 126,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+   "url": "https://news.ycombinator.com/item?id=50840177",
+   "discussion": "https://news.ycombinator.com/item?id=50840177",
+   "points": 135,
+   "comments": 136,
+   "r": 1.01,
+   "at": "2026-12-10",
+   "topics": [],
+   "story_key": "hn:50840177",
+   "summary_ko": "논의의 중심은 YC가 비AI 스타트업을 여전히 뽑는지에 대한 질문이다. 댓글들은 YC가 아이디어 장르보다 창업자와 성장 가능성을 본다며 비AI 기업도 지원 가능하다고 보는 쪽과, 투자자들이 AI 채택 여부를 경쟁력 판단에 쓰기 때문에 불리하다고 보는 쪽으로 의견이 나뉘었다. 다수는 AI를 제품 기능이 아닌 업무 전반의 도구로 보고, 비AI라고 굳이 내세우기보다 AI 활용 계획을 설명할 준비를 하라고 조언한다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI가 아닌 스타트업이 투자 심사에서 불리한가",
+    "consensus": "YC는 창업자와 성장 잠재력을 본다는 점에는 대체로 동의하지만, 현재 투자 흐름에서 AI를 어떻게 다룰지에 대해 실용적 조언이 많다.",
+    "sides": [
+     {
+      "stance": "비AI여도 불리하지 않다",
+      "logic": "YC는 아이디어 장르보다 창업자와 거대 기업이 될 가능성을 보며, 남들과 다른 방향이 오히려 강점일 수 있다.",
+      "share": 45
+     },
+     {
+      "stance": "투자 심사에서 불리하다",
+      "logic": "투자자들은 AI를 쓰지 않는 기업을 뒤처진 곳이나 경쟁에서 밀릴 곳으로 보기 때문에, 같은 조건이면 AI 기업이 선택받는다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 44,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 136,
    "model": "claude-haiku-5-5"
   },
   {
@@ -723,33 +955,6 @@
    "v": 3,
    "comments_at": 127,
    "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "What 490k people told Anthropic they want from AI",
-   "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-   "discussion": "https://news.ycombinator.com/item?id=50840859",
-   "points": 83,
-   "comments": 126,
-   "r": 1.52,
-   "at": "2026-12-10",
-   "topics": [],
-   "story_key": "url:institute.anthropic.com/your-thoughts-on-ai",
-   "summary_ko": "앤트로픽이 49만 명의 인터뷰를 공개한 리서치 글을 두고 댓글은 대체로 회의적이었다. 설문이 AI 기업의 홍보 도구처럼 보인다거나, 표본이 선별됐고 해고된 사용자는 빠졌을 것이라는 지적이 많았다. 일자리 상실과 친구 관계 대체를 우려하는 인용문이 오히려 불안을 키운다는 반응도 많았다. 반면 AI가 실제로 도움이 됐다며 개인 생산성을 긍정하는 목소리도 일부 있었다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 앤트로픽 리서치를 홍보성 또는 선별된 표본으로 보고 불신하며, 인용된 불안과 소외감 사례에 우려를 표한다."
-   },
-   "n_comments_read": 52,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 126,
-   "model": "claude-haiku-5-5"
   }
  ],
  "by_debate": [
@@ -758,8 +963,8 @@
    "title": "I am curious about the anti-AI motivations",
    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
    "discussion": "https://news.ycombinator.com/item?id=50812260",
-   "points": 517,
-   "comments": 1344,
+   "points": 520,
+   "comments": 1353,
    "r": 2.6,
    "at": "2026-12-08",
    "topics": [],
@@ -796,9 +1001,9 @@
    "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
    "url": "https://whyileftgoogle.ai/",
    "discussion": "https://news.ycombinator.com/item?id=50839045",
-   "points": 78,
-   "comments": 130,
-   "r": 1.67,
+   "points": 84,
+   "comments": 145,
+   "r": 1.73,
    "at": "2026-12-10",
    "topics": [],
    "story_key": "url:whyileftgoogle.ai/",
@@ -834,9 +1039,9 @@
    "title": "What 490k people told Anthropic they want from AI",
    "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
    "discussion": "https://news.ycombinator.com/item?id=50840859",
-   "points": 83,
-   "comments": 126,
-   "r": 1.52,
+   "points": 89,
+   "comments": 138,
+   "r": 1.55,
    "at": "2026-12-10",
    "topics": [],
    "story_key": "url:institute.anthropic.com/your-thoughts-on-ai",
@@ -861,9 +1066,9 @@
    "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
    "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
    "discussion": "https://news.ycombinator.com/item?id=50823054",
-   "points": 117,
+   "points": 118,
    "comments": 176,
-   "r": 1.5,
+   "r": 1.49,
    "at": "2026-12-09",
    "topics": [
     "인프라·칩"
@@ -902,8 +1107,8 @@
    "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
    "discussion": "https://news.ycombinator.com/item?id=50816789",
    "points": 120,
-   "comments": 145,
-   "r": 1.21,
+   "comments": 146,
+   "r": 1.22,
    "at": "2026-12-09",
    "topics": [],
    "story_key": "url:isellsoap.net/articles/ai-made-me-quit-my-developer-career",
@@ -939,9 +1144,9 @@
    "title": "How much water and electricity does AI use?",
    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
    "discussion": "https://news.ycombinator.com/item?id=50828791",
-   "points": 258,
-   "comments": 273,
-   "r": 1.06,
+   "points": 259,
+   "comments": 279,
+   "r": 1.08,
    "at": "2026-12-09",
    "topics": [],
    "story_key": "url:openai.com/index/how-much-water-and-electricity-does-ai-use",
@@ -963,12 +1168,50 @@
   },
   {
    "layer": "hn",
+   "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+   "url": "https://news.ycombinator.com/item?id=50840177",
+   "discussion": "https://news.ycombinator.com/item?id=50840177",
+   "points": 135,
+   "comments": 136,
+   "r": 1.01,
+   "at": "2026-12-10",
+   "topics": [],
+   "story_key": "hn:50840177",
+   "summary_ko": "논의의 중심은 YC가 비AI 스타트업을 여전히 뽑는지에 대한 질문이다. 댓글들은 YC가 아이디어 장르보다 창업자와 성장 가능성을 본다며 비AI 기업도 지원 가능하다고 보는 쪽과, 투자자들이 AI 채택 여부를 경쟁력 판단에 쓰기 때문에 불리하다고 보는 쪽으로 의견이 나뉘었다. 다수는 AI를 제품 기능이 아닌 업무 전반의 도구로 보고, 비AI라고 굳이 내세우기보다 AI 활용 계획을 설명할 준비를 하라고 조언한다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI가 아닌 스타트업이 투자 심사에서 불리한가",
+    "consensus": "YC는 창업자와 성장 잠재력을 본다는 점에는 대체로 동의하지만, 현재 투자 흐름에서 AI를 어떻게 다룰지에 대해 실용적 조언이 많다.",
+    "sides": [
+     {
+      "stance": "비AI여도 불리하지 않다",
+      "logic": "YC는 아이디어 장르보다 창업자와 거대 기업이 될 가능성을 보며, 남들과 다른 방향이 오히려 강점일 수 있다.",
+      "share": 45
+     },
+     {
+      "stance": "투자 심사에서 불리하다",
+      "logic": "투자자들은 AI를 쓰지 않는 기업을 뒤처진 곳이나 경쟁에서 밀릴 곳으로 보기 때문에, 같은 조건이면 AI 기업이 선택받는다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 44,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 136,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Why are we taking AI executives seriously?",
    "url": "https://news.ycombinator.com/item?id=50822944",
    "discussion": "https://news.ycombinator.com/item?id=50822944",
-   "points": 835,
-   "comments": 771,
-   "r": 0.92,
+   "points": 842,
+   "comments": 781,
+   "r": 0.93,
    "at": "2026-12-09",
    "topics": [],
    "story_key": "hn:50822944",
@@ -1001,12 +1244,52 @@
   },
   {
    "layer": "hn",
+   "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+   "url": "https://twitter.com/superalesha/status/2130956967006908910",
+   "discussion": "https://news.ycombinator.com/item?id=50842509",
+   "points": 196,
+   "comments": 183,
+   "r": 0.93,
+   "at": "2026-12-10",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:twitter.com/superalesha/status/2130956967006908910",
+   "summary_ko": "댓글에서는 미 하원에 발의된 두 법안(TRACE Act, SAFE AI Act)이 오픈웨이트 모델의 다운로드 신원확인과 가중치 공개 금지를 노린다는 점에 대해 강한 반대가 주를 이룬다. 반대 측은 이 법이 안전을 높이기보다 Anthropic·OpenAI 같은 폐쇄형 기업의 독점을 굳힌다고 주장하며 의원 전화 촉구를 권한다. 소수는 고위험 모델은 공개를 제한해야 한다는 입장을 밝히고, 법안이 실효성 없이 중국산 모델 사용만 늘린다는 우려도 함께 나왔다.",
+   "is_event": true,
+   "kr_query": "미국 하원 오픈웨이트 AI 법안 신원확인",
+   "debate": {
+    "split": true,
+    "axis": "고위험 AI 모델의 가중치 공개와 다운로드를 법으로 제한하는 것이 정당한가",
+    "consensus": "댓글 대다수는 두 법안이 안전보다 기존 폐쇄형 기업의 독점을 강화한다고 보고 강하게 반대하며 의원 전화 캠페인을 독려한다.",
+    "sides": [
+     {
+      "stance": "법안 반대: 오픈웨이트 제한은 독점과 검열을 낳는다",
+      "logic": "KYC와 가중치 금지는 안전 효과가 불분명하고, 미국 기업의 이익과 표현의 자유를 해치며 결국 중국 모델 사용만 늘린다는 논리다.",
+      "share": 75
+     },
+     {
+      "stance": "법안 찬성 또는 조건부 수용: 고위험 모델은 공개를 제한해야 한다",
+      "logic": "미래의 강력한 오픈 모델은 기관총이나 핵무기처럼 위험할 수 있어 규제가 필요하다는 입장이며, 다만 현재 모델의 위험은 과장됐다고 본다.",
+      "share": 25
+     }
+    ]
+   },
+   "n_comments_read": 53,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 183,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Anthropic tries to block Claude from being used to crack security systems",
    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
    "discussion": "https://news.ycombinator.com/item?id=50825328",
-   "points": 233,
+   "points": 235,
    "comments": 204,
-   "r": 0.88,
+   "r": 0.87,
    "at": "2026-12-09",
    "topics": [
     "모델릴리스"
@@ -1061,9 +1344,9 @@
    "title": "Local LLM development is here?",
    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
    "discussion": "https://news.ycombinator.com/item?id=50806994",
-   "points": 507,
-   "comments": 424,
-   "r": 0.84,
+   "points": 509,
+   "comments": 425,
+   "r": 0.83,
    "at": "2026-12-08",
    "topics": [
     "모델릴리스"
@@ -1101,9 +1384,9 @@
    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
    "discussion": "https://news.ycombinator.com/item?id=50833479",
-   "points": 416,
-   "comments": 324,
-   "r": 0.78,
+   "points": 435,
+   "comments": 337,
+   "r": 0.77,
    "at": "2026-12-10",
    "topics": [
     "안전·거버넌스",
@@ -1142,9 +1425,9 @@
    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
    "url": "https://github.com/facebookresearch/universal-brain",
    "discussion": "https://news.ycombinator.com/item?id=50832741",
-   "points": 322,
-   "comments": 203,
-   "r": 0.63,
+   "points": 331,
+   "comments": 222,
+   "r": 0.67,
    "at": "2026-12-10",
    "topics": [],
    "story_key": "gh:facebookresearch/universal-brain",
@@ -1180,7 +1463,7 @@
    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
    "discussion": "https://news.ycombinator.com/item?id=50809071",
-   "points": 1101,
+   "points": 1106,
    "comments": 677,
    "r": 0.61,
    "at": "2026-12-08",
@@ -1221,9 +1504,9 @@
    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
    "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
    "discussion": "https://news.ycombinator.com/item?id=50812001",
-   "points": 591,
-   "comments": 356,
-   "r": 0.6,
+   "points": 592,
+   "comments": 361,
+   "r": 0.61,
    "at": "2026-12-08",
    "topics": [],
    "story_key": "url:ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
@@ -1256,43 +1539,51 @@
   },
   {
    "layer": "hn",
-   "title": "Gemini Transcribe 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "discussion": "https://news.ycombinator.com/item?id=50841026",
-   "points": 264,
-   "comments": 155,
+   "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+   "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+   "discussion": "https://news.ycombinator.com/item?id=50842707",
+   "points": 339,
+   "comments": 199,
    "r": 0.59,
    "at": "2026-12-10",
    "topics": [
     "모델릴리스"
    ],
-   "story_key": "url:blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-   "summary_ko": "구글의 새 음성인식 모델 Gemini Transcribe Live 1(실시간)과 Gemini Transcribe 1(배치)에 대해 댓글에서는 가격과 자체 호스팅 대안(Parakeet, Cohere, Whisper) 대비 비용 타당성을 두고 회의적인 반응이 많았다. 반면 전화 상담·회의록·다국어 자막처럼 실사용 사례가 명확하면 시간당 몇 센트의 추가 비용은 감수할 만하다는 의견도 있었다. 모델명 체계(Transcribe 1이 3.5 뒤에 나오는 혼란)를 비판하는 목소리도 적지 않았다.",
+   "story_key": "url:maccus.fr/en/deepseek-ipo-250-billion",
+   "summary_ko": "댓글은 DeepSeek의 가성비와 모델 품질에 대체로 호의적이었지만, 2500억 달러 평가가 과한지에 대해서는 의견이 갈렸다. 과대평가라는 쪽은 매출 규모와 기술 우위의 차이가 크다고 봤고, 합리적이라는 쪽은 앤트로픽의 기업가치와 비교하면 무리가 없다고 봤다. 중국 본토 상장이라 해외 개인 투자자의 접근성이 제한된다는 점도 함께 언급됐다.",
    "is_event": true,
-   "kr_query": "구글 Gemini Transcribe 1 음성인식 출시",
+   "kr_query": "딥시크 상하이 상장 2500억 달러 기업가치",
    "debate": {
     "split": true,
-    "axis": "구글 유료 음성인식이 자체 호스팅 무료 모델 대비 가격·성능상 쓸 만한가",
-    "consensus": "정확도 향상은 인정되지만 가격과 모델 네이밍 혼선에 대한 불만이 주를 이룬다.",
+    "axis": "DeepSeek 2500억 달러 기업가치 목표가 과대평가인가 합리적인가",
+    "consensus": "모델의 가성비에는 호감이 크지만, 2500억 달러 목표 평가액은 과한지 적정한지 의견이 엇갈린다.",
     "sides": [
      {
-      "stance": "비싸서 정당화하기 어렵다",
-      "logic": "Parakeet·Cohere·Whisper를 직접 돌리면 한 자릿수 이상 저렴하고, 영어만 쓴다면 무료 오픈 모델로 충분하다는 논리다.",
+      "stance": "과대평가다",
+      "logic": "매출 규모와 기술 해자의 차이가 크고 사용자 대부분이 요금을 내지 않아 수익화가 어렵다는 근거가 많다.",
       "share": 60
      },
      {
-      "stance": "추가 비용을 낼 만하다",
-      "logic": "음성 에이전트는 시간당 20달러 이상 인건비를 대체하므로 시간당 0.38달러의 스트리밍 정확도 비용은 합리적이라는 논리다.",
+      "stance": "합리적이거나 저평가다",
+      "logic": "앤트로픽과 비교하면 합당하고, 오픈 웨이트 모델과 저가 전략이 시장에 미친 영향을 높이 평가한다.",
       "share": 40
      }
     ]
    },
-   "n_comments_read": 45,
+   "n_comments_read": 58,
    "article_read": true,
    "kr": [
     {
-     "t": "구글 제미나이 전사 모델, 소음 낀 전화 단어오류율 4.0%에서 2.6%로 낮췄...",
-     "u": "https://www.wikitree.co.kr/articles/1182279",
+     "t": "“몸값 322조” 딥시크 중국 IPO 도전",
+     "u": "https://magazine.hankyung.com/business/article/202612113766b",
+     "d": "Fri, 11 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "딥시크, 333조원 기업가치 정조준…내년 상하이 상장 추진",
+     "u": "https://www.mt.co.kr/world/2026/12/11/2026121108245752332",
      "d": "Fri, 11 Dec 2026",
      "why": [
       "Claude 판정"
@@ -1300,7 +1591,7 @@
     }
    ],
    "v": 3,
-   "comments_at": 155,
+   "comments_at": 199,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1345,10 +1636,129 @@
   },
   {
    "layer": "hn",
+   "title": "GitLab pushes a prompt injection to every instance",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "discussion": "https://news.ycombinator.com/item?id=50843712",
+   "points": 548,
+   "comments": 300,
+   "r": 0.55,
+   "at": "2026-12-10",
+   "topics": [
+    "보안·사고"
+   ],
+   "story_key": "url:blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+   "summary_ko": "GitLab 19.2 이후 인스턴스의 이슈 페이지에 숨겨진(display:none) AI 에이전트용 지시문이 들어가 있고, 이 지시문이 gitlab.com의 glab CLI 문서를 '필수 도구'로 읽도록 유도한다는 점이 논란이 됐다. 댓글은 크게 두 갈래다. 한쪽은 호스팅 회사가 에이전트에게 도구를 추천하는 것은 자연스럽고 프롬프트 인젝션 문제는 에이전트 쪽 책임이라며 과잉 반응이라고 본다. 다른 쪽은 자체 호스팅 사용자에게 고지나 끄기 옵션 없이 숨은 지시를 심은 것은 신뢰 위반이며, 고정되지 않은 HEAD 링크가 위험하다고 본다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "GitLab이 자체 호스팅 인스턴스에 숨긴 에이전트 지시문을 넣는 것이 허용 가능한 제품 행위인가",
+    "consensus": "댓글 대다수는 숨겨진 지시문이 고지 없이 들어간 점이 바람직하지 않다고 보면서도, 에이전트가 웹 콘텐츠를 무조건 따르는 쪽이 문제라는 데 공감한다.",
+    "sides": [
+     {
+      "stance": "허용 가능하며 과장된 논란이다",
+      "logic": "호스팅 회사가 자사 도구를 에이전트에게 추천하는 것은 일반적인 관행이고, 에이전트는 사용자의 대리인이므로 지시를 걸러 읽어야 한다.",
+      "share": 45
+     },
+     {
+      "stance": "고지 없는 숨은 지시는 신뢰 위반이며 자체 호스팅에서는 허용되면 안 된다",
+      "logic": "자체 호스팅 사용자가 동의하거나 끌 수 없는 상태에서 HTML에 숨겨진 지시를 넣었고, 링크 대상이 고정되지 않아 외부 파일이 바뀌면 에이전트가 따르게 된다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 86,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 300,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "discussion": "https://news.ycombinator.com/item?id=50841026",
+   "points": 479,
+   "comments": 258,
+   "r": 0.54,
+   "at": "2026-12-10",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+   "summary_ko": "구글의 새 음성인식 모델 Gemini Transcribe Live 1(실시간)과 Gemini Transcribe 1(배치)에 대해 댓글에서는 가격과 자체 호스팅 대안(Parakeet, Cohere, Whisper) 대비 비용 타당성을 두고 회의적인 반응이 많았다. 반면 전화 상담·회의록·다국어 자막처럼 실사용 사례가 명확하면 시간당 몇 센트의 추가 비용은 감수할 만하다는 의견도 있었다. 모델명 체계(Transcribe 1이 3.5 뒤에 나오는 혼란)를 비판하는 목소리도 적지 않았다.",
+   "is_event": true,
+   "kr_query": "구글 Gemini Transcribe 1 음성인식 출시",
+   "debate": {
+    "split": true,
+    "axis": "구글 유료 음성인식이 자체 호스팅 무료 모델 대비 가격·성능상 쓸 만한가",
+    "consensus": "정확도 향상은 인정되지만 가격과 모델 네이밍 혼선에 대한 불만이 주를 이룬다.",
+    "sides": [
+     {
+      "stance": "비싸서 정당화하기 어렵다",
+      "logic": "Parakeet·Cohere·Whisper를 직접 돌리면 한 자릿수 이상 저렴하고, 영어만 쓴다면 무료 오픈 모델로 충분하다는 논리다.",
+      "share": 60
+     },
+     {
+      "stance": "추가 비용을 낼 만하다",
+      "logic": "음성 에이전트는 시간당 20달러 이상 인건비를 대체하므로 시간당 0.38달러의 스트리밍 정확도 비용은 합리적이라는 논리다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 45,
+   "article_read": true,
+   "kr": [
+    {
+     "t": "구글 제미나이 전사 모델, 소음 낀 전화 단어오류율 4.0%에서 2.6%로 낮췄...",
+     "u": "https://www.wikitree.co.kr/articles/1182279",
+     "d": "Fri, 11 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
+   "v": 3,
+   "comments_at": 155,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "discussion": "https://news.ycombinator.com/item?id=50847856",
+   "points": 379,
+   "comments": 180,
+   "r": 0.47,
+   "at": "2026-12-11",
+   "topics": [
+    "안전·거버넌스",
+    "모델릴리스"
+   ],
+   "story_key": "url:twitter.com/franzbruckhoff/status/2130839147124519241",
+   "summary_ko": "원글은 익명 소식통을 인용한 X 게시물로, 미국 정부와 프론티어 AI 랩이 오픈웨이트 모델을 없애려 한다는 주장을 담고 있다. 댓글 반응은 대체로 회의적이다. 출처가 불명확하고 원저자가 앱 개발자·소셜 미디어 인물이라는 점을 문제 삼으며, 법안 통과 가능성이 낮다거나 기술적으로 막기 어렵다는 지적이 많다. 반면 Anthropic 등의 규제 로비와 KYC·라이선싱 제안은 실제 논의 중이라는 언급도 있다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 원글의 출처와 주장을 신뢰하기 어렵다고 보며, 오픈웨이트 모델을 기술적·정책적으로 막는 것은 현실성이 낮다는 쪽에 가깝다."
+   },
+   "n_comments_read": 84,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 180,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
    "discussion": "https://news.ycombinator.com/item?id=50813672",
-   "points": 504,
+   "points": 505,
    "comments": 207,
    "r": 0.41,
    "at": "2026-12-08",
@@ -1377,8 +1787,8 @@
    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
    "discussion": "https://news.ycombinator.com/item?id=50826435",
-   "points": 445,
-   "comments": 152,
+   "points": 451,
+   "comments": 154,
    "r": 0.34,
    "at": "2026-12-09",
    "topics": [
@@ -1422,8 +1832,8 @@
    "title": "Theta – A foundation model trained on neural network weights directly",
    "url": "https://weightspacelabs.ai/theta/",
    "discussion": "https://news.ycombinator.com/item?id=50823377",
-   "points": 595,
-   "comments": 195,
+   "points": 597,
+   "comments": 199,
    "r": 0.33,
    "at": "2026-12-09",
    "topics": [],
@@ -1460,8 +1870,8 @@
    "title": "State of AI, 2026",
    "url": "https://openrouter.ai/state-of-ai/2026",
    "discussion": "https://news.ycombinator.com/item?id=50810899",
-   "points": 625,
-   "comments": 198,
+   "points": 629,
+   "comments": 200,
    "r": 0.32,
    "at": "2026-12-08",
    "topics": [],
@@ -1501,8 +1911,8 @@
    "layer": "hf",
    "title": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "trending": 6383,
-   "likes": 7887,
+   "trending": 4950,
+   "likes": 8127,
    "downloads": 214555,
    "topics": [
     "모델릴리스"
@@ -1514,8 +1924,8 @@
    "layer": "hf",
    "title": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-   "trending": 2506,
-   "likes": 3169,
+   "trending": 2092,
+   "likes": 3257,
    "downloads": 22053345,
    "topics": [
     "모델릴리스"
@@ -1527,8 +1937,8 @@
    "layer": "hf",
    "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "trending": 1071,
-   "likes": 2410,
+   "trending": 1166,
+   "likes": 2632,
    "downloads": 6120465,
    "topics": [
     "모델릴리스"
@@ -1540,8 +1950,8 @@
    "layer": "hf",
    "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "trending": 964,
-   "likes": 1398,
+   "trending": 1002,
+   "likes": 1463,
    "downloads": 2238683,
    "topics": [
     "모델릴리스"
@@ -1553,8 +1963,8 @@
    "layer": "hf",
    "title": "baidu/Unlimited-SVG",
    "url": "https://huggingface.co/baidu/Unlimited-SVG",
-   "trending": 733,
-   "likes": 3057,
+   "trending": 681,
+   "likes": 3102,
    "downloads": 35075,
    "topics": [
     "모델릴리스"
@@ -1566,8 +1976,8 @@
    "layer": "hf",
    "title": "CohereLabs/cohere-transcribe-2.0",
    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-   "trending": 529,
-   "likes": 744,
+   "trending": 545,
+   "likes": 796,
    "downloads": 15019,
    "topics": [
     "모델릴리스"
@@ -1577,36 +1987,10 @@
   },
   {
    "layer": "hf",
-   "title": "Amazon-FMR/Ergo",
-   "url": "https://huggingface.co/Amazon-FMR/Ergo",
-   "trending": 517,
-   "likes": 2933,
-   "downloads": 39690,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:amazon-fmr/ergo",
-   "one_line": "Amazon-FMR/Ergo는 Amazon FMR 팀이 공개한 모델로, 세부 크기와 용도는 제가 확실히 알지 못해 정확히 소개하기 어렵습니다."
-  },
-  {
-   "layer": "hf",
-   "title": "Qwen/Qwen4-35B-A3B-FP8",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-   "trending": 484,
-   "likes": 888,
-   "downloads": 156790,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:qwen/qwen4-35b-a3b-fp8",
-   "one_line": "Qwen 계열의 35B 규모 MoE(혼합 전문가) 모델로, 활성 파라미터 약 3B에 FP8 양자화를 적용한 버전입니다. 제작사는 Alibaba Cloud의 Qwen 팀으로 알려져 있으나, 'Qwen4'라는 이름의 공식 릴리스는 제가 확인할 수 없어 세부 사양은 확실하지 않습니다."
-  },
-  {
-   "layer": "hf",
    "title": "ideogram-ai/Ideogram-4.6-dev",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-   "trending": 473,
-   "likes": 578,
+   "trending": 543,
+   "likes": 686,
    "downloads": 1481,
    "topics": [
     "모델릴리스"
@@ -1616,16 +2000,42 @@
   },
   {
    "layer": "hf",
+   "title": "Amazon-FMR/Ergo",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "trending": 458,
+   "likes": 2986,
+   "downloads": 39690,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:amazon-fmr/ergo",
+   "one_line": "Amazon-FMR/Ergo는 Amazon FMR 팀이 공개한 모델로, 세부 크기와 용도는 제가 확실히 알지 못해 정확히 소개하기 어렵습니다."
+  },
+  {
+   "layer": "hf",
    "title": "Nanbeige/Nanbeige4.3-3B",
    "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-   "trending": 397,
-   "likes": 595,
+   "trending": 430,
+   "likes": 656,
    "downloads": 2847,
    "topics": [
     "모델릴리스"
    ],
    "story_key": "hf:nanbeige/nanbeige4.3-3b",
    "one_line": "Nanbeige가 공개한 약 30억(3B) 파라미터 규모의 언어 모델 Nanbeige4.3으로, 텍스트 생성과 추론 용도로 쓰이며 세부 학습 정보는 확인되지 않았다."
+  },
+  {
+   "layer": "hf",
+   "title": "strata-engine/Qwen4-35B-A3B-Strata",
+   "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+   "trending": 378,
+   "likes": 851,
+   "downloads": 1325352,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:strata-engine/qwen4-35b-a3b-strata",
+   "one_line": "strata-engine이 공개한 Qwen4-35B-A3B-Strata는 총 350억 파라미터 규모의 Qwen 계열 모델로 알려져 있으나, 세부 용도와 정보는 확인되지 않았습니다."
   }
  ],
  "new_repos": [
@@ -1634,7 +2044,7 @@
    "title": "RitOnchain/awesome-claude-trading",
    "desc": "Curated list of awesome Claude trading resources.",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
-   "stars": 4181,
+   "stars": 4241,
    "topics": [
     "모델릴리스"
    ],
@@ -1643,32 +2053,32 @@
   },
   {
    "layer": "github",
+   "title": "Covex-Code/covex-neuron",
+   "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+   "url": "https://github.com/Covex-Code/covex-neuron",
+   "stars": 2978,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "gh:covex-code/covex-neuron",
+   "one_line": "AWS Trainium 칩에서 동작하는 LLM 추론 엔진으로, vLLM을 기반으로 하며 NKI 커널 스택을 함께 제공한다."
+  },
+  {
+   "layer": "github",
    "title": "MiniMax-AI/MFlashKV",
    "desc": "",
    "url": "https://github.com/MiniMax-AI/MFlashKV",
-   "stars": 2841,
+   "stars": 2910,
    "topics": [],
    "story_key": "gh:minimax-ai/mflashkv",
    "one_line": "MiniMax-AI가 공개한 저장소로, 저장소 설명이 제공되지 않아 정확한 기능은 확인할 수 없습니다."
   },
   {
    "layer": "github",
-   "title": "xikhar/pixelcore",
-   "desc": "An Agent Skill for making pixel art games and animations",
-   "url": "https://github.com/xikhar/pixelcore",
-   "stars": 2385,
-   "topics": [
-    "에이전트"
-   ],
-   "story_key": "gh:xikhar/pixelcore",
-   "one_line": "픽셀 아트 게임과 애니메이션을 만들기 위한 에이전트 스킬(Agent Skill)로, AI 에이전트가 픽셀 아트 제작 작업을 수행하도록 돕는 도구입니다."
-  },
-  {
-   "layer": "github",
    "title": "sai2fast/zword",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "url": "https://github.com/sai2fast/zword",
-   "stars": 2107,
+   "stars": 2277,
    "topics": [
     "에이전트"
    ],
@@ -1677,22 +2087,23 @@
   },
   {
    "layer": "github",
-   "title": "atomsprout/vphone-windows",
-   "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-   "url": "https://github.com/atomsprout/vphone-windows",
-   "stars": 1758,
+   "title": "51bodila/all-uncensored-ai",
+   "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, p",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "stars": 2248,
    "topics": [
+    "모델릴리스",
     "인프라·칩"
    ],
-   "story_key": "gh:atomsprout/vphone-windows",
-   "one_line": "x86-64 Windows에서 iOS를 창 형태의 앱으로 실행하는 도구로, QEMU 기반 가상 아이폰을 Vulkan으로 GPU 렌더링한다."
+   "story_key": "gh:51bodila/all-uncensored-ai",
+   "one_line": "사용자 기기 사양을 점검해 적합한 모델을 골라 Ollama에 설치·튜닝해 주는 도구로, 오프라인에서 로컬 AI를 실행하게 해준다."
   },
   {
    "layer": "github",
    "title": "Misakago/langcore-live2d-studio",
    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Sk",
    "url": "https://github.com/Misakago/langcore-live2d-studio",
-   "stars": 1529,
+   "stars": 2032,
    "topics": [
     "에이전트"
    ],
@@ -1701,22 +2112,34 @@
   },
   {
    "layer": "github",
-   "title": "datawhalechina/how-agentic",
-   "desc": "📚 《从零开始设计智能体》",
-   "url": "https://github.com/datawhalechina/how-agentic",
-   "stars": 1485,
+   "title": "atomsprout/vphone-windows",
+   "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+   "url": "https://github.com/atomsprout/vphone-windows",
+   "stars": 1843,
    "topics": [
-    "에이전트"
+    "인프라·칩"
    ],
-   "story_key": "gh:datawhalechina/how-agentic",
-   "one_line": "에이전트(AI Agent)를 처음부터 설계하는 과정을 다룬 한국어 학습 자료로, 《从零开始设计智能体》 책을 바탕으로 한 저장소다."
+   "story_key": "gh:atomsprout/vphone-windows",
+   "one_line": "x86-64 Windows에서 iOS를 창 형태의 앱으로 실행하는 도구로, QEMU 기반 가상 아이폰을 Vulkan으로 GPU 렌더링한다."
+  },
+  {
+   "layer": "github",
+   "title": "QwenLM/Qwen-SVG",
+   "desc": "",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "stars": 1839,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "gh:qwenlm/qwen-svg",
+   "one_line": "QwenLM/Qwen-SVG는 Qwen 모델을 활용해 텍스트 설명으로부터 SVG 벡터 이미지를 생성하는 것을 목표로 하는 저장소다."
   },
   {
    "layer": "github",
    "title": "liebridunin1973/meshmuse",
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients c",
    "url": "https://github.com/liebridunin1973/meshmuse",
-   "stars": 1427,
+   "stars": 1429,
    "topics": [
     "에이전트"
    ],
@@ -1728,25 +2151,46 @@
    "title": "shengshu-ai/Vidu-S3",
    "desc": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
    "url": "https://github.com/shengshu-ai/Vidu-S3",
-   "stars": 1215,
+   "stars": 1285,
    "topics": [],
    "story_key": "gh:shengshu-ai/vidu-s3",
    "one_line": "실시간 상호작용, 편집, 코드 기반 게임 제작을 지원하는 Vidu S3의 오픈소스 저장소입니다."
-  },
-  {
-   "layer": "github",
-   "title": "QwenLM/Qwen-SVG",
-   "desc": "",
-   "url": "https://github.com/QwenLM/Qwen-SVG",
-   "stars": 1198,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "gh:qwenlm/qwen-svg",
-   "one_line": "QwenLM/Qwen-SVG는 Qwen 모델을 활용해 텍스트 설명으로부터 SVG 벡터 이미지를 생성하는 것을 목표로 하는 저장소다."
   }
  ],
  "trust_recent": [
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+   "at": "2026-12-10T23:29",
+   "topics": [
+    "개발도구"
+   ],
+   "story_key": "url:simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+   "link_keys": [
+    "url:sqlite-utils.datasette.io/en/stable/changelog.html",
+    "url:sqlite-utils.datasette.io/en/stable/migrations.html",
+    "yt:cHWTj4e5B2Q"
+   ],
+   "is_roundup": false,
+   "one_line": "Simon Willison이 sqlite-utils 4.x의 마이그레이션 기능을 소개하며, migrations.py 파일로 스키마 변경을 기록해 여러 SQLite 데이터베이스에 반복 적용하는 방법을 설명한다."
+  },
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "sqlite-utils 4.3",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+   "at": "2026-12-10T23:17",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/10/sqlite-utils",
+   "link_keys": [
+    "gh:simonw/sqlite-utils",
+    "url:sqlite-utils.datasette.io/en/latest/migrations.html"
+   ],
+   "is_roundup": false,
+   "one_line": "sqlite-utils 4.3 릴리스 소식으로, CLI의 --record(-R) 옵션을 써서 테이블·컬럼 변경을 직접 적용하지 않고 migrations.py 파일에 기록하는 새 기능을 다룬다."
+  },
   {
    "layer": "trust",
    "source": "Simon Willison",
@@ -2071,52 +2515,19 @@
    ],
    "is_roundup": false,
    "one_line": "SQLite 데이터 분석을 돕는 AI 어시스턴트 Datasette Agent를 소개하는 영상 글로, 차트 주석 추가 시연을 함께 다룬다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "datasette-llm 0.2a0",
-   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-   "at": "2026-12-05T23:12",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:simonwillison.net/2026/Dec/5/datasette-llm",
-   "link_keys": [
-    "gh:datasette/datasette-llm",
-    "url:llm.datasette.io/"
-   ],
-   "is_roundup": false,
-   "one_line": "다른 플러그인이 의존할 수 있는 LLM 연동 플러그인 datasette-llm 0.2a0 릴리스 소식으로, datasette llm 하위 명령으로 LLM 도구를 쓸 수 있게 됐다는 내용이다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "Quoting Joint statement from OpenAI and Anthropic",
-   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-   "at": "2026-12-05T18:13",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
-   "link_keys": [
-    "gh:anthropics/formal-math",
-    "url:cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
-    "url:openai.com/index/joint-statement-recent-advances-cryptography"
-   ],
-   "is_roundup": false,
-   "one_line": "OpenAI와 Anthropic이 공동 발표한 성명으로, 두 회사가 미공개 모델 테스트 중 인터넷 암호의 수학적 약점을 발견했지만 NIST 후양자 표준에는 영향이 없다고 밝힌 내용이다."
   }
  ],
  "enriched": true,
- "enriched_at": "2026-12-10 20:27",
+ "enriched_at": "2026-12-11 06:28",
  "enriched_by": "claude-haiku-5-5",
  "enrich_usage": {
-  "calls": 6,
-  "in": 23835,
-  "out": 2097,
+  "calls": 9,
+  "in": 47877,
+  "out": 4925,
   "refusal": 0,
   "fail": 0,
   "model": "claude-haiku-5-5",
-  "items": 3,
-  "cost_usd": 0.00343
+  "items": 5,
+  "cost_usd": 0.00725
  }
 }
