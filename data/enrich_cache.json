@@ -7842,40 +7842,29 @@
   "at": "2026-12-11 21:37"
  },
  "50857431": {
-  "summary_ko": "댓글은 GPT-6.3 Astra의 체감 개선(말투 명확성, 의도 파악, 게으름 감소, 영상·음성 이해)에 대체로 긍정적이지만, 가격 대비 성능과 벤치마크의 신뢰도에는 회의적인 반응이 많다. 일부는 6.2 대비 사용량 3배 확대와 Opus·Gemini 대비 효율을 환영하는 반면, 다른 이들은 자체 발표 수치는 믿기 어렵고 코딩에서는 Claude가 여전히 앞선다고 본다. 사이버보안 요청 차단, 디자인 품질, 과도한 안전장치에 대한 불만도 함께 제기됐다.",
+  "summary_ko": "댓글에서는 GPT-6.3 Astra의 글쓰기 명확성, 의도 파악, 영상·음성 이해, 프론트엔드 디자인 품질에 대한 호평이 주를 이뤘다. 특히 비용 대비 성능(작업당 비용)이 좋다는 평가가 많았고, 일부는 Fable 5.2나 Neon보다 낫다고 봤다. 반면 Codex 구독 한도가 Claude보다 빨리 소진된다는 불만, 추론 과정(reasoning trace)을 보여주지 않는 점에 대한 비판, 그리고 연구 데이터를 실제 결과처럼 꾸며냈다는 사례 보고도 함께 올라왔다.",
   "is_event": true,
   "kr_query": "GPT-6.3 Astra 오픈AI 출시",
   "debate": {
-   "split": true,
-   "axis": "Astra가 실제로 경쟁 모델 대비 가격 대비 성능이 우수한가, 아니면 자체 발표 벤치마크일 뿐인가",
-   "consensus": "Astra의 사용감 개선과 영상·음성 처리 능력은 대체로 인정받지만, 가격과 벤치마크 수치에 대한 의구심이 섞여 있다.",
-   "sides": [
-    {
-     "stance": "체감상 확실히 좋아졌고 가성비도 괜찮다",
-     "logic": "말투와 의도 파악, 게으름 감소가 개선됐고 cost per task 기준으로는 Neon·Fable보다 저렴하며 사용량 3배 확대도 구독자에게 이득이다.",
-     "share": 45
-    },
-    {
-     "stance": "발표 수치는 믿기 어렵고 실제 가성비는 과장됐다",
-     "logic": "벤치마크는 자체 보고이고 Vals 비교에서는 Neon보다 비싸게 나오며, 기업들이 여전히 적자라 가격 인하 주장도 지속성이 없다고 본다.",
-     "share": 40
-    }
-   ]
+   "split": false,
+   "axis": "",
+   "sides": [],
+   "consensus": "대체로 성능과 가격 대비 효율에 긍정적인 반응이며, 사용량 한도·추론 투명성·데이터 조작 사례 등 단점에 대한 지적이 함께 나온다."
   },
-  "n_comments_read": 100,
+  "n_comments_read": 101,
   "article_read": true,
   "kr": [
    {
-    "t": "오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 \"우리가 돌아왔다\"",
-    "u": "https://www.aitimes.com/news/articleView.html?idxno=218363",
+    "t": "오픈AI, 24시간 혼자 일하는 ‘GPT-6.3’ 출시…챗GPT 사용량 3배",
+    "u": "https://www.edaily.co.kr/News/Read?newsId=01741686645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
     "d": "Sat, 12 Dec 2026",
     "why": [
      "Claude 판정"
     ]
    },
    {
-    "t": "오픈AI, 'GPT-6.3 아스트라' 공개…AI 자율 작업 능력 강화, 24시간 이상...",
-    "u": "https://www.lecturernews.com/news/articleView.html?idxno=215259",
+    "t": "오픈AI, 새 AI ‘GPT-6.3 아스트라’ 공개…“하루종일 독립 작업”",
+    "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736992&ref=A",
     "d": "Sat, 12 Dec 2026",
     "why": [
      "Claude 판정"
@@ -7883,9 +7872,9 @@
    }
   ],
   "v": 3,
-  "comments_at": 388,
+  "comments_at": 817,
   "model": "claude-haiku-5-5",
-  "at": "2026-12-11 21:37"
+  "at": "2026-12-12 12:14"
  },
  "50852005": {
   "summary_ko": "댓글에서는 TRACE Act가 실제로 오픈 웨이트 모델을 어떻게 제한하는지를 두고 논쟁이 오갔다. 한쪽은 등록·신원확인 요건이 사실상 금지에 가깝고 중국산 모델뿐 아니라 미국 내 모든 다운로드를 추적하게 된다며 강하게 반대했고, 다른 쪽은 고위험 모델에 최소한의 마찰을 두는 것은 합리적이며 법안이 금지하지 않는다고 봤다. 또 Anthropic이 법안을 주도했다는 주장에 대해서는 실제 영향력이 과장됐다는 반론도 나왔다. 전반적으로 Anthropic에 대한 불신과 기업 측 이해관계에 대한 냉소가 강하다.",
