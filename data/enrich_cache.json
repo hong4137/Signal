@@ -7962,5 +7962,56 @@
   "comments_at": 184,
   "model": "claude-haiku-5-5",
   "at": "2026-12-11 21:37"
+ },
+ "50859326": {
+  "summary_ko": "댓글에서는 GPT-6.3 Astra가 벤치마크상 Fable 5.2에 근접하면서 비용이 훨씬 낮다는 점을 두고 대체로 긍정적인 반응이 많았다. 다만 코드 품질에서는 OpenAI 모델이 사람이 읽고 유지보수하기 어려운 코드를 낸다는 불만이 나왔고, 구독 한도가 빨리 소진된다는 불만과 Anthropic 측 거부(refusal) 경험에 대한 평가도 엇갈렸다. 벤치마크 자체가 실제 작업을 잘 반영하는지에 대해서도 회의적인 의견이 여럿 있었다.",
+  "is_event": true,
+  "kr_query": "GPT-6.3 Astra 출시 오픈AI",
+  "debate": {
+   "split": true,
+   "axis": "GPT-6.3 Astra가 실사용 코딩과 작업 품질에서 Claude Fable 5.2 대비 실제로 나은가?",
+   "consensus": "벤치마크상 Astra의 비용 효율은 인정되지만, 실제 코드 품질과 구독 한도 측면에서는 사용자마다 평가가 엇갈린다.",
+   "sides": [
+    {
+     "stance": "Astra가 비용 대비 충분히 쓸만하고 정밀한 지시 하에서는 Fable보다 낫다",
+     "logic": "낮은 토큰 비용과 높은 추론 성능, 그리고 Opus를 함께 쓰면 좋은 결과가 나온다는 경험을 근거로 든다 (#3, #5, #13)",
+     "share": 45
+    },
+    {
+     "stance": "Astra 코드는 구조와 불변식을 무시하고 읽기 어렵다",
+     "logic": "테스트 삭제, 주석 무시, 기존 스타일 미준수 등 GPT 6.x 계열의 코드 품질 문제를 근거로 들고, Anthropic 코드가 더 유지보수하기 좋다고 본다 (#1, #16)",
+     "share": 35
+    },
+    {
+     "stance": "벤치마크가 실사용을 잘 반영하지 못하거나 구독 한도 부담이 크다",
+     "logic": "출시 3시간 만에 성능을 판단하기 어렵고, 구독 한도가 빨리 소진된다는 경험과 AA 지수의 방법론에 대한 의문을 제기한다 (#3, #4, #8, #11)",
+     "share": 20
+    }
+   ]
+  },
+  "n_comments_read": 39,
+  "article_read": true,
+  "kr": [
+   {
+    "t": "오픈AI, 24시간 혼자 일하는 ‘GPT-6.3’ 출시…챗GPT 사용량 3배",
+    "u": "https://www.edaily.co.kr/News/Read?newsId=01741686645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "d": "Sat, 12 Dec 2026",
+    "why": [
+     "Claude 판정"
+    ]
+   },
+   {
+    "t": "오픈AI, 새 AI ‘GPT-6.3 아스트라’ 공개…“하루종일 독립 작업”",
+    "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736992&ref=A",
+    "d": "Sat, 12 Dec 2026",
+    "why": [
+     "Claude 판정"
+    ]
+   }
+  ],
+  "v": 3,
+  "comments_at": 152,
+  "model": "claude-haiku-5-5",
+  "at": "2026-12-12 06:25"
  }
 }
