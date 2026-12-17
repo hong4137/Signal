@@ -1,80 +1,24 @@
 {
- "generated_at": "2026-12-17T06:22:41+09:00",
- "raw_generated_at": "2026-12-17T04:29:04+09:00",
+ "generated_at": "2026-12-18T06:25:00+09:00",
+ "raw_generated_at": "2026-12-18T00:50:46+09:00",
  "window": {
-  "from": "2026-12-17",
-  "to": "2026-12-27"
+  "from": "2026-12-18",
+  "to": "2026-12-28"
  },
  "events": [
-  {
-   "date": "2026-12-17",
-   "time": "22:15",
-   "region": "EU",
-   "category": "통화정책",
-   "title": "유럽중앙은행(ECB) 통화정책 결정",
-   "importance": 5,
-   "why": "유로존 금리 방향. 25bp 인상 전망 우세",
-   "consensus": "0.25%p 인상 전망 우세(Morningstar)",
-   "previous": "예금금리 2.50%",
-   "source": "https://www.ecb.europa.eu",
-   "verified": true,
-   "note": "기자회견 22:45 KST(14:45 CET). 결정 전"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "22:30",
-   "region": "US",
-   "category": "경제지표",
-   "title": "미국 11월 주택착공",
-   "importance": 3,
-   "why": "주택 경기와 금리 민감도 확인",
-   "consensus": null,
-   "previous": null,
-   "source": "https://www.census.gov/construction/nrc/index.html",
-   "verified": true,
-   "note": "FRED 공표 일정 기준(미 동부 08:30)"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "22:30",
-   "region": "US",
-   "category": "경제지표",
-   "title": "미국 11월 수입물가",
-   "importance": 3,
-   "why": "수입 물가 흐름, 환율·교역조건 힌트",
-   "consensus": null,
-   "previous": null,
-   "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-   "verified": true,
-   "note": "BLS 12월 일정 기준. 시각은 BLS 관행(08:30 ET) 가정"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "22:30",
-   "region": "US",
-   "category": "경제지표",
-   "title": "미국 주간 신규 실업수당 청구",
-   "importance": 3,
-   "why": "고용 시장 체력, 주간 해고 동향",
-   "consensus": null,
-   "previous": null,
-   "source": "https://fred.stlouisfed.org/release?rid=180",
-   "verified": true,
-   "note": "관행 시각(미 동부 08:30)"
-  },
   {
    "date": "2026-12-18",
    "time": "06:30",
    "region": "US",
    "category": "실적",
-   "title": "마이크론 1분기 실적(회계연도 2027)",
+   "title": "마이크론 2027회계연도 1분기 실적",
    "importance": 4,
-   "why": "AI 메모리 수요 확인, 국내 반도체주에 직결",
-   "consensus": "EPS 예상 39.39달러·매출 638.5억달러(집계처별 차이)",
+   "why": "AI 메모리 수요 점검. 국내 개장 전에 나오는 실적",
+   "consensus": "사측 가이던스 매출 615억달러±15억",
    "previous": null,
-   "source": "https://investors.micron.com",
+   "source": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026",
    "verified": true,
-   "note": "회사 공지: 미 12/17 2:30 PM MT 통화, 장 마감 후 → KST 12/18 06:30"
+   "note": "미 12/17 장 마감 후 실적 콜(미 중부 14:30) 기준 한국 시각 12/18 06:30. 가이던스는 예상치가 아니라 회사 제시치"
   },
   {
    "date": "2026-12-18",
@@ -83,54 +27,40 @@
    "category": "통화정책",
    "title": "일본은행(BOJ) 금융정책 결정",
    "importance": 4,
-   "why": "일본 금리 방향과 엔화 흐름의 변수",
-   "consensus": "0.25%p 인상 전망 우세(시장)",
+   "why": "일본 금리 결정. 엔화·글로벌 금리 기대에 영향",
+   "consensus": null,
    "previous": null,
-   "source": "https://www.boj.or.jp",
+   "source": "https://investinglive.com/central-banks/the-central-bank-bonanza-rolls-on-with-boe-ecb-and-boj-up-next-this-week/",
    "verified": true,
-   "note": "발표 시각 미정. 날짜는 두 매체 일치(Admiral Markets·Babypips)"
+   "note": "날짜는 복수 매체 일치, 공식 일정표는 미확인. 발표 시각 미정이라 비움. 정책금리 수준은 매체마다 달라 싣지 않음"
   },
   {
    "date": "2026-12-19",
    "time": "00:00",
    "region": "US",
    "category": "경제지표",
-   "title": "미국 12월 미시간대 소비자심리(확정치)",
+   "title": "미국 미시간대 소비자심리 잠정치",
    "importance": 3,
-   "why": "연말 소비 심리와 물가 체감 확인",
+   "why": "미국 소비자 심리와 물가 기대의 첫 공개치",
    "consensus": null,
    "previous": null,
    "source": "https://fred.stlouisfed.org/release?rid=91",
    "verified": true,
-   "note": "미 12/18 10:00 ET 발표 기준"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "06:00",
-   "region": "US",
-   "category": "시장",
-   "title": "미국 쿼드러플 위칭(선물·옵션 동시 만기)",
-   "importance": 4,
-   "why": "지수 선물·옵션 동시 만기, 연말 수급 변동 큼",
-   "consensus": null,
-   "previous": null,
-   "source": "https://www.stocktitan.net/articles/quadruple-witching-december-2026",
-   "verified": true,
-   "note": "미 12/18(금) 장 마감 기준. 셋째 금요일 규칙과 일치"
+   "note": "미 12/18(금) 10:00 ET 발표를 한국 시각으로 옮김"
   },
   {
    "date": "2026-12-23",
    "time": "22:30",
    "region": "US",
    "category": "경제지표",
-   "title": "미국 11월 개인소득·지출(PCE 물가)",
+   "title": "미국 11월 개인소비지출(PCE) 물가",
    "importance": 5,
-   "why": "연준이 보는 핵심 물가 지표, 금리 경로의 기준",
+   "why": "연준이 가장 중시하는 물가 지표. 금리 기대 직결",
    "consensus": null,
    "previous": null,
-   "source": "https://www.bea.gov/news/schedule",
+   "source": "https://fred.stlouisfed.org/release?rid=54",
    "verified": true,
-   "note": "FRED 일정과 주간 보도 두 곳 같은 날(12/23)"
+   "note": "FRED 공표 일정 기준(미 12/23 08:30 ET). BEA 교차 확인은 못함"
   },
   {
    "date": "2026-12-23",
@@ -139,12 +69,26 @@
    "category": "경제지표",
    "title": "미국 3분기 GDP 3차 추정치",
    "importance": 4,
-   "why": "3분기 성장률 최종치, 연말 경기 흐름 확인",
+   "why": "미국 3분기 성장률 수정치. 경기 판단 재료",
    "consensus": null,
    "previous": null,
-   "source": "https://www.bea.gov/news/schedule",
+   "source": "https://www.bea.gov/index.php/news/schedule/next-year",
    "verified": true,
-   "note": "BEA 일정 12/23 08:30 ET. 직전치는 이번 검색에서 확인 못 함"
+   "note": "BEA 일정 페이지 기준 12/23 08:30 ET. 같은 페이지에 웹사이트 갱신 중단 안내 문구가 있어 발표 전 재확인 필요"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "22:30",
+   "region": "US",
+   "category": "경제지표",
+   "title": "미국 11월 신규 주택착공",
+   "importance": 3,
+   "why": "주택 경기 선행 지표. 금리 민감도 확인용",
+   "consensus": null,
+   "previous": null,
+   "source": "https://fred.stlouisfed.org/release?rid=27",
+   "verified": true,
+   "note": null
   },
   {
    "date": "2026-12-24",
@@ -153,36 +97,26 @@
    "category": "경제지표",
    "title": "미국 주간 신규 실업수당 청구",
    "importance": 3,
-   "why": "고용 시장 체력, 주간 해고 동향",
+   "why": "주간 고용 흐름. 연말 노동시장 점검용",
    "consensus": null,
    "previous": null,
    "source": "https://fred.stlouisfed.org/release?rid=180",
    "verified": true,
-   "note": "관행 시각(미 동부 08:30)"
-  },
-  {
-   "date": "2026-12-25",
-   "time": null,
-   "region": "US",
-   "category": "시장",
-   "title": "미국 증시 크리스마스 휴장",
-   "importance": 3,
-   "why": "미국 증시 휴장, 연말 거래 공백",
-   "consensus": null,
-   "previous": null,
-   "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-   "verified": true,
-   "note": "12/25 크리스마스 휴장(BLS 일정 표기)"
+   "note": null
   }
  ],
  "notes": [
-  "미확정으로 뺌: 관세청 12월 1~20일 수출입 잠정치(규칙 후보 12/21) — 2026 발표일 근거 없음. 1~10일 잠정치는 12/11 발표 확인. 발표 1~2일 전 재검색",
-  "미확정으로 뺌: 영란은행(BOE) 12/17 통화정책 — 2차 캘린더 한 곳뿐이라 공식 일정 확인 전까지 뺌",
-  "미확정으로 뺌: 중국 11월 실물지표, 연준 연설(12월 주간 일정 못 찾음), OPEC+ 12월 말 회의, 관세·정부 셧다운 다음 시한, 한국 반도체·AI 정부 발표·국회 일정",
-  "확인 못 한 것: 한국 국내 주간 증시·경제 일정 검색 결과 거의 없음(연도 불일치 기사 다수) — 국내 일정 빈약",
-  "확인 못 한 것: 12/20~26 개발자 콘퍼런스·신제품 발표 행사 — 해당 기간 공지 없음. 한국은행 금통위 12월 정례회의 근거 없음(11/26이 올해 마지막 보도)",
-  "확인 못 한 것: 12/21 이후 중요도 4·5 공백 — 확정은 12/23 PCE·GDP뿐. 12/24 미국 조기 마감 여부 미확인",
-  "원자료 제외: FRED 주택착공 12/23 항목(12/17과 중복 의심). 어제 원고 범위 밖(12/16 소매판매·산업생산·11월 고용동향)"
+  "원자료 신선도 OK (generated_at 2026-12-18 00:50 KST, 5.5시간 전). 원자료 filings 0건. news 261건 중 범위 안 확정 일정은 마이크론·BOJ 두 건뿐이었음",
+  "미확정으로 뺌: 관세청 12월 1~20일 수출입 잠정치(12/21 예정) — 2026년 발표일 근거를 검색으로 못 찾음. 발표 1~2일 전 재검색 필요",
+  "미확정으로 뺌: 쿼드러플 위칭·S&P 리밸런싱(12/18) — 매체 1곳(explainer)만 확인. 공식 근거 확인 전까지 보류",
+  "미확정으로 뺌: 중국 LPR(12/21) — 20일이 일요일이라는 규칙 추정만 있고 발표 확인 없음",
+  "미확정으로 뺌: 정부 2차 공공기관 이전 계획 발표(12/23) — 원자료 뉴스 1건 외 날짜 근거 없음",
+  "미확정으로 뺌: 다비오 코스닥 상장(12/18) — 뉴스투데이 한 곳뿐. 중요도도 낮아 보류",
+  "미확정으로 뺌: 미국 신규주택판매(12/23) — 민간 캘린더 한 곳만 확인. Census 공식 일정 미확인",
+  "원자료 FRED 'GDP' 행(rid=263)은 발표명이 'Debt to GDP'로 적혀 있어 날짜로 쓰지 않음. BEA 일정으로 12/23 3차 추정치를 확인",
+  "12~30건 최소치에 미달: 공식 출처나 두 곳 이상 확인으로 확정된 일정이 7건뿐. 빈 칸을 채우려 추정 일정은 넣지 않음",
+  "크리스마스(12/25) 국내·미국 휴장 여부는 검색으로 확인 못함 — 싣지 않음",
+  "검색 33회 (계획 20회 + 3~4단계 확인 13회)"
  ],
- "searches": 27
+ "searches": 33
 }
