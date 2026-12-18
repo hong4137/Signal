@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T00:50:46+09:00",
+ "generated_at": "2026-12-19T00:15:46+09:00",
  "window": {
-  "from": "2026-12-18",
-  "to": "2026-12-30"
+  "from": "2026-12-19",
+  "to": "2026-12-31"
  },
  "sources": {
   "FRED": {
@@ -19,22 +19,22 @@
   },
   "네이버뉴스": {
    "ok": true,
-   "count": 261,
+   "count": 242,
    "per_query": {
-    "nv-nextweek": 12,
-    "nv-thisweek": 17,
+    "nv-nextweek": 8,
+    "nv-thisweek": 18,
     "nv-weekly": 0,
     "nv-ir": 30,
-    "nv-bok": 2,
+    "nv-bok": 1,
     "nv-stats": 2,
-    "nv-export": 30,
+    "nv-export": 9,
     "nv-policy": 30,
-    "nv-ipo": 28,
+    "nv-ipo": 29,
     "nv-us": 30,
-    "nv-fomc": 26,
+    "nv-fomc": 29,
     "nv-event": 11,
-    "nv-devconf": 15,
-    "nv-keynote": 10,
+    "nv-devconf": 19,
+    "nv-keynote": 8,
     "nv-unpacked": 18
    }
   },
@@ -62,17 +62,6 @@
   }
  ],
  "events": [
-  {
-   "src": "FRED",
-   "kind": "event",
-   "date": "2026-12-19",
-   "time": "00:00",
-   "region": "US",
-   "title": "미국 미시간대 소비자심리",
-   "importance": 3,
-   "detail": "Surveys of Consumers (미 동부 2026-12-18 10:00 관행 시각)",
-   "url": "https://fred.stlouisfed.org/release?rid=91"
-  },
   {
    "src": "FRED",
    "kind": "event",
@@ -115,6 +104,17 @@
    "title": "미국 주간 신규 실업수당 청구",
    "importance": 3,
    "detail": "Unemployment Insurance Weekly Claims Report (미 동부 2026-12-24 08:30 관행 시각)",
+   "url": "https://fred.stlouisfed.org/release?rid=180"
+  },
+  {
+   "src": "FRED",
+   "kind": "event",
+   "date": "2026-12-31",
+   "time": "22:30",
+   "region": "US",
+   "title": "미국 주간 신규 실업수당 청구",
+   "importance": 3,
+   "detail": "Unemployment Insurance Weekly Claims Report (미 동부 2026-12-31 08:30 관행 시각)",
    "url": "https://fred.stlouisfed.org/release?rid=180"
   }
  ],
@@ -211,46 +211,13 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-nextweek",
+   "query_id": "nv-thisweek",
    "date": null,
-   "published": "2026-12-11 16:19",
+   "published": "2026-12-18 20:30",
    "region": "KR",
-   "title": "\"이대로 연말까지 버텨야 하나\"…코스피 5% 급락, 다음 주가 고비",
-   "detail": "간밤 뉴욕 증시에 이어 국내 증시로 AI 관련 종목 매도세가 확산하며 지수를 끌어내렸다. 10일(현지시간)... 다음 주에는 AI 투자와 금리 방향을 가늠할 일정이 이어진다. 14일(현지시간) 오라클이 회계연도 2분기(9...",
-   "url": "https://www.mt.co.kr/stock/2026/12/11/2026121116074878068"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-nextweek",
-   "date": null,
-   "published": "2026-12-11 13:26",
-   "region": "KR",
-   "title": "“다음주 국내 증시 반등 모색…외국인 수급 복귀가 관건”<유안타證>",
-   "detail": "[사진=챗GPT] [뉴스투데이=김선아 기자] 다음 주(12월14일~18일) 국내 증시가 주요 대외 이벤트를 소화하며... 오는 2028년부터 일정 요건에 해당하는 주가순자산비율(PBR) 0.8배 미만 상장주식의 상속·증여 평가방식이...",
-   "url": "https://www.news2day.co.kr/article/20261211500154"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-nextweek",
-   "date": null,
-   "published": "2026-12-11 09:14",
-   "region": "KR",
-   "title": "NH투자 \"다음주 코스피 5000~5900 전망, 대외 불확실성 완화에 반등 기대...",
-   "detail": "나정환 NH투자증권 연구원은 11일 \"다음 주 코스피는 미국의 주요 일정을 거치면서 불확실성이 점차... 10일(현지시각) 미국 증시도 연방준비제도(Fed)의 기준금리 0.25%포인트 인상과 내년 추가 긴축 가능성에도 장...",
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454239"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-nextweek",
-   "date": null,
-   "published": "2026-12-11 09:02",
-   "region": "KR",
-   "title": "“악재 선반영한 코스피, 반등 기회 모색…반도체·로봇 주목”<NH투자證...",
-   "detail": "있지만 다음 주 주요 이벤트를 거치면서 불확실성이 점차 해소될 전망”이라고 설명했다. 다음 주(14... 주요 일정으로 지목됐다. 한편 최근 국내 증시 조정 과정에서 외국인의 매도세는 반도체에 집중된 것으로...",
-   "url": "https://www.news2day.co.kr/article/20261211500018"
+   "title": "[주간 코스닥 외국인] 심텍·주성엔지니어링 담은 외국인…로보티즈는...",
+   "detail": "외국인 투자자들이 이번주 코스닥시장에서 반도체 장비·부품과 바이오 종목을 중심으로 매수에 나선 반면... 국내 증시에서는 AI 반도체 투자 확대와 글로벌 데이터센터 증설이 이어질 경우 반도체 기판·장비·검사...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515923"
   },
   {
    "src": "네이버뉴스",
@@ -444,6 +411,193 @@
    "kind": "news",
    "query_id": "nv-ir",
    "date": null,
+   "published": "2026-12-18 23:50",
+   "region": "KR",
+   "title": "제주창조경제혁신센터, 500억원 지역성장펀드 조성 기반에 스타트업 투...",
+   "detail": "투자교류회’를 개최했다. 제주창조경제혁신센터가 개최한 ‘2026 제주 스타트업 인베스터데이제주 성장... 지역성장펀드 조성 현황을 공유하는 1부 행사와 유망 스타트업의 기업설명회(IR), 투자상담을 진행하는 2부...",
+   "url": "https://www.venturesquare.net/1138588/"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 22:27",
+   "region": "KR",
+   "title": "부산진해경제자유구역청, 외투기업 고충 해결·재투자 촉진 '맞손'",
+   "detail": "공동 투자유치 설명회와 기업 간담회를 통해 신규 투자 기회를 확보하는 데에도 힘을 모을 예정이다. 협약... 외국인투자기업협의회를 출범시키고 11월에는 '제1회 외투기업인의 날'을 개최하는 등 입주기업과의 소통...",
+   "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726153"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 19:40",
+   "region": "KR",
+   "title": "진주시, 창업기업·투자사 참여 'IR 인사이트 투어'…투자유치 역량 강...",
+   "detail": "K-기업가정신센터에서 지역 투자 기회 확대를 위한 'IR 인사이트 투어'를 개최, 관내 스타트업들의 투자유치... 아울러 지역 스타트업들이 국내 유수의 투자사들 앞에서 직접 기업 설명회(IR, Investor Relation)를 진행할 수...",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506298"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 18:36",
+   "region": "KR",
+   "title": "진주시, 창업기업·투자사 연결 ‘IR 인사이트 투어’ 개최",
+   "detail": "시는 지난 17일과 18일 이틀간 진주 창업지원센터와 K-기업가정신센터에서 'IR 인사이트 투어'를 개최했다고... 첫날에는 공개 모집과 심사를 통해 선정된 창업기업 10개 사가 투자사 관계자들을 대상으로 기업설명회(IR)를...",
+   "url": "https://view.asiae.co.kr/article/2026121818365511112"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 16:50",
+   "region": "KR",
+   "title": "벨이삭, '경기도 푸드테크 IR'서 AI 수출 자동화 플랫폼 발표",
+   "detail": "현장에서는 기업설명회(IR) 피칭을 비롯해 벤처캐피털(VC)과의 1대1 투자상담, 미디어 브리핑, 참여기업 제품... 진흥원은 올해 선정기업을 대상으로 지난 8월과 11월 네트워킹 데이를 개최하고, 10월 일본 도쿄 농식품...",
+   "url": "https://www.mt.co.kr/industry/2026/12/18/2026121813402488800"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 15:38",
+   "region": "KR",
+   "title": "부산진해경제자유구역청, 외국인투자기업 애로 해결 위해 옴부즈만과 협...",
+   "detail": "투자 정보 교류와 유망 프로젝트 발굴을 비롯해 공동 투자유치 설명회와 기업 간담회도 추진할 계획이다.... 앞서 지난 7월 외투기업협의회를 출범시킨 데 이어 11월에는 제1회 외투기업인의 날을 개최하는 등 입주기업과의...",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612180174"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 15:24",
+   "region": "KR",
+   "title": "[포스코그룹 역할추적]① 장인화의 트리플 코어… 이주태 투자·이희근...",
+   "detail": "장 회장은 지난 7월 기업설명회에서 산업자원·전략자원·에너지자원을 그룹의 3대 핵심사업으로 제시했다.... 포스코DX는 지난달 25일 AI 관련 해커톤을 개최했다. 임직원이 실제 업무에 적용할 수 있는 AI 기술과...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087547"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 14:11",
+   "region": "KR",
+   "title": "함안군, 청년사업 예산 삭감에 사업 조정 불가피…지속성장 위축 우려",
+   "detail": "18 함안군은 전날 작은영화관에서 '2026년 함안군 스타기업 성과발표회'를 개최했다고 18일 밝혔다. 이날... 창업가 기업설명회(IR)와 전문가 토크, 스타기업 3기 4개 사의 성과 발표가 이어졌다. 군 관계자는 \"청년 창업...",
+   "url": "https://www.newspim.com/news/view/20261218000819"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 11:19",
+   "region": "KR",
+   "title": "[진주소식]국토안전관리원, 어린이 안전체험 프로그램 등",
+   "detail": "◇진주시, 지역 스타트업 투자유치 지원 'IR 인사이트 투어' 개최 진주시는 지난 17~18일 이틀간... 10곳이 참여해 기업 설명회(IR)와 투자상담을 진행했으며, K-기업가정신센터 탐방을 통해 '기업가정신 수도 진주'를 알렸다.",
+   "url": "https://www.newsis.com/view/NISX20261218_0003914777"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 11:10",
+   "region": "KR",
+   "title": "샘표, 지주사 종료에 합병 일정 '연기'···박진선 대표 성장 전략 '변...",
+   "detail": "17일 개최할 예정이던 합병 승인 임시주주총회를 내년 1월 22일로 연기했다. 합병기일은 내년 2월1일에서... 샘표와 샘표식품은 이날 각각 온라인 기업설명회를 열고 주주들에게 합병 추진 배경과 주요 거래조건 등을...",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=270279"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 10:50",
+   "region": "KR",
+   "title": "선문대 등 6개 대학, ‘초광역 산학협력 공동사업’ 추진한다",
+   "detail": "성과공유회’를 개최했다. 이번 행사는 선문대·국립공주대·국립군산대·군장대·동국대·순천향대 등 6개... 중소벤처기업진흥공단의 기업지원사업 설명회를 진행했다. 산학협력 우수성과 패널 전시에서는 대학과 기업이...",
+   "url": "https://www.joongang.co.kr/article/25488765"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 08:44",
+   "region": "KR",
+   "title": "'83억 증액' 광양경자청, 내년 예산 587억 확정..조합회의 개최",
+   "detail": "주요 증액 사업으로는 국내 투자의향기업 및 기관 등을 대상으로 하는 투자설명회, 산단 중소기업 자동심장충격기(AED) 지원 등이 있으며 기간제 근로자 신규 채용 관련 인건비, 2027년 정책자문위원회 개최, 제조업...",
+   "url": "https://kpenews.com/View.aspx?No=4364552"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 08:34",
+   "region": "KR",
+   "title": "선문대, 6개 대학과 초광역 산학협력 성과 공유…공동사업 모색",
+   "detail": "성과공유회'를 개최했다고 밝혔다. 이번 행사는 선문대를 비롯해 국립공주대, 국립군산대, 군장대, 동국대... 중소벤처기업진흥공단의 기업지원사업 설명회를 진행했다. 산학협력 우수성과 패널 전시에서는 기술개발과...",
+   "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=457965"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 06:40",
+   "region": "KR",
+   "title": "토스뱅크, '카드 캐시백 달러로 모으기' 서비스 출시 外",
+   "detail": "하나금융, '2026 하나 ESG 더블임팩트 매칭펀드 데모데이' 개최 하나금융그룹(회장 함영주, 이하 하나금융)은... 투어 ▲투자기업 IR(투자설명회) ▲투자사와의 라운드 테이블 등을 통해 후속투자 유치 기회를 마련했다....",
+   "url": "https://www.rcast.co.kr/news/articleView.html?idxno=32359"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 02:00",
+   "region": "KR",
+   "title": "엑셈, 18일 오전 온라인 IR 열고 경영 현황 설명",
+   "detail": "엑셈의 기업설명회 개최 공시에 따르면 참석 대상은 국내 기관 투자자와 애널리스트 등이다. 회사는 주요 경영 현황을 설명하고 질의응답을 진행하며, 행사는 오전 11시까지 이어진다. ※ 이 기사는 정보 제공을...",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=424477"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 01:08",
+   "region": "KR",
+   "title": "비츠로넥스텍, 18일 기관투자자 대상 IR 개최",
+   "detail": "비츠로넥스텍(488900)이 오는 18일 오전 9시부터 11시까지 경기도 안산시 본사 회의실에서 국내 주요 기관투자자 등을 대상으로 기업설명회를 연다. 금융감독원 전자공시시스템(DART)에 따르면 회사 소개와 이미 공시된...",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=424457"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-18 00:52",
+   "region": "KR",
+   "title": "아이지넷, 18일 기관 대상 실적·신사업 IR",
+   "detail": "금융감독원 전자공시시스템에 17일 제출된 기업설명회 개최 공시에 따르면 행사는 서울 영등포구 국제금융로 10 Three IFC 메리츠증권 본점 등에서 오후 6시까지 진행된다. 진행 방식은 그룹미팅이다. 공시에 기재된...",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=424450"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
    "published": "2026-12-17 20:00",
    "region": "KR",
    "title": "하나금융, 'ESG 더블임팩트 매칭펀드 데모데이' 개최",
@@ -585,193 +739,6 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 16:12",
-   "region": "KR",
-   "title": "하나금융, ESG 혁신기업 63개사에 104.5억원 투자",
-   "detail": "데모데이를 개최했다. 이날 데모데이에 참가한 ESG 스타트업 11개사 대표 및 주요 관계자들이 기념촬영을... 투자기업 IR(투자설명회), 투자사와의 라운드 테이블 등을 통해 투자기업의 추가적인 자금조달 기회를...",
-   "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670250"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 16:10",
-   "region": "KR",
-   "title": "선문대 앵커사업단, 6개 대학과 초광역 산학협력 성과 공유",
-   "detail": "선문대학교 앵커사업단은 16일과 17일 소노벨 천안에서 '2026 초광역 지·산·학·연 협력 성과공유회'를 개최했... 중소벤처기업진흥공단의 기업지원사업 설명회를 진행했으며, 이를 통해 참여기업의 지원제도에 대한 이해를...",
-   "url": "http://www.dtnews24.com/news/articleView.html?idxno=818679"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 16:04",
-   "region": "KR",
-   "title": "광양경자청, ’27년 세입·세출 예산 587억 편성",
-   "detail": "주요 증액 사업으로는 국내 투자의향기업 및 기관 등을 대상으로 하는 투자설명회, 산단 중소기업 자동심장충격기(AED) 지원 등이 있다. 또한 기간제 근로자 신규 채용 관련 인건비, 2027년 정책자문위원회 개최...",
-   "url": "http://amenews.kr/news/view.php?idx=69184"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 16:01",
-   "region": "KR",
-   "title": "광양경자청, 내년 살림살이 규모 587억 원…전년 대비 83억 원↑",
-   "detail": "각종 투자유치설명회와 산단 중소기업 자동심장충격기(AED) 지원 등 사업에 예산이 늘어났고, 기간제 근로자 신규 채용 관련 인건비, 2027년 정책자문위원회 개최, 제조업 AI 전환교육 및 간담회, 찾아가는 GFEZ 하동...",
-   "url": "https://www.pressian.com/pages/articles/2026121715024803719?utm_source=naver&utm_medium=search"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 15:48",
-   "region": "KR",
-   "title": "DGIST, 지역 딥테크 기업 투자유치 지원 본격화",
-   "detail": "DGIST'를 개최했다고 밝혔다. 이번 행사에는 딥테크 창업기업 12개사와 팁스 운영사 12개사가 참여했다.... 행사는 기업설명회(IR)와 일대일 투자 상담으로 나눠 진행됐다. 기업들은 각각 7분간 비즈니스 모델과 핵심...",
-   "url": "https://www.koit.co.kr/news/articleView.html?idxno=210514"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 15:48",
-   "region": "KR",
-   "title": "하나금융, ESG 스타트업 11곳에 14억원 투자",
-   "detail": "데모데이'를 개최했다고 17일 밝혔다. 서울 마포구 SVC 서울에서 열린 이번 행사에서는 올해 투자 대상으로... 이날 행사에서는 투자기업의 기업설명회(IR)와 투자사 라운드테이블, 홍보부스 투어 등이 진행됐다....",
-   "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94462"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 15:38",
-   "region": "KR",
-   "title": "하나금융그룹, ESG 스타트업의 성장 지원을 위한 '2026 하나 ESG 더블임팩...",
-   "detail": "데모데이를 개최했다고 17일 밝혔다. 하나 ESG 더블임팩트 매칭펀드는 하나금융그룹의 기부금을 재원으로... 투어 ▲투자기업 IR(투자설명회) ▲투자사와의 라운드 테이블 등을 통해 후속투자 유치 기회를 마련했다....",
-   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029248"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 15:26",
-   "region": "KR",
-   "title": "[여성뉴스] 이화여대, ‘2026 제2회 이화 창업 페스타’ 성료… 여성 창...",
-   "detail": "성황리에 개최했다고 15일 밝혔다. 이화 창업 페스타는 한 해 동안의 창업 지원 성과와 도전 사례를 공유하고... 행사 오전에는 이화여대 창업지원단 보육기업 8개사가 참여하는 기업설명회(IR) 데모데이가 열렸다. 심사...",
-   "url": "https://www.ibabynews.com/news/articleView.html?idxno=158421"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 15:20",
-   "region": "KR",
-   "title": "한국경제TV, ‘해외 방산전 참가 설명회’ 개최...K-방산 수출 돕는다",
-   "detail": "설명회’를 개최한다고 17일 밝혔다. 이번 설명회는 한국경제TV가 주최하고 글로벌 전시·컨벤션 전문 기업인 마인즈그라운드가 주관하며 한국국방안보포럼(KODEF)이 후원한다. 설명회에는 강기수 한국경제TV 비즈니스...",
-   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170120&t=NN"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 15:08",
-   "region": "KR",
-   "title": "[AI트렌드] 플랜티넷, AI 기반 불법사이트 대응 기술 개발 정부 과제 참...",
-   "detail": "플랜티넷의 2026년 기업설명회(IR) 자료에 따르면 회사는 유해사이트 1400만 건, 마약 판매 콘텐츠 16만 건... 25+ 열린고집, 그 너머를 함께’를 개최했다고 16일 밝혔다. 이번 포럼에는 청소년과 양육자, 성교육 강사...",
-   "url": "https://www.ibabynews.com/news/articleView.html?idxno=158437"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 14:56",
-   "region": "KR",
-   "title": "선문대학교 앵커사업단, 6개 대학과 초광역 산학협력 성과 공유",
-   "detail": "성과공유회'를 개최했다고 밝혔다. 이번 행사는 선문대학교, 국립공주대학교, 국립군산대학교, 군장대학교... 중소벤처기업진흥공단의 기업지원사업 설명회를 진행했다. 이를 통해 참여기업의 지원제도에 대한 이해를...",
-   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118360"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 14:56",
-   "region": "KR",
-   "title": "광양경자청 '83억 증액'... 2027년 예산 587억 원 의결",
-   "detail": "투자설명회와 산단 중소기업 자동심장충격기(AED) 지원 사업 등이 반영됐다. 이와 함께 기간제 근로자 신규 채용 관련 인건비, 2027년 정책자문위원회 개최, 제조업 AI 전환교육 및 간담회, 찾아가는 GFEZ 하동 주민 소통...",
-   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520354"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 14:50",
-   "region": "KR",
-   "title": "하나금융그룹, '2026 하나 ESG 더블임팩트 매칭펀드' 데모데이 개최… 1...",
-   "detail": "현장에서는 ▲기업 홍보부스 투어 ▲투자기업 IR(투자설명회) ▲투자사와의 라운드 테이블 등 실질적인 후속투자 연계 프로그램이 진행됐다. '하나 ESG 더블임팩트 매칭펀드'는 하나금융그룹의 기부금을 재원으로 한...",
-   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=408469"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 14:50",
-   "region": "KR",
-   "title": "광양경자청, 내년 예산 587억원 의결…올해보다 83억원 ↑",
-   "detail": "com 증액 사업에는 국내 투자의향기업·기관 대상 투자설명회와 산단 중소기업 자동심장충격기(AED) 지원이 포함됐다. 신규 사업으로 기간제 근로자 신규 채용 인건비와 2027년 정책자문위원회 개최, 제조업 AI...",
-   "url": "https://www.newspim.com/news/view/20261217000921"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 14:38",
-   "region": "KR",
-   "title": "선문대·순천향대 등 6개 대학, 초광역 산학협력 성과 공유",
-   "detail": "성과공유회'를 개최했다.이 행사는 국립공주대학교, 국립군산대학교, 군장대학교, 동국대학교가 함께해... 중소벤처기업진흥공단의 기업지원사업 설명회를 진행했다. 이를 통해 참여기업의 지원제도에 대한 이해를 높이고...",
-   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007309"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 14:18",
-   "region": "KR",
-   "title": "하나금융, ESG 스타트업 11곳에 14억원 투자…AI 분야로 확대",
-   "detail": "투자기업의 후속 투자 유치를 지원하기 위한 데모데이를 개최했다고 밝혔다. 17일 하나금융에 따르면 하나... 참석자들은 기업 홍보부스 투어와 투자기업 설명회(IR), 투자사와의 라운드테이블 등을 통해 교류했다....",
-   "url": "http://www.bizwnews.com/news/articleView.html?idxno=155592"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-17 14:10",
-   "region": "KR",
-   "title": "디앤디파마텍 3만6900원…멧세라에 비만약 계약 해지권 행사 통지",
-   "detail": "회사는 16일 기업설명회 개최 안내도 공시했다. 계약 통지 이후 회사가 설명할 사항은 권리 처리 일정과 후속 개발 계획이다. 오후 2시 1분 기준 가격은 3만7700원의 장중 고점에서 800원 낮았다. 저점과 고점...",
-   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246057"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
    "query_id": "nv-bok",
    "date": null,
    "published": "2026-12-13 15:02",
@@ -779,17 +746,6 @@
    "title": "[채권-주간] 연말 장세 가운데 맞이한 한은 물가 설명회",
    "detail": "당시 황건일, 이수형 금통위원이 제시한 금리 동결 소수의견에 대한 구체적인 견해를 확인할 수 있다.... 주 후반 12월 연방공개시장위원회(FOMC)를 앞두고 호주중앙은행(RBA)의 금리 결정회의도 이어졌다. RBA는 기준금...",
    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449342"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-bok",
-   "date": null,
-   "published": "2026-12-11 17:10",
-   "region": "KR",
-   "title": "[공동락의 금리산책] 통화정책 반영하는 '시장금리' 계속 인상될까",
-   "detail": "이번 회의를 앞두고 시장은 이미 기준금리가 인상되는 것을 기정사실화했다. 2회 연속 인상 이후 이뤄진... 아울러 6개월 이후 기준금리 전망을 시사하는 금통위원들의 점도표 역시 금리 결정만큼이나 중요한 관전...",
-   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198201"
   },
   {
    "src": "네이버뉴스",
@@ -915,563 +871,376 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-export",
+   "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-11 23:12",
+   "published": "2026-12-18 23:36",
    "region": "KR",
-   "title": "삼성전자·SK하이닉스 급락에 전문가 투자 조언도 엇갈려",
-   "detail": "○ 반도체 수출은 244% 증가…그런데 주가는 왜 떨어지나 관세청이 11일 발표한 12월 1~10일 수출입 현황 잠정치에 따르면 반도체 수출액은 181억 달러로 전년 동기 대비 243.8% 증가했다. 같은 기간 기준 역대 최대 규모로...",
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299197"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 19:51",
-   "region": "KR",
-   "title": "12월 1~10일 수출·무역흑자 역대 최대… 반도체 비중 48%",
-   "detail": "11일 관세청에 따르면 이달 1~10일 수출액(통관 기준 잠정치)은 376억7000만달러로, 지난해 같은 기간보다 83.4%(171억3000만달러) 증가했다. 이는 1~10월 기준으로 역대 최대다. 수출 대기 중인 자동차들이...",
-   "url": "https://www.segye.com/newsView/20261211506118?OutUrl=naver"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 18:42",
-   "region": "KR",
-   "title": "[외환-마감] 롱스탑·네고 나오자 상승폭 축소…1,320원대로 복귀",
-   "detail": "관세청에 따르면 이달 1∼10일 수출액(통관 기준 잠정치)은 377억달러로 지난해 같은 기간보다 83.4% 증가했다. 월별 1∼10일 기준으로는 역대 최대 규모다. 품목별로는 반도체 수출이 181억2천300만달러로 전년보다 243.8...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449256"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 18:02",
-   "region": "KR",
-   "title": "12월 초순 수출·무역흑자 나란히 역대 최대",
-   "detail": "▲관세청에 따르면 이달 1∼10일 수출액(통관 기준 잠정치)은 377억달러로, 지난해 같은 기간보다 83.4% 증가했다.(AI이미지)ⓒ데일리굿뉴스 반도체 수출이 폭발적으로 늘어나면서 12월 초순 수출액과...",
-   "url": "https://www.goodnews1.com/news/articleView.html?idxno=467362"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 17:56",
-   "region": "KR",
-   "title": "\"반도체 244% 급증\"…12월 초 수출 377억 달러 '역대 최대'",
-   "detail": "11일 관세청에 따르면 이달 1∼10일 수출액(통관 기준 잠정치)은 377억 달러로, 지난해 같은 기간보다 83.4% 증가했다. 월별 1∼10일 기준으로는 역대 최대 규모다. 이전 최대 기록은 지난 9월 351억...",
-   "url": "https://www.jasm.co.kr/news/view/328077/?sc=Naver"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 17:46",
-   "region": "KR",
-   "title": "수출 83% 뛰었는데 '검은 금요일'…AI 호황의 역설",
-   "detail": "◆ 수출은 사상 최대…증시는 5100선 붕괴 11일 관세청이 발표한 수출입 현황 잠정치에 따르면 이달 1~10일 수출액은 376억6800만달러로 전년 동기 대비 83.4% 증가했다. 월별 1~10일 기준 역대 최대 실적으로, 종전...",
-   "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200771"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 15:19",
-   "region": "KR",
-   "title": "12월 초순 수출액 377억 달러‥역대 최대",
-   "detail": "관세청은 지난 1일부터 10일까지 수출입현황 잠정치를 발표하고, 이 기간 수출액이 377억 달러로 지난해 같은 기간보다 83.4% 늘었다고 밝혔습니다. 특히 반도체 수출액이 지난해 같은 기간보다 243.8% 증가하며 역대...",
-   "url": "https://imnews.imbc.com/replay/2026/nw1400/article/6872731_36974.html"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 15:04",
-   "region": "KR",
-   "title": "반도체 수출 뒷심 커지고 곳간 불어나고...내년도 GDP 대비 경상수지 20...",
-   "detail": "관세청이 11일 공개한 '12월 1~10일 수출입 현황(통관기준 잠정치)'에 따르면 이달 초순 수출액은 377억달러로 전년 동기 대비 83.4% 증가, 종전 최대치인 9월의 351억달러를 뛰어넘었다. 수입액(265억달러)은 28.7...",
-   "url": "https://www.updownnews.co.kr/news/articleView.html?idxno=320002"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 14:35",
-   "region": "KR",
-   "title": "반도체 수출액 244% 급증…12월 초 '역대 최대' 경신",
-   "detail": "관세청은 이달 1일부터∼10일까지 통관 기준 잠정치 수출액이 377억 달러로 지난해 같은 기간보다 83.4% 증가했다고 밝혔습니다. 품목별로는 반도체 수출이 181억 2천300만 달러로 전년보다 243.8% 증가해 역대 최대 수출...",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888824&plink=ORI&cooper=NAVER"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 14:24",
-   "region": "KR",
-   "title": "12월 10일까지 수출 377억 달러, 전년동기비 83.4% 증가",
-   "detail": "관세청은 11일, 12월 1일~10일 기간의 수출입 현황 잠정치를 발표했다. 동기간 수출은 377억 달러로 전년동기대비 83.4% 증가, 수입은 265억 달러로 28.7% 증가했으며, 무역수지는 111억 달러 흑자를 기록했다고...",
-   "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000909"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 14:22",
-   "region": "KR",
-   "title": "[ST PICK]12월 초 수출 377억달러 '역대 최대'…반도체 쏠림 심화",
-   "detail": "11일 관세청에 따르면 이달 1~10일 수출액(통관 기준 잠정치)은 377억달러로 전년 동기 대비 83.4% 증가했다. 월별 1~10일 기준 역대 최대 규모로, 종전 최고 기록인 지난 9월의 351억달러를 넘어섰다. 이 기간...",
-   "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51402"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 14:18",
-   "region": "KR",
-   "title": "12월 초 수출 377억달러 '역대 최대'…반도체 비중 48.1%",
-   "detail": "11일 관세청이 발표한 수출입 현황 잠정치에 따르면 이달 1~10일 수출액은 377억달러로 전년 동기 대비 83.4% 증가했다. 수입액은 265억달러로 28.7% 늘었으며 무역수지는 111억달러 흑자를 기록했다. 수출 대기 중인...",
-   "url": "http://www.kdfnews.com/news/articleView.html?idxno=192152"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 14:01",
-   "region": "KR",
-   "title": "12월 초 수출·무역흑자 역대 최대…반도체가 수출 절반 삼켰다",
-   "detail": "11일 관세청에 따르면 이달 1일부터 10일까지 수출액은 통관 기준 잠정치로 377억달러를 기록했다. 지난해 같은 기간보다 83.4% 늘어난 규모로, 월별 1∼10일 기준 역대 최대다. 기존 최고 기록은 지난 9월의...",
-   "url": "https://www.kado.net/news/articleView.html?idxno=2090822"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 13:42",
-   "region": "KR",
-   "title": "12월 초 수출 377억달러 '역대 최대'...반도체 244% 급증",
-   "detail": "11일 관세청에 따르면 이달 1∼10일 수출액(통관 기준 잠정치)은 377억달러로, 지난해 같은 기간보다 83.4% 증가했다. 월별 1∼10일 기준으로는 역대 최대 규모다. 이전 최대 기록은 지난 9월 351억 달러였다....",
-   "url": "https://www.m-economynews.com/news/article.html?no=74303"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 13:37",
-   "region": "KR",
-   "title": "12월 초순 수출·무역수지 나란히 역대 최대 흑자",
-   "detail": "11일 관세청에 따르면 이달 1~10일 수출액(통관 기준 잠정치)은 377억 달러로, 지난해 같은 기간보다 83.4% 증가했다. 월별 1~10일 기준으로는 역대 최대 규모다. 이전 최대 기록은 지난 9월 351억 달러였다....",
-   "url": "https://www.nocutnews.co.kr/news/6620537?utm_source=naver&utm_medium=article&utm_campaign=20261211133625"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 13:30",
-   "region": "KR",
-   "title": "12월 초 수출 83% 늘어 역대 최대···반도체가 절반",
-   "detail": "11일 관세청이 발표한 통관 기준 잠정치에 따르면 이달 1~10일 수출액은 376억6800만달러로 지난해 같은 기간보다 83.4% 증가했다. 종전 최고치인 올해 9월 1~10일 실적(351억달러)을 넘어섰다. 조업일수는 8.5일로...",
-   "url": "https://www.seoulfn.com/news/articleView.html?idxno=645573"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 12:56",
-   "region": "KR",
-   "title": "반도체 수출 3배 넘게 늘었다…12월 초순 수출 '역대 최대'",
-   "detail": "11일 관세청에 따르면 이달 1~10일 수출액(통관 기준 잠정치)은 377억달러로 전년 동기 대비 83.4% 증가했다. 이는 월별 1~10일 기준 역대 최대 규모다. 이 기간 조업일수는 8.5일로 지난해 같은 기간과 동일했다....",
-   "url": "https://www.newsway.co.kr/news/view?ud=2026121112535328610"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 12:26",
-   "region": "KR",
-   "title": "12월 초순 수출 역대 최대…지난해 건설·청년 일자리는 감소",
-   "detail": "◇ 반도체 수출 181억달러…조업일수 같아도 수출 급증 11일 관세청이 발표한 수출입 잠정치에 따르면 12월 1∼10일 수출액은 376억6800만달러로 전년 동기보다 83.4% 증가했다. 월별 1∼10일 수출액으로는 역대...",
-   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317520"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 12:14",
-   "region": "KR",
-   "title": "12월 초순 수출액 377억 달러‥역대 최대",
-   "detail": "관세청은 지난 1일부터 10일까지 수출입 현황 잠정치를 발표하고 이 기간 수출액이 377억 달러로 지난해 같은 기간보다 83.4% 늘었다고 밝혔습니다. 특히 반도체 수출액이 지난해 같은 기간보다 243.8% 증가하며 역대...",
-   "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6872692_36967.html"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 11:52",
-   "region": "KR",
-   "title": "12월 1~10일 수출 377억달러 역대 최대…반도체 243.8% ↑",
-   "detail": "관세청이 11일 발표한 '12월 1~10일 수출입 현황(통관 기준 잠정치)'에 따르면 이 기간 수출액은 376억6800만달러로 전년 동기 대비 83.4% 증가했다. 수입액은 265억3900만달러로 28.7% 늘었다. 조업일수는 8.5일로...",
-   "url": "https://news.tf.co.kr/read/economy/2399945.htm"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-11 11:46",
-   "region": "KR",
-   "title": "반도체 243.8% ↑… 12월 초순 수출 역대 최대",
-   "detail": "관세청이 11일 발표한 12월 1~10일 수출입 현황 잠정치에 따르면 수출은 376억6800만달러로 전년 동기 대비 83.4% 증가했다. 수입은 265억3900만달러로 28.7% 늘었으며 무역수지는 111억2900만달러 흑자를 기록했다....",
-   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2456115"
+   "title": "서울 전역·경기 12곳 토지거래허가구역 6개월 연장…“안정세 정착 이...",
+   "detail": "국토교통부가 올해 말 종료 예정이던 서울 전역과 경기도 12개 지역의 토지거래허가구역(토허구역) 지정을... 반면 호남 반도체 국가산업단지 일대는 후보지 중심으로 지정 면적을 기존 364㎢에서 21㎢로 대폭 줄여 2년간...",
+   "url": "https://news-s.kr/view.html?id=L261218233048921a"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-17 19:15",
+   "published": "2026-12-18 22:19",
    "region": "KR",
-   "title": "[기획]성과와 도전의 2026년… “민생 중심 의정 강화\"",
-   "detail": "현대 새만금 투자 결정, 국립중앙의료원 남원병원 확정, 반도체 소부장 특화단지 유치 등 주요 성과들에... 건립 예정부지 등을 방문하여 사업 추진 상황과 후속 대책을 살피며 현장 중심의 의정활동을 펼쳤다....",
-   "url": "https://sjbnews.com/news/news.php?number=895735"
+   "title": "[김병철 시선] 김보라, 안성의 물과 농업을 지키는 6년의 여정",
+   "detail": "구체적인 대책을 마련하는 데 행정력을 집중해 왔다. 안성시의 반도체산업단지 방류수 대응은 2019년... 용인 반도체클러스터에서 사용하지 않겠다는 계획도 밝혔다. 10월 23일 김 시장의 재협상 추진 발표 이후 56일 만인...",
+   "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726162"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-17 17:52",
+   "published": "2026-12-18 21:48",
    "region": "KR",
-   "title": "\"호남 반도체, 기업·정부가 좌우... 통합시는 맹목 추종\"",
-   "detail": "이는 지난 7월 발표한 광주 군공항 중심의 250만평 부지에서 188만평(75.2%)이 확대된 규모다. ⓒ 국토교통부... 유해화학물질 사고 대책도 부족하다고 주장했다. 반도체 제조 공정에서 각종 유해화학물질을 다루는데도 인근...",
-   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295241&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news"
+   "title": "경기도 12곳 토지거래허가구역 내년 6월까지 연장… 재정난 경기도는 ‘...",
+   "detail": "이에 따라 올해 말 종료 예정이었던 해당 지역의 토허구역 지정 기간이 2027년 6월 30일까지 늘어났다. 국토부는 이들 지역의 토허구역 재지정 및 연장을 발표하면서 경기도·서울시 의견 등과 함께 주택시장 상황 등을...",
+   "url": "https://www.kyeongin.com/article/1777091"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-17 17:14",
+   "published": "2026-12-18 19:49",
    "region": "KR",
-   "title": "전북의 내일 위한, 미래 성장 동력 확보",
-   "detail": "현대의 새만금 투자 확정, 국립중앙의료원 남원병원 건립 결정, 반도체 소부장 특화단지 지정 등 굵직한... 국제금융센터 예정 부지를 찾아 현장 의정을 펼쳤다. ▲농업복지환경위원회: 지속 가능한 농정과 촘촘한 복지...",
-   "url": "http://www.jjn.co.kr/news/articleView.html?idxno=1060441"
+   "title": "서울서 전세 끼고 집 못 산다…‘갭투자 금지’ 내년 6월까지",
+   "detail": "이달 31일 지정 기간이 끝날 예정이었지만, 국토부는 해당 부지의 개발 기대감이 인근 지역에 미치는 영향을 고려해 연장을 결정했다. 반면 호남 반도체 국가산업단지 관련 토허구역은 대폭 축소된다....",
+   "url": "https://biz.heraldcorp.com/article/10974411?ref=naver"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-17 15:34",
+   "published": "2026-12-18 18:12",
    "region": "KR",
-   "title": "제13대 전북자치도의회 출범 첫 해, 도민 삶·지역 미래에 주력",
-   "detail": "특히 현대 새만금 투자 결정, 국립중앙의료원 남원병원 확정, 반도체 소부장 특화단지 유치 등 주요 성과에... 전북특별자치도의회 기획행정위원회가 10월 전북국제금융센터 건립 예정부지에 대한 현장 점검을 진행하고...",
-   "url": "https://www.ajunews.com/view/20261217151525621"
+   "title": "[더나은미래 경제브리핑] 마이크론 분기 매출 636억달러, ‘역대 최대’...",
+   "detail": "개최할 예정이다. 금융위는 이번 회의에서 최근 잇따르는 해킹 사고와 관련한 특이사항을 점검하고 금융권의 애로사항을 청취해 필요 시 보안 대책에 반영할 것으로 알려졌다. 최근 금융권에 AI를 통한 해킹...",
+   "url": "https://futurechosun.com/?p=170245"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-17 14:32",
+   "published": "2026-12-18 18:12",
    "region": "KR",
-   "title": "전북도의회, 제13대 첫해 '주요 현안 대응·민생 중심 의정활동' 집중",
-   "detail": "도의회는 현대자동차그룹의 새만금 투자 결정과 국립중앙의료원 남원병원 확정, 반도체 소부장 특화단지... 국제금융센터 예정 부지를 방문해 사업 추진 상황을 점검했다. 농업복지환경위원회는 기후변화에 대응한 농업...",
-   "url": "https://www.newspim.com/news/view/20261217000960"
+   "title": "[기획] 세 차례 행정지도와 끈질긴 소통… 추미애, 반도체 방류수 갈등...",
+   "detail": "반도체클러스터 조성 과정에서 주요 쟁점으로 떠오른 것은 SK하이닉스 생산시설에서 발생하는 방류수의 처리 문제였다. 내년 초부터 방류수가 안성 고삼저수지로 유입될 예정인 가운데 안성시와 지역 농민·시민대책위...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252224"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-17 11:03",
+   "published": "2026-12-18 18:02",
    "region": "KR",
-   "title": "원전 공론화 '확대 여지' 열었다…\"전력수요 늘면 비중 30~50% 권고\"",
-   "detail": "황덕현 기후환경전문기자 = 인공지능(AI) 데이터센터와 반도체 산업 성장 등으로 전력 수요가 급증할 경우... 정부가 전날 국내 석탄발전 60기의 상업운전을 2040년까지 모두 종료하는 로드맵을 발표한 가운데 원전의...",
-   "url": "https://www.news1.kr/economy/trend/6389747"
+   "title": "'SK하이닉스 방류수 수질기준 대폭 강화'…경기도, 4개 기관과 MOU",
+   "detail": "내년 초 안성 고삼저수지로 유입될 예정인 용인 SK하이닉스 방류수의 수질 안정성 확보를 추진해 온... 원천적인 대책을 요구했다. 추미애 지사는 \"반도체 클러스터 발전을 위해 행정 지원 속도를 높이겠다고 했지만...",
+   "url": "https://view.asiae.co.kr/article/2026121818023348232"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-17 10:50",
+   "published": "2026-12-18 17:00",
    "region": "KR",
-   "title": "[정치家] 민형배 전남광주통합특별시장 ④ㅣ 호남 반도체 산단 438만평으...",
-   "detail": "발전대책을 주민투표 발의 전까지 발표하고, 무안군과 전담팀을 구성해 추진한다. 남악·오룡지구와 영암을 잇는 도로(교량) 개설과 시립식물원 조성 사업도 추진된다. 무안군은 호남 반도체 국가산업단지와 연계한...",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637036"
+   "title": "오늘을 빼앗기고 있는 이재명 정권의 국부유출 외교",
+   "detail": "해외 21개국 148개 대학의 유학생 218명이 조희대 탄핵 반대 시국선언을 발표한 데... 다양한 대책을 내놓고 있고, 그중 대표적인 것이 반도체 수출 초호황에 따른 초과...",
+   "url": "http://www.breaknews.com/1261718"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-17 09:40",
+   "published": "2026-12-18 16:35",
    "region": "KR",
-   "title": "농협중앙회·마사회 경북 올까…정부, 공공기관 이전 계획 23일 발표",
-   "detail": "이전 기관과 종사자에 대한 지원 방안, 혁신도시 정주 여건 개선 대책, 단계별 이전 계획 등도 발표할 예정이... 반도체·이차전지·원전 등 지역 첨단산업과 연계할 한국산업기술진흥원과 한국과학기술연구원, 교통...",
-   "url": "https://www.hidomin.com/news/articleView.html?idxno=734225"
+   "title": "서울 전역·경기 12곳 토지거래허가구역 6개월 연장...갭투자 제한 유지",
+   "detail": "대상지는 정부가 지난해 발표한 '10·15 주택시장 안정화 대책'에 따라 지정했던 지역이다. 당초 올해 12월 31일... 기존 구역은 반도체 국가산단 예정지 발표 당시 설정됐으나, 이후 산업입지정책심의회를 거쳐 국가산단...",
+   "url": "https://www.ppss.kr/news/articleView.html?idxno=327450"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-17 09:22",
+   "published": "2026-12-18 16:20",
    "region": "KR",
-   "title": "아이폰 모뎀용 메모리 美서 만든다…애플, 마이크론과 11조원 계약",
-   "detail": "애플은 미국 내 반도체 공급망을 구축하기 위해 이 프로그램을 추진하고 있으며, 미국에 총 6000억달러(약 810조원)를 투자하겠다는 계획도 발표한 바 있다. 애플은 전날 텍사스주 휴스턴에서 조립한 첫 맥 미니 제품을...",
-   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723308"
+   "title": "LG전자, 서울대와 피지컬 AI 산학협력 MOU…SK하이닉스, 용인 클러스터 ...",
+   "detail": "실적발표 컨퍼런스콜에서 이들 분야에 우선 집중하겠다고 밝힌 바 있다. 갤럭시 워치, 수면 무호흡 감지 94... 등과 '용인 반도체 클러스터 일반산업단지 방류수 관련 상생협력 강화를 위한 관계기관 협약(MOU)'을...",
+   "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207106"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-17 09:09",
+   "published": "2026-12-18 16:04",
    "region": "KR",
-   "title": "2040년까지 석탄발전 60기 폐지···최대 9기 안보전원 활용",
-   "detail": "우선 2027년부터 2032년까지 기존 폐지가 예정된 석탄발전 23기를 대체전원의 상업운전 시점에 맞춰 폐지한다. 이를 통해 석탄발전 노동자들의 직무전환 과정에서 발생하는 공백을 최소화하고 반도체·인공지능(AI) 등...",
-   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505402"
+   "title": "서울·경기 토지거래허가구역 6개월 연장…투기과열지구 등 규제지역 유...",
+   "detail": "호남 반도체 국가산업단지 주변은 변경 지정된 후보지를 중심으로 구역을 대폭 다듬었다. 364㎢에 이르던 범위가 21㎢로 줄면서 2년 동안 지정이 이어질 예정이다. 부동산 업계에서는 이번 발표가 시장 불확실성을...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=852871"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-17 07:11",
+   "published": "2026-12-18 15:57",
    "region": "KR",
-   "title": "[2026결산] 메가 프로젝트, 대한민국 산업지도를 바꾼다",
-   "detail": "투자 발표는 전력·용수 확보 대책, 준공·양산 등 계획을 검증받는 시점에 접어들었다. 조·조·조... 제2의 반도체 생산기지로 조성한다. 투자 예정액은 800조원으로 내년 정부 예산(825조원)과 맞먹는 사상 최대 민간...",
-   "url": "https://www.yna.co.kr/view/AKR20261214125500054?input=1195m"
+   "title": "용인 반도체 방류수 관리 강화…추미애, TSMC 넘는 수질기준 관철",
+   "detail": "내년 초 경기 안성시 고삼저수지로 유입될 예정이던 용인 SK하이닉스 방류수의 수질 관리 기준이 대폭... 추 지사는 지난 7월 취임 1호 결재인 'K반도체 혁신 대책'을 추진하면서 7·8·10월 세 차례 삼성전자와...",
+   "url": "https://www.mt.co.kr/policy/2026/12/18/2026121815270362220"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-17 06:10",
+   "published": "2026-12-18 15:56",
    "region": "KR",
-   "title": "중도 확장도 강경 노선도 '빈손'…김민석의 민주당, 지지율 반등 출구 ...",
-   "detail": "데일리안이 확보한 집계(16일 오후 6시 기준)에 따르면 전국 141개 대학에서 317건의 시국선언이 발표됐고, 이... 최근 반도체 호황에 따른 초과세수가 국민 전체에 확산되고 있지 않다며 국민배당과 같은 대책을 내놓은 바...",
-   "url": "https://www.dailian.co.kr/news/view/1728304/?sc=Naver"
+   "title": "실거주 중심 규제 이어간다…서울·경기 토허구역 6개월 연장",
+   "detail": "2025년 10·15 주택시장 안정화 대책에 따라 지정된 해당 지역의 토지거래허가구역은 올해 12월 31일 만료될... 정부는 반도체 국가산업단지 예정지 발표 당시 지정했던 토지거래허가구역을 산업입지정책심의회를 거쳐...",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2124496"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-17 05:01",
+   "published": "2026-12-18 15:51",
    "region": "KR",
-   "title": "[오승호 칼럼] 기득권만을 지키기 위한 정년 연장은 안 된다",
-   "detail": "올해와 내년 우리 경제는 4% 안팎의 성장률을 기록할 것으로 예상되고 있지만 반도체를 제외하면 1%대... 우리나라도 '쉬었음' 청년이 역대 최대치인 71만7000명이나 되기에 내년 초 발표 예정인 영국 정부의 후속 대책에...",
-   "url": "https://www.ddaily.co.kr/page/view/2026121616135619625"
+   "title": "민주, 대학생·중진 잇단 쓴소리...국힘, '고대 결의' 앞세워 여론전",
+   "detail": "열고 반도체와 인공지능 산업 등에 대한 예산 확보 성과를 강조했는데요. 하지만 이 자리에서도 지도부를 향한 공개적인 질타가 쏟아졌습니다. 당내 중진인 박지원 의원은 오늘 발표된 한국갤럽 여론조사 결과를 거론하며...",
+   "url": "https://www.ytn.co.kr/_ln/0101_202612181551393964"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-17 03:06",
+   "published": "2026-12-18 15:50",
    "region": "KR",
-   "title": "2040년 석탄발전 60기 폐지… 비상용 9기 유지",
-   "detail": "조정하고 반도체 전력수요 증가에 대응하기 위해 4~6기는 LNG발전으로 전환한다. 나머지 10~12기는 BESS... 11~13일 12차 전기본의 원전 비중 등을 논의하기 위한 시민공론화를 진행했으며 그 결과를 곧 발표할 예정이다.",
-   "url": "https://www.mt.co.kr/economy/2026/12/17/2026121620053137045"
+   "title": "투기성 토지 거래 여전… 서울 전역·경기 12곳 ‘토허구역’으로 재지...",
+   "detail": "18일 국토교통부는 지난해 발표한 ‘10·15 대책’에 따라 지정된 서울 전역과 경기 12개 지역... 이와 함께 국토부는 호남 반도체 국가산업단지에 지정된 토지거래허가구역을 국가산단 후보지 중심으로 축소 조정하는...",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261218.99099006193"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-16 23:44",
+   "published": "2026-12-18 15:44",
    "region": "KR",
-   "title": "민주당 김민석·한병도, 전북 예산 11조 원 확보 및 정쟁 중단 촉구",
-   "detail": "조성, 반도체·로봇 생태계, 새만금 연결도로 및 지구 개발 예산을 적극 반영했다”고... 또한, “정부가 9월에 발표한 주거안정 플랜의 공적주택 119만 호 중 청년·신혼부부 몫이 57만...",
-   "url": "http://www.breaknews.com/1261014"
+   "title": "토지거래허가구역 6개월 연장…호남 반도체 94% 축소, 용산은 1년 연장",
+   "detail": "지난해 10·15 대책으로 지정된 서울 25개 자치구와 경기 12개 지역은 내년 1월 1일부터 6월 30일까지 규제가... 정부는 지난 7월 광주 군공항 부지에 반도체 산단을 조성하겠다고 발표한 직후 전남광주통합특별시 광산구와...",
+   "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315643"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-16 21:20",
+   "published": "2026-12-18 15:44",
    "region": "KR",
-   "title": "서남권 발전대책 윤곽…실현 가능성은?",
-   "detail": "모을 예정입니다. 지금까지 알려진 사업 외에 어떤 추가 대책이 제시될지, 정부와의 협의는 어디까지 진행됐는지 관심인 가운데, 발표의 신뢰성을 높일 수 있는 예산과 실행계획이 주목되고 있습니다. MBC뉴스...",
-   "url": "https://mpmbc.co.kr/NewsArticle/1550565"
+   "title": "서울 전역·경기 12곳 토허구역 6개월 연장…수도권 규제 유지",
+   "detail": "이번 조치는 지난해 10월 15일 발표된 주택시장 안정화 대책에 따라 지정된 서울 25개 자치구와 경기 주요 지역의 토허구역 지정 기간을 연장하는 것이다. 당초 올해 12월 31일 종료 예정이었으나, 재지정에 따라 내년...",
+   "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82833"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-16 20:10",
+   "published": "2026-12-18 15:42",
    "region": "KR",
-   "title": "석탄발전 폐지·지원 로드맵 발표…LNG·양수·BESS로 대대적 전환",
-   "detail": "로드맵을 발표한 가운데 석탄발전의 대체 전원으로 LNG, 양수, BESS로 대체할 예정이다. 2040년까지 현재 운영... 이를 통해 석탄발전 노동자들의 직무전환을 시차없이 지원하고 반도체·인공지능(AI) 등 첨단산업 성장에...",
-   "url": "http://www.e-platform.net/news/articleView.html?idxno=107982"
+   "title": "서울 전역·경기 12개 지역 토허구역 지정 6개월 연장",
+   "detail": "대상 지역은 작년 10·15 대책에 따라 토허구역으로 지정된 서울 25개 자치구 전체와 경기 과천시, 광명시... 앞서 반도체 국가산단 예정지 발표에 따라 지정된 해당 토허구역을 이달 15일 변경 지정된 국가산단 후보지...",
+   "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=83288"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-16 18:22",
+   "published": "2026-12-18 15:37",
    "region": "KR",
-   "title": "석탄발전 60기, 2040년까지 모두 폐지…전력수급 맞춰 단계적 전환",
-   "detail": "내년부터 2032년까지는 기존 폐지가 예정된 석탄발전 23기를 대체전원의 상업운전 시점에 맞춰 폐지한다. 이를 통해 석탄발전 노동자들의 직무전환을 시차 없이 지원하고 반도체·인공지능(AI) 등 첨단산업 성장에 따른...",
-   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978145&call_from=naver_news"
+   "title": "\"세계 최고 반도체면 수질도 최고여야\"...추미애 6개월 뚝심, 용인·안성...",
+   "detail": "정부의 '반도체클러스터 지정' 사업 대응에도 총력을 다할 계획이다. 앞서 추 지사는 지난달 도내 8개 시와 전략을 발표하며 \"경기도에 1281조 원이 투자될 예정\"이라고 밝힌 바 있다. 경기도와 기후에너지환경부...",
+   "url": "https://www.newspim.com/news/view/20261218000935"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-16 18:14",
+   "published": "2026-12-18 15:32",
    "region": "KR",
-   "title": "석탄발전 10기 문 닫는데…경남은 전환기금도 없다",
-   "detail": "로드맵을 발표하면서 석탄발전소 폐쇄가 줄줄이 예정된 경남의 일자리·세수·대체산업 대책이 핵심... 2단계인 2033∼2037년 수명이 끝나는 16기 가운데 4∼6기는 반도체 전력 수요 증가 등에 대응해 액화천연가스(LNG)...",
-   "url": "https://www.newsgn.com/news/articleView.html?idxno=592694"
+   "title": "서울 전역·경기 12곳 토허구역 6개월 연장…내년 6월까지 유지",
+   "detail": "국토교통부는 전날 주거정책심의위원회와 중앙도시계획위원회를 열고 지난해 10·15 대책에 따라 지정한... 반도체 국가산단 예정지 발표 당시 지정된 구역을 이후 산업입지정책심의회를 거쳐 확정된 국가산단 후보지...",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=157596"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-16 18:10",
+   "published": "2026-12-18 15:28",
    "region": "KR",
-   "title": "[심층] 충남 34조 교통망의 두 얼굴…길은 뚫리는데 지역은 살아날까",
-   "detail": "천안과 아산에는 반도체·디스플레이·자동차 관련 산업이, 서산과 당진에는 석유화학·철강 등 대규모... 박 지사는 농어촌도로와 지방도를 광역교통망에 촘촘히 연결하겠다며 17일 발표할 예정인 'AI 수도 충남' 비전에도...",
-   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520177"
+   "title": "용인 반도체 방류수 배출기준 강화…고삼저수지 우회 추진",
+   "detail": "그동안 지역 농민들은 반도체 공정 방류수가 농업환경과 농산물 안전성에 미칠 영향을 우려하며 대책 마련을 요구해 왔다. 실제로 경기도보건환경연구원이 지난 10월 발표한 조사에서는 이천 SK하이닉스 방류수가...",
+   "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1110226"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-16 18:08",
+   "published": "2026-12-18 15:21",
    "region": "KR",
-   "title": "참여연대 “초광역특구법, 기업 특혜 치중…노동자·주민 참여 보장해야...",
-   "detail": "참여연대는 16일 국회에 발의된 초광역특구법안 5건을 비교·분석한 후속 입법의견서를 발표했다. 참여연대는... 반도체 공동출자법인에 대해 지주회사 출자규제에서 손자회사 지분요건을 50% 이상으로 완화하는 특례...",
-   "url": "https://www.hani.co.kr/arti/society/labor/1292327.html"
+   "title": "서울 전역·경기 12개 지역 토허구역 재지정…6개월 연장",
+   "detail": "작년 10·15 대책에 따라 지정된 서울 전역·경기 12개 지역 토지거래허가구역(토허구역)이 재지정돼 6개월... 해당 토허구역은 앞서 반도체 국가산단 예정지 발표에 따라 지정됐으며, 이후 산업입지정책심의회를 거쳐...",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890201.html"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-16 17:34",
+   "published": "2026-12-18 15:14",
    "region": "KR",
-   "title": "\"2040년 탈석탄 로드맵, 감축목표 맞춰 강화해야\"",
-   "detail": "정부가 2040년까지 석탄발전 60기를 단계적으로 폐지하는 로드맵을 발표한 가운데 기후환경단체가 탈석탄... 반도체 클러스터 조성 등에 따른 전력수요 전망의 적정성을 우선 검증할 필요가 있으며, LNG 발전의 향후 수소...",
-   "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230677"
+   "title": "서울 전역·경기 12개 지역 토허구역 재지정…내년 6월까지 연장",
+   "detail": "작년 10·15 대책에 따라 지정된 서울 전역·경기 12개 지역 토지거래허가구역(토허구역)이 재지정돼 6개월... 해당 토허구역은 앞서 반도체 국가산단 예정지 발표에 따라 지정됐으며, 이후 산업입지정책심의회를 거쳐...",
+   "url": "https://www.jasm.co.kr/news/view/328614/?sc=Naver"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-16 17:14",
+   "published": "2026-12-18 15:12",
    "region": "KR",
-   "title": "2040년 석탄발전 시대 종식··· 대체전원 확보가 관건",
-   "detail": "로드맵'을 발표했다.  국내 전력산업의 중추적 역할을 담당해 온 석탄발전이 2040년까지 상업운전을 종료한다. 정부가 석탄발전의 단계별 폐지 일정과 폐지지역 경제 활성화, 노동자 고용안정을 위한 지원대책을...",
-   "url": "http://www.epj.co.kr/news/articleView.html?idxno=40034"
+   "title": "추미애 지사, 용인 반도체 방류수 상생 해법 마련...산업 육성과 환경보...",
+   "detail": "경기도보건환경연구원은 지난 10월 5일 용인 반도체클러스터 방류수의 영향을 예측하기 위해 이천 SK하이닉스 방류수가 유입되는 죽당천을 조사한 결과를 발표했다. 국내 하천 수질기준이 있는 9개 항목은 모두 기준을...",
+   "url": "https://www.ajunews.com/view/20261218144505043"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-16 16:52",
+   "published": "2026-12-18 15:12",
    "region": "KR",
-   "title": "\"석탄발전소 폐지시한(2040년) 너무 늦다\"",
-   "detail": "대체 LNG 발전소는 용인(6기)을 비롯해 화성·아산·울산·동해 등 반도체·인공지능(AI) 산업으로... 핵폐기물 대책도 없어 대안이 될 수 없다고 덧붙였다. 플랜1.5는 \"기후부가 오늘 발표한 로드맵은 시작에 불과하다...",
-   "url": "https://www.newspenguin.com/news/articleView.html?idxno=22592"
+   "title": "추미애 경기도지사, 반도체 방류수 난제 풀었다…추진력·소통으로 상생...",
+   "detail": "이번 협약은 내년 초 예정된 SK하이닉스 방류수 배출을 앞두고 고삼저수지의 수질 악화와 농업용수 안전성을... 보호대책이 현장에서 작동하도록 관리할 계획이다. 동시에 용인 반도체클러스터 조성과 정부의...",
+   "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34045"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-16 16:22",
+   "published": "2026-12-18 15:08",
    "region": "KR",
-   "title": "건보 곳간 2029년 고갈 전망인데 … 보장 확대 속 재정 관리 '공백' [의료...",
-   "detail": "반도체산업 호황에 따른 보험료 수입 증가도 동결의 근거로 제시했다. 다만 지난 6월 예정처의 재정 추계는 내년도 보험료율 동결 결정과 이후 구체화한 지출 절감 대책 등을 반영하기 이전에 이뤄진 만큼 실제 준비금...",
-   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650219.html"
+   "title": "서울 전역·경기 12곳 토지거래허가구역 6개월 연장…내년 6월 말까지",
+   "detail": "국토교통부는 어제(17일) 주거정책심의위원회와 중앙도시계획위원회를 열고 지난해 10·15 부동산 대책에... 호남 반도체 국가산업단지 관련 토지거래허가구역은 확정된 국가산업단지 후보지를 중심으로 조정된다. 이에...",
+   "url": "https://news.ifm.kr/news/articleView.html?idxno=487757"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-16 16:16",
+   "published": "2026-12-18 15:04",
    "region": "KR",
-   "title": "[아유경제_헤드라인] '2026 마무리'… 올해 부동산시장 이슈 '총정리'",
-   "detail": "한편, 서울시는 1ㆍ29 대책 발표 당시 정부 방안이 공공부지 개발에 치우쳐 민간 재개발ㆍ재건축을 통한 공급... 동탄과 기흥에서는 반도체 산업과 교통 여건 개선에 대한 기대가 커졌고, 구리에서는 서울 접근성이...",
-   "url": "http://www.areyou.co.kr/news/articleView.html?idxno=100317"
+   "title": "경기도, 용인 반도체 방류수 수질기준 강화…종합 관리체계 마련",
+   "detail": "이번 협약은 내년 초부터 배출될 예정인 용인 SK하이닉스 방류수가 안성지역의 수질과 농업환경에 미칠 수... 환경보호 대책 마련으로 이어졌다. 반도체 산업의 경쟁력 강화와 지역 주민의 환경권 보호라는 두 가지 과제를...",
+   "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448898"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-16 15:48",
+   "published": "2026-12-18 15:02",
    "region": "KR",
-   "title": "석탄발전 60기 폐지, 2040년까지 전력산업 대전환…최대 9기는 안보 전원...",
-   "detail": "고용 대책 등을 구체화한 것이다. ◇ 석탄발전 60기 폐지, 2040년까지 3단계 추진 정부는 발전기의... 반도체산업의 전력 수요 확대에 대응하기 위해 전환 시설 중 최소 4기는 수도권과 호남에 배치할 예정이다. LNG...",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636756"
+   "title": "용인 반도체 방류수 기준 대폭 강화…추미애 행정지도 ‘결실’",
+   "detail": "추미애 경기도지사가 세 차례에 걸쳐 반도체 기업에 폐수 방류량 감축과 수질 개선을 모두 요구한 끝에... 유입될 예정인 가운데 안성시와 지역 농민들이 수질 악화와 농산물 안전성 저하를 우려하며 근본적인 대책...",
+   "url": "https://www.seoul.co.kr/news/publicnews/2026/12/18/20261218500185?wlog_tag3=naver"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-16 15:46",
+   "published": "2026-12-18 15:00",
    "region": "KR",
-   "title": "석탄발전 60기 모두 퇴출…최대 9기는 비상용으로 남긴다",
-   "detail": "수도권과 호남권의 반도체 등 첨단산업에 필요한 전력을 확보하기 위해서다. 나머지 10~12기는 에너지저장장치(ESS)와 양수발전 등으로 전환할 예정이다.2040년까지 남은 석탄발전 21기도 순차적으로 폐지하되, 최대...",
-   "url": "https://news.mtn.co.kr/article/2026121610331756467"
+   "title": "서울 전역·경기 12개 지역 토허구역 재지정…6개월 연장",
+   "detail": "지난해 10·15 대책에 따라 지정된 서울전역과 경기 12개 지역의 토지거래허가구역(토허구역)이 재지정돼... 해당 토허구역은 앞서 반도체 국가산단 예정지 발표에 따라 지정됐으며, 이후 산업입지정책심의회를 거쳐...",
+   "url": "http://www.seouleconews.com/news/articleView.html?idxno=95765"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-16 15:42",
+   "published": "2026-12-18 14:58",
    "region": "KR",
-   "title": "NHN 해킹 피해 확산 심상치 않다, 정우진 종합 IT 기업 도약 꿈에 심대한...",
-   "detail": "GPU는 대량의 연산을 동시에 처리하는 데 특화한 반도체로 AI 학습과 추론에 핵심적으로 활용된다. 이후... 마련할 예정\"이라고 말했다. 그룹 차원의 재발 방지 대책 발표 시점과 관련해서는 \"구체적 내용은 확정되는...",
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454604"
+   "title": "경기도·안성시, 용인 SK하이닉스 방류수 수질기준 대폭 강화",
+   "detail": "경기도와 안성시가 내년 초 고삼저수지로 유입될 예정인 SK하이닉스 방류수의 안전성 확보를 위해... 결과를 발표했다. 추 지사는 SK하이닉스에 용인 반도체클러스터 가동에 따른 공정수 방류량 최소화와 안전대책...",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506085"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-policy",
+   "query_id": "nv-ipo",
    "date": null,
-   "published": "2026-12-16 15:06",
+   "published": "2026-12-18 17:26",
    "region": "KR",
-   "title": "[초점] 정부, 석탄발전 폐지 및 지원 로드맵 발표",
-   "detail": "구체화할 예정이다. 이번 로드맵에서 주목되는 부분은 석탄발전 감축 과정에서 LNG 발전과 양수발전, ESS 등 다양한 전력공급 및 유연성 자원의 역할을 명시했다는 점이다. 반도체 클러스터와 AI 데이터센터 등 대규모...",
-   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206229"
+   "title": "[주간 증권가] 코스피 한 주간 1.7% 오른 5150선...코스닥은 5.5% 급등",
+   "detail": "■ 다음 주 일정 다음 주는 25일 성탄절 휴장으로 21일부터 24일까지 나흘만 거래한다. 공모주는 인터엑스(21일), 데스틴파워(22일), 엠디에스코리아(23일), 제논(24일)이 차례로 코스닥에 상장할 예정이며, 새로...",
+   "url": "https://www.thebigdata.co.kr/view.php?ud=202612181710307472d0a8833aad_23"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-18 16:12",
+   "region": "KR",
+   "title": "노르웨이 국부펀드, SK이노·SKIET 합병 반대…일반주주도 반발",
+   "detail": "▲ SK아이테크놀로지(SKIET) 공모주 청약 [뉴시스] 18일 노르웨이 글로벌정부연기금(GPFG)을 운용하는... SKIET가 지난달 25일 제출한 정정 주요사항보고서에 따르면 합병에 반대하는 일부 주주는 상장 당시 주가와...",
+   "url": "https://www.kpinews.kr/newsView/1065595489505910"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-18 11:01",
+   "region": "KR",
+   "title": "성탄절 앞두고 공모주 4곳 상장…산타 랠리 주인공은",
+   "detail": "반면 연말 마지막 상장 후보였던 피지티는 수요예측 부진으로 일정을 내년으로 미뤘다. 청약 열기와 실제 상장일 성적표가 얼마나 일치할지도 주목된다. 공모가 낮춘 AI·에너지…유통 물량도 변수 한국거래소에...",
+   "url": "https://economist.co.kr/article/view/ecn202612160059"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-18 10:02",
+   "region": "KR",
+   "title": "피지티, 수요예측 부진에 IPO 철회 대신 몸값 낮춰 내년 재도전",
+   "detail": "피지티의 일정 연기로 올해 예정된 공모주 청약 일정도 모두 마무리됐다. 연말 공모주 한파가 이어지면서 지난달 이후 수요예측을 진행하고도 상장을 철회한 기업이 9곳에 달한다. 청약을 강행한 인터엑스, 다비오...",
+   "url": "https://www.hankyung.com/article/202612175781r"
   },
   {
    "src": "네이버뉴스",
@@ -1751,365 +1520,365 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-13 14:46",
+   "published": "2026-12-18 23:09",
    "region": "KR",
-   "title": "공모 철회 바이오 속출…브리즈바이오에 쏠린 눈",
-   "detail": "일반청약을 하루 앞두고 공모를 철회했다. IPO 시장 한파 속에 수요예측에 실패한 영향이다. 향후 재상장 일정도 정해지지 않았다. 마더스제약은 \"최근 회사의 가치를 적절히 평가받기 어려운 측면 등 제반 여건을...",
-   "url": "https://news.mtn.co.kr/article/2026121314440384334"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ipo",
-   "date": null,
-   "published": "2026-12-13 08:00",
-   "region": "KR",
-   "title": "[이번주 IPO]12월 셋째 주 수요예측·청약 일정",
-   "detail": "오는 14~15일 일반투자자 대상 공모주 청약을 거쳐 23일 코스닥 시장에 상장할 예정이다. 상장 주관사는 미래에셋증권이다. 1995년 설립된 엠디에스코리아는 델리샐러드를 주력으로 가정간편식(HMR)과 디저트 등을...",
-   "url": "https://view.asiae.co.kr/article/2026121210072858823"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ipo",
-   "date": null,
-   "published": "2026-12-13 08:00",
-   "region": "KR",
-   "title": "[공모주달력]연말 한파에도 수요예측 선방…엠디에스코리아 청약",
-   "detail": "소액 해외송금 기업 이나인페이도 일정을 연기했어요. 이런 가운데 12월 셋째 주(14~18일)에는 기업 4곳이... 전체 상장주식의 0.17%, 기관 배정 물량 60만주의 1.7% 수준이에요. *공모주 수요예측 및 청약 일정은...",
-   "url": "https://news.bizwatch.co.kr/article/market/2026/12/11/0021"
+   "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...마이크론, 사상 최대 실적에도...",
+   "detail": "전날 발표된 미국의 주간 신규 실업수당 청구 건수도 18만1000건으로 1969년 이후 최저 수준을 기록했다.... 매도 압력과 연준의 추가 긴축 우려를 극복할 수 있을지가 이날 뉴욕 증시의 주요 관전 포인트가 될 전망이다.",
+   "url": "https://www.newspim.com/news/view/20261218001187"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 22:01",
+   "published": "2026-12-18 19:20",
    "region": "KR",
-   "title": "뉴욕증시 프리뷰, 美 주가지수 선물 일제히 상승…반도체주 반등에 나스...",
-   "detail": "글로벌 채권 금리의 벤치마크인 10년 만기 미국 국채 수익률은 뉴욕 증시 개장 전 거래에서 전장 대비 5.0bp(1bp=0.01%포인트) 상승한 4.945%를 기록했다. 연준의 통화정책 전망에 민감한 2년물 수익률은 3.6bp 오른 4.749...",
-   "url": "https://www.newspim.com/news/view/20261217001345"
+   "title": "바닥서 반등해도 아직 '극단적 공포' 비트코인…\"수급 회복이 관건\" [크...",
+   "detail": "간밤 뉴욕증시가 기술주를 중심으로 강세를 보인 영향으로 풀이된다. 17일(현지시간) 필라델피아... 10~16일 주간 비트코인 ETF에서는 10억6000만달러, 이더리움 ETF에서는 1000만달러가 각각 순유출됐다\"고 설명했다. 다만...",
+   "url": "https://www.fnnews.com/news/202612181728159259"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 16:32",
+   "published": "2026-12-18 18:28",
    "region": "KR",
-   "title": "이틀간 28원 뛴 달러·원, 3거래일 만에 하락…1344.8원 마감(종합)",
-   "detail": "17일 서울 외환시장에서 달러/원 환율은 오후 3시 30분 기준 전 거래일보다 5.2원 내린 1344.8원에 주간 거래를... 이유정 하나은행 이코노미스트는 \"미국의 견조한 소비 여건이 확인된 데다 뉴욕증시에서 기술주가...",
-   "url": "https://www.news1.kr/finance/market-exr/6390544"
+   "title": "[위클리오늘] 코스피 5150.48···美 반도체 급등에도 0.06% 하락",
+   "detail": "원·달러 환율은 전날보다 6.7원 내린 1338.1원에 주간 거래를 마쳤다. 국고채 3년물 금리는 전날보다 0.... 나스닥 4.14%·SOX 8.65% 급등···마이크론 시간외 약세에 상승 탄력 둔화 간밤 뉴욕 증시는 기술주가...",
+   "url": "http://www.weeklytoday.com/news/articleView.html?idxno=806183"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 12:08",
+   "published": "2026-12-18 18:10",
    "region": "KR",
-   "title": "S&P500 선물, 기술주 반등에 강보합…마이크론 실적 주목",
-   "detail": "미국 주가지수 선물은 전날 뉴욕 증시의 반등 흐름을 이어갔다. 간밤 뉴욕 증시 3대 주가지수는 일제히... 될 전망이다. 이날 미국에서는 주간 신규 실업수당 청구 건수와 수입물가지수, 필라델피아...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450107"
+   "title": "외국인 연일 '팔자'…되돌아간 美 반도체 훈풍 [마켓인사이트]",
+   "detail": "(24일) -美 주간 신규 실업수당 청구건수 (24일 밤) ● 마이크론 훈풍, 하루짜리였나 코스피는 이날 5,145.57에 출발해 오전 10시쯤 5,236.44까지 올랐다. 엔비디아가 11% 넘게 뛴 간밤 뉴욕증시의 분위기를 이어받는...",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180142&t=NN"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 11:02",
+   "published": "2026-12-18 16:48",
    "region": "KR",
-   "title": "[개장 시황] 뉴욕발 반도체 훈풍에 코스피 5,100선 회복…외인 매도 vs 기...",
-   "detail": "12월 17일 목요일 오전 국내 증시는 간밤 미국 뉴욕증시에서 불어온 반도체 강세 훈풍을 타고 상승 출발한... 매출 전망치 상향, 미국 하원 민주당의 AI 규제 기본원칙에 일률적인 데이터센터 건설 중단 조치가 빠진...",
-   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283990"
+   "title": "美 반도체 급등에도 코스피 5150선 약보합…힘 못 쓴 이유는?",
+   "detail": "마이크론 전망 실망감 속에 5150선 약보합 마감했다. 코스닥은 외국인·기관 순매수에 올랐다. 18일... 전일 뉴욕증시는 AI 반도체주 급등에 뛰었다. 다우존스30산업평균지수는 2.21% 오른 48973.79, S&P500지수는 3.19...",
+   "url": "https://www.etoday.co.kr/news/view/2662823"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 10:05",
+   "published": "2026-12-18 16:40",
    "region": "KR",
-   "title": "[글로벌 마켓 리포트 12월 17일]",
-   "detail": "16일(현지시간) 미국 뉴욕증시에서 주요 지수는 일제히 상승 마감했다. 다우존스30산업평균지수는 전장... 업종 전망에 그림자가 드리워진 상황이다. 약장에 진입한 은행주도 반등했다. KBW 지역은행지수는 1.18...",
-   "url": "https://www.newspim.com/news/view/20261217000261"
+   "title": "[오늘증시] 코스피, 마이크론 쇼크·일본 금리 인상에 5150선 약보합…외...",
+   "detail": "간밤 미국 뉴욕증시는 인공지능(AI) 반도체주를 중심으로 강한 상승세를 보였다. 필라델피아... 미국 메모리 반도체 기업 마이크론이 정규장 마감 이후 발표한 실적과 향후 전망이 국내 반도체 투자심리에...",
+   "url": "http://www.queen.co.kr/news/articleView.html?idxno=468214"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 09:55",
+   "published": "2026-12-18 16:26",
    "region": "KR",
-   "title": "[개장시황] 본장 열리기도 전에 1조원 터졌다…'삼전닉스' 반격에 코스...",
-   "detail": "[사진 = 뉴스핌DB] 간밤 뉴욕증시에서는 애플과 마이크론의 85억달러 규모 메모리 반도체 공급 계약... 것\"이라고 전망했다. 한 연구원은 이어 \"전일 외국인의 반도체 순매도는 5541억원으로 직전 8거래일 일평균...",
-   "url": "https://www.newspim.com/news/view/20261217000211"
+   "title": "[마감시황] 코스피, 외인 11거래일 연속 매도에 약보합…5150선 마감",
+   "detail": "코스피가 뉴욕증시 반도체 급등 훈풍에도 외국인 매도세와 일본 금리 인상 경계감에 상승분을 반납하며... 이경민 대신증권 연구원은 \"마이크론의 차기 실적 전망에 대한 실망감으로 반도체 투자심리 개선이...",
+   "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80257"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 09:54",
+   "published": "2026-12-18 16:22",
    "region": "KR",
-   "title": "[신윤우의 외환분석] 반도체와 달러의 한판 대격돌",
-   "detail": "구글 제미나이 생성 이미지 17일 달러-원 환율은 1,350원대에서 상하방 재료를 소화할 전망이다. 가파른... 전날 코스피가 반도체주 상승 전환에 힘입어 반등한 가운데 간밤 뉴욕증시 역시 반도체주 강세 속 오르막을...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450052"
+   "title": "유로·엔화 강세에 원·달러 환율 1338원…이틀째 하락 [김혜란의 FX]",
+   "detail": "18일 서울 외환시장에서 원·달러 환율은 전 거래일보다 6.7원 내린 1338.1원에 주간 거래를 마쳤다. 16일... 간밤 뉴욕증시에서 기술주가 큰 폭으로 반등하며 위험자산 선호 심리가 회복됐다. 17일(현지 시간)...",
+   "url": "https://www.sedaily.com/article/20128554?ref=naver"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 09:50",
+   "published": "2026-12-18 16:10",
    "region": "KR",
-   "title": "美 긴축 우려에 달러 강세…원·달러 환율 1350원대 초반 등락",
-   "detail": "17일 오전 9시 24분 현재 서울 외환시장에서 원·달러 환율은 전날 주간 거래 종가(1350.0원)보다 1.7원 오른... 16일(현지시간) 뉴욕증시는 인공지능(AI) 반도체주 반등에 3대 지수가 일제히 상승했다. 다우존스30...",
-   "url": "https://www.ajunews.com/view/20261217090821118"
+   "title": "[외환+] 美국채금리 5% 육박에도···환율 이틀째 하락 1330원대 복귀",
+   "detail": "미국 국채 10년물 금리가 연 5%에 육박했지만, 반도체주를 중심으로 뉴욕증시가 급등하면서 안전자산인... 18일 서울 외환시장에서 원·달러 환율은 전 거래일 주간종가 대비 6.7원 내린 달러당 1338.1원에 마감했다....",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=646237"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 09:33",
+   "published": "2026-12-18 14:58",
    "region": "KR",
-   "title": "달러·원 환율 1350원 '소폭 하회'…美 반도체 반등 '위험 선호' 회복",
-   "detail": "민 이코노미스트는 \"관건은 간밤 반도체 중심 뉴욕증시 강세가 오늘 외국인 증시 순매도 축소로 이어질지 여부\"라며 \"반도체 기업의 네고 물량에 상단이 제한되며 1350원대 중반을 중심으로 등락할 전망\"이라고...",
-   "url": "https://www.news1.kr/finance/market-exr/6389752"
+   "title": "나스닥 4% 폭등에도…코스피, 5200 찍고 하락 전환",
+   "detail": "인공지능(AI) 투자 위축 우려가 완화되면서 뉴욕증시가 이틀 연속 급등했지만, 국내증시는 외국인과... 다음 분기 매출 전망치로는 680억달러를 제시했다. 조정 주당순이익과 매출총이익률 전망치는 각각 43....",
+   "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200840"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 09:27",
+   "published": "2026-12-18 12:07",
    "region": "KR",
-   "title": "코스피, 2~3%대 상승 출발해 5100선 재탈환…코스닥도 1%대 올라",
-   "detail": "16일(현지시간) 뉴욕증시 3대 지수는 인공지능(AI) 관련 반도체주가 큰 폭으로 반등하면서 일제히... 것으로 전망한다”고 말했다. 이날 유가증권시장에서는 업종별로 전기·전자(3.64%), 의료·정밀기기(3.58...",
-   "url": "https://www.mk.co.kr/article/12236429"
+   "title": "1년물 3.0%·5년물 3.5% 18개월째 동결 [다음 주 경제일정]",
+   "detail": "크리스마스 주간이라 일정이 많지는 않습니다. 먼저 월요일엔 중국 인민은행이 사실상 기준금리 역할을... 뉴욕증시에선 앤트로픽이 나스닥100에 편입됩니다. 이번 편입에 따라 127억 달러, 우리돈 16조원이 넘는 패시브...",
+   "url": "https://biz.sbs.co.kr/article_hub/20000353666?division=NAVER"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 09:20",
+   "published": "2026-12-18 10:56",
    "region": "KR",
-   "title": "[뉴욕 마켓 브리핑](17일)",
-   "detail": "*12월16일(현지시간) -뉴욕증시 : 다우 0.43%↑ S&P500 1.17%↑ 나스닥 1.48%↑ 필리지수 5.99%↑ -미 국채... 2일차·금리결정·경제전망 *미국 지표/기업 실적 ▲2230 미국 12월 필라델피아 연방준비은행(연은)...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450028"
+   "title": "[개장 시황] 코스피, 미국 증시 강세에도 5,200선 안착 실패…외국인 11...",
+   "detail": "뉴욕증시에서 다우존스30(+2.2% 안팎), S&P500(+3.2% 안팎), 나스닥(+4%대)과 필라델피아 반도체지수(+8.65... 기관투자자의 매수세가 외국인의 매도 물량을 얼마나 흡수할 수 있는지가 오후 증시의 주요 변수가 될 전망이다....",
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284116"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 08:42",
+   "published": "2026-12-18 10:32",
    "region": "KR",
-   "title": "[뉴욕마켓워치] 애플·마이크론 끌고 소비가 밀고…주식·달러↑채권↓",
-   "detail": "뉴욕증시의 3대 주가지수는 3거래일 만에 동반 상승했다. 미국과 중국의 반도체 분야 협력 기대감이... 애틀랜타 연방준비은행(연은)의 실시간 성장률 추정 모델인 'GDP 나우(now)'는 이날 올해 4분기 성장률 전망치를...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450011"
+   "title": "[위클리오늘] 코스피 5100선 출발···환율 1330원대",
+   "detail": "전날 환율은 5.2원 하락한 1344.8원에 주간거래를 마쳤다. 간밤 뉴욕 차액결제선물환(NDF) 시장에서 원... 美 필라델피아반도체 8.65% 급등···마이크론 실적 발표 후 약세 17일(현지시각) 뉴욕증시에서...",
+   "url": "http://www.weeklytoday.com/news/articleView.html?idxno=806049"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 08:30",
+   "published": "2026-12-18 10:04",
    "region": "KR",
-   "title": "美 소비 호조에 강달러…환율 1350원대 중반 공방[외환브리핑]",
-   "detail": "달러 가치가 힘을 받으며 17일 원·달러 환율은 1350원대 중반을 중심으로 오르내릴 전망이다. 미국 소비가... 간밤 뉴욕증시는 반도체주를 중심으로 강세를 보였다. 스탠더드앤드푸어스(S&P)500 지수가 1.17%, 나스닥...",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=01863046645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+   "title": "코스피, 미국 반도체주 급등에도 상승 폭 제한",
+   "detail": "간밤 뉴욕증시는 인공지능(AI) 반도체주 강세에 힘입어 3대 지수가 일제히 급등했습니다. 17일(현지시간)... 다만 마이크론은 장 마감 후 시장 예상치를 웃도는 실적과 향후 실적 전망을 발표했음에도 높아진...",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1324707&inflow=N"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 08:14",
+   "published": "2026-12-18 09:58",
    "region": "KR",
-   "title": "[AI MY 증시전망] 美 반도체주 급등에 코스피 5200선 회복 시도",
-   "detail": "출발할 전망이다. 미국의 대중국 반도체 수출 확대 기대감과 애플·마이크론의 메모리 공급 계약 체결 소식에 반도체 대형주를 중심으로 매수세가 유입될 것으로 예상된다. 간밤 뉴욕증시는 일제히 상승했다....",
-   "url": "https://www.newspim.com/news/view/20261217000072"
+   "title": "[신윤우의 외환분석] 아래로 부는 바람…되돌릴 타이밍",
+   "detail": "살필 전망이다. 증시 약세와 함께 찾아온 위험 회피 분위기가 누그러지면서 원화 강세 흐름이 되살아나는 수순이다. 코스피가 반등 흐름을 탄 데 이어 간밤 뉴욕증시는 기술주 주도로 상승했다....",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450271"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 07:47",
+   "published": "2026-12-18 09:58",
    "region": "KR",
-   "title": "[글로벌 마켓시황] 대규모 메모리 공급 계약 소식…뉴욕증시 일제히 반...",
-   "detail": "뉴욕증시부터 살펴보겠습니다. 미·중 반도체 교역 확대 기대감에 대규모 메모리 공급 계약 소식까지... 특히 마이크론의 AI 서버용 메모리 수요와 향후 실적 전망을 통해 반도체 업황의 회복세가 지속될 수 있을지...",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896696&plink=ORI&cooper=NAVER"
+   "title": "환율, 1330원대로 내려서…안전자산 수요 약화",
+   "detail": "높아졌으나, 뉴욕증시 반등에 따른 안전자산 수요 약화로 달러화는 하락\"했다고 분석했다. 유럽에서는 ECB가 정책금리를 0.25%p 올리고 내년 물가 전망치를 높였다. 김 연구원은 ECB가 \"추가 긴축 가능성을...",
+   "url": "https://www.news2day.co.kr/article/20261218500074"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 07:34",
+   "published": "2026-12-18 09:48",
    "region": "KR",
-   "title": "뉴욕증시, 반도체주 주도로 반등…나스닥 1.48% 상승",
-   "detail": "뉴욕증시가 반도체주를 중심으로 강하게 반등했다. 마이크론의 대규모 애플 공급 계약이 인공지능(AI)... 실적 전망에도 AI 투자 자금 조달과 수익성 우려가 기술주 전반을 압박했던 배경이다. 이번 반등에도 주간...",
-   "url": "https://www.ngonews.kr/news/articleView.html?idxno=246296"
+   "title": "달러·원 환율 1336원대 하락…美 국채금리 5% 육박에도 달러 약세",
+   "detail": "그러나 반도체주를 중심으로 뉴욕증시가 이틀 연속 반등하면서 안전자산인 달러화 수요는 줄었다. ECB가 기준금리를 0.25%포인트(p) 인상하고 앞으로 2년간 물가 전망치를 상향 조정하면서 유로화도 강세를 나타냈다....",
+   "url": "https://www.news1.kr/finance/market-exr/6391190"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 07:30",
+   "published": "2026-12-18 09:34",
    "region": "KR",
-   "title": "[KFT 모닝 브리프] 2026.12.17 — 오늘 꼭 알아야 할 국내외 경제뉴스",
-   "detail": "반면 간밤 뉴욕증시는 반도체주 강세에 나스닥이 1.48% 올랐고 국제유가는 3% 안팎 급등했습니다. 오늘의... 있다는 전망도 나온다. ♣수치·데이터: 원/달러 1,350.0원(주간거래 종가, +5.6원) / 개장가 1,339.9원, 장중...",
-   "url": "https://www.fntimes.com/html/view.php?ud=202612170710583553141825007d_18"
+   "title": "“美 증시 폭등에도 힘 못 쓰는 코스피”…외국인 11일째 순매도",
+   "detail": "미국 뉴욕증시가 반도체주를 중심으로 급등했지만 코스피는 소폭 상승에 그치고 있다. 외국인이... 다음 분기 매출 전망치도 680억달러로 시장 전망을 소폭 상회했다. 하지만 정규장에서 7% 넘게 올랐던...",
+   "url": "https://www.ddaily.co.kr/page/view/2026121809232015780"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 07:12",
+   "published": "2026-12-18 09:24",
    "region": "KR",
-   "title": "[뉴욕유가] 호르무즈 불안 속 美 원유재고 감소에 급등…WTI 2.97%↑",
-   "detail": "뉴욕 장 들어서는 증시 강세에 따른 위험선호 심리의 지지도 받는 양상이었다. 이날 이란... 미 에너지정보청(EIA) 발표에 따르면, 지난 11일로 끝난 주간의 미국 원유 재고는 전주 대비 207만4천배럴 감소한 것으로...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449982"
+   "title": "[잠든 사이 월가] 나스닥 4.1%·엔비디아 11.8% 급등…마이크론은 깜짝 ...",
+   "detail": "뉴욕증시가 17일(현지시간) 반도체와 인공지능(AI) 종목을 앞세워 이틀째 크게 올랐다. 대중국 반도체... 다음 분기 매출 전망도 예상보다 많은 680억 달러(약 91조 4500억 원)로 내놓았지만, 수출 허가와...",
+   "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38954"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 06:50",
+   "published": "2026-12-18 09:24",
    "region": "KR",
-   "title": "뉴욕증시, 반도체주 강세에 반등⋯나스닥 1.48%↑ [종합]",
-   "detail": "이투데이=고대영 기자 | 뉴욕증시는 반도체주 강세에 힘입어 반등했다. 16일(현지시간)... 정체되거나 전망치를 하향하고 있다. 동시에 현금을 보유하는 것만으로도 4% 이익을 얻을 수 있다”며 “이러한 요인들이...",
-   "url": "https://www.etoday.co.kr/news/view/2661913"
+   "title": "환율, 1330원대 하락…美 반도체주 급등에 위험선호 회복",
+   "detail": "이날 오전 7시 기준 환율은 전장 주간거래 기준가 대비 2.8원 내린 1342.0원에 거래됐다. 미국 뉴욕증시가... 이날 환율은 위험선호 심리 회복에 하락할 것으로 전망됐다. 민경원 우리은행 이코노미스트는 \"반도체를...",
+   "url": "https://www.ajunews.com/view/20261218091924089"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 06:46",
+   "published": "2026-12-18 08:46",
    "region": "KR",
-   "title": "마이크론 실적발표…삼전닉스 향방은?",
-   "detail": "미국 메모리 반도체 기업 마이크론 테크놀로지가 분기 실적과 향후 사업 전망을 공개할 예정인 가운데 삼성전자와 SK하이닉스 등 국내 반도체주에도 관심이 쏠린다. 마이크론은 미국 현지시간 17일 뉴욕증시 정규장...",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636963"
+   "title": "[뉴욕마켓워치] 반도체가 되살린 산타랠리 기대…주식↑채권·달러↓",
+   "detail": "뉴욕증권거래소[연합뉴스 사진 제공] 뉴욕증시의 3대 주가지수가 2거래일 연속 동반 상승했다. 주요... 것으로 전망했다. 불과 일주일 전 추정치인 1천억달러를 크게 웃도는 규모다. 앤서니 새글림빈...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450242"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-17 06:42",
+   "published": "2026-12-18 08:14",
    "region": "KR",
-   "title": "뉴욕증시, AI 반도체 반등에 3거래일 만에 동반 상승…필라델피아 반도...",
-   "detail": "국내 증시, 반도체 투톱 반등 기대 속 환율·유가·마이크론 실적 경계 17일 국내 증시는 간밤 뉴욕증시에서 나타난 필라델피아 반도체지수의 5.99% 급등과 마이크론·AMD·엔비디아 강세의 영향을 직접 받을 전망이...",
-   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065562450119209"
+   "title": "[오늘의 신문] 한미정상회담 19일·201조원 미래대응기금 출범·삼성 미...",
+   "detail": "원·달러 환율은 5.2원 내린 1,344.8원에 주간 거래를 마쳤다. 앞서 16일(현지시간) 뉴욕증시에서는 애플과... 위원회는 미래 전력수요 전망에 따라 원전 비중을 달리 설정할 것을 권고했다. 신규 원전 건설 규모와 기수는...",
+   "url": "http://kor.theasian.asia/archives/426148"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-16 18:50",
+   "published": "2026-12-18 08:08",
    "region": "KR",
-   "title": "[마감 시황] 코스피, 장중 4,860선 붕괴 위기 딛고 '5천피' 사수...원/달...",
-   "detail": "0원에 주간 거래를 마쳤다. 한국거래소에 따르면 이날 코스피 지수는 전 거래일(5,010.04) 대비 29.65포인트... 간밤 미국 뉴욕증시에서 연방준비제도(Fed·연준)의 추가 금리 인상 경계감과 AI 투자 수익성에 대한...",
-   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283936"
+   "title": "美 기술주 랠리에 강달러 주춤…환율 1330원대 전망[외환브리핑]",
+   "detail": "내려갈 전망이다. 이날 일본은행의 금리 결정은 장중 주요 변수가 될 것으로 보인다. 서울외국환중개에... 전 거래일 주간 거래 종가는 1344.8원, 새벽 2시 종가는 1342.0원이었다. 뉴욕증시는 반도체주를 중심으로...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01905686645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-16 17:02",
+   "published": "2026-12-18 07:57",
    "region": "KR",
-   "title": "주가 반토막 난 엔비디아⋯1.5조원 베팅한 서학개미 ‘울상’",
-   "detail": "‘젠슨 황 효과’ 한 달도 못 갔다⋯고점 대비 반토막 16일 금융투자업계에 따르면 간밤 뉴욕증시에서... 주가 떨어질수록 더 산 서학개미⋯주간 순매수 4배로 주가가 하락하는 동안 서학개미는 엔비디아 매수...",
-   "url": "https://www.etoday.co.kr/news/view/2661578"
+   "title": "원·달러 환율, 1342.0원…달러, 안전자산 선호 약화에 하락",
+   "detail": "높아졌으나 뉴욕증시 반등에 따른 안전자산 수요 약화로 달러화는 하락했다. ECB는 시장 예상대로 정책금리를 25bp 인상하고 내년 물가 전망을 상향 조정하는 등 추가 긴축 가능성을 열어두면서 유로화 강세를...",
+   "url": "http://www.joseilbo.com/news/news_read.php?uid=582109&class=18&grp="
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-16 11:26",
+   "published": "2026-12-18 07:30",
    "region": "KR",
-   "title": "[오늘 금시세] 12월 16일 순금 1돈 얼마?",
-   "detail": "한편 서울 외환시장에 따르면 원/달러 환율은 오전 11시 25분 시 거래일 주간 종가(오후 3시 30분) 대비... 밤사이 뉴욕 증시가 미 연방준비제도(Fed·연준)의 금리 인상 지속과 부정적인 인공지능(AI) 전망에...",
-   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199867"
+   "title": "[뉴욕증시] AI 반도체 랠리에 급등세…나스닥 4%↑",
+   "detail": "뉴욕증시가 인공지능(AI) 반도체주의 랠리에 힘입어 이틀째 급등했다. 17일(현지시간) 뉴욕증권거래소... 2분기 매출 전망치는 665억~695억달러(중간값 680억달러)로 시장 컨센서스(674억달러)를 웃돌았고, 조정 EPS...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307530"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-16 11:24",
+   "published": "2026-12-18 07:26",
    "region": "KR",
-   "title": "[개장 시황] 美 물가 쇼크에 코스피 4,800대 출발…외인 매도·환율 압박...",
-   "detail": "간밤 뉴욕증시에서 발표된 미국의 11월 근원 생산자물가지수(PPI)가 시장 전망치를 웃돌면서 미... 4원으로 출발하며 전 거래일 주간 종가 대비 1원 하락했다. 전날 주간 종가 기준으로 22.1원 급등하며 3주 만에 가장...",
-   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283882"
+   "title": "[KFT 모닝 브리프] 2026.12.18 — 오늘 꼭 알아야 할 국내외 경제뉴스",
+   "detail": "간밤 뉴욕증시는 나스닥이 4% 넘게 급등했고 국제유가도 4%가량 올랐습니다. 오늘의 핵심 흐름 3가지... 8원(주간거래 종가, -5.2원) ♣인사이트: 외국인 매도 강도가 약해지고 원화도 반등해 수급 여건은 한결...",
+   "url": "https://www.fntimes.com/html/view.php?ud=202612180706439157141825007d_18"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-16 10:25",
+   "published": "2026-12-18 07:24",
    "region": "KR",
-   "title": "[글로벌 마켓 리포트 12월 16일]",
-   "detail": "15일(현지시간) 미국 뉴욕증시에서 주요 지수가 일제히 하락 마감했다. 다우존스30산업평균지수는 전... 외환시장에서는 연준의 추가 긴축 전망과 위험자산 회피 심리가 맞물리면서 달러화 강세가 이어졌다....",
-   "url": "https://www.newspim.com/news/view/20261216000336"
+   "title": "뉴욕증시, 반도체주와 기술주 강세 힘입어 상승⋯엔비디아·AMD 11%대 급...",
+   "detail": "뉴욕증시는 17일(현지시간) 상승했다. 사진은 뉴욕증시 중개인들이 주가 상승에 밝은 표정으로... 12월 12일로 끝난 주간 기준 18만1000건이다. 다만 이 수치는 사이버 공격이 잇따르면서 여러 주가 시스템을...",
+   "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448850"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-16 10:22",
+   "published": "2026-12-18 06:56",
    "region": "KR",
-   "title": "원달러 환율 1344.4원에 마감…22.1원 올라",
-   "detail": "15일 서울 외환시장에서 원달러 환율이 1344.4원에 마감하며 오후 3시 30분 주간 거래 종가 기준이 전... 달러인덱스는 장중 106대로 올라 지난해 3월 이후 가장 높았으며, 뉴욕증시는 근원 생산자물가지수(PPI)가 예상을...",
-   "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38916"
+   "title": "AI 비관론 걷히나…나스닥 4%·반도체 이틀새 15%↑[월스트리트in]",
+   "detail": "다만 장 마감 직후 나온 마이크론의 실적 전망이 기대에 못 미치면서 랠리가 이어질지는 지켜봐야 한다는 신중론도 나온다. 사진=로이터 17일(현지시간) 뉴욕증시에서 기술주 중심의 나스닥지수는 전 거래일보다 4.14...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01567846645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-16 09:52",
+   "published": "2026-12-18 06:52",
    "region": "KR",
-   "title": "[개장시황] 4885.21로 출발한 코스피… 외국인 9거래일 연속 팔자",
-   "detail": "것으로 전망된다. 지수를 받쳐 온 매수 물량이 끊기면 수급이 약해질 수 있다는 우려가 번지고 있다. 이날 SK하이닉스 주가는 3.72% 내렸다. 해외 요인도 부담이다. 간밤 뉴욕증시는 오라클의 호실적에...",
-   "url": "https://www.joongangenews.com/news/articleView.html?idxno=571426"
+   "title": "반도체 랠리에 美증시 일제히 급등…나스닥 4.14%↑-[글로벌 마감 시황...",
+   "detail": "반도체주가 이틀째 강하게 오르며 간밤 뉴욕 증시, 일제히 급등했습니다. 특히 젠슨 황 CEO의 스캔들 이후... 개장 전 발표된 주간 신규 실업수당 청구 건수는 18만1천 건으로 예상치 19만5천 건을 크게 밑돌았는데요. 1969년...",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180006&t=NN"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-16 09:43",
+   "published": "2026-12-18 06:44",
    "region": "KR",
-   "title": "[개장시황] 외국인 2700억 던졌다…코스피, 장 초반 4900선마저 내줘",
-   "detail": "간밤 뉴욕증시는 미국 연방준비제도(Fed·연준)의 추가 긴축 우려에 일제히 하락했다.... 것\"이라고 전망했다. 한편 이날 서울 외환시장에서 오전 9시 기준 달러/원 환율은 전 거래일 주간거래 종가와 같은...",
-   "url": "https://www.newspim.com/news/view/20261216000255"
+   "title": "[종합] 뉴욕증시, 엔비디아 폭등에 3대 지수 일제히 급등…나스닥 4.14%↑",
+   "detail": "김민정 특파원 = 미국 뉴욕증시에서 주요 지수가 17일(현지시간) 일제히 급등 마감했다. 기술주가 이틀째... 몇 주간 증시는 AI 거래에 대한 우려와 연준이 끈질긴 인플레이션에 맞서 금리를 더 올릴 것이라는 전망에...",
+   "url": "https://www.newspim.com/news/view/20261218000064"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-16 09:34",
+   "published": "2026-12-18 11:20",
    "region": "KR",
-   "title": "환율, 1340원대 중후반까지 올라…주요국 금리 결정 앞두고 변동성 확대",
-   "detail": "미국의 추가 긴축 전망이 지속되는 가운데 주요국의 통화정책 결정을 앞두고 외환시장의 변동성이... 미국 국채금리는 물가 부담이 일부 완화된 가운데 기술주 중심의 뉴욕증시 약세로 안전자산 매수세가...",
-   "url": "https://www.news2day.co.kr/article/20261216500131"
+   "title": "한은 \"세종 이전에 1兆\"…금융노조 \"3대 국책은행·농협 옮길 시 혹독한...",
+   "detail": "사진=한국은행 노동조합 정부의 제2차 공공기관 지역이전 계획 발표를 닷새 앞두고 금융권의 반발이... 연방공개시장위원회(FOMC)의 의사결정을 보좌하는 부서 등이 있다는 것이다. 공개시장운영과 금융 위기시 긴급 대응...",
+   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7199549"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-fomc",
+   "date": null,
+   "published": "2026-12-18 09:12",
+   "region": "KR",
+   "title": "\"다음 주 코스피, 저가매수에 반등 기대…상단 5,800\"<NH투자證>",
+   "detail": "미국 정치권의 AI 규제 우려도 연말을 앞두고 일시적으로 완화될 것으로 내다봤다. 미국 연방공개시장위원회(FOMC)와 물가지표 발표, 주요 기업 실적 발표 등 대형 이벤트가 마무리된 가운데 미국 의회도 이번 주를...",
+   "url": "https://www.news2day.co.kr/article/20261218500019"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-fomc",
+   "date": null,
+   "published": "2026-12-18 07:04",
+   "region": "KR",
+   "title": "[밤사이 세계는] \"영국 언론은 한국 정부에 사과해야 한다\" 外",
+   "detail": "FT는 러트닉 장관이 지난해 8월 한미 정상회담을 앞두고 이재명 대통령에게 삼성전자 지분 확보 의사를... 인플레이션을 낮추는 것이 최우선 과제라며 지난주 연방공개시장위원회(FOMC)의 금리 인상 결정을 지지했다고...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307529"
   },
   {
    "src": "네이버뉴스",
@@ -2171,6 +1940,17 @@
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
+   "published": "2026-12-17 10:05",
+   "region": "KR",
+   "title": "[글로벌 마켓 리포트 12월 17일]",
+   "detail": "지난주 연방공개시장위원회(FOMC) 정례회의 이후 상승률은 1.5%를 넘어섰다. 연준이 내년 추가 금리... 영국 파운드화는 영란은행(BOE)의 통화정책 회의를 하루 앞두고 물가와 기업활동 지표가 시장 예상치를...",
+   "url": "https://www.newspim.com/news/view/20261217000261"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-fomc",
+   "date": null,
    "published": "2026-12-17 09:12",
    "region": "KR",
    "title": "달러화, '해방의 날' 이후 최고…美 금리인상 기대에 8주 연속 상승",
@@ -2226,6 +2006,17 @@
    "kind": "news",
    "query_id": "nv-fomc",
    "date": null,
+   "published": "2026-12-16 09:34",
+   "region": "KR",
+   "title": "환율, 1340원대 중후반까지 올라…주요국 금리 결정 앞두고 변동성 확대",
+   "detail": "미국의 추가 긴축 전망이 지속되는 가운데 주요국의 통화정책 결정을 앞두고 외환시장의 변동성이... 지난주 미국 연방공개시장위원회(FOMC)에서 공개된 매파적 점도표가 달러화 강세를 뒷받침하고 있으나...",
+   "url": "https://www.news2day.co.kr/article/20261216500131"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-fomc",
+   "date": null,
    "published": "2026-12-16 08:36",
    "region": "KR",
    "title": "[뉴욕마켓워치] 다우·나스닥 올해 상승분 다 토해내…주식·달러↓채권...",
@@ -2261,9 +2052,9 @@
    "date": null,
    "published": "2026-12-16 08:22",
    "region": "KR",
-   "title": "[박정식의 국내 주식시황] 오라클 호실적도 못 막은 AI 불안…코스피 5...",
-   "detail": "앞서 연준은 12월 연방공개시장위원회(FOMC)에서 기준금리를 인상하고 2027년에도 추가 긴축에 나설 가능성을... 제약·바이오 관련주는 2027년 JP모건 헬스케어 콘퍼런스를 앞두고 기술수출과 글로벌 제약사 협력 기대감이...",
-   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307185"
+   "title": "외인 이탈·역송금에 원화 약세… 원/달러 환율,1340원선 전망",
+   "detail": "민 연구원은 \"연말을 앞두고 국내 제조업체의 달러 매도 강도가 점차 약해지고 있지만 반도체를 중심으로 한... 김유미 키움증권 연구원은 \"지난주 연방공개시장위원회(FOMC)의 매파적인 점도표 영향으로 달러인덱스가 장...",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733512"
   },
   {
    "src": "네이버뉴스",
@@ -2272,9 +2063,9 @@
    "date": null,
    "published": "2026-12-16 08:22",
    "region": "KR",
-   "title": "외인 이탈·역송금에 원화 약세… 원/달러 환율,1340원선 전망",
-   "detail": "민 연구원은 \"연말을 앞두고 국내 제조업체의 달러 매도 강도가 점차 약해지고 있지만 반도체를 중심으로 한... 김유미 키움증권 연구원은 \"지난주 연방공개시장위원회(FOMC)의 매파적인 점도표 영향으로 달러인덱스가 장...",
-   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733512"
+   "title": "[박정식의 국내 주식시황] 오라클 호실적도 못 막은 AI 불안…코스피 5...",
+   "detail": "앞서 연준은 12월 연방공개시장위원회(FOMC)에서 기준금리를 인상하고 2027년에도 추가 긴축에 나설 가능성을... 제약·바이오 관련주는 2027년 JP모건 헬스케어 콘퍼런스를 앞두고 기술수출과 글로벌 제약사 협력 기대감이...",
+   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307185"
   },
   {
    "src": "네이버뉴스",
@@ -2378,24 +2169,13 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-fomc",
+   "query_id": "nv-event",
    "date": null,
-   "published": "2026-12-15 10:47",
+   "published": "2026-12-18 10:18",
    "region": "KR",
-   "title": "금리 올렸는데 은행주 사흘째 급락, 왜?···신한·하나 7%대↓",
-   "detail": "하락은 미국 연방공개시장위원회(FOMC) 결과가 나온 지난 10일 이후 사흘째다. 하나금융지주는 10일 종가... 이에 금융위원회와 금융감독원은 연말 금감원 조직개편을 앞두고 디지털IT 부문 산하에 '디지털금융보안국...",
-   "url": "https://www.seoulfn.com/news/articleView.html?idxno=645830"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-15 09:10",
-   "region": "KR",
-   "title": "금시세·금값 15일",
-   "detail": "달러화 강세와 약세, 글로벌 중앙은행의 금 매입, 제롬 파월 연준 의장의 발언과 FOMC 회의 내용, 전쟁 등이... 일정을 앞두고 있어 연준의 추가 긴축 의지를 가늠할 수 있을 전망이다. 미국 강달러와 지난주 연준의...",
-   "url": "https://www.bntnews.co.kr/article/view/bnt202612150059"
+   "title": "\"제조기술에 아이디어 더한다\"… 중기부, 지역기업 동반성장 추진",
+   "detail": "스타트업과 소공인이 신제품을 공동 개발하거나 지역기업과 전문 디자이너가 특산품의 상품성을 높이는 방식이다. 이날 행사에서는 이를 통해 발굴한 우수 협업사례 9개를 공개한다. 제조창업 분야에서는 스타트업의 제품...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2032761"
   },
   {
    "src": "네이버뉴스",
@@ -2510,13 +2290,134 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-event",
+   "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-11 13:04",
+   "published": "2026-12-18 19:02",
    "region": "KR",
-   "title": "코스피 4% 급락에도 로봇주는 올랐다…레인보우로보틱스·두산로보틱스...",
-   "detail": "AI로 발전하고 있다는 점도 투자자들의 관심을 끄는 요인이다. 미래에셋증권 김주연 연구원은 CES에서 삼성전자 등 국내외 대기업들이 휴머노이드 로봇을 대거 공개할 예정이라는 점에 주목했다. 대기업들의 신제품...",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513340"
+   "title": "스마일게이트 ‘비버롹스’ 개막…인디게임 창작자 지원 확대",
+   "detail": "체험하고 개발자들과 이야기를 나눕니다. 스마일게이트의 사회공헌 재단 퓨처랩이 18일 개최한 인디게임... 지난달 참가팀을 대상으로 워크숍과 소규모 콘퍼런스를 진행한데 이어 행사 이후에도 창작자 성장 프로그램을...",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612180095"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-18 17:18",
+   "region": "KR",
+   "title": "국내 로봇 개발자 콘퍼런스 'ROSCon KR 27', 내년 2월 DGIST서 개최",
+   "detail": "로봇 소프트웨어 개발자와 연구자가 참여하는 국내 ROS(Robot Operating System) 콘퍼런스 'ROSCon KR 27(ROSCon Korea 2027)'이 2027년 2월1일부터 3일까지 사흘간 대구 DGIST(대구경북과학기술원)에서 열린다. 행사는 로봇 교육...",
+   "url": "https://www.mt.co.kr/industry/2026/12/18/2026121815535043303"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-18 16:41",
+   "region": "KR",
+   "title": "인디게임 즐기고 개발자들과 소통…100개팀 모인 '비버롹스'",
+   "detail": "독창적인 인디게임 100여종을 직접 해보고 개발자들과 소통하는 축제의 장이 열렸다. 스마일게이트 퓨처랩은... 앞서 퓨처랩은 지난달 참가팀 대상 온보딩과 미니 콘퍼런스를 열었으며, 자사 게임 플랫폼 '스토브'에서는...",
+   "url": "https://view.asiae.co.kr/article/2026121816410659045"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-18 15:32",
+   "region": "KR",
+   "title": "[가봤더니] 아이디어에 놀라고 완성도에 반했다…스마일게이트 '비버롹...",
+   "detail": "창작자 발굴과 육성, 시장 진출 지원에 이어 개발자와 이용자가 직접 소통하는 축제의 장까지 마련하며... 스마일게이트 퓨처랩은 지난달 전시 참가팀을 대상으로 온보딩과 미니 콘퍼런스를 진행했으며 스토브를 통해...",
+   "url": "https://dealsite.co.kr/articles/174947"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-18 15:24",
+   "region": "KR",
+   "title": "[산업소식] HMM, 첫 공정거래 자율준수 등급평가 'AA' 획득",
+   "detail": "체험하고 개발자들과 소통할 수 있다. 퓨처랩은 올해부터 비버롹스를 단발성 전시에서 창작자의 성장을 연중 지원하는 상시 플랫폼으로 전환한다. 11월 전시 참가팀을 대상으로 온보딩과 미니 콘퍼런스를...",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2124452"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-18 15:03",
+   "region": "KR",
+   "title": "수도권 최대 인디게임 축제 ‘비버롹스’ 개막…개발자와 관람객 함께 ...",
+   "detail": "인디 개발자와 관람객들이 함께 호흡하는 축제의 장을 펼칠 예정이다. 이날 현장에서 만난 ‘경계의... 실제 퓨처랩은 지난달 전시팀을 대상으로 온보딩과 미니 콘퍼런스를 열었다. 스토브에서는 이달 말까지 온라인...",
+   "url": "https://www.mk.co.kr/article/12237765"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-18 12:00",
+   "region": "KR",
+   "title": "인디게임 100개 집결한 ‘비버롹스’ … 국내외 인디게임 한눈에",
+   "detail": "정식 출시를 마친 작품부터 개발 중인 신작까지 직접 플레이하고 개발자들과 이야기를 나눌 수 있다는 것이... 퓨처랩은 앞서 지난달 전시 참가팀을 대상으로 온보딩과 미니 콘퍼런스를 진행했다. 스토브를 통한 온라인...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850155.html"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-18 11:43",
+   "region": "KR",
+   "title": "스마일게이트 퓨처랩, 인디게임 축제 ‘비버롹스 2026’ 개막",
+   "detail": "관람객은 출품작을 직접 즐기는 것은 물론 게임사 대표와 개발자들을 만나 게임 제작에 관한 이야기도 나눌... 퓨처랩은 지난달 전시 참가팀을 대상으로 온보딩 프로그램과 소규모 콘퍼런스를 진행했다. 게임 플랫폼...",
+   "url": "https://www.seoultimes.news/news/article.html?no=2000103714"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-18 11:41",
+   "region": "KR",
+   "title": "스마일게이트 퓨처랩, 인디게임 축제 '비버롹스 2026' 개막",
+   "detail": "관람객은 현장에서 다양한 인디게임을 직접 경험할 수 있는 것은 물론, 게임사 대표, 개발자들과 게임과... 퓨처랩은 지난달, 전시팀을 대상으로 온보딩과 미니 콘퍼런스를 열었고 스토브에서는 이달 말까지 온라인...",
+   "url": "https://www.nocutnews.co.kr/news/6623978?utm_source=naver&utm_medium=article&utm_campaign=20261218114001"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-18 10:58",
+   "region": "KR",
+   "title": "스마일게이트 인디게임 축제 '비버롹스 2026' 개막…100개 팀 참여",
+   "detail": "및 개발자들과 이야기를 나눌 수 있다. 퓨처랩은 올해부터 비버롹스를 단발성 전시에서 연중 창작자를 지원하는 상시 플랫폼으로 확대한다. 지난달 참가팀을 대상으로 사전 교육을 실시하고 소규모 콘퍼런스를 개최했...",
+   "url": "https://www.news1.kr/it-science/game-review/6391365"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-18 10:54",
+   "region": "KR",
+   "title": "스마일게이트, '비버롹스 2026' 개최…인디게임 100팀 참가",
+   "detail": "플레이하고 개발자들과 제작 과정에 관한 이야기를 나눈다. 올해부터 창작자 지원 프로그램을 연중 운영하는 방식으로 행사를 개편했다. 퓨처랩은 지난달 참가팀을 대상으로 온보딩과 미니 콘퍼런스를 진행했다. 이달...",
+   "url": "https://www.fnnews.com/news/202612181043342194"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-18 10:38",
+   "region": "KR",
+   "title": "인디게임 100개팀 한자리에…'비버롹스 2026' 막 올랐다",
+   "detail": "관람객들은 현장에서 인디게임을 직접 시연하고 게임사 대표와 개발자들을 만나 작품의 기획 의도와 개발... 퓨처랩은 지난달 전시 참가팀을 대상으로 사전 안내 프로그램과 미니 콘퍼런스를 진행했다. 스마일게이트의...",
+   "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367714"
   },
   {
    "src": "네이버뉴스",
@@ -2594,94 +2495,6 @@
    "title": "[중국증시 주간 포인트] G20 미중 정상 회동, 中 11월 실물경제 지표, 해...",
    "detail": "기가디바이스 'MCU 생태계 개발자 콘퍼런스' 중국 메모리 반도체 대장주 기가디바이스(兆易創新∙조역창신∙GigaDevice 603986.SH/3986.HK)는 12월 17일 선전에서 '2026 GD32 MCU 생태계 개발자 콘퍼런스'를 개최한다. 주제는...",
    "url": "https://www.newspim.com/news/view/20261213000154"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-11 18:22",
-   "region": "KR",
-   "title": "[카카오] 광고 파트너사와 동반 성장 모색…'2026 파트너스 커넥트' 개최...",
-   "detail": "10일 개최했다. 지난 2024년 시작해 올해로 3회째를 맞은 이번 행사에는 공식 광고 파트너십 프로그램인 KPP... 지난 10월 개발자 콘퍼런스 'if(kakao)26'에서 옴니모달 AI 모델의 구성 요소 공개 계획을 발표한 이후 비전...",
-   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93657"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-11 17:40",
-   "region": "KR",
-   "title": "[TGA 2026] 올해의 게임은 역시나 'GTA 6'…8개 부문 석권",
-   "detail": "TGA와 GJA 외에도 미국 상호예술과학원(AIAS)의 디자인·혁신·소통·오락(DICE)상이 내년 2월, 미국 게임 개발자 콘퍼런스(GDC) 시상식이 3월, 영국 영화 텔레비전 예술 아카데미(BAFTA) 게임상 시상식이 4월 경 개최될...",
-   "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322009"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-11 15:22",
-   "region": "KR",
-   "title": "CJ온스타일, 직원이 AI 개발자 된다…업무 혁신 주도권 현장으로",
-   "detail": "CJ온스타일은 11일 서울 방배동 사옥에서 전사 AI 콘퍼런스 'AI CON 2026'을 개최한다. 지난해 첫 행사에서 AI 네이티브 기업으로의 전환을 선언한 데 이어 올해는 임직원이 직접 개발한 업무 개선 사례를 공유하고 이를...",
-   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065594011973412"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-11 10:50",
-   "region": "KR",
-   "title": "[산업소식] NC AI, K-뉴딜 아카데미 게임 개발 공모전",
-   "detail": "공모전'을 개최한다고 11일 밝혔다. 인공지능(AI) 인재 양성 프로그램인 'K-뉴딜 아카데미' 훈련생과... 영국 게임 개발자 콘퍼런스인 '디벨롭 컨퍼런스(Develop Conference)'가 주최하는 '디벨롭 스타 어워드(Develop:Star...",
-   "url": "http://www.4th.kr/news/articleView.html?idxno=2123970"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-11 09:54",
-   "region": "KR",
-   "title": "차세대 엔진 '유니티 7', AI 게임 개발과 그래픽 혁신 이끈다",
-   "detail": "2026년 11월 17일, 유니티 테크놀로지스는 게임 엔진 유니티의 개발자 콘퍼런스 유나이트 도쿄 2026(Unite Tokyo 2026)을 시부야에서 개최했다. 이번 기사에서는 기조연설의 주요 내용과 유니티 임원 단독 인터뷰를 함께...",
-   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63070"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-11 09:52",
-   "region": "KR",
-   "title": "AI 쓰는 직원에서 만드는 직원으로… CJ온스타일, 전사 AX 혁신 가속",
-   "detail": "CJ온스타일은 11일 오후 1시 서울 방배동 사옥에서 제2회 전사 AI 콘퍼런스 'AI CON(에이아이콘) 2026'을 개최한... 주목할 부분은 전문 개발자가 아닌 방송 제작자와 상품기획자, 디자이너 등 현업 직원들이 직접 혁신의...",
-   "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=6663"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-11 09:26",
-   "region": "KR",
-   "title": "넥슨부터 펄어비스까지…게임업계, 겨울 성수기 앞두고 팬심 잡기",
-   "detail": "넥슨은 오는 12일 '메이플스토리' 겨울 쇼케이스를 시작으로 18일부터 20일까지 경기 고양시 킨텍스에서 '2026 던파 페스티벌'을 개최한다. 이번 행사에서는 신규 콘텐츠 발표와 개발자 콘퍼런스, 이용자 체험 프로그램 등을...",
-   "url": "https://www.thepublic.kr/news/articleView.html?idxno=330997"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-11 05:04",
-   "region": "KR",
-   "title": "울산 ‘AI 특화 공동훈련센터’ 동남권 제조 AX 거점 만든다",
-   "detail": "그러나 국내 미래 모빌리티 기업의 소프트웨어 개발자 부족률은 21%로, 전체 산업 평균의 3배를 웃돈다.... 액션 콘퍼런스’가 열렸다. 행사에는 HD현대중공업·SK에너지 등 지역 대기업과 LG AI연구원·AWS...",
-   "url": "https://www.seoul.co.kr/news/plan/2026/12/11/20261211022001?wlog_tag3=naver"
   },
   {
    "src": "네이버뉴스",
@@ -2770,28 +2583,6 @@
    "title": "2027년 상반기 최대 보안 컨퍼런스, 제15회 정보보호&데이터 보안 컨퍼런...",
    "detail": "■ 공공·금융·기업 등 정보보호 관계자 1,200여 명 참석 예정 정부·공공기관, 지방자치단체, 교육기관... 형태: 키노트 발표, 전문 세션 발표, 전시부스 ▲모집 마감: 선착순 마감 ▲참가기업 신청 및 문의: 데일리시큐",
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210234"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-keynote",
-   "date": null,
-   "published": "2026-12-11 17:26",
-   "region": "KR",
-   "title": "기술·투자·글로벌 협력 한자리에…창업 열기 속 막 내린 '컴업 2026'(종...",
-   "detail": "사례를 발표했다. 내년에는 러쉬코리아가 글로벌기업 협업프로그램 '어라운드X'에 새롭게 합류하면서 참여 기업이 20개사로 확대될 예정이다. 이날 오후에는 APEC 스타트업 얼라이언스 출범 이후 첫 비즈니스 밋업도...",
-   "url": "https://www.news1.kr/industry/sb-founded/6384411"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-keynote",
-   "date": null,
-   "published": "2026-12-11 14:00",
-   "region": "KR",
-   "title": "안지아 경복대 교수, 한국애니메이션학회 ‘우수논문상’ 수상",
-   "detail": "학술논문 발표와 시상식 순으로 진행됐다. '애니메이션, 경계를 넘다'를 주제로 열린 이번 학술대회는 영화... 감독의 키노트 강연('도전이 경험이 되다')을 비롯해 △이현선 닷밀 본부장의 초청 강연 △서원민...",
-   "url": "https://www.ekn.kr/web/view.php?key=20261211020252026"
   },
   {
    "src": "네이버뉴스",
@@ -2954,9 +2745,9 @@
    "date": null,
    "published": "2026-12-14 14:00",
    "region": "KR",
-   "title": "'모두의 AI' 드디어 내일 첫 선…정부 \"국민과 함께 키우자\"",
-   "detail": "출시 언팩 행사를 열었다. 이번 행사는 서비스 출시를 하루 앞두고 주요 서비스를 공개해 국민적 관심을... 제공할 예정이다. 15일 공개될 범용 AI 챗봇 서비스는 전 국민이 무료로 이용량 제약 없이 쓸 수 있다. 모두의...",
-   "url": "https://www.news1.kr/it-science/internet-platform/6385897"
+   "title": "\"전화 대신 걸고 카톡 먼저 보내고\"…베일 벗은 '모두의 AI'",
+   "detail": "우선 SKT 고객에게 제공되며 향후 다른 통신사 고객으로 확대될 예정이다. 공공서비스도 이용할 수 있다.... AI' 언팩 행사에서 생활 밀착형 AI 서비스 '이음큐브'를 처음 공개했다. 이음큐브는 약 500만 가구가 이용하는...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=144019"
   },
   {
    "src": "네이버뉴스",
@@ -2965,9 +2756,9 @@
    "date": null,
    "published": "2026-12-14 14:00",
    "region": "KR",
-   "title": "\"전화 대신 걸고 카톡 먼저 보내고\"…베일 벗은 '모두의 AI'",
-   "detail": "우선 SKT 고객에게 제공되며 향후 다른 통신사 고객으로 확대될 예정이다. 공공서비스도 이용할 수 있다.... AI' 언팩 행사에서 생활 밀착형 AI 서비스 '이음큐브'를 처음 공개했다. 이음큐브는 약 500만 가구가 이용하는...",
-   "url": "http://www.popcornnews.net/news/articleView.html?idxno=144019"
+   "title": "'모두의 AI' 드디어 내일 첫 선…정부 \"국민과 함께 키우자\"",
+   "detail": "출시 언팩 행사를 열었다. 이번 행사는 서비스 출시를 하루 앞두고 주요 서비스를 공개해 국민적 관심을... 제공할 예정이다. 15일 공개될 범용 AI 챗봇 서비스는 전 국민이 무료로 이용량 제약 없이 쓸 수 있다. 모두의...",
+   "url": "https://www.news1.kr/it-science/internet-platform/6385897"
   },
   {
    "src": "네이버뉴스",
