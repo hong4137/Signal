@@ -765,22 +765,46 @@ def src_snkrs(state):
     if not h:
         return []
     u = h.replace('\\"', '"')
-    i = u.find('"launchViews":{"status"')
-    j = u.find('"data":{"items":', i) if i >= 0 else -1
-    try:
-        views = json.JSONDecoder().raw_decode(u, j + len('"data":{"items":'))[0] if j >= 0 else {}
-    except Exception:
-        return []
+    # launchViews 객체를 통째로 해석해 그 안의 data.items 만 쓴다 — '다음 "data":{"items":' 를 찾던 방식은
+    # launchViews 가 비어 있는 날 다른 저장소(값이 리스트)를 잡아 오류가 났다(2026-12-18)
+    views = {}
+    for m in re.finditer(r'"launchViews":\{', u):
+        try:
+            lv = json.JSONDecoder().raw_decode(u, m.end() - 1)[0]
+        except Exception:
+            continue
+        items = ((lv or {}).get("data") or {}).get("items") if isinstance(lv, dict) else None
+        if isinstance(items, dict):
+            views.update({k: x for k, x in items.items() if isinstance(x, dict)})
+    dec = json.JSONDecoder()
+
+    def objs(pid):
+        """페이지 안에서 "pid":{…} 객체를 모두 해석해 돌려준다 — 제목 객체의 키 순서가 상품마다 달라
+        ('title' 다음이 'subtitle' 이 아닌 경우) 정규식으로는 응모(DRAW) 상품 제목을 놓쳤다(2026-12-16)."""
+        for m in re.finditer(r'"%s":\{' % re.escape(pid), u):
+            try:
+                o = dec.raw_decode(u, m.end() - 1)[0]
+            except Exception:
+                continue
+            if isinstance(o, dict):
+                yield o
+
     out = []
     for pid, v in views.items():
-        t = re.search(r'"%s":\{"title":"([^"]*)","subtitle":"([^"]*)"' % re.escape(pid), u)
-        p = re.search(r'"%s":\{"commerceStartDate":[^{}]*?"currentPrice":(\d+)' % re.escape(pid), u)
+        title, price, slug = None, None, None
+        for o in objs(pid):
+            if not title and (o.get("title") or o.get("fullTitle")):
+                title = " ".join(x for x in (o.get("title") or o.get("fullTitle"), o.get("subtitle")) if x)
+            if price is None and isinstance(o.get("currentPrice"), (int, float)):
+                price = int(o["currentPrice"])
+            slug = slug or o.get("slug") or o.get("inStockImageSlug")
         to_kst = lambda s: datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(KST).strftime("%Y-%m-%d %H:%M") if s else None
-        title = " ".join(x for x in (t.group(1), t.group(2)) if x) if t else pid
-        out.append({"source": "snkrs", "kind": "drop", "id": f"snkrs:{pid}", "url": "https://www.nike.com/kr/launch/upcoming",
-                    "title": unescape(title)[:200], "method": v.get("method"),   # LINE=선착순, DRAW=응모
-                    "open": to_kst(v.get("startEntryDate")), "close": to_kst(v.get("stopEntryDate")),
-                    "price": int(p.group(1)) if p else None})
+        meth = v.get("method")
+        out.append({"source": "snkrs", "kind": "drop", "id": f"snkrs:{pid}",
+                    "url": f"https://www.nike.com/kr/launch/t/{slug}" if slug and not slug.endswith((".webp", ".jpg", ".png")) else "https://www.nike.com/kr/launch/upcoming",
+                    "title": unescape(title)[:200] if title else ("SNKRS 응모 상품(제품명 미확인)" if meth == "DRAW" else "SNKRS 발매 상품(제품명 미확인)"),
+                    "method": meth,   # LINE=선착순, DRAW=응모
+                    "open": to_kst(v.get("startEntryDate")), "close": to_kst(v.get("stopEntryDate")), "price": price})
     return out
 
 

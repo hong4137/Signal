@@ -562,8 +562,19 @@ def write_ics(evs):
         except Exception:
             continue
         name = re.sub(r"\[단독판매\]|티켓\s*오픈\s*안내|티켓오픈\s*안내|안내", "", b.get("title") or "").strip()
-        title = "🎟️ 예매 오픈 · " + name
-        desc = " · ".join(x for x in (b.get("venue"), ("공연 " + b["show"]) if b.get("show") else None, b.get("url")) if x)
+        drop = b.get("kind") == "drop"
+        title = ("🛍️ %s · " % (b.get("how") or "출시") if drop else "🎟️ 예매 오픈 · ") + name
+        desc = " · ".join(x for x in (b.get("venue"), ("공연 " + b["show"]) if b.get("show") else None,
+                                      ("%s원" % format(b["price"], ",")) if b.get("price") else None, b.get("url")) if x)
+        if b.get("allday"):                      # 시각 없는 한정 드롭(스타벅스·포켓몬 등) — 하루 일정, 전날 18시·당일 8시 알림
+            d0 = datetime.strptime(b["open"][:10], "%Y-%m-%d")
+            L += ["BEGIN:VEVENT", "UID:book-%s@sports.sharktalk" % re.sub(r"[^0-9A-Za-z]", "", b.get("id", "")),
+                  "DTSTAMP:" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"),
+                  "DTSTART;VALUE=DATE:" + d0.strftime("%Y%m%d"), "DTEND;VALUE=DATE:" + (d0 + timedelta(days=1)).strftime("%Y%m%d"),
+                  "SUMMARY:" + title.replace(",", "\\,"), "DESCRIPTION:" + desc.replace(",", "\\,"),
+                  "BEGIN:VALARM", "TRIGGER:-PT6H", "ACTION:DISPLAY", "DESCRIPTION:내일 " + title.replace(",", "\\,"), "END:VALARM",
+                  "BEGIN:VALARM", "TRIGGER:PT8H", "ACTION:DISPLAY", "DESCRIPTION:" + title.replace(",", "\\,"), "END:VALARM", "END:VEVENT"]
+            continue
         L += ["BEGIN:VEVENT", "UID:book-%s@sports.sharktalk" % re.sub(r"[^0-9A-Za-z]", "", b.get("id", "")),
               "DTSTAMP:" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"),
               "DTSTART:" + t.strftime("%Y%m%dT%H%M%SZ"), "DTEND:" + (t + timedelta(minutes=30)).strftime("%Y%m%dT%H%M%SZ"),

@@ -132,6 +132,103 @@ def detail(c, cache):
     return res
 
 
+# ───────── 한정 드롭 (v0.2, 사용자 2026-12-16 "한정 드롭까지 넓혀") ─────────
+# 판매도 같은 규칙이다 — 수량이 정해져 있고 시각이 정해져 있으면 열리는 순간이 마감. 온라인·전국이라 지역 제한 없음.
+HYPE = re.compile(r"조던\s*(1|3|4|5|6|11|12)\b|에어\s?조던\s*(1|3|4|5|6|11|12)\b|덩크|코비\s*\d+\s*프로트로|트래비스|Travis|니고|Nigo|지드래곤|G-?Dragon|"
+                  r"피스마이너스원|오프\s?화이트|Off-?White|스투시|Stussy|사카이|sacai|언더커버|자크뮈스|Jacquemus|슈프림|Supreme|팔라스|Palace|"
+                  r"제이홉|j-?hope|스누피|Snoopy|코르테이즈|Corteiz", re.I)
+APPAREL = re.compile(r"팬츠|티셔츠|후디|재킷|크루넥|스웻|\b탑\b|조거|베스트|쇼츠|양말|모자|캡\b|가방|백팩|풀오버|셔츠|양말|레깅스|브라", re.I)
+KIDS = re.compile(r"키즈|베이비|리틀|주니어|토들러|\bGS\b|\bPS\b|\bTD\b", re.I)
+DROP_KW = {
+    "starbucks": re.compile(r"MD|텀블러|컬렉션|프리퀀시|한정|에디션|콜라보|협업|케이크|사전\s?예약|출시", re.I),
+    "pokemon": re.compile(r"발매|응모|추첨|예약|한정|선착순|판매|확장팩|프리미엄|스페셜\s?세트", re.I),
+    "linefriends": re.compile(r".", re.I),     # 드롭 게시판 글은 전부 협업·한정 드롭
+}
+DROP_SKIP = re.compile(r"캠페인|일회용컵|라이브\s*공연|공연\s*일정|Share|HOME|메달|업데이트|대회|개최|플레이어|리그|이용\s?약관|안내\s?드립니다$", re.I)
+
+
+def find_when(text, ref):
+    """글에서 출시·예약·응모 날짜와 시각 — '12월 2일', '2026.12.11 10:00', '12/19(금) 오전 10시'. 연도 없으면 가까운 미래로."""
+    m = re.search(r"(?:(\d{4})\s*[.년\-/]\s*)?(\d{1,2})\s*(?:월|[./])\s*(\d{1,2})\s*일?(?:\s*\([월화수목금토일]\))?"
+                  r"(?:\s*(오전|오후)?\s*(\d{1,2})\s*(?:시|:)\s*(\d{2})?)?", text or "")
+    if not m:
+        return None, None
+    y, mo, d, ap, h, mi = m.groups()
+    try:
+        mo, d = int(mo), int(d)
+        y = int(y) if y else (ref.year + (1 if mo < ref.month - 6 else 0))
+        day = datetime(y, mo, d)
+    except ValueError:
+        return None, None
+    if h:
+        hh = int(h) + (12 if ap == "오후" and int(h) < 12 else 0)
+        if hh < 24:
+            return day.strftime("%Y-%m-%d"), f"{hh:02d}:{int(mi or 0):02d}"
+    return day.strftime("%Y-%m-%d"), None
+
+
+def drop_detail(c, cache):
+    """제목에 날짜가 없는 드롭 공지 — 공지 페이지를 한 번 읽어 출시·예약·응모 문장 근처의 날짜를 캐시."""
+    if c["id"] in cache:
+        return cache[c["id"]]
+    import time, urllib.request
+    from html import unescape
+    res = {}
+    try:
+        time.sleep(1.0)
+        with urllib.request.urlopen(urllib.request.Request(c["url"], headers=UA), timeout=30) as r:
+            h = r.read().decode("utf-8", "replace")
+        t = re.sub(r"\s+", " ", unescape(re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", h, flags=re.S)))
+        for m in re.finditer(r"출시|판매|발매|예약|응모|추첨|오픈|런칭", t):
+            day, hm = find_when(t[m.start():m.start() + 80], NOW)
+            if day and day >= NOW.strftime("%Y-%m-%d"):
+                res = {"day": day, "time": hm}
+                break
+    except Exception:
+        pass
+    cache[c["id"]] = res
+    return res
+
+
+def drops(cands, cache):
+    """SNKRS(응모 전부 + 유명 협업·인기 레트로 신발 선착순) · 스타벅스 MD·케이크 예약 · 포켓몬 발매·응모 · 라인프렌즈 드롭."""
+    today, hi = NOW.strftime("%Y-%m-%d"), (NOW + timedelta(days=HORIZON)).strftime("%Y-%m-%d")
+    out, seen = [], set()
+    for c in cands:
+        src, t = c.get("source"), c.get("title") or ""
+        if src == "snkrs":
+            if not c.get("open") or not (today <= c["open"][:10] <= hi) or KIDS.search(t):
+                continue
+            draw = c.get("method") == "DRAW"
+            if not draw and (APPAREL.search(t) or not HYPE.search(t)):
+                continue
+            key = re.sub(r"[^0-9A-Za-z가-힣]", "", re.sub(r"(남성|여성)\s*신발|신발|농구화", "", t))[:16] + c["open"]
+            if key in seen:
+                continue
+            seen.add(key)
+            out.append({"id": c["id"], "kind": "drop", "title": t, "open": c["open"], "allday": False, "source": src, "url": c.get("url"),
+                        "how": "응모" if draw else "선착순 발매", "price": c.get("price"), "close": c.get("close"),
+                        "flags": ["공급", "대체불가"] + (["선예매"] if draw else []), "why": ["SNKRS " + ("응모(추첨)" if draw else "선착순")],
+                        "region": "온라인", "family": False})
+            continue
+        if src not in DROP_KW or (src == "linefriends" and c.get("kind") != "drop"):
+            continue
+        if DROP_SKIP.search(t) or not DROP_KW[src].search(t):
+            continue
+        day, hm = find_when(t, NOW)
+        if not day:
+            x = drop_detail(c, cache) if c.get("url") else {}
+            day, hm = x.get("day"), x.get("time")
+        if not day or not (today <= day <= hi):
+            continue
+        how = "응모" if re.search(r"응모|추첨", t) else ("사전 예약" if re.search(r"예약", t) else "출시")
+        out.append({"id": c["id"], "kind": "drop", "title": t, "open": f"{day} {hm or '12:00'}", "allday": not hm, "source": src,
+                    "url": c.get("url"), "how": how, "flags": ["공급", "대체불가"] + (["선예매"] if how == "응모" else []),
+                    "why": [{"starbucks": "스타벅스 한정", "pokemon": "포켓몬 발매·응모", "linefriends": "라인프렌즈 드롭"}[src]],
+                    "region": "온라인·매장", "family": src == "pokemon"})
+    return out
+
+
 def main():
     cands = load(os.path.join(ROOT, "data", "trend", "candidates.json"), {"items": []})["items"]
     cache = load(CACHE, {})
@@ -159,10 +256,13 @@ def main():
             continue
         seen[key] = item
         out.append(item)
-    # 순서: 오픈 날짜 → 가족 공연 → 신호 수 → 오픈 시각
+    for x in out:
+        x.setdefault("kind", "ticket")
+    out += drops(cands, cache)
+    # 순서: 오픈 날짜 → 가족 → 신호 수 → 오픈 시각
     out.sort(key=lambda x: (x["open"][:10], not x["family"], -len(x["flags"]), x["open"]))
     io.open(CACHE, "w", encoding="utf-8", newline="\n").write(json.dumps(cache, ensure_ascii=False, indent=1))
-    res = {"updated": NOW.strftime("%Y-%m-%d %H:%M"), "rule": "공급·날짜·대체불가·선예매 중 둘 이상", "horizon_days": HORIZON, "items": out}
+    res = {"updated": NOW.strftime("%Y-%m-%d %H:%M"), "rule": "공연: 공급·날짜·대체불가·선예매 중 둘 이상 / 한정 드롭: SNKRS 응모·유명 협업, 스타벅스 MD·케이크 예약, 포켓몬 발매·응모, 라인프렌즈 드롭", "horizon_days": HORIZON, "items": out}
     io.open(os.path.join(ROOT, "data", "booking_watch.json"), "w", encoding="utf-8", newline="\n").write(json.dumps(res, ensure_ascii=False, indent=1))
     print("곧 예매", len(out), "건")
 
