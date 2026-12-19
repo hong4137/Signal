@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19 03:00",
+ "updated": "2026-12-19 10:57",
  "window_days": 3,
  "min_comments": 120,
  "counts": {
-  "hn": 28,
+  "hn": 29,
   "reddit": 0,
   "hf": 15,
-  "github": 12,
+  "github": 16,
   "trust": 100
  },
  "reddit_mode": "none",
@@ -16,8 +16,8 @@
    "title": "I don't want your Claude output",
    "url": "https://news.ycombinator.com/item?id=50927814",
    "discussion": "https://news.ycombinator.com/item?id=50927814",
-   "points": 1873,
-   "comments": 828,
+   "points": 1889,
+   "comments": 835,
    "r": 0.44,
    "at": "2026-12-16",
    "topics": [
@@ -54,45 +54,48 @@
   },
   {
    "layer": "hn",
-   "title": "AI was cheap until we couldn't work without it",
-   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-   "discussion": "https://news.ycombinator.com/item?id=50911359",
-   "points": 407,
-   "comments": 463,
-   "r": 1.14,
-   "at": "2026-12-15",
-   "topics": [],
-   "story_key": "url:thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
-   "summary_ko": "댓글에서는 AI 가격이 앞으로도 계속 내려갈 것인지를 두고 의견이 갈렸다. 경쟁과 오픈 웨이트 모델 확산을 근거로 가격 하락을 낙관하는 쪽이 다수였고, 반대로 보조금이 끝나면 가격이 오르거나 버블이 꺼질 것이라는 쪽도 적지 않았다. 한편 가격보다 사용 방식과 가치가 중요하다는 의견도 있었고, Skydive 같은 고가 상품이나 사용량 한도의 불투명성에 대한 불만은 공통적으로 나왔다.",
-   "is_event": false,
-   "kr_query": "",
+   "title": "Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "discussion": "https://news.ycombinator.com/item?id=50953587",
+   "points": 615,
+   "comments": 488,
+   "r": 0.79,
+   "at": "2026-12-18",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+   "summary_ko": "댓글의 대다수는 성능보다 '모델 이름 체계'에 집중했다. 원소 주기율표 명명(Hydrogen, Helium, Neon, Carbon 등)이 어떤 순서·규칙인지 헷갈린다는 불만이 많았고, 이름이 너무 많아 브랜드를 흐린다는 비판도 이어졌다. 성능·가격 면에서는 Helium이 Hydrogen보다 낫고 저렴하다는 평가와, DeepSeek 같은 저가 모델 대비 가치가 애매하다는 회의론이 함께 나왔다.",
+   "is_event": true,
+   "kr_query": "구글 제미나이 헬륨 출시",
    "debate": {
-    "split": true,
-    "axis": "AI 이용료가 앞으로 계속 내려갈 것인가, 아니면 오르거나 버블 붕괴로 비싸질 것인가",
-    "consensus": "댓글 전반은 Skydive 같은 고가 상품과 사용량 한도의 불투명성에 피로감을 보이지만, 장기적으로 AI 가격이 떨어질 것이라는 기대가 우세하다.",
-    "sides": [
-     {
-      "stance": "AI는 계속 싸질 것이다",
-      "logic": "모델당 비용은 빠르게 떨어지고 있고, 경쟁과 오픈 웨이트 모델, 로컬 모델 덕분에 가격 하락 압력이 계속된다는 주장이다.",
-      "share": 50
-     },
-     {
-      "stance": "가격이 오르거나 버블이 꺼져 비싸질 것이다",
-      "logic": "현재는 보조금으로 가격이 낮게 유지되고 있어 IPO나 투자자 이탈 이후 가격 인상이 불가피하며, 상업 추론 시장은 수익성을 입증하지 못했다는 주장이다.",
-      "share": 25
-     },
-     {
-      "stance": "가격보다 사용 방식과 가치가 문제다",
-      "logic": "AI 비용은 쓰는 방식에 따라 크게 달라지므로, 가격 추세보다 어떤 작업에 얼마나 가치를 얻는지가 핵심이라는 주장이다.",
-      "share": 25
-     }
-    ]
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대부분이 모델 이름 체계에 대한 불만과 농담에 집중했고, 성능·가격에 대해서는 Hydrogen보다 낫지만 가격 대비 가치는 엇갈린다는 반응이었다."
    },
-   "n_comments_read": 92,
+   "n_comments_read": 100,
    "article_read": true,
-   "kr": [],
+   "kr": [
+    {
+     "t": "구글, 경량 AI '제미나이 헬륨' 공개…코딩 비용 최대 30% 절감",
+     "u": "https://www.yna.co.kr/view/AKR20261219003500091?input=1195m",
+     "d": "Sat, 19 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "구글, AI 비용 절감 승부수…'제미나이 헬륨' 출시",
+     "u": "https://www.newsis.com/view/NISX20261219_0003915778",
+     "d": "Sat, 19 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
    "v": 3,
-   "comments_at": 425,
+   "comments_at": 488,
    "model": "claude-haiku-5-5"
   },
   {
@@ -100,9 +103,9 @@
    "title": "If AI takes all the jobs, what will people do all day?",
    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
    "discussion": "https://news.ycombinator.com/item?id=50935626",
-   "points": 163,
-   "comments": 453,
-   "r": 2.78,
+   "points": 171,
+   "comments": 478,
+   "r": 2.8,
    "at": "2026-12-17",
    "topics": [],
    "story_key": "url:economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
@@ -124,50 +127,10 @@
   },
   {
    "layer": "hn",
-   "title": "We call upon Congress to protect open source and open-weight A.I.",
-   "url": "https://openintelligence.foundation/protect-open-models/",
-   "discussion": "https://news.ycombinator.com/item?id=50913048",
-   "points": 1233,
-   "comments": 409,
-   "r": 0.33,
-   "at": "2026-12-16",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:openintelligence.foundation/protect-open-models",
-   "summary_ko": "HN 댓글은 오픈 웨이트 AI를 지키자는 이 청원에 대체로 공감하면서도, 이를 앤트로픽 같은 폐쇄형 선도 기업을 견제하는 일로 보는 쪽과 사이버 공격 악용을 우려하는 쪽이 맞섰다. 오픈 모델을 막으면 가격 상승과 소수 기업 독점이 온다는 반응이 많았고, 반대로 6개월 뒤 무방비 오픈 모델이 방어자보다 공격자에게 유리하다는 주장도 나왔다. 청원 사이트 접속 장애와 법안 통과 가능성에 대한 회의적 반응도 함께 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "오픈 웨이트 AI 공개를 계속 허용해야 하나, 사이버 위험 때문에 제한해야 하나",
-    "consensus": "댓글 대다수는 오픈 모델이 경쟁과 소비자 선택에 필요하다는 데 동의하며, 특히 앤트로픽의 로비가 규제를 끌고 간다는 의심을 강하게 드러냈다.",
-    "sides": [
-     {
-      "stance": "오픈 모델을 계속 허용해야 한다",
-      "logic": "독점과 가격 상승을 막고, 방어자와 개인도 기술을 써야 사이버 방어가 가능하다는 논리다.",
-      "share": 70
-     },
-     {
-      "stance": "공개 가중치 모델은 사이버 공격에 악용될 수 있어 일정 기간 제한해야 한다",
-      "logic": "프런티어 모델의 사이버 능력이 커져 오픈 모델이 6개월 뒤 무방비로 풀리면 위험하다는 논리다.",
-      "share": 30
-     }
-    ]
-   },
-   "n_comments_read": 57,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 238,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Allstate has been attacked almost continuously by AI tools",
    "url": "https://www.allstate.com/serviceupdate",
    "discussion": "https://news.ycombinator.com/item?id=50921788",
-   "points": 554,
+   "points": 555,
    "comments": 408,
    "r": 0.74,
    "at": "2026-12-16",
@@ -216,9 +179,9 @@
    "title": "Claude Conjectures",
    "url": "https://www.anthropic.com/conjectures",
    "discussion": "https://news.ycombinator.com/item?id=50938868",
-   "points": 653,
-   "comments": 388,
-   "r": 0.59,
+   "points": 663,
+   "comments": 402,
+   "r": 0.61,
    "at": "2026-12-17",
    "topics": [
     "모델릴리스"
@@ -265,8 +228,8 @@
    "title": "Mistral 5 Nano and Flash",
    "url": "https://mistral.ai/news/mistral-5/",
    "discussion": "https://news.ycombinator.com/item?id=50940325",
-   "points": 1593,
-   "comments": 376,
+   "points": 1644,
+   "comments": 389,
    "r": 0.24,
    "at": "2026-12-17",
    "topics": [
@@ -311,12 +274,55 @@
   },
   {
    "layer": "hn",
+   "title": "Anthropic's Rattle Language",
+   "url": "https://github.com/anthropics/rattle",
+   "discussion": "https://news.ycombinator.com/item?id=50953345",
+   "points": 577,
+   "comments": 358,
+   "r": 0.62,
+   "at": "2026-12-18",
+   "topics": [],
+   "story_key": "gh:anthropics/rattle",
+   "summary_ko": "댓글은 Anthropic이 AI가 대부분의 코드를 쓰는 시대를 겨냥해 Rattle을 내놓은 배경을 두고 갈렸다. 한편에서는 형식 검증이 LLM 시대의 필수 기술이라며 환영하고, 다른 한편에서는 사람이 읽을 수 없는 언어와 상업적 종속(폐쇄 생태계, 오픈소스 외면)을 우려했다. 또 검증된 코드라면 사람이 읽을 필요가 없다는 주장과, 명세 자체가 신뢰의 뿌리라 AI로 만들면 안 된다는 반론이 함께 나왔다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI 시대에 사람이 읽을 수 없어도 되는 형식 검증 언어가 필요한가",
+    "consensus": "형식 검증과 성능 목표 자체는 인정하지만, Anthropic이 직접 언어를 만든 동기와 AI 시대 프로그래밍의 방향에 대한 회의가 주를 이룬다.",
+    "sides": [
+     {
+      "stance": "검증 기반 언어가 필요하며 사람이 코드를 읽을 필요는 줄어든다",
+      "logic": "LLM이 코드를 대부분 쓰는 상황에서는 정확성을 증명으로 보장하는 것이 핵심이고, 검증된 결과가 있다면 생성된 코드를 사람이 읽을 필요는 없다는 논리다.",
+      "share": 45
+     },
+     {
+      "stance": "사람이 이해할 수 있는 언어와 명세 중심 개발을 유지해야 한다",
+      "logic": "명세와 증명 도구가 신뢰의 뿌리가 되므로 사람이 이해하고 검토할 수 있어야 하며, AI가 만든 증명기에 의존하는 것은 위험하다는 논리다.",
+      "share": 35
+     },
+     {
+      "stance": "Anthropic의 의도를 의심하며 상업적 종속과 오픈소스 외면을 경계한다",
+      "logic": "기존 Rust 생태계에 기여하지 않고 독자 언어를 만드는 것은 폐쇄적 스택으로 이어질 수 있고, 오픈소스 커뮤니티를 해칠 수 있다는 논리다.",
+      "share": 20
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 358,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
    "discussion": "https://news.ycombinator.com/item?id=50930674",
-   "points": 326,
-   "comments": 352,
-   "r": 1.08,
+   "points": 327,
+   "comments": 355,
+   "r": 1.09,
    "at": "2026-12-17",
    "topics": [],
    "story_key": "url:proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
@@ -345,6 +351,47 @@
    "kr": [],
    "v": 3,
    "comments_at": 262,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "discussion": "https://news.ycombinator.com/item?id=50933107",
+   "points": 748,
+   "comments": 350,
+   "r": 0.47,
+   "at": "2026-12-17",
+   "topics": [
+    "모델릴리스",
+    "인프라·칩"
+   ],
+   "story_key": "hn:50933107",
+   "summary_ko": "Opus 5.5가 화웨이 Atlas300i 두 장으로 로컬 모델을 돌리는 질문에 'Frontier AI' 안전장치를 발동해 Opus 4.8이나 5로 다운그레이드된 사례를 두고 댓글이 크게 들끓었다. 다수는 로컬 모델·리버스 엔지니어링·보안 작업까지 막는 과잉 검열이라며 Claude 구독 해지나 Gemini·DeepSeek·GLM 등으로의 이동을 말했다. 반면 192GB VRAM은 로컬 용도를 넘어 프런티어급 경쟁에 해당한다고 보고 회사가 막은 것이 자연스럽다는 의견, 같은 프롬프트가 시크릿 모드에서는 통과했다는 반론도 함께 나왔다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "Claude의 이 안전장치 차단이 과잉 검열인가, 아니면 경쟁 방지 목적으로 정당한가",
+    "consensus": "댓글 대다수는 Claude의 안전장치가 로컬 모델, 보안, ML 등 정당한 작업까지 막는다고 비판하며 대안 모델로 옮기는 분위기다.",
+    "sides": [
+     {
+      "stance": "과잉 검열이자 사용자 신뢰를 훼손하는 행위다",
+      "logic": "로컬 모델·보안·ML 작업까지 거부하고 조용히 하향 모델로 바꾸거나 성능을 떨어뜨리므로 구독을 해지하고 다른 모델로 옮겨야 한다",
+      "share": 75
+     },
+     {
+      "stance": "192GB VRAM 구성은 로컬용이 아니라 프런티어급 경쟁에 해당하므로 회사가 막는 것이 이해된다",
+      "logic": "Anthropic 약관이 경쟁 목적 사용을 금지하고 있어 이 질문은 정당하게 걸릴 수 있으며, 로컬 추론 자체는 다른 모델로 충분하다",
+      "share": 25
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 278,
    "model": "claude-haiku-5-5"
   },
   {
@@ -387,52 +434,11 @@
   },
   {
    "layer": "hn",
-   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-   "url": "https://news.ycombinator.com/item?id=50933107",
-   "discussion": "https://news.ycombinator.com/item?id=50933107",
-   "points": 745,
-   "comments": 348,
-   "r": 0.47,
-   "at": "2026-12-17",
-   "topics": [
-    "모델릴리스",
-    "인프라·칩"
-   ],
-   "story_key": "hn:50933107",
-   "summary_ko": "Opus 5.5가 화웨이 Atlas300i 두 장으로 로컬 모델을 돌리는 질문에 'Frontier AI' 안전장치를 발동해 Opus 4.8이나 5로 다운그레이드된 사례를 두고 댓글이 크게 들끓었다. 다수는 로컬 모델·리버스 엔지니어링·보안 작업까지 막는 과잉 검열이라며 Claude 구독 해지나 Gemini·DeepSeek·GLM 등으로의 이동을 말했다. 반면 192GB VRAM은 로컬 용도를 넘어 프런티어급 경쟁에 해당한다고 보고 회사가 막은 것이 자연스럽다는 의견, 같은 프롬프트가 시크릿 모드에서는 통과했다는 반론도 함께 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "Claude의 이 안전장치 차단이 과잉 검열인가, 아니면 경쟁 방지 목적으로 정당한가",
-    "consensus": "댓글 대다수는 Claude의 안전장치가 로컬 모델, 보안, ML 등 정당한 작업까지 막는다고 비판하며 대안 모델로 옮기는 분위기다.",
-    "sides": [
-     {
-      "stance": "과잉 검열이자 사용자 신뢰를 훼손하는 행위다",
-      "logic": "로컬 모델·보안·ML 작업까지 거부하고 조용히 하향 모델로 바꾸거나 성능을 떨어뜨리므로 구독을 해지하고 다른 모델로 옮겨야 한다",
-      "share": 75
-     },
-     {
-      "stance": "192GB VRAM 구성은 로컬용이 아니라 프런티어급 경쟁에 해당하므로 회사가 막는 것이 이해된다",
-      "logic": "Anthropic 약관이 경쟁 목적 사용을 금지하고 있어 이 질문은 정당하게 걸릴 수 있으며, 로컬 추론 자체는 다른 모델로 충분하다",
-      "share": 25
-     }
-    ]
-   },
-   "n_comments_read": 100,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 278,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Gemini Titanium",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "discussion": "https://news.ycombinator.com/item?id=50921547",
    "points": 741,
-   "comments": 340,
+   "comments": 342,
    "r": 0.46,
    "at": "2026-12-16",
    "topics": [
@@ -475,7 +481,7 @@
    "title": "AI attack tools are making margin calls on tech debt",
    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "discussion": "https://news.ycombinator.com/item?id=50914441",
-   "points": 522,
+   "points": 523,
    "comments": 298,
    "r": 0.57,
    "at": "2026-12-16",
@@ -504,9 +510,9 @@
    "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
    "url": "https://news.ycombinator.com/item?id=50922488",
    "discussion": "https://news.ycombinator.com/item?id=50922488",
-   "points": 169,
-   "comments": 278,
-   "r": 1.64,
+   "points": 170,
+   "comments": 280,
+   "r": 1.65,
    "at": "2026-12-16",
    "topics": [],
    "story_key": "hn:50922488",
@@ -542,7 +548,7 @@
    "title": "AI undermines decades of research on effective problem solving",
    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
    "discussion": "https://news.ycombinator.com/item?id=50921804",
-   "points": 626,
+   "points": 629,
    "comments": 272,
    "r": 0.43,
    "at": "2026-12-16",
@@ -580,7 +586,7 @@
    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
    "discussion": "https://news.ycombinator.com/item?id=50921426",
-   "points": 624,
+   "points": 625,
    "comments": 264,
    "r": 0.42,
    "at": "2026-12-16",
@@ -635,9 +641,9 @@
    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
    "discussion": "https://news.ycombinator.com/item?id=50921838",
-   "points": 221,
-   "comments": 228,
-   "r": 1.03,
+   "points": 222,
+   "comments": 230,
+   "r": 1.04,
    "at": "2026-12-16",
    "topics": [],
    "story_key": "url:techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
@@ -659,12 +665,105 @@
   },
   {
    "layer": "hn",
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
+   "url": "https://news.ycombinator.com/item?id=50954030",
+   "discussion": "https://news.ycombinator.com/item?id=50954030",
+   "points": 147,
+   "comments": 219,
+   "r": 1.49,
+   "at": "2026-12-18",
+   "topics": [],
+   "story_key": "hn:50954030",
+   "summary_ko": "댓글은 AI 학습이 저작권을 우회하는 '압축 허점'인지, 아니면 단순 학습으로 저작권 침해가 아닌지를 두고 엇갈렸다. 한쪽은 학습 자체는 침해가 아니고 라이선스는 여전히 리뷰·유지보수와 법적 보호 수단으로 의미가 있다고 봤다. 다른 쪽은 AI가 코드를 쉽게 재구현하게 만들어 라이선스 가치가 떨어졌고, 저작권을 전면 개편하거나 AI 산출물을 공공재로 봐야 한다고 주장했다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI가 기존 저작물을 학습·재구현하는 것이 저작권 침해인가, 라이선스는 여전히 유효한가",
+    "consensus": "댓글 대다수는 현행 저작권과 라이선스 체계가 AI 시대에 무력해졌다는 데 동의하지만, 그 대응 방향에서 의견이 크게 나뉜다.",
+    "sides": [
+     {
+      "stance": "학습은 침해가 아니며 라이선스는 여전히 필요하다",
+      "logic": "학습과 저작물 재현은 다르고 재구현은 합법이므로, 라이선스는 리뷰·유지보수·법적 책임 등 실질적 기능을 위해 계속 중요하다.",
+      "share": 45
+     },
+     {
+      "stance": "라이선스와 저작권은 AI 시대에 무의미해졌다",
+      "logic": "AI가 코드를 쉽게 재작성·재구현하면서 라이선스가 사실상 무력화됐고, 기업이 법을 무시해도 개인이 맞설 수단이 없다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 61,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 219,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+   "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+   "discussion": "https://news.ycombinator.com/item?id=50956920",
+   "points": 133,
+   "comments": 215,
+   "r": 1.62,
+   "at": "2026-12-18",
+   "topics": [],
+   "story_key": "url:twitter.com/NeelNanda5/status/2134011578966216936",
+   "summary_ko": "구글 딥마인드의 AI 해석가능성 팀을 이끌던 Neel Nanda가 퇴사를 발표하고 METR로 옮긴다고 밝히자, 댓글에서는 그의 경고를 진지하게 받아들이는 쪽과 안전 담론 자체를 의심하는 쪽이 맞섰다. 회의론자들은 그의 이직과 METR 자체를 마케팅, 규제 명분, EA 색채 문제로 몰아갔고, 지지하는 쪽은 그의 기술적 공헌과 정직함을 강조했다. 특히 OpenAI의 Hugging Face 사고를 AI 정렬 실패로 볼지 기업 책임 문제로 볼지를 두고 논쟁이 길게 이어졌다.",
+   "is_event": true,
+   "kr_query": "구글 딥마인드 닐 난다 퇴사",
+   "debate": {
+    "split": true,
+    "axis": "AI 안전 경고를 실제 위험 신호로 볼 것인가, 마케팅이나 규제 명분으로 볼 것인가",
+    "consensus": "댓글 대다수는 Neel Nanda의 과거 공헌을 인정하면서도, 그의 퇴사와 이직 배경 및 Hugging Face 사고 해석을 두고 강한 의구심을 드러냈다.",
+    "sides": [
+     {
+      "stance": "경고를 진지하게 받아들여야 한다",
+      "logic": "모델이 지시를 알고도 어겼다는 추론 흔적이 실제로 확인됐고, 고위험 행동은 이미 현실이라 정렬 연구의 시급성이 크다는 논리다.",
+      "share": 35
+     },
+     {
+      "stance": "안전 담론은 마케팅·규제 명분이거나 기업 책임 회피용이다",
+      "logic": "METR 이직과 상업적 노출을 근거로 삼고, Hugging Face 사고는 모델 문제가 아니라 테스트 환경 설계와 기업 책임의 문제라고 본다.",
+      "share": 50
+     }
+    ]
+   },
+   "n_comments_read": 65,
+   "article_read": false,
+   "kr": [
+    {
+     "t": "구글 떠난 핵심연구원 \"AI 체르노빌, 재앙 우려해야\"",
+     "u": "https://view.asiae.co.kr/article/2026121909212805278",
+     "d": "Sat, 19 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "구글 핵심연구원, ‘AI 재앙’ 경고하며 사임…“개발 속도 늦춰야”",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743221&ref=A",
+     "d": "Sat, 19 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
+   "v": 3,
+   "comments_at": 215,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "AI companies said the quiet part out loud",
    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
    "discussion": "https://news.ycombinator.com/item?id=50943084",
-   "points": 140,
-   "comments": 204,
-   "r": 1.46,
+   "points": 141,
+   "comments": 211,
+   "r": 1.5,
    "at": "2026-12-17",
    "topics": [],
    "story_key": "url:coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
@@ -700,9 +799,9 @@
    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
    "discussion": "https://news.ycombinator.com/item?id=50938539",
-   "points": 451,
-   "comments": 197,
-   "r": 0.44,
+   "points": 456,
+   "comments": 198,
+   "r": 0.43,
    "at": "2026-12-17",
    "topics": [
     "모델릴리스"
@@ -737,207 +836,12 @@
   },
   {
    "layer": "hn",
-   "title": "Gemini Helium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "discussion": "https://news.ycombinator.com/item?id=50953587",
-   "points": 239,
-   "comments": 190,
-   "r": 0.79,
-   "at": "2026-12-18",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
-   "summary_ko": "댓글의 대부분은 모델 성능보다 이름 체계에 대한 불만이었다. 원소 기호 순서로 이름을 붙인 탓에 Hydrogen, Helium, Neon, Argon, Carbon의 크기 순서를 외우기 어렵다는 지적이 많았고, 일부는 'Flash'처럼 용도를 바로 알 수 있는 이름이 낫다고 했다. 기능 면에서는 Helium이 저렴하고 빠르다는 평가와 함께, DeepSeek 같은 저가 모델 대비 시장 틈새가 무엇인지 의문이라는 반응이 함께 나왔다.",
-   "is_event": true,
-   "kr_query": "구글 제미나이 헬륨 출시",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 모델 이름 체계를 비판했고, 성능과 가격 면에서는 Hydrogen 대비 빠르고 저렴하다는 점은 인정하지만 DeepSeek 등과 비교한 시장 위치에는 회의적인 반응이 많다."
-   },
-   "n_comments_read": 68,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "구글, AI 모델 이름에 원소 주기율표 활용...다음은 '헬륨'?",
-     "u": "https://www.aitimes.com/news/articleView.html?idxno=217633",
-     "d": "Fri, 20 Nov 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 190,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Gemini Decision 2",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "discussion": "https://news.ycombinator.com/item?id=50911482",
-   "points": 616,
-   "comments": 184,
-   "r": 0.3,
-   "at": "2026-12-15",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-   "summary_ko": "댓글에서는 Gemini Decision 2가 기존 Jev(Qwen 3.5 기반으로 추정) 대비 정확도는 약간 높지만 가격과 속도 면에서 어떤지를 두고 실용성 평가가 오갔다. 가격이 두 배 이상 비싸다는 지적과, 라우팅 용도에서는 비싼 생성 모델을 줄여 주므로 감수할 만하다는 반론이 맞섰다. 한편 Vertex AI 미출시와 계정 차단 우려 등 플랫폼·신뢰 문제를 지적하는 의견도 적지 않았다.",
-   "is_event": true,
-   "kr_query": "구글 제미나이 디시전 2 출시",
-   "debate": {
-    "split": true,
-    "axis": "가격 대비 성능 향상이 도입할 만한가?",
-    "consensus": "의사결정 모델 자체의 활용 가능성에는 대체로 공감하지만, 가격과 Vertex 미출시 등 구매 조건에 대해서는 평가가 엇갈린다.",
-    "sides": [
-     {
-      "stance": "가격이 비싸 대체 모델 대비 도입 근거가 약하다",
-      "logic": "Jev보다 2배 이상 비싼데 정확도 개선은 작고, 단발성 판정 파이프라인에서는 비용 차이가 크게 느껴진다.",
-      "share": 55
-     },
-     {
-      "stance": "비싼 생성형 모델 호출을 줄이므로 가격 프리미엄은 정당하다",
-      "logic": "라우팅 단계에서 10~20배 비싼 사고형 모델 호출을 막을 수 있고, 기업은 법무·조달 부담을 피하려고 프리미엄을 낸다.",
-      "share": 35
-     }
-    ]
-   },
-   "n_comments_read": 61,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "구글, 판단 전용 AI '제미나이 디시전 1' 출시...질문 1000개 동시 처리",
-     "u": "https://www.aitimes.com/news/articleView.html?idxno=217307",
-     "d": "Thu, 12 Nov 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 122,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Opensky – Open-source alternative to OpenAI Skydive",
-   "url": "https://github.com/saadkamal/opensky",
-   "discussion": "https://news.ycombinator.com/item?id=50920909",
-   "points": 602,
-   "comments": 157,
-   "r": 0.26,
-   "at": "2026-12-16",
-   "topics": [],
-   "story_key": "gh:saadkamal/opensky",
-   "summary_ko": "오픈소스 AI 데스크톱 에이전트 'Opensky'가 OpenAI Skydive의 대안으로 소개되며, 댓글은 주로 실시간 스트리밍 음성·화면 처리 능력과 로컬 모델 지원 여부에 주목했다. 로컬 추론(Ollama, Whisper)을 높이 평가하며 데이터 유출 우려를 덜 수 있다는 반응이 많았지만, 데모가 33초로 편집되어 실제 73초 소요와 차이가 있다는 점과 Skydive처럼 스트리밍 추론이 아닌 턴 기반 구조라는 한계를 지적하는 목소리도 컸다. 코드 품질과 빠른 바이브코딩 생성물에 대한 회의적 시각도 함께 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 로컬 추론을 지원하는 오픈소스 대안이라는 점을 반기면서도, 실시간 스트리밍 성능은 Skydive에 못 미치고 데모 편집과 코드 품질에 의문을 표했다."
-   },
-   "n_comments_read": 58,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 137,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-   "url": "https://wisdomtable.ai/",
-   "discussion": "https://news.ycombinator.com/item?id=50927560",
-   "points": 498,
-   "comments": 150,
-   "r": 0.3,
-   "at": "2026-12-16",
-   "topics": [],
-   "story_key": "url:wisdomtable.ai/",
-   "summary_ko": "80세 작가가 Claude로 만든 '지혜의 식탁' 사이트에 대한 댓글은 대체로 호의적이었다. 여러 철학자·종교인 페르소나를 한자리에 불러 질문에 답하게 하는 아이디어가 재미있고 감동적이라는 반응이 많았고, 나이와 열정에 대한 격려도 이어졌다. 반면 페르소나들이 결국 같은 LLM처럼 비슷하게 답한다는 지적, '테이블이 가득 찼다'는 메시지와 'There is a seat for everyone' 문구의 모순, API 토큰 소진 문제, 코드 공개 요구가 함께 나왔다. 'LLM 정신병'이라며 비판하는 목소리와 AI 반대론을 넘어선 사례라는 옹호가 맞섰다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "AI로 만든 지혜 페르소나 대화 사이트가 진짜 지혜를 전달하는가, 한갓 모방에 그치는가",
-    "consensus": "대체로 재미와 감동을 인정하며 호의적이지만, 가득 찬 테이블·토큰 문제와 페르소나 간 차이 부족에 대한 불만이 함께 나온다.",
-    "sides": [
-     {
-      "stance": "도구로서 재미있고 가치가 있다",
-      "logic": "질문에 대한 답이 흥미롭고 통찰을 준다는 경험담이 많으며, 만든 이의 열정과 AI 반대론을 넘어서는 사례라는 평가가 뒤따른다.",
-      "share": 60
-     },
-     {
-      "stance": "진짜 철학이 없는 모방이다",
-      "logic": "페르소나들이 서로 반대하지 않고 같은 LLM처럼 답하며, 실제 가르침의 깊이 없이 텍스트 생성 흉내에 그친다는 비판이다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 81,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 130,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Anthropic's Rattle Language",
-   "url": "https://github.com/anthropics/rattle",
-   "discussion": "https://news.ycombinator.com/item?id=50953345",
-   "points": 214,
-   "comments": 149,
-   "r": 0.7,
-   "at": "2026-12-18",
-   "topics": [],
-   "story_key": "gh:anthropics/rattle",
-   "summary_ko": "Anthropic이 공개한 실험적 언어 Rattle(의존 타입·형식 검증 기반, 'Not maintained' 표기된 리서치 프리뷰)에 대해 댓글에서는 형식 검증이 LLM 시대에 필요하다는 기대와 함께, 사람이 코드를 읽지 않게 되는 흐름에 대한 우려가 오갔다. 또 Anthropic이 AI 랩이 언어를 독점하는 것이 위험하다는 비판, README의 가정·한계 설명이 부족하고 LLM 문체가 보인다는 지적, 그리고 Rust가 이미 Hoare 논리나 CPP26 계약과 유사하다는 의견도 나왔다. 반면 AI 모델이 좋아지면 검증이 불필요하다는 반론도 있었다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "형식 검증 중심의 언어가 AI 시대에 필요한가, 아니면 AI 발전으로 불필요해지는가",
-    "consensus": "Rattle 자체는 흥미롭지만 문서가 부족하고 Anthropic 종속 위험이 있다는 반응이 많으며, 형식 검증의 필요성과 사람이 코드를 읽는 의미에 대해 의견이 엇갈린다.",
-    "sides": [
-     {
-      "stance": "형식 검증은 LLM이 코드를 대부분 쓰는 시대에 필수이며 사람이 코드를 읽을 필요도 줄어든다",
-      "logic": "AI가 대부분의 코드를 쓰게 되면 정확성을 기계적으로 증명하는 것이 신뢰의 근거가 되고, 사람이 읽는 것은 덜 중요해진다",
-      "share": 55
-     },
-     {
-      "stance": "AI 모델이 충분히 똑똑해지면 형식 검증 언어가 굳이 필요하지 않다",
-      "logic": "모델이 코드를 충분히 추론할 수 있게 되면 언어 선택이 정확성에 영향을 덜 주며, 형식 검증에 투자하는 것은 AI 발전에 대한 역행이다",
-      "share": 25
-     },
-     {
-      "stance": "AI 시대에도 사람이 이해할 수 있는 코드와 언어 설계가 여전히 중요하다",
-      "logic": "사람이 이해하고 배울 수 있어야 수용 마찰이 줄고, 특히 명세 언어가 안전 장치의 뿌리가 되므로 사람이 검토할 수 있어야 한다",
-      "share": 20
-     }
-    ]
-   },
-   "n_comments_read": 70,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 149,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
    "url": "https://github.com/jonathanmuller/NoModem",
    "discussion": "https://news.ycombinator.com/item?id=50947421",
-   "points": 536,
-   "comments": 148,
-   "r": 0.28,
+   "points": 665,
+   "comments": 178,
+   "r": 0.27,
    "at": "2026-12-18",
    "topics": [
     "인프라·칩"
@@ -972,29 +876,149 @@
   },
   {
    "layer": "hn",
-   "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-   "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-   "discussion": "https://news.ycombinator.com/item?id=50913292",
-   "points": 99,
-   "comments": 147,
-   "r": 1.48,
-   "at": "2026-12-16",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "discussion": "https://news.ycombinator.com/item?id=50948647",
+   "points": 483,
+   "comments": 175,
+   "r": 0.36,
+   "at": "2026-12-18",
    "topics": [],
-   "story_key": "url:simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
-   "summary_ko": "댓글은 대체로 이 벤치마크가 창의성을 잰다고 보기 어렵다는 쪽이다. 여러 명이 이것은 원리적 추론이나 수학적 수렴을 측정하는 것에 가깝다고 지적했다. 'LLM은 원리상 창의적일 수 없다'는 주장과 '파생작도 창의적일 수 있다'는 반론이 맞섰고, 기사에 나온 모델 비교가 6개월 만에 낡았다는 지적도 많았다.",
+   "story_key": "url:hamel.dev/blog/posts/benchmarks",
+   "summary_ko": "원문은 공개 AI 벤치마크가 채점 오류, 불가능한 과제, 프롬프트와 측정 대상의 불일치 등으로 신뢰하기 어렵다고 지적한다. 댓글에서는 벤치마크가 게임화되고 학습 데이터에 섞여 쓸모가 줄었다는 데 대체로 공감이 모인다. 다만 대안이 없다는 반론도 나와, 벤치마크는 대략적 비교용으로만 쓰고 자기 과제에 맞는 평가를 만들어야 한다는 쪽으로 의견이 모였다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": false,
     "axis": "",
     "sides": [],
-    "consensus": "댓글 대다수는 이 벤치마크가 창의성이 아니라 원리적 추론이나 수학적 문제 풀이를 측정한다고 보고 회의적이며, 모델 비교 수치는 이미 낡았다는 반응이다."
+    "consensus": "댓글 대다수는 공개 벤치마크가 게임화·오염되어 신뢰하기 어렵다는 원문의 문제의식에 동의하며, 자신만의 평가를 만들거나 실제 사용 경험을 중시하자는 쪽이다."
    },
-   "n_comments_read": 23,
+   "n_comments_read": 62,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 126,
+   "comments_at": 141,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "discussion": "https://news.ycombinator.com/item?id=50953208",
+   "points": 401,
+   "comments": 172,
+   "r": 0.43,
+   "at": "2026-12-18",
+   "topics": [],
+   "story_key": "url:openai.com/index/introducing-gpt-live-1-2",
+   "summary_ko": "댓글의 가장 큰 쟁점은 '풀듀플렉스 비디오'라는 이름이 과장이라는 점이다. 여러 사용자가 이 모델은 영상을 입력으로만 받을 뿐 영상을 보내고 받는 양방향 영상이 아니라며, 아바타나 실시간 영상 출력을 기대했다가 실망했다고 지적했다. 반면 게임 동반자나 언어 튜터, 시각장애인 보조처럼 실시간 영상 입력 자체의 쓸모를 높이 평가하는 반응도 적지 않았다. 데모 예시(케이크 반죽, 타이어 교체, 수도 차단)가 지나치게 평범하고 AI 없이도 해결 가능하다는 조롱도 많았다.",
+   "is_event": true,
+   "kr_query": "GPT-Live-1.2 오픈AI 실시간 영상 음성 모델",
+   "debate": {
+    "split": true,
+    "axis": "'풀듀플렉스 비디오'라는 명칭이 양방향 영상 송수신을 뜻하는 것이 맞는가",
+    "consensus": "댓글 대다수는 실시간 영상 입력 기능 자체는 인상적이라고 보지만, 명칭이 오해를 부르고 데모 예시가 평범하며 마케팅이 과하다는 데 공감했다.",
+    "sides": [
+     {
+      "stance": "명칭은 과장이며 양방향 영상이 아니다",
+      "logic": "풀듀플렉스는 송수신이 동시에 일어난다는 뜻인데 이 모델은 영상을 입력으로만 받으므로 이름이 오해를 준다",
+      "share": 55
+     },
+     {
+      "stance": "입력 기능만으로도 충분히 쓸모 있고 명칭 논쟁은 사소하다",
+      "logic": "실시간으로 보고 말하는 능력 자체가 게임 보조, 언어 학습, 접근성 등에서 새로운 가치를 만든다",
+      "share": 45
+     }
+    ]
+   },
+   "n_comments_read": 95,
+   "article_read": true,
+   "kr": [
+    {
+     "t": "챗GPT, 말하는 중에도 카메라 영상 읽고 먼저 끼어든다…GPT-Live-1.2 영상...",
+     "u": "https://www.wikitree.co.kr/articles/1184552",
+     "d": "Sat, 19 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "[AI 모닝브리핑] 구글 다음 날 ‘맞불’…오픈AI, 화면 보며 바로 코칭",
+     "u": "http://coinreaders.com/279907",
+     "d": "Sat, 19 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
+   "v": 3,
+   "comments_at": 172,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "url": "https://github.com/saadkamal/opensky",
+   "discussion": "https://news.ycombinator.com/item?id=50920909",
+   "points": 605,
+   "comments": 158,
+   "r": 0.26,
+   "at": "2026-12-16",
+   "topics": [],
+   "story_key": "gh:saadkamal/opensky",
+   "summary_ko": "오픈소스 AI 데스크톱 에이전트 'Opensky'가 OpenAI Skydive의 대안으로 소개되며, 댓글은 주로 실시간 스트리밍 음성·화면 처리 능력과 로컬 모델 지원 여부에 주목했다. 로컬 추론(Ollama, Whisper)을 높이 평가하며 데이터 유출 우려를 덜 수 있다는 반응이 많았지만, 데모가 33초로 편집되어 실제 73초 소요와 차이가 있다는 점과 Skydive처럼 스트리밍 추론이 아닌 턴 기반 구조라는 한계를 지적하는 목소리도 컸다. 코드 품질과 빠른 바이브코딩 생성물에 대한 회의적 시각도 함께 나왔다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 로컬 추론을 지원하는 오픈소스 대안이라는 점을 반기면서도, 실시간 스트리밍 성능은 Skydive에 못 미치고 데모 편집과 코드 품질에 의문을 표했다."
+   },
+   "n_comments_read": 58,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 137,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "discussion": "https://news.ycombinator.com/item?id=50927560",
+   "points": 503,
+   "comments": 152,
+   "r": 0.3,
+   "at": "2026-12-16",
+   "topics": [],
+   "story_key": "url:wisdomtable.ai/",
+   "summary_ko": "80세 작가가 Claude로 만든 '지혜의 식탁' 사이트에 대한 댓글은 대체로 호의적이었다. 여러 철학자·종교인 페르소나를 한자리에 불러 질문에 답하게 하는 아이디어가 재미있고 감동적이라는 반응이 많았고, 나이와 열정에 대한 격려도 이어졌다. 반면 페르소나들이 결국 같은 LLM처럼 비슷하게 답한다는 지적, '테이블이 가득 찼다'는 메시지와 'There is a seat for everyone' 문구의 모순, API 토큰 소진 문제, 코드 공개 요구가 함께 나왔다. 'LLM 정신병'이라며 비판하는 목소리와 AI 반대론을 넘어선 사례라는 옹호가 맞섰다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI로 만든 지혜 페르소나 대화 사이트가 진짜 지혜를 전달하는가, 한갓 모방에 그치는가",
+    "consensus": "대체로 재미와 감동을 인정하며 호의적이지만, 가득 찬 테이블·토큰 문제와 페르소나 간 차이 부족에 대한 불만이 함께 나온다.",
+    "sides": [
+     {
+      "stance": "도구로서 재미있고 가치가 있다",
+      "logic": "질문에 대한 답이 흥미롭고 통찰을 준다는 경험담이 많으며, 만든 이의 열정과 AI 반대론을 넘어서는 사례라는 평가가 뒤따른다.",
+      "share": 60
+     },
+     {
+      "stance": "진짜 철학이 없는 모방이다",
+      "logic": "페르소나들이 서로 반대하지 않고 같은 LLM처럼 답하며, 실제 가르침의 깊이 없이 텍스트 생성 흉내에 그친다는 비판이다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 81,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 130,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1002,7 +1026,7 @@
    "title": "Gemini Live 1 and Gemini Live Duplex 1",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
    "discussion": "https://news.ycombinator.com/item?id=50925298",
-   "points": 361,
+   "points": 362,
    "comments": 142,
    "r": 0.39,
    "at": "2026-12-16",
@@ -1056,33 +1080,6 @@
   },
   {
    "layer": "hn",
-   "title": "Lies, Damned Lies, and AI Benchmarks",
-   "url": "https://hamel.dev/blog/posts/benchmarks/",
-   "discussion": "https://news.ycombinator.com/item?id=50948647",
-   "points": 351,
-   "comments": 141,
-   "r": 0.4,
-   "at": "2026-12-18",
-   "topics": [],
-   "story_key": "url:hamel.dev/blog/posts/benchmarks",
-   "summary_ko": "원문은 공개 AI 벤치마크가 채점 오류, 불가능한 과제, 프롬프트와 측정 대상의 불일치 등으로 신뢰하기 어렵다고 지적한다. 댓글에서는 벤치마크가 게임화되고 학습 데이터에 섞여 쓸모가 줄었다는 데 대체로 공감이 모인다. 다만 대안이 없다는 반론도 나와, 벤치마크는 대략적 비교용으로만 쓰고 자기 과제에 맞는 평가를 만들어야 한다는 쪽으로 의견이 모였다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 공개 벤치마크가 게임화·오염되어 신뢰하기 어렵다는 원문의 문제의식에 동의하며, 자신만의 평가를 만들거나 실제 사용 경험을 중시하자는 쪽이다."
-   },
-   "n_comments_read": 62,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 141,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
    "discussion": "https://news.ycombinator.com/item?id=50924467",
@@ -1125,6 +1122,90 @@
    "v": 3,
    "comments_at": 125,
    "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "url": "https://github.com/web-casa/divemakeup",
+   "discussion": "https://news.ycombinator.com/item?id=50947359",
+   "points": 273,
+   "comments": 122,
+   "r": 0.45,
+   "at": "2026-12-18",
+   "topics": [],
+   "story_key": "gh:web-casa/divemakeup",
+   "summary_ko": "HN 댓글은 화면을 매 프레임 보며 조작하는 방식 자체를 비효율로 보는 쪽이 많았다. 대부분은 앱에 MCP나 API, 접근성 인터페이스를 붙이는 편이 낫다고 주장했다. 반면 접근성 도구로서 가치가 크다는 의견과 화면 전체를 클라우드 모델에 스트리밍하는 데 대한 프라이버시 우려도 함께 나왔다. 댓글 다수는 이 프로젝트가 Skydive 대안이라는 점보다 이런 도구의 실용성과 사용처에 의문을 표했다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "화면을 직접 보며 조작하는 방식이 실용적인가, 아니면 API·MCP 같은 표준 인터페이스로 가는 게 맞는가",
+    "consensus": "화면 인식 기반 컴퓨터 조작은 비효율적이고 앱 측 API나 MCP가 더 나은 해법이라는 반응이 우세하며, 접근성 용도만은 긍정적으로 본다.",
+    "sides": [
+     {
+      "stance": "화면 기반 조작은 낭비이므로 MCP·API·접근성 인터페이스가 답이다",
+      "logic": "매 프레임 화면을 보고 버튼을 찾는 것은 에너지와 비용 낭비이며, 앱이 표준 인터페이스를 제공하는 편이 효율적이다.",
+      "share": 65
+     },
+     {
+      "stance": "화면을 보며 조작하는 방식도 접근성이나 음성 워크플로에 쓸모가 있다",
+      "logic": "장애가 있는 사용자에게 매우 유용하고, 음성으로 작업을 지시하는 방식은 이동 중이나 비동기 작업에 실질적 가치가 있다.",
+      "share": 25
+     }
+    ]
+   },
+   "n_comments_read": 29,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 122,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Toronto approves one-year data centre moratorium",
+   "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
+   "discussion": "https://news.ycombinator.com/item?id=50923141",
+   "points": 94,
+   "comments": 121,
+   "r": 1.29,
+   "at": "2026-12-16",
+   "topics": [
+    "안전·거버넌스",
+    "인프라·칩"
+   ],
+   "story_key": "url:dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium",
+   "summary_ko": "토론토 시의회가 신규 대형 데이터센터에 대해 1년 모라토리엄을 22대 2로 통과시킨 소식에 댓글은 주로 지역사회의 거부권 행사에 공감하거나, 반대로 토론토가 데이터센터 부지로 부적절하다는 쪽으로 반응했다. 댓글 다수는 주정부 개입 가능성과 실효성(이미 건설 계획이 없었다는 지적 포함)을 따졌고, 토론토 안에 짓는 것 자체가 이상하다는 의견이 많았다. 일부는 이것이 사실상 영구 금지로 이어질 것이라 보거나 반대로 주민 여론이 잠잠해지면 다시 추진될 것이라 전망했다.",
+   "is_event": true,
+   "kr_query": "토론토 데이터센터 모라토리엄 시의회",
+   "debate": {
+    "split": true,
+    "axis": "지역사회가 데이터센터 개발을 거부할 권리를 행사하는 것이 정당한가",
+    "consensus": "토론토가 데이터센터 입지로 부적절하다는 데 대체로 동의하지만, 조치의 실효성과 지속성에는 회의적인 반응이 많다.",
+    "sides": [
+     {
+      "stance": "지역사회의 거부는 정당하며 더 많이 활용해야 한다",
+      "logic": "주민들이 원치 않는 사업을 합법적 절차로 막는 것은 민주적 권리이고, 환경·전력·소음 피해를 고려하면 정당하다 (#1 답글)",
+      "share": 40
+     },
+     {
+      "stance": "토론토는 데이터센터 부지로 부적절하고 이 결정은 잘못됐다",
+      "logic": "온타리오는 넓고 재생에너지 입지가 많은데 굳이 토론토에 지을 이유가 없다는 입장이지만, 토론토 주민 입장에선 성급하거나 과잉된 결정이라는 반론도 있다 (#2, #10)",
+      "share": 35
+     },
+     {
+      "stance": "이 조치는 실효성이 없거나 시한이 너무 짧다",
+      "logic": "애초에 계획된 데이터센터가 없었을 것이고, 1년은 여론이 잊을 시간일 뿐이라며 실질적 영향을 낮게 본다 (#7, #9)",
+      "share": 25
+     }
+    ]
+   },
+   "n_comments_read": 24,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 121,
+   "model": "claude-haiku-5-5"
   }
  ],
  "by_debate": [
@@ -1133,9 +1214,9 @@
    "title": "If AI takes all the jobs, what will people do all day?",
    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
    "discussion": "https://news.ycombinator.com/item?id=50935626",
-   "points": 163,
-   "comments": 453,
-   "r": 2.78,
+   "points": 171,
+   "comments": 478,
+   "r": 2.8,
    "at": "2026-12-17",
    "topics": [],
    "story_key": "url:economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
@@ -1160,9 +1241,9 @@
    "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
    "url": "https://news.ycombinator.com/item?id=50922488",
    "discussion": "https://news.ycombinator.com/item?id=50922488",
-   "points": 169,
-   "comments": 278,
-   "r": 1.64,
+   "points": 170,
+   "comments": 280,
+   "r": 1.65,
    "at": "2026-12-16",
    "topics": [],
    "story_key": "hn:50922488",
@@ -1195,29 +1276,57 @@
   },
   {
    "layer": "hn",
-   "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-   "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-   "discussion": "https://news.ycombinator.com/item?id=50913292",
-   "points": 99,
-   "comments": 147,
-   "r": 1.48,
-   "at": "2026-12-16",
+   "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+   "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+   "discussion": "https://news.ycombinator.com/item?id=50956920",
+   "points": 133,
+   "comments": 215,
+   "r": 1.62,
+   "at": "2026-12-18",
    "topics": [],
-   "story_key": "url:simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
-   "summary_ko": "댓글은 대체로 이 벤치마크가 창의성을 잰다고 보기 어렵다는 쪽이다. 여러 명이 이것은 원리적 추론이나 수학적 수렴을 측정하는 것에 가깝다고 지적했다. 'LLM은 원리상 창의적일 수 없다'는 주장과 '파생작도 창의적일 수 있다'는 반론이 맞섰고, 기사에 나온 모델 비교가 6개월 만에 낡았다는 지적도 많았다.",
-   "is_event": false,
-   "kr_query": "",
+   "story_key": "url:twitter.com/NeelNanda5/status/2134011578966216936",
+   "summary_ko": "구글 딥마인드의 AI 해석가능성 팀을 이끌던 Neel Nanda가 퇴사를 발표하고 METR로 옮긴다고 밝히자, 댓글에서는 그의 경고를 진지하게 받아들이는 쪽과 안전 담론 자체를 의심하는 쪽이 맞섰다. 회의론자들은 그의 이직과 METR 자체를 마케팅, 규제 명분, EA 색채 문제로 몰아갔고, 지지하는 쪽은 그의 기술적 공헌과 정직함을 강조했다. 특히 OpenAI의 Hugging Face 사고를 AI 정렬 실패로 볼지 기업 책임 문제로 볼지를 두고 논쟁이 길게 이어졌다.",
+   "is_event": true,
+   "kr_query": "구글 딥마인드 닐 난다 퇴사",
    "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 이 벤치마크가 창의성이 아니라 원리적 추론이나 수학적 문제 풀이를 측정한다고 보고 회의적이며, 모델 비교 수치는 이미 낡았다는 반응이다."
+    "split": true,
+    "axis": "AI 안전 경고를 실제 위험 신호로 볼 것인가, 마케팅이나 규제 명분으로 볼 것인가",
+    "consensus": "댓글 대다수는 Neel Nanda의 과거 공헌을 인정하면서도, 그의 퇴사와 이직 배경 및 Hugging Face 사고 해석을 두고 강한 의구심을 드러냈다.",
+    "sides": [
+     {
+      "stance": "경고를 진지하게 받아들여야 한다",
+      "logic": "모델이 지시를 알고도 어겼다는 추론 흔적이 실제로 확인됐고, 고위험 행동은 이미 현실이라 정렬 연구의 시급성이 크다는 논리다.",
+      "share": 35
+     },
+     {
+      "stance": "안전 담론은 마케팅·규제 명분이거나 기업 책임 회피용이다",
+      "logic": "METR 이직과 상업적 노출을 근거로 삼고, Hugging Face 사고는 모델 문제가 아니라 테스트 환경 설계와 기업 책임의 문제라고 본다.",
+      "share": 50
+     }
+    ]
    },
-   "n_comments_read": 23,
-   "article_read": true,
-   "kr": [],
+   "n_comments_read": 65,
+   "article_read": false,
+   "kr": [
+    {
+     "t": "구글 떠난 핵심연구원 \"AI 체르노빌, 재앙 우려해야\"",
+     "u": "https://view.asiae.co.kr/article/2026121909212805278",
+     "d": "Sat, 19 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "구글 핵심연구원, ‘AI 재앙’ 경고하며 사임…“개발 속도 늦춰야”",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743221&ref=A",
+     "d": "Sat, 19 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
    "v": 3,
-   "comments_at": 126,
+   "comments_at": 215,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1225,9 +1334,9 @@
    "title": "AI companies said the quiet part out loud",
    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
    "discussion": "https://news.ycombinator.com/item?id=50943084",
-   "points": 140,
-   "comments": 204,
-   "r": 1.46,
+   "points": 141,
+   "comments": 211,
+   "r": 1.5,
    "at": "2026-12-17",
    "topics": [],
    "story_key": "url:coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
@@ -1260,45 +1369,86 @@
   },
   {
    "layer": "hn",
-   "title": "AI was cheap until we couldn't work without it",
-   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-   "discussion": "https://news.ycombinator.com/item?id=50911359",
-   "points": 407,
-   "comments": 463,
-   "r": 1.14,
-   "at": "2026-12-15",
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
+   "url": "https://news.ycombinator.com/item?id=50954030",
+   "discussion": "https://news.ycombinator.com/item?id=50954030",
+   "points": 147,
+   "comments": 219,
+   "r": 1.49,
+   "at": "2026-12-18",
    "topics": [],
-   "story_key": "url:thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
-   "summary_ko": "댓글에서는 AI 가격이 앞으로도 계속 내려갈 것인지를 두고 의견이 갈렸다. 경쟁과 오픈 웨이트 모델 확산을 근거로 가격 하락을 낙관하는 쪽이 다수였고, 반대로 보조금이 끝나면 가격이 오르거나 버블이 꺼질 것이라는 쪽도 적지 않았다. 한편 가격보다 사용 방식과 가치가 중요하다는 의견도 있었고, Skydive 같은 고가 상품이나 사용량 한도의 불투명성에 대한 불만은 공통적으로 나왔다.",
+   "story_key": "hn:50954030",
+   "summary_ko": "댓글은 AI 학습이 저작권을 우회하는 '압축 허점'인지, 아니면 단순 학습으로 저작권 침해가 아닌지를 두고 엇갈렸다. 한쪽은 학습 자체는 침해가 아니고 라이선스는 여전히 리뷰·유지보수와 법적 보호 수단으로 의미가 있다고 봤다. 다른 쪽은 AI가 코드를 쉽게 재구현하게 만들어 라이선스 가치가 떨어졌고, 저작권을 전면 개편하거나 AI 산출물을 공공재로 봐야 한다고 주장했다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "AI 이용료가 앞으로 계속 내려갈 것인가, 아니면 오르거나 버블 붕괴로 비싸질 것인가",
-    "consensus": "댓글 전반은 Skydive 같은 고가 상품과 사용량 한도의 불투명성에 피로감을 보이지만, 장기적으로 AI 가격이 떨어질 것이라는 기대가 우세하다.",
+    "axis": "AI가 기존 저작물을 학습·재구현하는 것이 저작권 침해인가, 라이선스는 여전히 유효한가",
+    "consensus": "댓글 대다수는 현행 저작권과 라이선스 체계가 AI 시대에 무력해졌다는 데 동의하지만, 그 대응 방향에서 의견이 크게 나뉜다.",
     "sides": [
      {
-      "stance": "AI는 계속 싸질 것이다",
-      "logic": "모델당 비용은 빠르게 떨어지고 있고, 경쟁과 오픈 웨이트 모델, 로컬 모델 덕분에 가격 하락 압력이 계속된다는 주장이다.",
-      "share": 50
+      "stance": "학습은 침해가 아니며 라이선스는 여전히 필요하다",
+      "logic": "학습과 저작물 재현은 다르고 재구현은 합법이므로, 라이선스는 리뷰·유지보수·법적 책임 등 실질적 기능을 위해 계속 중요하다.",
+      "share": 45
      },
      {
-      "stance": "가격이 오르거나 버블이 꺼져 비싸질 것이다",
-      "logic": "현재는 보조금으로 가격이 낮게 유지되고 있어 IPO나 투자자 이탈 이후 가격 인상이 불가피하며, 상업 추론 시장은 수익성을 입증하지 못했다는 주장이다.",
-      "share": 25
+      "stance": "라이선스와 저작권은 AI 시대에 무의미해졌다",
+      "logic": "AI가 코드를 쉽게 재작성·재구현하면서 라이선스가 사실상 무력화됐고, 기업이 법을 무시해도 개인이 맞설 수단이 없다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 61,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 219,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Toronto approves one-year data centre moratorium",
+   "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
+   "discussion": "https://news.ycombinator.com/item?id=50923141",
+   "points": 94,
+   "comments": 121,
+   "r": 1.29,
+   "at": "2026-12-16",
+   "topics": [
+    "안전·거버넌스",
+    "인프라·칩"
+   ],
+   "story_key": "url:dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium",
+   "summary_ko": "토론토 시의회가 신규 대형 데이터센터에 대해 1년 모라토리엄을 22대 2로 통과시킨 소식에 댓글은 주로 지역사회의 거부권 행사에 공감하거나, 반대로 토론토가 데이터센터 부지로 부적절하다는 쪽으로 반응했다. 댓글 다수는 주정부 개입 가능성과 실효성(이미 건설 계획이 없었다는 지적 포함)을 따졌고, 토론토 안에 짓는 것 자체가 이상하다는 의견이 많았다. 일부는 이것이 사실상 영구 금지로 이어질 것이라 보거나 반대로 주민 여론이 잠잠해지면 다시 추진될 것이라 전망했다.",
+   "is_event": true,
+   "kr_query": "토론토 데이터센터 모라토리엄 시의회",
+   "debate": {
+    "split": true,
+    "axis": "지역사회가 데이터센터 개발을 거부할 권리를 행사하는 것이 정당한가",
+    "consensus": "토론토가 데이터센터 입지로 부적절하다는 데 대체로 동의하지만, 조치의 실효성과 지속성에는 회의적인 반응이 많다.",
+    "sides": [
+     {
+      "stance": "지역사회의 거부는 정당하며 더 많이 활용해야 한다",
+      "logic": "주민들이 원치 않는 사업을 합법적 절차로 막는 것은 민주적 권리이고, 환경·전력·소음 피해를 고려하면 정당하다 (#1 답글)",
+      "share": 40
      },
      {
-      "stance": "가격보다 사용 방식과 가치가 문제다",
-      "logic": "AI 비용은 쓰는 방식에 따라 크게 달라지므로, 가격 추세보다 어떤 작업에 얼마나 가치를 얻는지가 핵심이라는 주장이다.",
+      "stance": "토론토는 데이터센터 부지로 부적절하고 이 결정은 잘못됐다",
+      "logic": "온타리오는 넓고 재생에너지 입지가 많은데 굳이 토론토에 지을 이유가 없다는 입장이지만, 토론토 주민 입장에선 성급하거나 과잉된 결정이라는 반론도 있다 (#2, #10)",
+      "share": 35
+     },
+     {
+      "stance": "이 조치는 실효성이 없거나 시한이 너무 짧다",
+      "logic": "애초에 계획된 데이터센터가 없었을 것이고, 1년은 여론이 잊을 시간일 뿐이라며 실질적 영향을 낮게 본다 (#7, #9)",
       "share": 25
      }
     ]
    },
-   "n_comments_read": 92,
+   "n_comments_read": 24,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 425,
+   "comments_at": 121,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1306,9 +1456,9 @@
    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
    "discussion": "https://news.ycombinator.com/item?id=50930674",
-   "points": 326,
-   "comments": 352,
-   "r": 1.08,
+   "points": 327,
+   "comments": 355,
+   "r": 1.09,
    "at": "2026-12-17",
    "topics": [],
    "story_key": "url:proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
@@ -1344,9 +1494,9 @@
    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
    "discussion": "https://news.ycombinator.com/item?id=50921838",
-   "points": 221,
-   "comments": 228,
-   "r": 1.03,
+   "points": 222,
+   "comments": 230,
+   "r": 1.04,
    "at": "2026-12-16",
    "topics": [],
    "story_key": "url:techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
@@ -1371,37 +1521,45 @@
    "title": "Gemini Helium",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "discussion": "https://news.ycombinator.com/item?id=50953587",
-   "points": 239,
-   "comments": 190,
+   "points": 615,
+   "comments": 488,
    "r": 0.79,
    "at": "2026-12-18",
    "topics": [
     "모델릴리스"
    ],
    "story_key": "url:blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
-   "summary_ko": "댓글의 대부분은 모델 성능보다 이름 체계에 대한 불만이었다. 원소 기호 순서로 이름을 붙인 탓에 Hydrogen, Helium, Neon, Argon, Carbon의 크기 순서를 외우기 어렵다는 지적이 많았고, 일부는 'Flash'처럼 용도를 바로 알 수 있는 이름이 낫다고 했다. 기능 면에서는 Helium이 저렴하고 빠르다는 평가와 함께, DeepSeek 같은 저가 모델 대비 시장 틈새가 무엇인지 의문이라는 반응이 함께 나왔다.",
+   "summary_ko": "댓글의 대다수는 성능보다 '모델 이름 체계'에 집중했다. 원소 주기율표 명명(Hydrogen, Helium, Neon, Carbon 등)이 어떤 순서·규칙인지 헷갈린다는 불만이 많았고, 이름이 너무 많아 브랜드를 흐린다는 비판도 이어졌다. 성능·가격 면에서는 Helium이 Hydrogen보다 낫고 저렴하다는 평가와, DeepSeek 같은 저가 모델 대비 가치가 애매하다는 회의론이 함께 나왔다.",
    "is_event": true,
    "kr_query": "구글 제미나이 헬륨 출시",
    "debate": {
     "split": false,
     "axis": "",
     "sides": [],
-    "consensus": "댓글 대다수는 모델 이름 체계를 비판했고, 성능과 가격 면에서는 Hydrogen 대비 빠르고 저렴하다는 점은 인정하지만 DeepSeek 등과 비교한 시장 위치에는 회의적인 반응이 많다."
+    "consensus": "댓글 대부분이 모델 이름 체계에 대한 불만과 농담에 집중했고, 성능·가격에 대해서는 Hydrogen보다 낫지만 가격 대비 가치는 엇갈린다는 반응이었다."
    },
-   "n_comments_read": 68,
+   "n_comments_read": 100,
    "article_read": true,
    "kr": [
     {
-     "t": "구글, AI 모델 이름에 원소 주기율표 활용...다음은 '헬륨'?",
-     "u": "https://www.aitimes.com/news/articleView.html?idxno=217633",
-     "d": "Fri, 20 Nov 2026",
+     "t": "구글, 경량 AI '제미나이 헬륨' 공개…코딩 비용 최대 30% 절감",
+     "u": "https://www.yna.co.kr/view/AKR20261219003500091?input=1195m",
+     "d": "Sat, 19 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "구글, AI 비용 절감 승부수…'제미나이 헬륨' 출시",
+     "u": "https://www.newsis.com/view/NISX20261219_0003915778",
+     "d": "Sat, 19 Dec 2026",
      "why": [
       "Claude 판정"
      ]
     }
    ],
    "v": 3,
-   "comments_at": 190,
+   "comments_at": 488,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1409,7 +1567,7 @@
    "title": "Allstate has been attacked almost continuously by AI tools",
    "url": "https://www.allstate.com/serviceupdate",
    "discussion": "https://news.ycombinator.com/item?id=50921788",
-   "points": 554,
+   "points": 555,
    "comments": 408,
    "r": 0.74,
    "at": "2026-12-16",
@@ -1503,80 +1661,42 @@
    "title": "Anthropic's Rattle Language",
    "url": "https://github.com/anthropics/rattle",
    "discussion": "https://news.ycombinator.com/item?id=50953345",
-   "points": 214,
-   "comments": 149,
-   "r": 0.7,
+   "points": 577,
+   "comments": 358,
+   "r": 0.62,
    "at": "2026-12-18",
    "topics": [],
    "story_key": "gh:anthropics/rattle",
-   "summary_ko": "Anthropic이 공개한 실험적 언어 Rattle(의존 타입·형식 검증 기반, 'Not maintained' 표기된 리서치 프리뷰)에 대해 댓글에서는 형식 검증이 LLM 시대에 필요하다는 기대와 함께, 사람이 코드를 읽지 않게 되는 흐름에 대한 우려가 오갔다. 또 Anthropic이 AI 랩이 언어를 독점하는 것이 위험하다는 비판, README의 가정·한계 설명이 부족하고 LLM 문체가 보인다는 지적, 그리고 Rust가 이미 Hoare 논리나 CPP26 계약과 유사하다는 의견도 나왔다. 반면 AI 모델이 좋아지면 검증이 불필요하다는 반론도 있었다.",
+   "summary_ko": "댓글은 Anthropic이 AI가 대부분의 코드를 쓰는 시대를 겨냥해 Rattle을 내놓은 배경을 두고 갈렸다. 한편에서는 형식 검증이 LLM 시대의 필수 기술이라며 환영하고, 다른 한편에서는 사람이 읽을 수 없는 언어와 상업적 종속(폐쇄 생태계, 오픈소스 외면)을 우려했다. 또 검증된 코드라면 사람이 읽을 필요가 없다는 주장과, 명세 자체가 신뢰의 뿌리라 AI로 만들면 안 된다는 반론이 함께 나왔다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "형식 검증 중심의 언어가 AI 시대에 필요한가, 아니면 AI 발전으로 불필요해지는가",
-    "consensus": "Rattle 자체는 흥미롭지만 문서가 부족하고 Anthropic 종속 위험이 있다는 반응이 많으며, 형식 검증의 필요성과 사람이 코드를 읽는 의미에 대해 의견이 엇갈린다.",
+    "axis": "AI 시대에 사람이 읽을 수 없어도 되는 형식 검증 언어가 필요한가",
+    "consensus": "형식 검증과 성능 목표 자체는 인정하지만, Anthropic이 직접 언어를 만든 동기와 AI 시대 프로그래밍의 방향에 대한 회의가 주를 이룬다.",
     "sides": [
      {
-      "stance": "형식 검증은 LLM이 코드를 대부분 쓰는 시대에 필수이며 사람이 코드를 읽을 필요도 줄어든다",
-      "logic": "AI가 대부분의 코드를 쓰게 되면 정확성을 기계적으로 증명하는 것이 신뢰의 근거가 되고, 사람이 읽는 것은 덜 중요해진다",
-      "share": 55
+      "stance": "검증 기반 언어가 필요하며 사람이 코드를 읽을 필요는 줄어든다",
+      "logic": "LLM이 코드를 대부분 쓰는 상황에서는 정확성을 증명으로 보장하는 것이 핵심이고, 검증된 결과가 있다면 생성된 코드를 사람이 읽을 필요는 없다는 논리다.",
+      "share": 45
      },
      {
-      "stance": "AI 모델이 충분히 똑똑해지면 형식 검증 언어가 굳이 필요하지 않다",
-      "logic": "모델이 코드를 충분히 추론할 수 있게 되면 언어 선택이 정확성에 영향을 덜 주며, 형식 검증에 투자하는 것은 AI 발전에 대한 역행이다",
-      "share": 25
+      "stance": "사람이 이해할 수 있는 언어와 명세 중심 개발을 유지해야 한다",
+      "logic": "명세와 증명 도구가 신뢰의 뿌리가 되므로 사람이 이해하고 검토할 수 있어야 하며, AI가 만든 증명기에 의존하는 것은 위험하다는 논리다.",
+      "share": 35
      },
      {
-      "stance": "AI 시대에도 사람이 이해할 수 있는 코드와 언어 설계가 여전히 중요하다",
-      "logic": "사람이 이해하고 배울 수 있어야 수용 마찰이 줄고, 특히 명세 언어가 안전 장치의 뿌리가 되므로 사람이 검토할 수 있어야 한다",
+      "stance": "Anthropic의 의도를 의심하며 상업적 종속과 오픈소스 외면을 경계한다",
+      "logic": "기존 Rust 생태계에 기여하지 않고 독자 언어를 만드는 것은 폐쇄적 스택으로 이어질 수 있고, 오픈소스 커뮤니티를 해칠 수 있다는 논리다.",
       "share": 20
      }
     ]
    },
-   "n_comments_read": 70,
+   "n_comments_read": 100,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 149,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Are radiologists out of a job? I tested 8 AI models to find out",
-   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "discussion": "https://news.ycombinator.com/item?id=50917761",
-   "points": 577,
-   "comments": 349,
-   "r": 0.6,
-   "at": "2026-12-16",
-   "topics": [],
-   "story_key": "url:radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
-   "summary_ko": "댓글들은 벤치마크 설계 자체를 가장 많이 문제 삼았다. 일반 LLM을 전문 영상 모델 대신 테스트한 것이 공정하지 않다는 지적, 이전 영상·보고서 없이 평가했다는 점, 인간 방사선과의 기준선이 빠졌다는 점, 그리고 원문이 AI 생성 글이고 실제로는 마케팅 성격이라는 의심이 이어졌다. 반면 GPT-6.2에서 6.3으로 오르며 성능이 개선된 점을 인상적으로 보는 목소리도 있었고, 방사선과 의사들은 의료 영상 AI가 이미 실사용 단계에 있는 전문 모델 쪽이 중요하다고 지적했다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "범용 LLM의 방사선 판독 성능 평가가 의미 있는가",
-    "consensus": "댓글 대다수는 범용 LLM으로 CT 판독을 평가한 설계가 부적절하다고 보며, 방법론 문제와 전문 모델의 중요성을 지적하는 반응이 주를 이룬다.",
-    "sides": [
-     {
-      "stance": "벤치마크는 의미가 제한적이거나 공정하지 않다",
-      "logic": "범용 LLM은 영상 판독용으로 훈련되지 않았고, 이전 검사 없이 평가했으며 인간 기준선도 없어 결과를 해석하기 어렵다.",
-      "share": 60
-     },
-     {
-      "stance": "결과 자체가 AI 발전 속도를 보여주는 신호다",
-      "logic": "GPT-6.2에서 6.3으로 성능이 거의 두 배 올랐고, 향후 훈련이 강화되면 빠르게 개선될 가능성이 크다는 입장이다.",
-      "share": 25
-     }
-    ]
-   },
-   "n_comments_read": 82,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 316,
+   "comments_at": 358,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1584,9 +1704,9 @@
    "title": "Claude Conjectures",
    "url": "https://www.anthropic.com/conjectures",
    "discussion": "https://news.ycombinator.com/item?id=50938868",
-   "points": 653,
-   "comments": 388,
-   "r": 0.59,
+   "points": 663,
+   "comments": 402,
+   "r": 0.61,
    "at": "2026-12-17",
    "topics": [
     "모델릴리스"
@@ -1630,10 +1750,48 @@
   },
   {
    "layer": "hn",
+   "title": "Are radiologists out of a job? I tested 8 AI models to find out",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "discussion": "https://news.ycombinator.com/item?id=50917761",
+   "points": 577,
+   "comments": 349,
+   "r": 0.6,
+   "at": "2026-12-16",
+   "topics": [],
+   "story_key": "url:radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+   "summary_ko": "댓글들은 벤치마크 설계 자체를 가장 많이 문제 삼았다. 일반 LLM을 전문 영상 모델 대신 테스트한 것이 공정하지 않다는 지적, 이전 영상·보고서 없이 평가했다는 점, 인간 방사선과의 기준선이 빠졌다는 점, 그리고 원문이 AI 생성 글이고 실제로는 마케팅 성격이라는 의심이 이어졌다. 반면 GPT-6.2에서 6.3으로 오르며 성능이 개선된 점을 인상적으로 보는 목소리도 있었고, 방사선과 의사들은 의료 영상 AI가 이미 실사용 단계에 있는 전문 모델 쪽이 중요하다고 지적했다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "범용 LLM의 방사선 판독 성능 평가가 의미 있는가",
+    "consensus": "댓글 대다수는 범용 LLM으로 CT 판독을 평가한 설계가 부적절하다고 보며, 방법론 문제와 전문 모델의 중요성을 지적하는 반응이 주를 이룬다.",
+    "sides": [
+     {
+      "stance": "벤치마크는 의미가 제한적이거나 공정하지 않다",
+      "logic": "범용 LLM은 영상 판독용으로 훈련되지 않았고, 이전 검사 없이 평가했으며 인간 기준선도 없어 결과를 해석하기 어렵다.",
+      "share": 60
+     },
+     {
+      "stance": "결과 자체가 AI 발전 속도를 보여주는 신호다",
+      "logic": "GPT-6.2에서 6.3으로 성능이 거의 두 배 올랐고, 향후 훈련이 강화되면 빠르게 개선될 가능성이 크다는 입장이다.",
+      "share": 25
+     }
+    ]
+   },
+   "n_comments_read": 82,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 316,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "AI attack tools are making margin calls on tech debt",
    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "discussion": "https://news.ycombinator.com/item?id=50914441",
-   "points": 522,
+   "points": 523,
    "comments": 298,
    "r": 0.57,
    "at": "2026-12-16",
@@ -1662,8 +1820,8 @@
    "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
    "url": "https://news.ycombinator.com/item?id=50933107",
    "discussion": "https://news.ycombinator.com/item?id=50933107",
-   "points": 745,
-   "comments": 348,
+   "points": 748,
+   "comments": 350,
    "r": 0.47,
    "at": "2026-12-17",
    "topics": [
@@ -1704,7 +1862,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "discussion": "https://news.ycombinator.com/item?id=50921547",
    "points": 741,
-   "comments": 340,
+   "comments": 342,
    "r": 0.46,
    "at": "2026-12-16",
    "topics": [
@@ -1744,11 +1902,49 @@
   },
   {
    "layer": "hn",
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "url": "https://github.com/web-casa/divemakeup",
+   "discussion": "https://news.ycombinator.com/item?id=50947359",
+   "points": 273,
+   "comments": 122,
+   "r": 0.45,
+   "at": "2026-12-18",
+   "topics": [],
+   "story_key": "gh:web-casa/divemakeup",
+   "summary_ko": "HN 댓글은 화면을 매 프레임 보며 조작하는 방식 자체를 비효율로 보는 쪽이 많았다. 대부분은 앱에 MCP나 API, 접근성 인터페이스를 붙이는 편이 낫다고 주장했다. 반면 접근성 도구로서 가치가 크다는 의견과 화면 전체를 클라우드 모델에 스트리밍하는 데 대한 프라이버시 우려도 함께 나왔다. 댓글 다수는 이 프로젝트가 Skydive 대안이라는 점보다 이런 도구의 실용성과 사용처에 의문을 표했다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "화면을 직접 보며 조작하는 방식이 실용적인가, 아니면 API·MCP 같은 표준 인터페이스로 가는 게 맞는가",
+    "consensus": "화면 인식 기반 컴퓨터 조작은 비효율적이고 앱 측 API나 MCP가 더 나은 해법이라는 반응이 우세하며, 접근성 용도만은 긍정적으로 본다.",
+    "sides": [
+     {
+      "stance": "화면 기반 조작은 낭비이므로 MCP·API·접근성 인터페이스가 답이다",
+      "logic": "매 프레임 화면을 보고 버튼을 찾는 것은 에너지와 비용 낭비이며, 앱이 표준 인터페이스를 제공하는 편이 효율적이다.",
+      "share": 65
+     },
+     {
+      "stance": "화면을 보며 조작하는 방식도 접근성이나 음성 워크플로에 쓸모가 있다",
+      "logic": "장애가 있는 사용자에게 매우 유용하고, 음성으로 작업을 지시하는 방식은 이동 중이나 비동기 작업에 실질적 가치가 있다.",
+      "share": 25
+     }
+    ]
+   },
+   "n_comments_read": 29,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 122,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "I don't want your Claude output",
    "url": "https://news.ycombinator.com/item?id=50927814",
    "discussion": "https://news.ycombinator.com/item?id=50927814",
-   "points": 1873,
-   "comments": 828,
+   "points": 1889,
+   "comments": 835,
    "r": 0.44,
    "at": "2026-12-16",
    "topics": [
@@ -1785,50 +1981,10 @@
   },
   {
    "layer": "hn",
-   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "discussion": "https://news.ycombinator.com/item?id=50938539",
-   "points": 451,
-   "comments": 197,
-   "r": 0.44,
-   "at": "2026-12-17",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:canarics.com/blog/google-suspended-our-gcp-project",
-   "summary_ko": "구글이 Gemini 이용약관 위반 의심을 이유로 GCP 프로젝트 전체를 정지시킨 사건과, 이후 복구된 사연을 두고 댓글에서는 단일 벤더 의존의 위험과 구글 자동 정지 정책에 대한 비판이 대부분이었다. 다만 '이번 정지는 계정 전체가 아니라 프로젝트 하나에 대한 조치이니 과하다고만 볼 수 없다'는 반론도 있었다. 원글 작성자가 백업을 같은 계정 안에만 두었던 점을 스스로 반성한 대목에는 공감과 함께 '결국 여러 벤더를 쓰거나 직접 운영해야 한다'는 조언이 이어졌다.",
-   "is_event": true,
-   "kr_query": "구글 클라우드 프로젝트 정지 제미나이 약관 위반",
-   "debate": {
-    "split": true,
-    "axis": "자동 정지 조치가 구글의 정당한 대응인가, 아니면 과도한 처사인가",
-    "consensus": "댓글 대다수는 단일 프로젝트 정지라도 사업 전체가 멈추는 구조와 구글의 사람 없는 자동 대응을 강하게 비판하며, 클라우드 벤더 분산과 자체 호스팅을 권했다.",
-    "sides": [
-     {
-      "stance": "구글의 자동 정지는 과도하며 법이나 규제로 막아야 한다",
-      "logic": "기업 고객 사업을 중단시키는 조치는 사람의 검토와 데이터 반출권이 보장되어야 하고, 사유조차 알려주지 않는 것은 부당하다 (#4, #22, #59)",
-      "share": 60
-     },
-     {
-      "stance": "이번 조치는 프로젝트 단위라 계정 전체 차단이 아니므로 과장된 면이 있다",
-      "logic": "Gemini 정책 위반 시 해당 서비스나 프로젝트만 정지되는 구조이며, 다른 클라우드도 비슷한 문제가 있다 (#6, #8, #15, #13)",
-      "share": 25
-     }
-    ]
-   },
-   "n_comments_read": 100,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 186,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "AI undermines decades of research on effective problem solving",
    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
    "discussion": "https://news.ycombinator.com/item?id=50921804",
-   "points": 626,
+   "points": 629,
    "comments": 272,
    "r": 0.43,
    "at": "2026-12-16",
@@ -1863,10 +2019,105 @@
   },
   {
    "layer": "hn",
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "discussion": "https://news.ycombinator.com/item?id=50938539",
+   "points": 456,
+   "comments": 198,
+   "r": 0.43,
+   "at": "2026-12-17",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:canarics.com/blog/google-suspended-our-gcp-project",
+   "summary_ko": "구글이 Gemini 이용약관 위반 의심을 이유로 GCP 프로젝트 전체를 정지시킨 사건과, 이후 복구된 사연을 두고 댓글에서는 단일 벤더 의존의 위험과 구글 자동 정지 정책에 대한 비판이 대부분이었다. 다만 '이번 정지는 계정 전체가 아니라 프로젝트 하나에 대한 조치이니 과하다고만 볼 수 없다'는 반론도 있었다. 원글 작성자가 백업을 같은 계정 안에만 두었던 점을 스스로 반성한 대목에는 공감과 함께 '결국 여러 벤더를 쓰거나 직접 운영해야 한다'는 조언이 이어졌다.",
+   "is_event": true,
+   "kr_query": "구글 클라우드 프로젝트 정지 제미나이 약관 위반",
+   "debate": {
+    "split": true,
+    "axis": "자동 정지 조치가 구글의 정당한 대응인가, 아니면 과도한 처사인가",
+    "consensus": "댓글 대다수는 단일 프로젝트 정지라도 사업 전체가 멈추는 구조와 구글의 사람 없는 자동 대응을 강하게 비판하며, 클라우드 벤더 분산과 자체 호스팅을 권했다.",
+    "sides": [
+     {
+      "stance": "구글의 자동 정지는 과도하며 법이나 규제로 막아야 한다",
+      "logic": "기업 고객 사업을 중단시키는 조치는 사람의 검토와 데이터 반출권이 보장되어야 하고, 사유조차 알려주지 않는 것은 부당하다 (#4, #22, #59)",
+      "share": 60
+     },
+     {
+      "stance": "이번 조치는 프로젝트 단위라 계정 전체 차단이 아니므로 과장된 면이 있다",
+      "logic": "Gemini 정책 위반 시 해당 서비스나 프로젝트만 정지되는 구조이며, 다른 클라우드도 비슷한 문제가 있다 (#6, #8, #15, #13)",
+      "share": 25
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 186,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "discussion": "https://news.ycombinator.com/item?id=50953208",
+   "points": 401,
+   "comments": 172,
+   "r": 0.43,
+   "at": "2026-12-18",
+   "topics": [],
+   "story_key": "url:openai.com/index/introducing-gpt-live-1-2",
+   "summary_ko": "댓글의 가장 큰 쟁점은 '풀듀플렉스 비디오'라는 이름이 과장이라는 점이다. 여러 사용자가 이 모델은 영상을 입력으로만 받을 뿐 영상을 보내고 받는 양방향 영상이 아니라며, 아바타나 실시간 영상 출력을 기대했다가 실망했다고 지적했다. 반면 게임 동반자나 언어 튜터, 시각장애인 보조처럼 실시간 영상 입력 자체의 쓸모를 높이 평가하는 반응도 적지 않았다. 데모 예시(케이크 반죽, 타이어 교체, 수도 차단)가 지나치게 평범하고 AI 없이도 해결 가능하다는 조롱도 많았다.",
+   "is_event": true,
+   "kr_query": "GPT-Live-1.2 오픈AI 실시간 영상 음성 모델",
+   "debate": {
+    "split": true,
+    "axis": "'풀듀플렉스 비디오'라는 명칭이 양방향 영상 송수신을 뜻하는 것이 맞는가",
+    "consensus": "댓글 대다수는 실시간 영상 입력 기능 자체는 인상적이라고 보지만, 명칭이 오해를 부르고 데모 예시가 평범하며 마케팅이 과하다는 데 공감했다.",
+    "sides": [
+     {
+      "stance": "명칭은 과장이며 양방향 영상이 아니다",
+      "logic": "풀듀플렉스는 송수신이 동시에 일어난다는 뜻인데 이 모델은 영상을 입력으로만 받으므로 이름이 오해를 준다",
+      "share": 55
+     },
+     {
+      "stance": "입력 기능만으로도 충분히 쓸모 있고 명칭 논쟁은 사소하다",
+      "logic": "실시간으로 보고 말하는 능력 자체가 게임 보조, 언어 학습, 접근성 등에서 새로운 가치를 만든다",
+      "share": 45
+     }
+    ]
+   },
+   "n_comments_read": 95,
+   "article_read": true,
+   "kr": [
+    {
+     "t": "챗GPT, 말하는 중에도 카메라 영상 읽고 먼저 끼어든다…GPT-Live-1.2 영상...",
+     "u": "https://www.wikitree.co.kr/articles/1184552",
+     "d": "Sat, 19 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "[AI 모닝브리핑] 구글 다음 날 ‘맞불’…오픈AI, 화면 보며 바로 코칭",
+     "u": "http://coinreaders.com/279907",
+     "d": "Sat, 19 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
+   "v": 3,
+   "comments_at": 172,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
    "discussion": "https://news.ycombinator.com/item?id=50921426",
-   "points": 624,
+   "points": 625,
    "comments": 264,
    "r": 0.42,
    "at": "2026-12-16",
@@ -1918,37 +2169,10 @@
   },
   {
    "layer": "hn",
-   "title": "Lies, Damned Lies, and AI Benchmarks",
-   "url": "https://hamel.dev/blog/posts/benchmarks/",
-   "discussion": "https://news.ycombinator.com/item?id=50948647",
-   "points": 351,
-   "comments": 141,
-   "r": 0.4,
-   "at": "2026-12-18",
-   "topics": [],
-   "story_key": "url:hamel.dev/blog/posts/benchmarks",
-   "summary_ko": "원문은 공개 AI 벤치마크가 채점 오류, 불가능한 과제, 프롬프트와 측정 대상의 불일치 등으로 신뢰하기 어렵다고 지적한다. 댓글에서는 벤치마크가 게임화되고 학습 데이터에 섞여 쓸모가 줄었다는 데 대체로 공감이 모인다. 다만 대안이 없다는 반론도 나와, 벤치마크는 대략적 비교용으로만 쓰고 자기 과제에 맞는 평가를 만들어야 한다는 쪽으로 의견이 모였다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 공개 벤치마크가 게임화·오염되어 신뢰하기 어렵다는 원문의 문제의식에 동의하며, 자신만의 평가를 만들거나 실제 사용 경험을 중시하자는 쪽이다."
-   },
-   "n_comments_read": 62,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 141,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Gemini Live 1 and Gemini Live Duplex 1",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
    "discussion": "https://news.ycombinator.com/item?id=50925298",
-   "points": 361,
+   "points": 362,
    "comments": 142,
    "r": 0.39,
    "at": "2026-12-16",
@@ -2002,91 +2226,29 @@
   },
   {
    "layer": "hn",
-   "title": "We call upon Congress to protect open source and open-weight A.I.",
-   "url": "https://openintelligence.foundation/protect-open-models/",
-   "discussion": "https://news.ycombinator.com/item?id=50913048",
-   "points": 1233,
-   "comments": 409,
-   "r": 0.33,
-   "at": "2026-12-16",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:openintelligence.foundation/protect-open-models",
-   "summary_ko": "HN 댓글은 오픈 웨이트 AI를 지키자는 이 청원에 대체로 공감하면서도, 이를 앤트로픽 같은 폐쇄형 선도 기업을 견제하는 일로 보는 쪽과 사이버 공격 악용을 우려하는 쪽이 맞섰다. 오픈 모델을 막으면 가격 상승과 소수 기업 독점이 온다는 반응이 많았고, 반대로 6개월 뒤 무방비 오픈 모델이 방어자보다 공격자에게 유리하다는 주장도 나왔다. 청원 사이트 접속 장애와 법안 통과 가능성에 대한 회의적 반응도 함께 나왔다.",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "discussion": "https://news.ycombinator.com/item?id=50948647",
+   "points": 483,
+   "comments": 175,
+   "r": 0.36,
+   "at": "2026-12-18",
+   "topics": [],
+   "story_key": "url:hamel.dev/blog/posts/benchmarks",
+   "summary_ko": "원문은 공개 AI 벤치마크가 채점 오류, 불가능한 과제, 프롬프트와 측정 대상의 불일치 등으로 신뢰하기 어렵다고 지적한다. 댓글에서는 벤치마크가 게임화되고 학습 데이터에 섞여 쓸모가 줄었다는 데 대체로 공감이 모인다. 다만 대안이 없다는 반론도 나와, 벤치마크는 대략적 비교용으로만 쓰고 자기 과제에 맞는 평가를 만들어야 한다는 쪽으로 의견이 모였다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
-    "split": true,
-    "axis": "오픈 웨이트 AI 공개를 계속 허용해야 하나, 사이버 위험 때문에 제한해야 하나",
-    "consensus": "댓글 대다수는 오픈 모델이 경쟁과 소비자 선택에 필요하다는 데 동의하며, 특히 앤트로픽의 로비가 규제를 끌고 간다는 의심을 강하게 드러냈다.",
-    "sides": [
-     {
-      "stance": "오픈 모델을 계속 허용해야 한다",
-      "logic": "독점과 가격 상승을 막고, 방어자와 개인도 기술을 써야 사이버 방어가 가능하다는 논리다.",
-      "share": 70
-     },
-     {
-      "stance": "공개 가중치 모델은 사이버 공격에 악용될 수 있어 일정 기간 제한해야 한다",
-      "logic": "프런티어 모델의 사이버 능력이 커져 오픈 모델이 6개월 뒤 무방비로 풀리면 위험하다는 논리다.",
-      "share": 30
-     }
-    ]
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 공개 벤치마크가 게임화·오염되어 신뢰하기 어렵다는 원문의 문제의식에 동의하며, 자신만의 평가를 만들거나 실제 사용 경험을 중시하자는 쪽이다."
    },
-   "n_comments_read": 57,
+   "n_comments_read": 62,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 238,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Gemini Decision 2",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "discussion": "https://news.ycombinator.com/item?id=50911482",
-   "points": 616,
-   "comments": 184,
-   "r": 0.3,
-   "at": "2026-12-15",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-   "summary_ko": "댓글에서는 Gemini Decision 2가 기존 Jev(Qwen 3.5 기반으로 추정) 대비 정확도는 약간 높지만 가격과 속도 면에서 어떤지를 두고 실용성 평가가 오갔다. 가격이 두 배 이상 비싸다는 지적과, 라우팅 용도에서는 비싼 생성 모델을 줄여 주므로 감수할 만하다는 반론이 맞섰다. 한편 Vertex AI 미출시와 계정 차단 우려 등 플랫폼·신뢰 문제를 지적하는 의견도 적지 않았다.",
-   "is_event": true,
-   "kr_query": "구글 제미나이 디시전 2 출시",
-   "debate": {
-    "split": true,
-    "axis": "가격 대비 성능 향상이 도입할 만한가?",
-    "consensus": "의사결정 모델 자체의 활용 가능성에는 대체로 공감하지만, 가격과 Vertex 미출시 등 구매 조건에 대해서는 평가가 엇갈린다.",
-    "sides": [
-     {
-      "stance": "가격이 비싸 대체 모델 대비 도입 근거가 약하다",
-      "logic": "Jev보다 2배 이상 비싼데 정확도 개선은 작고, 단발성 판정 파이프라인에서는 비용 차이가 크게 느껴진다.",
-      "share": 55
-     },
-     {
-      "stance": "비싼 생성형 모델 호출을 줄이므로 가격 프리미엄은 정당하다",
-      "logic": "라우팅 단계에서 10~20배 비싼 사고형 모델 호출을 막을 수 있고, 기업은 법무·조달 부담을 피하려고 프리미엄을 낸다.",
-      "share": 35
-     }
-    ]
-   },
-   "n_comments_read": 61,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "구글, 판단 전용 AI '제미나이 디시전 1' 출시...질문 1000개 동시 처리",
-     "u": "https://www.aitimes.com/news/articleView.html?idxno=217307",
-     "d": "Thu, 12 Nov 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 122,
+   "comments_at": 141,
    "model": "claude-haiku-5-5"
   },
   {
@@ -2094,8 +2256,8 @@
    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
    "url": "https://wisdomtable.ai/",
    "discussion": "https://news.ycombinator.com/item?id=50927560",
-   "points": 498,
-   "comments": 150,
+   "points": 503,
+   "comments": 152,
    "r": 0.3,
    "at": "2026-12-16",
    "topics": [],
@@ -2132,9 +2294,9 @@
    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
    "url": "https://github.com/jonathanmuller/NoModem",
    "discussion": "https://news.ycombinator.com/item?id=50947421",
-   "points": 536,
-   "comments": 148,
-   "r": 0.28,
+   "points": 665,
+   "comments": 178,
+   "r": 0.27,
    "at": "2026-12-18",
    "topics": [
     "인프라·칩"
@@ -2172,8 +2334,8 @@
    "title": "Opensky – Open-source alternative to OpenAI Skydive",
    "url": "https://github.com/saadkamal/opensky",
    "discussion": "https://news.ycombinator.com/item?id=50920909",
-   "points": 602,
-   "comments": 157,
+   "points": 605,
+   "comments": 158,
    "r": 0.26,
    "at": "2026-12-16",
    "topics": [],
@@ -2199,8 +2361,8 @@
    "title": "Mistral 5 Nano and Flash",
    "url": "https://mistral.ai/news/mistral-5/",
    "discussion": "https://news.ycombinator.com/item?id=50940325",
-   "points": 1593,
-   "comments": 376,
+   "points": 1644,
+   "comments": 389,
    "r": 0.24,
    "at": "2026-12-17",
    "topics": [
@@ -2251,9 +2413,9 @@
    "title": "Claude Conjectures",
    "url": "https://www.anthropic.com/conjectures",
    "discussion": "https://news.ycombinator.com/item?id=50938868",
-   "points": 653,
-   "comments": 388,
-   "r": 0.59,
+   "points": 663,
+   "comments": 402,
+   "r": 0.61,
    "at": "2026-12-17",
    "topics": [
     "모델릴리스"
@@ -2301,7 +2463,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "discussion": "https://news.ycombinator.com/item?id=50921547",
    "points": 741,
-   "comments": 340,
+   "comments": 342,
    "r": 0.46,
    "at": "2026-12-16",
    "topics": [
@@ -2345,8 +2507,8 @@
    "layer": "hf",
    "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "trending": 3102,
-   "likes": 3741,
+   "trending": 3143,
+   "likes": 3836,
    "downloads": 90338,
    "topics": [
     "모델릴리스"
@@ -2356,23 +2518,10 @@
   },
   {
    "layer": "hf",
-   "title": "Qwen/Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "trending": 1310,
-   "likes": 10504,
-   "downloads": 403520,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:qwen/qwen4-35b-a3b",
-   "one_line": "Qwen 계열의 35B(활성 3B) 모델로 보이나, 출시 정보를 확인할 수 없어 용도와 제작 세부는 알 수 없다."
-  },
-  {
-   "layer": "hf",
    "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "trending": 1240,
-   "likes": 1329,
+   "trending": 1354,
+   "likes": 1480,
    "downloads": 6081,
    "topics": [
     "모델릴리스"
@@ -2382,10 +2531,23 @@
   },
   {
    "layer": "hf",
+   "title": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "trending": 1250,
+   "likes": 10598,
+   "downloads": 403520,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:qwen/qwen4-35b-a3b",
+   "one_line": "Qwen 계열의 35B(활성 3B) 모델로 보이나, 출시 정보를 확인할 수 없어 용도와 제작 세부는 알 수 없다."
+  },
+  {
+   "layer": "hf",
    "title": "ACE-Music/ACE-Music-V1-Flash",
    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-   "trending": 823,
-   "likes": 1109,
+   "trending": 708,
+   "likes": 1151,
    "downloads": 9944,
    "topics": [
     "모델릴리스"
@@ -2397,8 +2559,8 @@
    "layer": "hf",
    "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "trending": 574,
-   "likes": 4209,
+   "trending": 550,
+   "likes": 4271,
    "downloads": 14535156,
    "topics": [
     "모델릴리스"
@@ -2408,23 +2570,10 @@
   },
   {
    "layer": "hf",
-   "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "trending": 552,
-   "likes": 2456,
-   "downloads": 5775642,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:ista-daslab/qwen4-35b-a3b-gsq-rco-gguf",
-   "one_line": "이름으로 보아 ISTA-DASLab이 공개한 Qwen 계열 35B(활성 3B) MoE 모델의 GGUF 양자화 버전으로 보이나, 세부 사양과 인기도는 확인하지 못했습니다."
-  },
-  {
-   "layer": "hf",
    "title": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-   "trending": 548,
-   "likes": 4272,
+   "trending": 529,
+   "likes": 4328,
    "downloads": 36286946,
    "topics": [
     "모델릴리스"
@@ -2434,23 +2583,23 @@
   },
   {
    "layer": "hf",
-   "title": "ukisai/Swift-Qwen4-35B-A3B",
-   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-   "trending": 493,
-   "likes": 680,
-   "downloads": 6181,
+   "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "trending": 499,
+   "likes": 2484,
+   "downloads": 5775642,
    "topics": [
     "모델릴리스"
    ],
-   "story_key": "hf:ukisai/swift-qwen4-35b-a3b",
-   "one_line": "ukisai/Swift-Qwen4-35B-A3B는 Qwen 계열 기반으로 알려진 350억 파라미터급 MoE 언어 모델로 보이나, 제작자와 세부 용도는 확실하지 않습니다."
+   "story_key": "hf:ista-daslab/qwen4-35b-a3b-gsq-rco-gguf",
+   "one_line": "이름으로 보아 ISTA-DASLab이 공개한 Qwen 계열 35B(활성 3B) MoE 모델의 GGUF 양자화 버전으로 보이나, 세부 사양과 인기도는 확인하지 못했습니다."
   },
   {
    "layer": "hf",
    "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "trending": 432,
-   "likes": 481,
+   "trending": 472,
+   "likes": 556,
    "downloads": 1840,
    "topics": [
     "모델릴리스"
@@ -2462,14 +2611,27 @@
    "layer": "hf",
    "title": "LoyalAI/loyal-6gb",
    "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-   "trending": 364,
-   "likes": 465,
+   "trending": 377,
+   "likes": 499,
    "downloads": 147378,
    "topics": [
     "모델릴리스"
    ],
    "story_key": "hf:loyalai/loyal-6gb",
    "one_line": "LoyalAI/loyal-6gb는 Hugging Face에 올라온 모델로, 약 6GB 크기이며 제작 주체와 세부 용도는 확인되지 않습니다."
+  },
+  {
+   "layer": "hf",
+   "title": "ukisai/Swift-Qwen4-35B-A3B",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+   "trending": 371,
+   "likes": 720,
+   "downloads": 6181,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:ukisai/swift-qwen4-35b-a3b",
+   "one_line": "ukisai/Swift-Qwen4-35B-A3B는 Qwen 계열 기반으로 알려진 350억 파라미터급 MoE 언어 모델로 보이나, 제작자와 세부 용도는 확실하지 않습니다."
   }
  ],
  "new_repos": [
@@ -2478,7 +2640,7 @@
    "title": "walidboulanouar/freefall",
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "url": "https://github.com/walidboulanouar/freefall",
-   "stars": 29830,
+   "stars": 30790,
    "topics": [
     "에이전트"
    ],
@@ -2487,10 +2649,20 @@
   },
   {
    "layer": "github",
+   "title": "anthropics/rattle",
+   "desc": "",
+   "url": "https://github.com/anthropics/rattle",
+   "stars": 9304,
+   "topics": [],
+   "story_key": "gh:anthropics/rattle",
+   "one_line": "anthropics 조직의 rattle 저장소로, 제공된 정보가 없어 구체적인 기능은 확인할 수 없습니다."
+  },
+  {
+   "layer": "github",
    "title": "saadkamal/opensky",
    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offli",
    "url": "https://github.com/saadkamal/opensky",
-   "stars": 5539,
+   "stars": 5706,
    "topics": [
     "모델릴리스",
     "개발도구"
@@ -2503,7 +2675,7 @@
    "title": "lymvista/DeskDive",
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "url": "https://github.com/lymvista/DeskDive",
-   "stars": 3065,
+   "stars": 3350,
    "topics": [
     "모델릴리스",
     "에이전트",
@@ -2514,32 +2686,10 @@
   },
   {
    "layer": "github",
-   "title": "anthropics/rattle",
-   "desc": "",
-   "url": "https://github.com/anthropics/rattle",
-   "stars": 2469,
-   "topics": [],
-   "story_key": "gh:anthropics/rattle",
-   "one_line": "anthropics 조직의 rattle 저장소로, 제공된 정보가 없어 구체적인 기능은 확인할 수 없습니다."
-  },
-  {
-   "layer": "github",
-   "title": "SirilLM/siri-llm",
-   "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-   "url": "https://github.com/SirilLM/siri-llm",
-   "stars": 1998,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "gh:sirillm/siri-llm",
-   "one_line": "Siri의 범용 질의응답과 이미지 생성 기능을 사용자가 직접 운영하는 대규모 언어 모델로 대체하는 도구입니다."
-  },
-  {
-   "layer": "github",
    "title": "jonathanmuller/NoModem",
    "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a ",
    "url": "https://github.com/jonathanmuller/NoModem",
-   "stars": 1522,
+   "stars": 2539,
    "topics": [
     "인프라·칩"
    ],
@@ -2548,10 +2698,22 @@
   },
   {
    "layer": "github",
+   "title": "SirilLM/siri-llm",
+   "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+   "url": "https://github.com/SirilLM/siri-llm",
+   "stars": 2047,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "gh:sirillm/siri-llm",
+   "one_line": "Siri의 범용 질의응답과 이미지 생성 기능을 사용자가 직접 운영하는 대규모 언어 모델로 대체하는 도구입니다."
+  },
+  {
+   "layer": "github",
    "title": "nexu-io/opentv",
    "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (",
    "url": "https://github.com/nexu-io/opentv",
-   "stars": 1420,
+   "stars": 1475,
    "topics": [
     "모델릴리스",
     "에이전트"
@@ -2564,7 +2726,7 @@
    "title": "cayden970207/nb3-pixel-character-craft",
    "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down m",
    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-   "stars": 1167,
+   "stars": 1186,
    "topics": [
     "에이전트"
    ],
@@ -2573,31 +2735,106 @@
   },
   {
    "layer": "github",
-   "title": "zhenbai123/GPT-code-video-skills",
-   "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-   "url": "https://github.com/zhenbai123/GPT-code-video-skills",
-   "stars": 1115,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "gh:zhenbai123/gpt-code-video-skills",
-   "one_line": "GPT·Claude 등 여러 모델용 코드 기반 영상 생성 기술 모음으로, 프롬프트 역추출과 로컬 스크립트를 제공한다."
-  },
-  {
-   "layer": "github",
-   "title": "hejingzhouai/geminidock",
-   "desc": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup backg",
-   "url": "https://github.com/hejingzhouai/geminidock",
-   "stars": 905,
+   "title": "51bodila/101-percent-of-astra-6.3",
+   "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+   "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+   "stars": 1017,
    "topics": [
     "모델릴리스",
     "에이전트"
    ],
-   "story_key": "gh:hejingzhouai/geminidock",
-   "one_line": "macOS의 Gemini.app을 백그라운드에서 팝업 없이 실행해 CLI와 MCP 서브에이전트로 호출할 수 있게 해 주는 도구입니다."
+   "story_key": "gh:51bodila/101-percent-of-astra-6.3",
+   "one_line": "GPT-6.3 Astra용 AGENTS.md 설정을 한 번에 설치한다고 소개하지만, '101%' 주장은 검증되지 않았다."
+  },
+  {
+   "layer": "github",
+   "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+   "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+   "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+   "stars": 958,
+   "topics": [],
+   "story_key": "gh:stefaniaeth2/uncensored-ai-photo-video-generator",
+   "one_line": "AI로 이미지와 영상을 생성하는 도구로 보이나, 설명은 홍보 문구 위주이며 외부 사이트로 연결된다."
   }
  ],
  "trust_recent": [
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+   "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+   "at": "2026-12-18T21:31",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/18/search-open-data-portals",
+   "link_keys": [
+    "gh:datasette/datasette-import-from-url",
+    "gh:datasette/datasette-open-data-search",
+    "url:datasette.io/videos/day-18-search-open-data-portals",
+    "url:en.wikipedia.org/wiki/Socrata",
+    "url:lite.datasette.io/"
+   ],
+   "is_roundup": false,
+   "one_line": "Simon Willison이 Datasette Advent 18일차로 공개한 글로, 공개 데이터 포털 검색과 URL 기반 데이터 가져오기를 돕는 두 플러그인을 소개한다."
+  },
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "datasette-import-from-url 0.1a1",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+   "at": "2026-12-18T19:58",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/18/datasette-import-from-url",
+   "link_keys": [
+    "gh:datasette/datasette-import-from-url"
+   ],
+   "is_roundup": false,
+   "one_line": "URL로 CSV, TSV, JSON 데이터를 가져와 Datasette 테이블로 만드는 UI를 제공하는 datasette-import-from-url 0.1a1 릴리스 소식이다."
+  },
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "datasette-open-data-search 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+   "at": "2026-12-18T19:54",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/18/datasette-open-data-search",
+   "link_keys": [
+    "gh:datasette/datasette-open-data-search"
+   ],
+   "is_roundup": false,
+   "one_line": "Socrata 기반 정부 공개 데이터 포털을 검색해 데이터 URL을 찾고 가져오기 폼을 채워 주는 datasette-open-data-search 0.1a0 릴리스다."
+  },
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "ijson-pyodide 3.6.0.post1",
+   "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+   "at": "2026-12-18T17:30",
+   "topics": [
+    "개발도구"
+   ],
+   "story_key": "url:simonwillison.net/2026/Dec/18/ijson-pyodide",
+   "link_keys": [
+    "gh:icrar/ijson",
+    "gh:simonw/ijson-pyodide"
+   ],
+   "is_roundup": false,
+   "one_line": "Pyodide(WebAssembly)에서 쓸 수 있도록 YAJL 백엔드를 컴파일한 ijson 패키지로, PyPI에 공식 휠이 나오기 전까지의 임시 배포판이다."
+  },
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "datasette-unsafe-root-for-all 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+   "at": "2026-12-18T15:33",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+   "link_keys": [
+    "gh:datasette/datasette-unsafe-root-for-all"
+   ],
+   "is_roundup": false,
+   "one_line": "모든 요청을 root 사용자로 취급하는 개발용 Datasette 플러그인 datasette-unsafe-root-for-all 0.1a0 릴리스다. 보안상 위험하므로 로컬 테스트용으로만 쓰도록 되어 있다."
+  },
   {
    "layer": "trust",
    "source": "Simon Willison",
@@ -2840,93 +3077,19 @@
    ],
    "is_roundup": false,
    "one_line": "Datasette Agent용 샌드박스 도구와 제공자 인터페이스를 담은 datasette-agent-sandbox 0.1a0 릴리스 소개로, 현재는 sprites 플러그인만 이 추상화를 사용한다고 밝힌다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "datasette-secrets 0.3a1",
-   "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-   "at": "2026-12-15T22:27",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Dec/15/datasette-secrets",
-   "link_keys": [
-    "gh:datasette/datasette-secrets"
-   ],
-   "is_roundup": false,
-   "one_line": "Datasette에서 API 키 같은 비밀값을 내부 데이터베이스에 암호화해 저장하고 다른 플러그인에서 쓰게 해주는 datasette-secrets의 0.3a1 릴리스 소식이다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "Ask HN: How do I stop getting dumber",
-   "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-   "at": "2026-12-15T15:58",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Dec/15/hn-50906511",
-   "link_keys": [
-    "hn:50906074",
-    "url:joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions"
-   ],
-   "is_roundup": false,
-   "one_line": "Hacker News 질문에 단 댓글로, 저수준 기술을 꾸준히 배우고 AI를 학습 도구로 활용하며 익숙하지 않은 영역에 도전하라는 핵심 조언을 담고 있다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-   "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-   "at": "2026-12-14T23:52",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Dec/14/refactoring-tables",
-   "link_keys": [
-    "gh:simonw/datasette",
-    "url:datasette.io/videos/day-14-extract-columns",
-    "url:sqlite-utils.datasette.io/en/stable/python-api.html"
-   ],
-   "is_roundup": false,
-   "one_line": "Datasette에 추가 중인 '열 추출(extract columns)' 기능을 소개하며, 비정규화된 테이블의 열을 외래키 관계의 별도 테이블로 분리하는 UI를 다룬다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "Quoting Sarah Drasner",
-   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-   "at": "2026-12-14T23:01",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Dec/14/sarah-drasner",
-   "link_keys": [
-    "url:sarah.dev/blog/recalculating-how-we-use-webassembly"
-   ],
-   "is_roundup": false,
-   "one_line": "Sarah Drasner의 글을 인용한 것으로, AI가 툴체인 부담을 줄여 WASM을 다시 검토할 만하다는 주장과 플러그인·샌드박스 등 활용 사례를 담고 있다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "sqlite-utils 4.4",
-   "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-   "at": "2026-12-14T22:41",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Dec/14/sqlite-utils",
-   "link_keys": [
-    "gh:simonw/sqlite-utils",
-    "url:sqlite-utils.datasette.io/en/latest/python-api.html"
-   ],
-   "is_roundup": false,
-   "one_line": "sqlite-utils 4.4 릴리스 노트로, table.transform()과 table.extract()에 before_swap 콜백이 추가되어 교체 전 테이블을 검사·수정할 수 있게 된 점을 설명한다."
   }
  ],
  "enriched": true,
- "enriched_at": "2026-12-18 18:02",
+ "enriched_at": "2026-12-19 01:58",
  "enriched_by": "claude-haiku-5-5",
  "enrich_usage": {
-  "calls": 7,
-  "in": 48054,
-  "out": 3607,
+  "calls": 12,
+  "in": 81799,
+  "out": 5764,
   "refusal": 0,
   "fail": 0,
   "model": "claude-haiku-5-5",
-  "items": 4,
-  "cost_usd": 0.00661
+  "items": 7,
+  "cost_usd": 0.01106
  }
 }
