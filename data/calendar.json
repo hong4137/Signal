@@ -1,24 +1,38 @@
 {
- "generated_at": "2026-12-20T06:40:00+09:00",
- "raw_generated_at": "2026-12-20T00:15:46+09:00",
+ "generated_at": "2026-12-21T06:22:50+09:00",
+ "raw_generated_at": "2026-12-21T00:16:39+09:00",
  "window": {
-  "from": "2026-12-20",
-  "to": "2026-12-30"
+  "from": "2026-12-21",
+  "to": "2026-12-31"
  },
  "events": [
   {
    "date": "2026-12-21",
-   "time": null,
+   "time": "23:30",
    "region": "US",
    "category": "시장",
-   "title": "앤트로픽 나스닥100 편입 (장 시작 전 적용)",
+   "title": "앤트로픽 나스닥100 편입 적용(개장 전)",
    "importance": 4,
-   "why": "AI 기업 편입, 지수 추종 매수 약 127억달러 추산(JP모건)",
+   "why": "AI 기업 편입일, 지수 추종 패시브 자금 매수 주목",
    "consensus": null,
    "previous": null,
-   "source": "https://www.aitimes.com/news/articleView.html?idxno=218132",
+   "source": "https://www.nasdaq.com/",
    "verified": true,
-   "note": "나스닥 12/11 연례 구성 종목 정기 변경 발표 후 복수 매체 보도. 편입 시각은 개장 전 기준이라 나스닥 공지로 재확인"
+   "note": "나스닥 공지(12/3 발표)와 복수 매체 보도로 확인. 편입 기준 시각은 미국 개장(09:30 ET) = 한국 23:30"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "10:00",
+   "region": "KR",
+   "category": "정책",
+   "title": "제2차 공공기관 지방이전 계획 발표",
+   "importance": 3,
+   "why": "한국은행·국책은행 이전 포함 여부가 핵심 쟁점",
+   "consensus": null,
+   "previous": null,
+   "source": "https://biz.sbs.co.kr/amp/article/20000353285",
+   "verified": true,
+   "note": "국토부 발표 예고(12/16)와 복수 매체 보도로 날짜 확인. 정년연장 상생고용추진단 관련 발표 내용은 미확인"
   },
   {
    "date": "2026-12-23",
@@ -27,12 +41,12 @@
    "category": "경제지표",
    "title": "미국 11월 개인소득·지출(PCE 물가)",
    "importance": 5,
-   "why": "연준이 가장 중시하는 물가지표",
+   "why": "연준이 가장 중시하는 물가 지표, 금리 경로 판단 변수",
    "consensus": null,
    "previous": null,
-   "source": "https://fred.stlouisfed.org/release?rid=54",
+   "source": "https://www.bea.gov/index.php/news/schedule/next-year",
    "verified": true,
-   "note": "미 동부 08:30 기준 관행 시각. 예상치·직전치는 발표 전 재확인"
+   "note": "BEA 일정표에서 12/23 08:30 ET 확인(한국 시각 +14시간)"
   },
   {
    "date": "2026-12-23",
@@ -41,12 +55,12 @@
    "category": "경제지표",
    "title": "미국 3분기 GDP 확정치(3차 추정)",
    "importance": 4,
-   "why": "3분기 성장률 최종치, 2차 추정치와 비교",
+   "why": "3분기 성장률 마지막 수정치, 미국 경기 판단 점검",
    "consensus": null,
-   "previous": null,
-   "source": "https://www.bea.gov/data/gdp/gross-domestic-product",
+   "previous": "2차 추정치는 11/25 발표(수치 검색 미확인)",
+   "source": "https://www.bea.gov/index.php/news/schedule/next-year",
    "verified": true,
-   "note": "여러 일정표가 12/23로 일치. BEA 사이트에 예산 공백 갱신 중단 안내가 있어 발표 전 재확인"
+   "note": "BEA 일정표 확인. 원자료의 FRED 'GDP' 항목(rid=263)은 부채비율 시리즈라 날짜로 쓰지 않음"
   },
   {
    "date": "2026-12-23",
@@ -55,40 +69,54 @@
    "category": "경제지표",
    "title": "미국 11월 신규 주택착공",
    "importance": 3,
-   "why": "금리 민감 주택 업종의 경기 흐름 점검",
+   "why": "미국 주택 건설 수요를 보여 주는 선행 지표",
    "consensus": null,
    "previous": null,
    "source": "https://fred.stlouisfed.org/release?rid=27",
    "verified": true,
-   "note": null
+   "note": "FRED 공식 일정 기준"
   },
   {
    "date": "2026-12-24",
-   "time": null,
+   "time": "22:30",
    "region": "US",
-   "category": "시장",
-   "title": "뉴욕증시 조기 폐장(동부 13시)",
+   "category": "경제지표",
+   "title": "미국 주간 신규 실업수당 청구",
    "importance": 3,
-   "why": "한국 시각 25일 새벽 3시 폐장, 연말 거래 짧아져",
+   "why": "연말 주간 고용 흐름을 가장 빨리 보여 주는 지표",
    "consensus": null,
    "previous": null,
-   "source": "https://www.vegannews.co.kr/news/article.html?no=414136",
+   "source": "https://fred.stlouisfed.org/release?rid=180",
    "verified": true,
-   "note": "미 동부 12/24 13시 = 한국 12/25 03시"
+   "note": "FRED 공식 일정 기준(매주 목요일 08:30 ET)"
   },
   {
    "date": "2026-12-25",
-   "time": null,
-   "region": "GLOBAL",
+   "time": "03:00",
+   "region": "US",
    "category": "시장",
-   "title": "성탄절 휴장 — 미국 증시",
+   "title": "미국 증시 조기 폐장·성탄절 휴장",
    "importance": 3,
-   "why": "24일 조기폐장에 이어지는 연말 휴장",
+   "why": "현지 24일 오후 1시 폐장, 25일 휴장으로 거래 공백",
    "consensus": null,
    "previous": null,
-   "source": "https://www.vegannews.co.kr/news/article.html?no=414136",
+   "source": "https://www.nyse.com/trade/hours-calendars",
    "verified": true,
-   "note": "한국 증시 휴장은 기사 1건 기준이라 한국거래소 공지로 재확인"
+   "note": "NYSE 공식 달력 확인. 한국 시각 12/25 03:00이 현지 12/24 13:00"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "15:30",
+   "region": "KR",
+   "category": "시장",
+   "title": "국내 증시 올해 마지막 거래일",
+   "importance": 3,
+   "why": "31일 연말 휴장, 1월 4일 10시 새해 개장",
+   "consensus": null,
+   "previous": null,
+   "source": "https://news.mtn.co.kr/article/2026121710063167746",
+   "verified": true,
+   "note": "한국거래소 12/17 발표를 전한 복수 매체(머니투데이·SBS)에서 확인"
   },
   {
    "date": "2026-12-30",
@@ -97,40 +125,67 @@
    "category": "경제지표",
    "title": "국가데이터처 11월 산업활동동향",
    "importance": 3,
-   "why": "생산·소비·투자로 본 11월 실물 경기",
+   "why": "11월 생산·투자·소비 흐름으로 국내 경기 확인",
    "consensus": null,
    "previous": null,
-   "source": "https://mods.go.kr/lcofNewsPln.es?mid=a50303000000",
+   "source": "https://www.mods.go.kr/lcofNewsPln.es?mid=a60303000000",
    "verified": true,
-   "note": "국가데이터처 보도계획표 기준. 일정 변경 가능성이 있어 발표 전 재확인"
+   "note": "국가데이터처 보도계획 기준(검색 요약으로 확인, 원문 미열람). 발표 시각 미확인"
   },
   {
-   "date": "2026-12-30",
-   "time": null,
-   "region": "KR",
-   "category": "시장",
-   "title": "올해 국내 증시 마지막 거래일",
-   "importance": 3,
-   "why": "여러 일정표가 같은 날짜를 올해 마지막 거래일로 제시",
+   "date": "2026-12-31",
+   "time": "04:00",
+   "region": "US",
+   "category": "통화정책",
+   "title": "FOMC 12월 회의 의사록 공개",
+   "importance": 4,
+   "why": "12월 회의 논의 내용 공개, 금리 방향의 단서",
    "consensus": null,
    "previous": null,
-   "source": "https://www.krx.co.kr",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "verified": true,
-   "note": "연말 휴장 공지는 한국거래소에서 재확인"
+   "note": "연준 공식 캘린더 기준 현지 12/30 14:00 ET = 한국 12/31 04:00"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "22:30",
+   "region": "US",
+   "category": "경제지표",
+   "title": "미국 주간 신규 실업수당 청구",
+   "importance": 3,
+   "why": "연말 주간 고용 흐름을 가장 빨리 보여 주는 지표",
+   "consensus": null,
+   "previous": null,
+   "source": "https://fred.stlouisfed.org/release?rid=180",
+   "verified": true,
+   "note": "FRED 공식 일정 기준"
+  },
+  {
+   "date": "2026-12-31",
+   "time": null,
+   "region": "KR",
+   "category": "경제지표",
+   "title": "국가데이터처 12월 및 연간 소비자물가",
+   "importance": 3,
+   "why": "올해 연간 물가 상승률 정리 발표",
+   "consensus": null,
+   "previous": null,
+   "source": "https://www.mods.go.kr/lcofNewsPln.es?mid=a60303000000",
+   "verified": true,
+   "note": "국가데이터처 보도계획 기준(검색 요약으로 확인, 원문 미열람). 2025년 연간 발표도 12/31. 발표 시각 미확인"
   }
  ],
  "notes": [
-  "범위(12/20~12/30) 확정 일정이 8건뿐이다. 연말 휴장 주간이라 발표가 적고, 확인 못 한 항목은 싣지 않았다. 목표 12건에 못 미친다.",
-  "미확정으로 뺌: 관세청 12월 1~20일 수출입 잠정치(12/21 규칙 후보) — 2026년 발표일 근거가 검색에 없다. 12/21 발표 가능성이 높아 발표 당일 재검색 필요.",
-  "미확정으로 뺌: 중국 12월 LPR — 21일 기재 보도 1건뿐. 20일이 일요일이라 21일 추정.",
-  "미확정으로 뺌: 한국 11월 생산자물가 잠정(22일 보도 1건), 미 리치몬드 연은 제조업지수·콘퍼런스보드 소비자신뢰지수(21일·22일로 출처마다 엇갈림).",
-  "뺌: Paychex 12/22 실적 — 목록에는 있으나 Paychex 4분기 실적은 6/24에 발표 완료, 12/22 공지는 찾지 못해 날짜 오류로 판단.",
-  "뺌: 12/21 Thor Industries·RF Industries 등 개별 기업 실적은 중요도 미달.",
-  "FOMC 의사록(12/8~9 회의): 12/30 오후 2시 ET 예정 보도가 여럿이나 한국 시각 12/31 새벽 4시라 범위 밖. 연준 공식 일정 확인 필요.",
-  "FRED rid=263 항목(미국 GDP)은 실제로 Debt to GDP라 GDP 날짜로 쓰지 않았다. GDP 날짜는 BEA·여러 일정표 기준 12/23.",
-  "셧다운 확인: 12/11 예산 마감 이후 셧다운 보도는 검색에 없다. BEA 사이트 갱신 중단 안내가 남아 있어 12/23 발표 전 재확인.",
-  "범위 밖·해당 없음: 한미 정상회담(12/19), ECB(12/17)·BOJ(12/18) 결정, 금통위 다음 회의(2027년 1월). 범위 안 FOMC·금통위·대형 개발자 회의 키노트·기업 신제품 행사는 확정된 것이 없었다.",
-  "국내 증시 12/25 휴장은 기사 1건 기준 — 한국거래소 공지로 재확인."
+  "원자료 6.1시간 전(OK). 원자료 events 5건 중 미국 GDP(FRED rid=263)는 부채비율 시리즈라 BEA 일정으로 대체 확인",
+  "미확정으로 뺌: 관세청 12월 1~20일 수출입 잠정치(규칙상 12/21 09:00). 2026년 발표 일정 검색 확인 안 됨 — 발표 전날 재확인",
+  "미확정으로 뺌: 12/22 발표 예정 미국 지표(기존주택판매·시카고 PMI)는 날짜 확인 못 함",
+  "미확정으로 뺌: 미국 실적 RFIL·PAYX 등(12/21~22 보도 1곳, IR 원문 미확인). 연말 국내 기업 실적·IR 일정도 확인 못 함",
+  "미확정으로 뺌: 중국 12월 경제지표 일정(LPR·CPI 등)과 대형 개발자 회의·기업 신제품 발표 행사는 범위 안 확정 건 없음",
+  "범위 밖 확인: ECB 12/17(기준 2.75%)·BOJ 12/18(1.5%) 결정은 이미 발표. 한은 2026년 마지막 금통위는 11/26, 다음 회의 일정 미확인",
+  "셧다운 우려 해소: 임시예산(CR)이 12/12 서명돼 2027년 3월 19일까지 연장. BEA 사이트의 '예산 공백 갱신 중단' 안내는 옛 문구로 보여 일정 영향 없음으로 판단",
+  "원자료 events 중 FRED 주택착공·실업수당(12/23·24·31)은 공식 API 기준으로 확정 처리",
+  "네이버 뉴스 231건 중 범위 안 확정 단서는 공공기관 2차 이전(23일), 앤트로픽 편입(21일), PCE(23일) 세 건. 나머지는 날짜 미확정 또는 범위 밖",
+  "검색 31회 중 2단계 계획 20회 + 3단계 11회(관세청·공공기관·PCE·GDP·FOMC 의사록·증시 마감·셧다운·나스닥 편입·연간 물가·NYSE·미국 12/22 지표)"
  ],
- "searches": 29
+ "searches": 31
 }
