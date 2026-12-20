@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20 02:29",
+ "updated": "2026-12-20 10:44",
  "window_days": 3,
  "min_comments": 120,
  "counts": {
-  "hn": 25,
+  "hn": 22,
   "reddit": 0,
   "hf": 15,
   "github": 15,
@@ -13,53 +13,12 @@
  "by_volume": [
   {
    "layer": "hn",
-   "title": "I don't want your Claude output",
-   "url": "https://news.ycombinator.com/item?id=50927814",
-   "discussion": "https://news.ycombinator.com/item?id=50927814",
-   "points": 1897,
-   "comments": 844,
-   "r": 0.44,
-   "at": "2026-12-16",
-   "topics": [
-    "모델릴리스",
-    "인프라·칩"
-   ],
-   "story_key": "hn:50927814",
-   "summary_ko": "원문은 Claude로 생성한 긴 글을 그대로 보내는 동료들에게 분노를 터뜨리는 글이다. 댓글에서는 대체로 AI 출력을 그대로 전달하는 행위는 무례하다는 데 동의가 모였고, 상대가 AI 출력이라고 밝히고 검증 책임을 지지 않는 것이 문제라는 쪽이 많았다. 반면 번역이나 문서 요약처럼 출력을 밝히고 내부에서 쓰는 것은 괜찮다는 반론과, 원문 글이 감정적 과잉이라는 지적도 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "AI 출력을 동료에게 그대로 전달하는 것이 무례한가, 출처를 밝히고 쓰면 괜찮은가",
-    "consensus": "댓글 대다수는 AI 출력을 검증 없이 떠넘기는 행태에 공감하며, 그런 메시지는 작성자가 책임지고 정리해야 한다는 데 뜻을 같이한다.",
-    "sides": [
-     {
-      "stance": "AI 출력 전달 자체가 무례하다",
-      "logic": "상대의 시간과 검증 노력을 떠넘기는 행위이며, 직접 쓰지 않은 글은 읽을 가치가 없다.",
-      "share": 55
-     },
-     {
-      "stance": "출처를 밝히고 쓰면 괜찮다",
-      "logic": "AI 출력이라고 명시하거나 본인 에이전트로 요약해 쓰는 것은 유용할 수 있으며, 문제는 출력 자체가 아니라 책임 회피와 불투명함이다.",
-      "share": 35
-     }
-    ]
-   },
-   "n_comments_read": 100,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 474,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Expanding our safeguards on AI research",
    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "discussion": "https://news.ycombinator.com/item?id=50960304",
-   "points": 640,
-   "comments": 678,
-   "r": 1.06,
+   "points": 759,
+   "comments": 772,
+   "r": 1.02,
    "at": "2026-12-19",
    "topics": [],
    "story_key": "url:anthropic.com/news/expanding-safeguards-ai-research",
@@ -92,11 +51,49 @@
   },
   {
    "layer": "hn",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "discussion": "https://news.ycombinator.com/item?id=50965083",
+   "points": 2009,
+   "comments": 706,
+   "r": 0.35,
+   "at": "2026-12-19",
+   "topics": [],
+   "story_key": "url:twitter.com/mark_k/status/2134189805395120497",
+   "summary_ko": "HN 댓글은 Anthropic이 LLM 사전학습, 토크나이저, 아키텍처 등 AI 연구 관련 작업과 화학·생물학 코드 작업을 차단하는 방침을 두고 격렬하게 반응했다. 많은 이가 구독을 해지하고 오픈 웨이트 모델이나 Gemini, GPT 등 대안으로 옮겨가겠다고 밝혔다. 반면 사기업이 자사 제품 제공 여부를 정하는 것은 당연하고 과장된 반응이라는 반론도 적지 않았으며, 규제 필요성과 AI 기업의 독점 우려에 대한 논쟁도 이어졌다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "Anthropic의 연구 관련 작업 제한이 사기업의 정당한 자유인가, 과학 자유를 위협하는 독점적 행위인가",
+    "consensus": "댓글 대다수는 Anthropic의 연구 작업 차단과 과도한 거부 반응에 불만을 드러내며 구독 해지나 대안 전환을 언급했다.",
+    "sides": [
+     {
+      "stance": "제한은 부당하며 과학 자유와 경쟁을 해치는 독점 행위다",
+      "logic": "사전학습 등 기초 연구까지 막는 것은 과학 진보를 가로막고, 공개 논문을 바탕으로 성장한 기업이 경쟁을 차단하는 것이라는 주장이다.",
+      "share": 62
+     },
+     {
+      "stance": "사기업이 자사 제품 제공 방식을 정할 자유가 있으며 과장된 비판이다",
+      "logic": "누구도 특정 모델을 받을 권리가 없고, 싫으면 다른 업체를 쓰거나 직접 만들면 되며 과학 자유는 여전히 그대로라는 입장이다.",
+      "share": 38
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 706,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Gemini Helium",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "discussion": "https://news.ycombinator.com/item?id=50953587",
-   "points": 781,
-   "comments": 633,
+   "points": 810,
+   "comments": 660,
    "r": 0.81,
    "at": "2026-12-18",
    "topics": [
@@ -141,9 +138,9 @@
    "title": "If AI takes all the jobs, what will people do all day?",
    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
    "discussion": "https://news.ycombinator.com/item?id=50935626",
-   "points": 178,
-   "comments": 510,
-   "r": 2.87,
+   "points": 181,
+   "comments": 515,
+   "r": 2.85,
    "at": "2026-12-17",
    "topics": [],
    "story_key": "url:economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
@@ -168,9 +165,9 @@
    "title": "Anthropic's Rattle Language",
    "url": "https://github.com/anthropics/rattle",
    "discussion": "https://news.ycombinator.com/item?id=50953345",
-   "points": 757,
-   "comments": 421,
-   "r": 0.56,
+   "points": 798,
+   "comments": 442,
+   "r": 0.55,
    "at": "2026-12-18",
    "topics": [],
    "story_key": "gh:anthropics/rattle",
@@ -208,11 +205,51 @@
   },
   {
    "layer": "hn",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "discussion": "https://news.ycombinator.com/item?id=50966598",
+   "points": 1678,
+   "comments": 407,
+   "r": 0.24,
+   "at": "2026-12-19",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "gh:the-shop/mitnc",
+   "summary_ko": "Anthropic이 차세대 Opus부터 공개 사용자의 LLM 사전학습 연구를 막겠다고 발표한 것에 반발해 만든 'MIT + NO CLAUDE' 라이선스를 두고 댓글이 오갔다. 다수는 AI 기업이 라이선스를 무시해 왔다며 법적 실효성에 회의적이었고, 일부는 AGPL 같은 카피레프트나 다른 방식의 대응을 제안했다. 반면 특정 기업을 배제하는 것이 오픈소스 정의(OSD)에 어긋난다는 지적과, 그 감정적 대응 자체에 대한 비판도 함께 나왔다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "특정 기업을 배제하는 라이선스가 실효성과 정당성을 가지는가",
+    "consensus": "댓글 대다수는 AI 기업이 라이선스를 지키지 않을 것이라며 법적 실효성에 회의적이고, 상징적 의미 외에는 큰 효과를 기대하지 않는다.",
+    "sides": [
+     {
+      "stance": "실효성이 없어 상징적 의미에 그친다",
+      "logic": "AI 기업은 저작권 침해를 감수하며 학습해 왔고, 공정 이용 판결이나 합의금으로 넘어갈 것이므로 라이선스로는 막을 수 없다.",
+      "share": 70
+     },
+     {
+      "stance": "특정 기업 배제는 오픈소스 원칙에 어긋나지만 의미 있는 시도다",
+      "logic": "OSD가 특정 개인·단체 차별을 금지하므로 오픈소스가 아니라는 지적이 있고, 그래도 공개 입장을 밝히는 효과는 있다는 반론도 있다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 407,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Claude Conjectures",
    "url": "https://www.anthropic.com/conjectures",
    "discussion": "https://news.ycombinator.com/item?id=50938868",
-   "points": 671,
-   "comments": 405,
+   "points": 673,
+   "comments": 406,
    "r": 0.6,
    "at": "2026-12-17",
    "topics": [
@@ -260,9 +297,9 @@
    "title": "Mistral 5 Nano and Flash",
    "url": "https://mistral.ai/news/mistral-5/",
    "discussion": "https://news.ycombinator.com/item?id=50940325",
-   "points": 1668,
+   "points": 1680,
    "comments": 392,
-   "r": 0.24,
+   "r": 0.23,
    "at": "2026-12-17",
    "topics": [
     "모델릴리스"
@@ -309,9 +346,9 @@
    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
    "discussion": "https://news.ycombinator.com/item?id=50930674",
-   "points": 331,
-   "comments": 365,
-   "r": 1.1,
+   "points": 333,
+   "comments": 375,
+   "r": 1.13,
    "at": "2026-12-17",
    "topics": [],
    "story_key": "url:proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
@@ -347,7 +384,7 @@
    "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
    "url": "https://news.ycombinator.com/item?id=50933107",
    "discussion": "https://news.ycombinator.com/item?id=50933107",
-   "points": 751,
+   "points": 754,
    "comments": 351,
    "r": 0.47,
    "at": "2026-12-17",
@@ -385,56 +422,12 @@
   },
   {
    "layer": "hn",
-   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-   "url": "https://twitter.com/mark_k/status/2134189805395120497",
-   "discussion": "https://news.ycombinator.com/item?id=50965083",
-   "points": 719,
-   "comments": 274,
-   "r": 0.38,
-   "at": "2026-12-19",
-   "topics": [],
-   "story_key": "url:twitter.com/mark_k/status/2134189805395120497",
-   "summary_ko": "댓글 대다수는 앤트로픽이 차기 Opus부터 LLM 사전학습, 토크나이저, 아키텍처, 옵티마이저 등 연구 작업을 막겠다고 한 발표를 독점 전략이자 '내부 모델은 예외'인 이중잣대로 보고 비판했다. 오픈 모델이나 경쟁사 제품으로 옮기자는 반응이 많았고, 일부는 OpenAI·Google 등 경쟁이 치열해 실제 영향은 제한적이라고 봤다. 소수는 민간 기업이 자사 기술 접근을 제한할 권리가 있고 생물보안 같은 영역에선 제한이 합리적이라고 맞섰다.",
-   "is_event": true,
-   "kr_query": "앤트로픽 클로드 사전학습 연구 제한",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 앤트로픽의 연구 접근 차단을 독점 전략이자 이중잣대로 보고 강하게 비판하며, 오픈 모델이나 타사 서비스로 옮기자고 말한다."
-   },
-   "n_comments_read": 100,
-   "article_read": false,
-   "kr": [
-    {
-     "t": "앤트로픽, ‘클로드’ 활용한 경쟁사 AI 개발 제한",
-     "u": "https://www.kbmaeil.com/article/20261219500183",
-     "d": "Sat, 19 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    },
-    {
-     "t": "앤트로픽, 차기 클로드로 AI 만드는 연구 막는다…속도 조절 나섰다",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853315",
-     "d": "Sat, 19 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 274,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Ask HN: What is the point of LICENCE in the AI age?",
    "url": "https://news.ycombinator.com/item?id=50954030",
    "discussion": "https://news.ycombinator.com/item?id=50954030",
-   "points": 186,
-   "comments": 264,
-   "r": 1.42,
+   "points": 191,
+   "comments": 268,
+   "r": 1.4,
    "at": "2026-12-18",
    "topics": [],
    "story_key": "hn:50954030",
@@ -470,9 +463,9 @@
    "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
    "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
    "discussion": "https://news.ycombinator.com/item?id=50956920",
-   "points": 155,
-   "comments": 239,
-   "r": 1.54,
+   "points": 156,
+   "comments": 249,
+   "r": 1.6,
    "at": "2026-12-18",
    "topics": [],
    "story_key": "url:twitter.com/NeelNanda5/status/2134011578966216936",
@@ -526,8 +519,8 @@
    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
    "discussion": "https://news.ycombinator.com/item?id=50943084",
    "points": 142,
-   "comments": 218,
-   "r": 1.54,
+   "comments": 220,
+   "r": 1.55,
    "at": "2026-12-17",
    "topics": [],
    "story_key": "url:coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
@@ -563,8 +556,8 @@
    "title": "GPT‑Live‑1.2 with full-duplex video",
    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
    "discussion": "https://news.ycombinator.com/item?id=50953208",
-   "points": 462,
-   "comments": 204,
+   "points": 472,
+   "comments": 208,
    "r": 0.44,
    "at": "2026-12-18",
    "topics": [],
@@ -615,6 +608,50 @@
   },
   {
    "layer": "hn",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "discussion": "https://news.ycombinator.com/item?id=50964854",
+   "points": 323,
+   "comments": 206,
+   "r": 0.64,
+   "at": "2026-12-19",
+   "topics": [],
+   "story_key": "url:npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "summary_ko": "댓글 대다수는 경쟁에서 이기려는 동기가 안전보다 앞선다는 주장에 냉소적으로 동의하며, 명확한 목표가 모호한 안전 목표를 이기는 구조와 회사 이익이 우선한다는 점을 지적한다. 일부는 '안전'이 독점이나 검열의 명분일 뿐이라고 비판하고, 다른 일부는 실제로 공개된 모델이 어떤 피해를 냈는지 구체적인 사례를 묻는다. 기사 내용 자체에 대한 검증보다는 AI 기업의 동기에 대한 불신이 중심이다.",
+   "is_event": true,
+   "kr_query": "오픈AI 앤트로픽 전직 직원 소송",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대부분은 AI 기업들이 안전보다 경쟁과 수익을 우선한다는 주장을 당연하게 받아들이며 냉소적으로 반응한다."
+   },
+   "n_comments_read": 41,
+   "article_read": true,
+   "kr": [
+    {
+     "t": "오픈AI·앤트로픽, 출시 경쟁에 안전 기준 낮췄나…전직 연구원들 폭로",
+     "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723433",
+     "d": "Thu, 17 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    },
+    {
+     "t": "[안전·신뢰] ‘출시 8일 전 보안 낮췄다’…앤트로픽 전직 연구원 진술...",
+     "u": "http://coinreaders.com/279669",
+     "d": "Fri, 18 Dec 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
+   "v": 3,
+   "comments_at": 134,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
    "discussion": "https://news.ycombinator.com/item?id=50938539",
@@ -655,11 +692,51 @@
   },
   {
    "layer": "hn",
+   "title": "Don't pay Claude API rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "discussion": "https://news.ycombinator.com/item?id=50971112",
+   "points": 377,
+   "comments": 194,
+   "r": 0.51,
+   "at": "2026-12-19",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "summary_ko": "원문은 Anthropic API 가격이 Artificial Analysis 지능 지수 기준으로 경쟁 모델보다 지나치게 비싸다고 주장한다. 댓글에서는 벤치마크의 '태스크당 비용'이 실사용을 반영하는지 의문이 나왔고, 구독제가 API보다 훨씬 저렴하며 실제 체감 품질은 Claude가 기존 코드베이스 작업에서 낫다는 반론도 있었다. 대체로 Gemini·GPT·중국 오픈웨이트 모델로 옮기자는 분위기가 우세하다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "Anthropic API 가격이 실사용 가치에 비해 과도한가, 아니면 벤치마크로는 잡히지 않는 실제 품질 차이로 정당화되는가",
+    "consensus": "댓글 대다수는 API 가격이 경쟁 모델 대비 비싸고 구독이나 타사 모델이 가성비가 좋다는 데 동의하지만, 벤치마크 자체의 신뢰도에 대해서는 의심이 많다.",
+    "sides": [
+     {
+      "stance": "API 가격은 과도하며 다른 모델로 옮겨야 한다",
+      "logic": "같은 지능 수준에서 비용 차이가 크고, DeepSeek·Gemini·GPT 등이 결과 대비 훨씬 저렴하며 모델 전환 비용도 낮다.",
+      "share": 60
+     },
+     {
+      "stance": "벤치마크는 실사용을 반영하지 못하므로 가격만으로 판단할 수 없다",
+      "logic": "벤치마크는 태스크 설계와 학습 데이터에 영향을 받고, 기존 코드베이스 작업에서는 Claude가 여전히 강하다는 경험이 있다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 53,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 194,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Lies, damned lies, and AI benchmarks",
    "url": "https://hamel.dev/blog/posts/benchmarks/",
    "discussion": "https://news.ycombinator.com/item?id=50948647",
-   "points": 537,
-   "comments": 189,
+   "points": 544,
+   "comments": 191,
    "r": 0.35,
    "at": "2026-12-18",
    "topics": [],
@@ -685,8 +762,8 @@
    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
    "url": "https://github.com/jonathanmuller/NoModem",
    "discussion": "https://news.ycombinator.com/item?id=50947421",
-   "points": 705,
-   "comments": 186,
+   "points": 716,
+   "comments": 188,
    "r": 0.26,
    "at": "2026-12-18",
    "topics": [
@@ -722,182 +799,12 @@
   },
   {
    "layer": "hn",
-   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-   "url": "https://wisdomtable.ai/",
-   "discussion": "https://news.ycombinator.com/item?id=50927560",
-   "points": 505,
-   "comments": 152,
-   "r": 0.3,
-   "at": "2026-12-16",
-   "topics": [],
-   "story_key": "url:wisdomtable.ai/",
-   "summary_ko": "80세 작가가 Claude로 만든 '지혜의 식탁' 사이트에 대한 댓글은 대체로 호의적이었다. 여러 철학자·종교인 페르소나를 한자리에 불러 질문에 답하게 하는 아이디어가 재미있고 감동적이라는 반응이 많았고, 나이와 열정에 대한 격려도 이어졌다. 반면 페르소나들이 결국 같은 LLM처럼 비슷하게 답한다는 지적, '테이블이 가득 찼다'는 메시지와 'There is a seat for everyone' 문구의 모순, API 토큰 소진 문제, 코드 공개 요구가 함께 나왔다. 'LLM 정신병'이라며 비판하는 목소리와 AI 반대론을 넘어선 사례라는 옹호가 맞섰다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "AI로 만든 지혜 페르소나 대화 사이트가 진짜 지혜를 전달하는가, 한갓 모방에 그치는가",
-    "consensus": "대체로 재미와 감동을 인정하며 호의적이지만, 가득 찬 테이블·토큰 문제와 페르소나 간 차이 부족에 대한 불만이 함께 나온다.",
-    "sides": [
-     {
-      "stance": "도구로서 재미있고 가치가 있다",
-      "logic": "질문에 대한 답이 흥미롭고 통찰을 준다는 경험담이 많으며, 만든 이의 열정과 AI 반대론을 넘어서는 사례라는 평가가 뒤따른다.",
-      "share": 60
-     },
-     {
-      "stance": "진짜 철학이 없는 모방이다",
-      "logic": "페르소나들이 서로 반대하지 않고 같은 LLM처럼 답하며, 실제 가르침의 깊이 없이 텍스트 생성 흉내에 그친다는 비판이다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 81,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 130,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "discussion": "https://news.ycombinator.com/item?id=50925298",
-   "points": 362,
-   "comments": 142,
-   "r": 0.39,
-   "at": "2026-12-16",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-   "trust": [
-    "Latent Space"
-   ],
-   "trust_match": "link",
-   "summary_ko": "댓글에서는 발표된 모델의 실제 성능보다 이름 체계와 가격에 대한 불만이 많았다. 'Gemini 4 Live'와 'Gemini Live 1'의 혼란스러운 작명, 듀플렉스 모델의 시간당 약 6달러라는 비용 추정이 주로 거론됐다. 반면 지연 문제를 겪었다는 보고와 Live 1은 잘 작동한다는 반응이 함께 올라왔고, 끼어드는 AI의 응대 방식에 대해서는 편리하다는 의견과 불편하다는 의견이 맞섰다.",
-   "is_event": true,
-   "kr_query": "구글 제미나이 라이브 듀플렉스",
-   "debate": {
-    "split": true,
-    "axis": "풀듀플렉스 음성 AI의 끼어들기와 맞장구 같은 인간적 상호작용이 실용적 가치가 있는가",
-    "consensus": "작명 혼선과 높은 비용, 지연 문제에 대한 불만이 많고 제품 자체의 평가는 엇갈린다.",
-    "sides": [
-     {
-      "stance": "끼어들기와 맞장구가 자연스러운 음성 협업을 여는 진보다",
-      "logic": "스마트 스피커, 전화 상담, 회의 참여 등에서 대화 흐름을 크게 개선할 수 있다는 기대 (#11 답글, #13)",
-      "share": 40
-     },
-     {
-      "stance": "사람처럼 끼어드는 AI는 피로하고 불편하거나 해롭다",
-      "logic": "AI가 말을 자르거나 어설프게 흉내 내는 것은 거슬리고, 청소년 사회성에도 나쁜 영향을 줄 수 있다는 우려 (#8, #24, #28)",
-      "share": 60
-     }
-    ]
-   },
-   "n_comments_read": 47,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "사람처럼 대화하는 구글 제미나이…'라이브 듀플렉스1' 음성 AI 평가 1위",
-     "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723460",
-     "d": "Thu, 17 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    },
-    {
-     "t": "인공지능, 이제 사람처럼 보고 듣고 동시에 말한다…구글, '제미나이 라...",
-     "u": "https://www.aitimes.kr/news/articleView.html?idxno=43286",
-     "d": "Thu, 17 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 121,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Three bugs in Anthropic's verified Rattle parser",
-   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-   "discussion": "https://news.ycombinator.com/item?id=50958822",
-   "points": 537,
-   "comments": 141,
-   "r": 0.26,
-   "at": "2026-12-18",
-   "topics": [],
-   "story_key": "url:modulovalue.com/blog/bugs-in-a-verified-parser",
-   "summary_ko": "Anthropic이 내놓은 형식 검증 파서 Rattle에서 세 가지 문법 버그가 발견됐다는 글에 대해, 댓글에서는 명세 자체가 의도를 제대로 담지 못하는 한계가 핵심 쟁점으로 다뤄졌다. 다수는 형식 검증이 명세의 정확성까지 보장하지 못한다는 점을 지적했고, 일부는 Rattle 작성자가 프론트엔드가 신뢰 영역임을 문서에 밝혔다고 반박했다. 버그가 거부 오류(잘못된 reject)라는 점은 허용 오류보다 덜 심각하다는 평가도 있었다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "형식 검증은 명세가 의도를 정확히 담을 때만 의미가 있으며, 이번 버그는 명세 작성의 한계를 보여준다는 데 대체로 동의하는 분위기다."
-   },
-   "n_comments_read": 41,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 141,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "discussion": "https://news.ycombinator.com/item?id=50964854",
-   "points": 218,
-   "comments": 134,
-   "r": 0.61,
-   "at": "2026-12-19",
-   "topics": [],
-   "story_key": "url:npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "summary_ko": "댓글 대다수는 경쟁에서 이기려는 동기가 안전보다 앞선다는 주장에 냉소적으로 동의하며, 명확한 목표가 모호한 안전 목표를 이기는 구조와 회사 이익이 우선한다는 점을 지적한다. 일부는 '안전'이 독점이나 검열의 명분일 뿐이라고 비판하고, 다른 일부는 실제로 공개된 모델이 어떤 피해를 냈는지 구체적인 사례를 묻는다. 기사 내용 자체에 대한 검증보다는 AI 기업의 동기에 대한 불신이 중심이다.",
-   "is_event": true,
-   "kr_query": "오픈AI 앤트로픽 전직 직원 소송",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대부분은 AI 기업들이 안전보다 경쟁과 수익을 우선한다는 주장을 당연하게 받아들이며 냉소적으로 반응한다."
-   },
-   "n_comments_read": 41,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "오픈AI·앤트로픽, 출시 경쟁에 안전 기준 낮췄나…전직 연구원들 폭로",
-     "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723433",
-     "d": "Thu, 17 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    },
-    {
-     "t": "[안전·신뢰] ‘출시 8일 전 보안 낮췄다’…앤트로픽 전직 연구원 진술...",
-     "u": "http://coinreaders.com/279669",
-     "d": "Fri, 18 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 134,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Ask HN: How can one help improve open models?",
    "url": "https://news.ycombinator.com/item?id=50960937",
    "discussion": "https://news.ycombinator.com/item?id=50960937",
-   "points": 371,
-   "comments": 133,
-   "r": 0.36,
+   "points": 399,
+   "comments": 154,
+   "r": 0.39,
    "at": "2026-12-19",
    "topics": [],
    "story_key": "hn:50960937",
@@ -930,47 +837,29 @@
   },
   {
    "layer": "hn",
-   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-   "discussion": "https://news.ycombinator.com/item?id=50924467",
-   "points": 177,
-   "comments": 128,
-   "r": 0.72,
-   "at": "2026-12-16",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-   "summary_ko": "Alpöge와 Claude가 발표한 41개 정리 밖의 추가 정리 62개를 MIT의 Andrew Sutherland가 Lean으로 검증한 페이지에 대한 반응이다. 댓글에서는 AI가 새 추측을 세우는지, 수학 발견의 가치가 줄어드는지에 대한 질문이 나왔고, 검증 페이지 자체가 가치가 있느냐를 두고 의견이 엇갈렸다. 일부는 AI 연구소의 Lean 증명이 틀린 적이 없다며 검증 페이지가 쓸모없다고 봤고, 다른 쪽은 저자가 직접 검증하지 않고 외부 전문가에게 맡긴다는 점을 문제로 지적했다.",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "discussion": "https://news.ycombinator.com/item?id=50958822",
+   "points": 564,
+   "comments": 148,
+   "r": 0.26,
+   "at": "2026-12-18",
+   "topics": [],
+   "story_key": "url:modulovalue.com/blog/bugs-in-a-verified-parser",
+   "summary_ko": "Anthropic이 내놓은 형식 검증 파서 Rattle에서 세 가지 문법 버그가 발견됐다는 글에 대해, 댓글에서는 명세 자체가 의도를 제대로 담지 못하는 한계가 핵심 쟁점으로 다뤄졌다. 다수는 형식 검증이 명세의 정확성까지 보장하지 못한다는 점을 지적했고, 일부는 Rattle 작성자가 프론트엔드가 신뢰 영역임을 문서에 밝혔다고 반박했다. 버그가 거부 오류(잘못된 reject)라는 점은 허용 오류보다 덜 심각하다는 평가도 있었다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
-    "split": true,
-    "axis": "AI가 Lean으로 증명한 수학 결과의 검증 페이지는 가치가 있는가",
-    "consensus": "댓글 전반은 AI의 수학 성과에 감탄하면서도 그 의미와 검증 방식에 회의적이며, 증명을 이해하는 일은 여전히 어렵다는 쪽으로 기운다.",
-    "sides": [
-     {
-      "stance": "검증 페이지는 쓸모없다",
-      "logic": "AI 연구소의 Lean 증명은 틀린 적이 없고 커널 우회도 없었으니 추가 검증 페이지는 정보가 없다",
-      "share": 45
-     },
-     {
-      "stance": "검증 페이지는 필요하다",
-      "logic": "저자가 직접 Lean 증명을 확인하지 않고 외부 전문가에게 맡기므로 독립 검증 기록이 의미가 있다",
-      "share": 35
-     },
-     {
-      "stance": "수학 발견의 가치가 떨어진다",
-      "logic": "AI가 정리를 대량으로 풀면 연구자가 새로 발견할 여지와 명성이 줄어들 수 있다",
-      "share": 20
-     }
-    ]
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "형식 검증은 명세가 의도를 정확히 담을 때만 의미가 있으며, 이번 버그는 명세 작성의 한계를 보여준다는 데 대체로 동의하는 분위기다."
    },
-   "n_comments_read": 22,
+   "n_comments_read": 41,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 125,
+   "comments_at": 141,
    "model": "claude-haiku-5-5"
   },
   {
@@ -978,8 +867,8 @@
    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
    "url": "https://github.com/web-casa/divemakeup",
    "discussion": "https://news.ycombinator.com/item?id=50947359",
-   "points": 292,
-   "comments": 123,
+   "points": 293,
+   "comments": 124,
    "r": 0.42,
    "at": "2026-12-18",
    "topics": [],
@@ -1010,52 +899,6 @@
    "v": 3,
    "comments_at": 122,
    "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Toronto approves one-year data centre moratorium",
-   "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
-   "discussion": "https://news.ycombinator.com/item?id=50923141",
-   "points": 94,
-   "comments": 121,
-   "r": 1.29,
-   "at": "2026-12-16",
-   "topics": [
-    "안전·거버넌스",
-    "인프라·칩"
-   ],
-   "story_key": "url:dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium",
-   "summary_ko": "토론토 시의회가 신규 대형 데이터센터에 대해 1년 모라토리엄을 22대 2로 통과시킨 소식에 댓글은 주로 지역사회의 거부권 행사에 공감하거나, 반대로 토론토가 데이터센터 부지로 부적절하다는 쪽으로 반응했다. 댓글 다수는 주정부 개입 가능성과 실효성(이미 건설 계획이 없었다는 지적 포함)을 따졌고, 토론토 안에 짓는 것 자체가 이상하다는 의견이 많았다. 일부는 이것이 사실상 영구 금지로 이어질 것이라 보거나 반대로 주민 여론이 잠잠해지면 다시 추진될 것이라 전망했다.",
-   "is_event": true,
-   "kr_query": "토론토 데이터센터 모라토리엄 시의회",
-   "debate": {
-    "split": true,
-    "axis": "지역사회가 데이터센터 개발을 거부할 권리를 행사하는 것이 정당한가",
-    "consensus": "토론토가 데이터센터 입지로 부적절하다는 데 대체로 동의하지만, 조치의 실효성과 지속성에는 회의적인 반응이 많다.",
-    "sides": [
-     {
-      "stance": "지역사회의 거부는 정당하며 더 많이 활용해야 한다",
-      "logic": "주민들이 원치 않는 사업을 합법적 절차로 막는 것은 민주적 권리이고, 환경·전력·소음 피해를 고려하면 정당하다 (#1 답글)",
-      "share": 40
-     },
-     {
-      "stance": "토론토는 데이터센터 부지로 부적절하고 이 결정은 잘못됐다",
-      "logic": "온타리오는 넓고 재생에너지 입지가 많은데 굳이 토론토에 지을 이유가 없다는 입장이지만, 토론토 주민 입장에선 성급하거나 과잉된 결정이라는 반론도 있다 (#2, #10)",
-      "share": 35
-     },
-     {
-      "stance": "이 조치는 실효성이 없거나 시한이 너무 짧다",
-      "logic": "애초에 계획된 데이터센터가 없었을 것이고, 1년은 여론이 잊을 시간일 뿐이라며 실질적 영향을 낮게 본다 (#7, #9)",
-      "share": 25
-     }
-    ]
-   },
-   "n_comments_read": 24,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 121,
-   "model": "claude-haiku-5-5"
   }
  ],
  "by_debate": [
@@ -1064,9 +907,9 @@
    "title": "If AI takes all the jobs, what will people do all day?",
    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
    "discussion": "https://news.ycombinator.com/item?id=50935626",
-   "points": 178,
-   "comments": 510,
-   "r": 2.87,
+   "points": 181,
+   "comments": 515,
+   "r": 2.85,
    "at": "2026-12-17",
    "topics": [],
    "story_key": "url:economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
@@ -1091,9 +934,9 @@
    "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
    "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
    "discussion": "https://news.ycombinator.com/item?id=50956920",
-   "points": 155,
-   "comments": 239,
-   "r": 1.54,
+   "points": 156,
+   "comments": 249,
+   "r": 1.6,
    "at": "2026-12-18",
    "topics": [],
    "story_key": "url:twitter.com/NeelNanda5/status/2134011578966216936",
@@ -1147,8 +990,8 @@
    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
    "discussion": "https://news.ycombinator.com/item?id=50943084",
    "points": 142,
-   "comments": 218,
-   "r": 1.54,
+   "comments": 220,
+   "r": 1.55,
    "at": "2026-12-17",
    "topics": [],
    "story_key": "url:coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
@@ -1184,9 +1027,9 @@
    "title": "Ask HN: What is the point of LICENCE in the AI age?",
    "url": "https://news.ycombinator.com/item?id=50954030",
    "discussion": "https://news.ycombinator.com/item?id=50954030",
-   "points": 186,
-   "comments": 264,
-   "r": 1.42,
+   "points": 191,
+   "comments": 268,
+   "r": 1.4,
    "at": "2026-12-18",
    "topics": [],
    "story_key": "hn:50954030",
@@ -1219,58 +1062,12 @@
   },
   {
    "layer": "hn",
-   "title": "Toronto approves one-year data centre moratorium",
-   "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
-   "discussion": "https://news.ycombinator.com/item?id=50923141",
-   "points": 94,
-   "comments": 121,
-   "r": 1.29,
-   "at": "2026-12-16",
-   "topics": [
-    "안전·거버넌스",
-    "인프라·칩"
-   ],
-   "story_key": "url:dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium",
-   "summary_ko": "토론토 시의회가 신규 대형 데이터센터에 대해 1년 모라토리엄을 22대 2로 통과시킨 소식에 댓글은 주로 지역사회의 거부권 행사에 공감하거나, 반대로 토론토가 데이터센터 부지로 부적절하다는 쪽으로 반응했다. 댓글 다수는 주정부 개입 가능성과 실효성(이미 건설 계획이 없었다는 지적 포함)을 따졌고, 토론토 안에 짓는 것 자체가 이상하다는 의견이 많았다. 일부는 이것이 사실상 영구 금지로 이어질 것이라 보거나 반대로 주민 여론이 잠잠해지면 다시 추진될 것이라 전망했다.",
-   "is_event": true,
-   "kr_query": "토론토 데이터센터 모라토리엄 시의회",
-   "debate": {
-    "split": true,
-    "axis": "지역사회가 데이터센터 개발을 거부할 권리를 행사하는 것이 정당한가",
-    "consensus": "토론토가 데이터센터 입지로 부적절하다는 데 대체로 동의하지만, 조치의 실효성과 지속성에는 회의적인 반응이 많다.",
-    "sides": [
-     {
-      "stance": "지역사회의 거부는 정당하며 더 많이 활용해야 한다",
-      "logic": "주민들이 원치 않는 사업을 합법적 절차로 막는 것은 민주적 권리이고, 환경·전력·소음 피해를 고려하면 정당하다 (#1 답글)",
-      "share": 40
-     },
-     {
-      "stance": "토론토는 데이터센터 부지로 부적절하고 이 결정은 잘못됐다",
-      "logic": "온타리오는 넓고 재생에너지 입지가 많은데 굳이 토론토에 지을 이유가 없다는 입장이지만, 토론토 주민 입장에선 성급하거나 과잉된 결정이라는 반론도 있다 (#2, #10)",
-      "share": 35
-     },
-     {
-      "stance": "이 조치는 실효성이 없거나 시한이 너무 짧다",
-      "logic": "애초에 계획된 데이터센터가 없었을 것이고, 1년은 여론이 잊을 시간일 뿐이라며 실질적 영향을 낮게 본다 (#7, #9)",
-      "share": 25
-     }
-    ]
-   },
-   "n_comments_read": 24,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 121,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
    "discussion": "https://news.ycombinator.com/item?id=50930674",
-   "points": 331,
-   "comments": 365,
-   "r": 1.1,
+   "points": 333,
+   "comments": 375,
+   "r": 1.13,
    "at": "2026-12-17",
    "topics": [],
    "story_key": "url:proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
@@ -1306,9 +1103,9 @@
    "title": "Expanding our safeguards on AI research",
    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "discussion": "https://news.ycombinator.com/item?id=50960304",
-   "points": 640,
-   "comments": 678,
-   "r": 1.06,
+   "points": 759,
+   "comments": 772,
+   "r": 1.02,
    "at": "2026-12-19",
    "topics": [],
    "story_key": "url:anthropic.com/news/expanding-safeguards-ai-research",
@@ -1344,8 +1141,8 @@
    "title": "Gemini Helium",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "discussion": "https://news.ycombinator.com/item?id=50953587",
-   "points": 781,
-   "comments": 633,
+   "points": 810,
+   "comments": 660,
    "r": 0.81,
    "at": "2026-12-18",
    "topics": [
@@ -1387,57 +1184,12 @@
   },
   {
    "layer": "hn",
-   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-   "discussion": "https://news.ycombinator.com/item?id=50924467",
-   "points": 177,
-   "comments": 128,
-   "r": 0.72,
-   "at": "2026-12-16",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-   "summary_ko": "Alpöge와 Claude가 발표한 41개 정리 밖의 추가 정리 62개를 MIT의 Andrew Sutherland가 Lean으로 검증한 페이지에 대한 반응이다. 댓글에서는 AI가 새 추측을 세우는지, 수학 발견의 가치가 줄어드는지에 대한 질문이 나왔고, 검증 페이지 자체가 가치가 있느냐를 두고 의견이 엇갈렸다. 일부는 AI 연구소의 Lean 증명이 틀린 적이 없다며 검증 페이지가 쓸모없다고 봤고, 다른 쪽은 저자가 직접 검증하지 않고 외부 전문가에게 맡긴다는 점을 문제로 지적했다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "AI가 Lean으로 증명한 수학 결과의 검증 페이지는 가치가 있는가",
-    "consensus": "댓글 전반은 AI의 수학 성과에 감탄하면서도 그 의미와 검증 방식에 회의적이며, 증명을 이해하는 일은 여전히 어렵다는 쪽으로 기운다.",
-    "sides": [
-     {
-      "stance": "검증 페이지는 쓸모없다",
-      "logic": "AI 연구소의 Lean 증명은 틀린 적이 없고 커널 우회도 없었으니 추가 검증 페이지는 정보가 없다",
-      "share": 45
-     },
-     {
-      "stance": "검증 페이지는 필요하다",
-      "logic": "저자가 직접 Lean 증명을 확인하지 않고 외부 전문가에게 맡기므로 독립 검증 기록이 의미가 있다",
-      "share": 35
-     },
-     {
-      "stance": "수학 발견의 가치가 떨어진다",
-      "logic": "AI가 정리를 대량으로 풀면 연구자가 새로 발견할 여지와 명성이 줄어들 수 있다",
-      "share": 20
-     }
-    ]
-   },
-   "n_comments_read": 22,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 125,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
    "discussion": "https://news.ycombinator.com/item?id=50964854",
-   "points": 218,
-   "comments": 134,
-   "r": 0.61,
+   "points": 323,
+   "comments": 206,
+   "r": 0.64,
    "at": "2026-12-19",
    "topics": [],
    "story_key": "url:npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
@@ -1479,8 +1231,8 @@
    "title": "Claude Conjectures",
    "url": "https://www.anthropic.com/conjectures",
    "discussion": "https://news.ycombinator.com/item?id=50938868",
-   "points": 671,
-   "comments": 405,
+   "points": 673,
+   "comments": 406,
    "r": 0.6,
    "at": "2026-12-17",
    "topics": [
@@ -1528,9 +1280,9 @@
    "title": "Anthropic's Rattle Language",
    "url": "https://github.com/anthropics/rattle",
    "discussion": "https://news.ycombinator.com/item?id=50953345",
-   "points": 757,
-   "comments": 421,
-   "r": 0.56,
+   "points": 798,
+   "comments": 442,
+   "r": 0.55,
    "at": "2026-12-18",
    "topics": [],
    "story_key": "gh:anthropics/rattle",
@@ -1568,10 +1320,50 @@
   },
   {
    "layer": "hn",
+   "title": "Don't pay Claude API rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "discussion": "https://news.ycombinator.com/item?id=50971112",
+   "points": 377,
+   "comments": 194,
+   "r": 0.51,
+   "at": "2026-12-19",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "summary_ko": "원문은 Anthropic API 가격이 Artificial Analysis 지능 지수 기준으로 경쟁 모델보다 지나치게 비싸다고 주장한다. 댓글에서는 벤치마크의 '태스크당 비용'이 실사용을 반영하는지 의문이 나왔고, 구독제가 API보다 훨씬 저렴하며 실제 체감 품질은 Claude가 기존 코드베이스 작업에서 낫다는 반론도 있었다. 대체로 Gemini·GPT·중국 오픈웨이트 모델로 옮기자는 분위기가 우세하다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "Anthropic API 가격이 실사용 가치에 비해 과도한가, 아니면 벤치마크로는 잡히지 않는 실제 품질 차이로 정당화되는가",
+    "consensus": "댓글 대다수는 API 가격이 경쟁 모델 대비 비싸고 구독이나 타사 모델이 가성비가 좋다는 데 동의하지만, 벤치마크 자체의 신뢰도에 대해서는 의심이 많다.",
+    "sides": [
+     {
+      "stance": "API 가격은 과도하며 다른 모델로 옮겨야 한다",
+      "logic": "같은 지능 수준에서 비용 차이가 크고, DeepSeek·Gemini·GPT 등이 결과 대비 훨씬 저렴하며 모델 전환 비용도 낮다.",
+      "share": 60
+     },
+     {
+      "stance": "벤치마크는 실사용을 반영하지 못하므로 가격만으로 판단할 수 없다",
+      "logic": "벤치마크는 태스크 설계와 학습 데이터에 영향을 받고, 기존 코드베이스 작업에서는 Claude가 여전히 강하다는 경험이 있다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 53,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 194,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
    "url": "https://news.ycombinator.com/item?id=50933107",
    "discussion": "https://news.ycombinator.com/item?id=50933107",
-   "points": 751,
+   "points": 754,
    "comments": 351,
    "r": 0.47,
    "at": "2026-12-17",
@@ -1609,52 +1401,11 @@
   },
   {
    "layer": "hn",
-   "title": "I don't want your Claude output",
-   "url": "https://news.ycombinator.com/item?id=50927814",
-   "discussion": "https://news.ycombinator.com/item?id=50927814",
-   "points": 1897,
-   "comments": 844,
-   "r": 0.44,
-   "at": "2026-12-16",
-   "topics": [
-    "모델릴리스",
-    "인프라·칩"
-   ],
-   "story_key": "hn:50927814",
-   "summary_ko": "원문은 Claude로 생성한 긴 글을 그대로 보내는 동료들에게 분노를 터뜨리는 글이다. 댓글에서는 대체로 AI 출력을 그대로 전달하는 행위는 무례하다는 데 동의가 모였고, 상대가 AI 출력이라고 밝히고 검증 책임을 지지 않는 것이 문제라는 쪽이 많았다. 반면 번역이나 문서 요약처럼 출력을 밝히고 내부에서 쓰는 것은 괜찮다는 반론과, 원문 글이 감정적 과잉이라는 지적도 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "AI 출력을 동료에게 그대로 전달하는 것이 무례한가, 출처를 밝히고 쓰면 괜찮은가",
-    "consensus": "댓글 대다수는 AI 출력을 검증 없이 떠넘기는 행태에 공감하며, 그런 메시지는 작성자가 책임지고 정리해야 한다는 데 뜻을 같이한다.",
-    "sides": [
-     {
-      "stance": "AI 출력 전달 자체가 무례하다",
-      "logic": "상대의 시간과 검증 노력을 떠넘기는 행위이며, 직접 쓰지 않은 글은 읽을 가치가 없다.",
-      "share": 55
-     },
-     {
-      "stance": "출처를 밝히고 쓰면 괜찮다",
-      "logic": "AI 출력이라고 명시하거나 본인 에이전트로 요약해 쓰는 것은 유용할 수 있으며, 문제는 출력 자체가 아니라 책임 회피와 불투명함이다.",
-      "share": 35
-     }
-    ]
-   },
-   "n_comments_read": 100,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 474,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "GPT‑Live‑1.2 with full-duplex video",
    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
    "discussion": "https://news.ycombinator.com/item?id=50953208",
-   "points": 462,
-   "comments": 204,
+   "points": 472,
+   "comments": 208,
    "r": 0.44,
    "at": "2026-12-18",
    "topics": [],
@@ -1748,8 +1499,8 @@
    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
    "url": "https://github.com/web-casa/divemakeup",
    "discussion": "https://news.ycombinator.com/item?id=50947359",
-   "points": 292,
-   "comments": 123,
+   "points": 293,
+   "comments": 124,
    "r": 0.42,
    "at": "2026-12-18",
    "topics": [],
@@ -1783,117 +1534,12 @@
   },
   {
    "layer": "hn",
-   "title": "Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "discussion": "https://news.ycombinator.com/item?id=50925298",
-   "points": 362,
-   "comments": 142,
-   "r": 0.39,
-   "at": "2026-12-16",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-   "trust": [
-    "Latent Space"
-   ],
-   "trust_match": "link",
-   "summary_ko": "댓글에서는 발표된 모델의 실제 성능보다 이름 체계와 가격에 대한 불만이 많았다. 'Gemini 4 Live'와 'Gemini Live 1'의 혼란스러운 작명, 듀플렉스 모델의 시간당 약 6달러라는 비용 추정이 주로 거론됐다. 반면 지연 문제를 겪었다는 보고와 Live 1은 잘 작동한다는 반응이 함께 올라왔고, 끼어드는 AI의 응대 방식에 대해서는 편리하다는 의견과 불편하다는 의견이 맞섰다.",
-   "is_event": true,
-   "kr_query": "구글 제미나이 라이브 듀플렉스",
-   "debate": {
-    "split": true,
-    "axis": "풀듀플렉스 음성 AI의 끼어들기와 맞장구 같은 인간적 상호작용이 실용적 가치가 있는가",
-    "consensus": "작명 혼선과 높은 비용, 지연 문제에 대한 불만이 많고 제품 자체의 평가는 엇갈린다.",
-    "sides": [
-     {
-      "stance": "끼어들기와 맞장구가 자연스러운 음성 협업을 여는 진보다",
-      "logic": "스마트 스피커, 전화 상담, 회의 참여 등에서 대화 흐름을 크게 개선할 수 있다는 기대 (#11 답글, #13)",
-      "share": 40
-     },
-     {
-      "stance": "사람처럼 끼어드는 AI는 피로하고 불편하거나 해롭다",
-      "logic": "AI가 말을 자르거나 어설프게 흉내 내는 것은 거슬리고, 청소년 사회성에도 나쁜 영향을 줄 수 있다는 우려 (#8, #24, #28)",
-      "share": 60
-     }
-    ]
-   },
-   "n_comments_read": 47,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "사람처럼 대화하는 구글 제미나이…'라이브 듀플렉스1' 음성 AI 평가 1위",
-     "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723460",
-     "d": "Thu, 17 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    },
-    {
-     "t": "인공지능, 이제 사람처럼 보고 듣고 동시에 말한다…구글, '제미나이 라...",
-     "u": "https://www.aitimes.kr/news/articleView.html?idxno=43286",
-     "d": "Thu, 17 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 121,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-   "url": "https://twitter.com/mark_k/status/2134189805395120497",
-   "discussion": "https://news.ycombinator.com/item?id=50965083",
-   "points": 719,
-   "comments": 274,
-   "r": 0.38,
-   "at": "2026-12-19",
-   "topics": [],
-   "story_key": "url:twitter.com/mark_k/status/2134189805395120497",
-   "summary_ko": "댓글 대다수는 앤트로픽이 차기 Opus부터 LLM 사전학습, 토크나이저, 아키텍처, 옵티마이저 등 연구 작업을 막겠다고 한 발표를 독점 전략이자 '내부 모델은 예외'인 이중잣대로 보고 비판했다. 오픈 모델이나 경쟁사 제품으로 옮기자는 반응이 많았고, 일부는 OpenAI·Google 등 경쟁이 치열해 실제 영향은 제한적이라고 봤다. 소수는 민간 기업이 자사 기술 접근을 제한할 권리가 있고 생물보안 같은 영역에선 제한이 합리적이라고 맞섰다.",
-   "is_event": true,
-   "kr_query": "앤트로픽 클로드 사전학습 연구 제한",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 앤트로픽의 연구 접근 차단을 독점 전략이자 이중잣대로 보고 강하게 비판하며, 오픈 모델이나 타사 서비스로 옮기자고 말한다."
-   },
-   "n_comments_read": 100,
-   "article_read": false,
-   "kr": [
-    {
-     "t": "앤트로픽, ‘클로드’ 활용한 경쟁사 AI 개발 제한",
-     "u": "https://www.kbmaeil.com/article/20261219500183",
-     "d": "Sat, 19 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    },
-    {
-     "t": "앤트로픽, 차기 클로드로 AI 만드는 연구 막는다…속도 조절 나섰다",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853315",
-     "d": "Sat, 19 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 274,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Ask HN: How can one help improve open models?",
    "url": "https://news.ycombinator.com/item?id=50960937",
    "discussion": "https://news.ycombinator.com/item?id=50960937",
-   "points": 371,
-   "comments": 133,
-   "r": 0.36,
+   "points": 399,
+   "comments": 154,
+   "r": 0.39,
    "at": "2026-12-19",
    "topics": [],
    "story_key": "hn:50960937",
@@ -1926,11 +1572,49 @@
   },
   {
    "layer": "hn",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "discussion": "https://news.ycombinator.com/item?id=50965083",
+   "points": 2009,
+   "comments": 706,
+   "r": 0.35,
+   "at": "2026-12-19",
+   "topics": [],
+   "story_key": "url:twitter.com/mark_k/status/2134189805395120497",
+   "summary_ko": "HN 댓글은 Anthropic이 LLM 사전학습, 토크나이저, 아키텍처 등 AI 연구 관련 작업과 화학·생물학 코드 작업을 차단하는 방침을 두고 격렬하게 반응했다. 많은 이가 구독을 해지하고 오픈 웨이트 모델이나 Gemini, GPT 등 대안으로 옮겨가겠다고 밝혔다. 반면 사기업이 자사 제품 제공 여부를 정하는 것은 당연하고 과장된 반응이라는 반론도 적지 않았으며, 규제 필요성과 AI 기업의 독점 우려에 대한 논쟁도 이어졌다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "Anthropic의 연구 관련 작업 제한이 사기업의 정당한 자유인가, 과학 자유를 위협하는 독점적 행위인가",
+    "consensus": "댓글 대다수는 Anthropic의 연구 작업 차단과 과도한 거부 반응에 불만을 드러내며 구독 해지나 대안 전환을 언급했다.",
+    "sides": [
+     {
+      "stance": "제한은 부당하며 과학 자유와 경쟁을 해치는 독점 행위다",
+      "logic": "사전학습 등 기초 연구까지 막는 것은 과학 진보를 가로막고, 공개 논문을 바탕으로 성장한 기업이 경쟁을 차단하는 것이라는 주장이다.",
+      "share": 62
+     },
+     {
+      "stance": "사기업이 자사 제품 제공 방식을 정할 자유가 있으며 과장된 비판이다",
+      "logic": "누구도 특정 모델을 받을 권리가 없고, 싫으면 다른 업체를 쓰거나 직접 만들면 되며 과학 자유는 여전히 그대로라는 입장이다.",
+      "share": 38
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 706,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Lies, damned lies, and AI benchmarks",
    "url": "https://hamel.dev/blog/posts/benchmarks/",
    "discussion": "https://news.ycombinator.com/item?id=50948647",
-   "points": 537,
-   "comments": 189,
+   "points": 544,
+   "comments": 191,
    "r": 0.35,
    "at": "2026-12-18",
    "topics": [],
@@ -1953,49 +1637,11 @@
   },
   {
    "layer": "hn",
-   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-   "url": "https://wisdomtable.ai/",
-   "discussion": "https://news.ycombinator.com/item?id=50927560",
-   "points": 505,
-   "comments": 152,
-   "r": 0.3,
-   "at": "2026-12-16",
-   "topics": [],
-   "story_key": "url:wisdomtable.ai/",
-   "summary_ko": "80세 작가가 Claude로 만든 '지혜의 식탁' 사이트에 대한 댓글은 대체로 호의적이었다. 여러 철학자·종교인 페르소나를 한자리에 불러 질문에 답하게 하는 아이디어가 재미있고 감동적이라는 반응이 많았고, 나이와 열정에 대한 격려도 이어졌다. 반면 페르소나들이 결국 같은 LLM처럼 비슷하게 답한다는 지적, '테이블이 가득 찼다'는 메시지와 'There is a seat for everyone' 문구의 모순, API 토큰 소진 문제, 코드 공개 요구가 함께 나왔다. 'LLM 정신병'이라며 비판하는 목소리와 AI 반대론을 넘어선 사례라는 옹호가 맞섰다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "AI로 만든 지혜 페르소나 대화 사이트가 진짜 지혜를 전달하는가, 한갓 모방에 그치는가",
-    "consensus": "대체로 재미와 감동을 인정하며 호의적이지만, 가득 찬 테이블·토큰 문제와 페르소나 간 차이 부족에 대한 불만이 함께 나온다.",
-    "sides": [
-     {
-      "stance": "도구로서 재미있고 가치가 있다",
-      "logic": "질문에 대한 답이 흥미롭고 통찰을 준다는 경험담이 많으며, 만든 이의 열정과 AI 반대론을 넘어서는 사례라는 평가가 뒤따른다.",
-      "share": 60
-     },
-     {
-      "stance": "진짜 철학이 없는 모방이다",
-      "logic": "페르소나들이 서로 반대하지 않고 같은 LLM처럼 답하며, 실제 가르침의 깊이 없이 텍스트 생성 흉내에 그친다는 비판이다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 81,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 130,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
    "url": "https://github.com/jonathanmuller/NoModem",
    "discussion": "https://news.ycombinator.com/item?id=50947421",
-   "points": 705,
-   "comments": 186,
+   "points": 716,
+   "comments": 188,
    "r": 0.26,
    "at": "2026-12-18",
    "topics": [
@@ -2034,8 +1680,8 @@
    "title": "Three bugs in Anthropic's verified Rattle parser",
    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
    "discussion": "https://news.ycombinator.com/item?id=50958822",
-   "points": 537,
-   "comments": 141,
+   "points": 564,
+   "comments": 148,
    "r": 0.26,
    "at": "2026-12-18",
    "topics": [],
@@ -2058,12 +1704,52 @@
   },
   {
    "layer": "hn",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "discussion": "https://news.ycombinator.com/item?id=50966598",
+   "points": 1678,
+   "comments": 407,
+   "r": 0.24,
+   "at": "2026-12-19",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "gh:the-shop/mitnc",
+   "summary_ko": "Anthropic이 차세대 Opus부터 공개 사용자의 LLM 사전학습 연구를 막겠다고 발표한 것에 반발해 만든 'MIT + NO CLAUDE' 라이선스를 두고 댓글이 오갔다. 다수는 AI 기업이 라이선스를 무시해 왔다며 법적 실효성에 회의적이었고, 일부는 AGPL 같은 카피레프트나 다른 방식의 대응을 제안했다. 반면 특정 기업을 배제하는 것이 오픈소스 정의(OSD)에 어긋난다는 지적과, 그 감정적 대응 자체에 대한 비판도 함께 나왔다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "특정 기업을 배제하는 라이선스가 실효성과 정당성을 가지는가",
+    "consensus": "댓글 대다수는 AI 기업이 라이선스를 지키지 않을 것이라며 법적 실효성에 회의적이고, 상징적 의미 외에는 큰 효과를 기대하지 않는다.",
+    "sides": [
+     {
+      "stance": "실효성이 없어 상징적 의미에 그친다",
+      "logic": "AI 기업은 저작권 침해를 감수하며 학습해 왔고, 공정 이용 판결이나 합의금으로 넘어갈 것이므로 라이선스로는 막을 수 없다.",
+      "share": 70
+     },
+     {
+      "stance": "특정 기업 배제는 오픈소스 원칙에 어긋나지만 의미 있는 시도다",
+      "logic": "OSD가 특정 개인·단체 차별을 금지하므로 오픈소스가 아니라는 지적이 있고, 그래도 공개 입장을 밝히는 효과는 있다는 반론도 있다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 407,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Mistral 5 Nano and Flash",
    "url": "https://mistral.ai/news/mistral-5/",
    "discussion": "https://news.ycombinator.com/item?id=50940325",
-   "points": 1668,
+   "points": 1680,
    "comments": 392,
-   "r": 0.24,
+   "r": 0.23,
    "at": "2026-12-17",
    "topics": [
     "모델릴리스"
@@ -2113,8 +1799,8 @@
    "title": "Claude Conjectures",
    "url": "https://www.anthropic.com/conjectures",
    "discussion": "https://news.ycombinator.com/item?id=50938868",
-   "points": 671,
-   "comments": 405,
+   "points": 673,
+   "comments": 406,
    "r": 0.6,
    "at": "2026-12-17",
    "topics": [
@@ -2156,67 +1842,6 @@
    "v": 3,
    "comments_at": 287,
    "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "discussion": "https://news.ycombinator.com/item?id=50925298",
-   "points": 362,
-   "comments": 142,
-   "r": 0.39,
-   "at": "2026-12-16",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-   "trust": [
-    "Latent Space"
-   ],
-   "trust_match": "link",
-   "summary_ko": "댓글에서는 발표된 모델의 실제 성능보다 이름 체계와 가격에 대한 불만이 많았다. 'Gemini 4 Live'와 'Gemini Live 1'의 혼란스러운 작명, 듀플렉스 모델의 시간당 약 6달러라는 비용 추정이 주로 거론됐다. 반면 지연 문제를 겪었다는 보고와 Live 1은 잘 작동한다는 반응이 함께 올라왔고, 끼어드는 AI의 응대 방식에 대해서는 편리하다는 의견과 불편하다는 의견이 맞섰다.",
-   "is_event": true,
-   "kr_query": "구글 제미나이 라이브 듀플렉스",
-   "debate": {
-    "split": true,
-    "axis": "풀듀플렉스 음성 AI의 끼어들기와 맞장구 같은 인간적 상호작용이 실용적 가치가 있는가",
-    "consensus": "작명 혼선과 높은 비용, 지연 문제에 대한 불만이 많고 제품 자체의 평가는 엇갈린다.",
-    "sides": [
-     {
-      "stance": "끼어들기와 맞장구가 자연스러운 음성 협업을 여는 진보다",
-      "logic": "스마트 스피커, 전화 상담, 회의 참여 등에서 대화 흐름을 크게 개선할 수 있다는 기대 (#11 답글, #13)",
-      "share": 40
-     },
-     {
-      "stance": "사람처럼 끼어드는 AI는 피로하고 불편하거나 해롭다",
-      "logic": "AI가 말을 자르거나 어설프게 흉내 내는 것은 거슬리고, 청소년 사회성에도 나쁜 영향을 줄 수 있다는 우려 (#8, #24, #28)",
-      "share": 60
-     }
-    ]
-   },
-   "n_comments_read": 47,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "사람처럼 대화하는 구글 제미나이…'라이브 듀플렉스1' 음성 AI 평가 1위",
-     "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723460",
-     "d": "Thu, 17 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    },
-    {
-     "t": "인공지능, 이제 사람처럼 보고 듣고 동시에 말한다…구글, '제미나이 라...",
-     "u": "https://www.aitimes.kr/news/articleView.html?idxno=43286",
-     "d": "Thu, 17 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 121,
-   "model": "claude-haiku-5-5"
   }
  ],
  "models": [
@@ -2224,8 +1849,8 @@
    "layer": "hf",
    "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "trending": 3245,
-   "likes": 3993,
+   "trending": 3292,
+   "likes": 4086,
    "downloads": 110420,
    "topics": [
     "모델릴리스"
@@ -2237,8 +1862,8 @@
    "layer": "hf",
    "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "trending": 1520,
-   "likes": 1659,
+   "trending": 1610,
+   "likes": 1772,
    "downloads": 15516,
    "topics": [
     "모델릴리스"
@@ -2250,8 +1875,8 @@
    "layer": "hf",
    "title": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "trending": 1181,
-   "likes": 10667,
+   "trending": 1156,
+   "likes": 10752,
    "downloads": 423983,
    "topics": [
     "모델릴리스"
@@ -2263,8 +1888,8 @@
    "layer": "hf",
    "title": "meta-models/Muse-Glimmer-1.5-30B",
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-   "trending": 615,
-   "likes": 646,
+   "trending": 739,
+   "likes": 798,
    "downloads": 4645,
    "topics": [
     "모델릴리스"
@@ -2274,23 +1899,10 @@
   },
   {
    "layer": "hf",
-   "title": "ACE-Music/ACE-Music-V1-Flash",
-   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-   "trending": 573,
-   "likes": 1188,
-   "downloads": 10868,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:ace-music/ace-music-v1-flash",
-   "one_line": "ACE-Music/ACE-Music-V1-Flash는 Hugging Face에 공개된 음악 생성 계열 모델로, 제작사와 세부 사양은 확인이 제한적이다."
-  },
-  {
-   "layer": "hf",
    "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "trending": 519,
-   "likes": 604,
+   "trending": 548,
+   "likes": 655,
    "downloads": 4434,
    "topics": [
     "모델릴리스"
@@ -2300,10 +1912,23 @@
   },
   {
    "layer": "hf",
+   "title": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "trending": 520,
+   "likes": 1224,
+   "downloads": 10868,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:ace-music/ace-music-v1-flash",
+   "one_line": "ACE-Music/ACE-Music-V1-Flash는 Hugging Face에 공개된 음악 생성 계열 모델로, 제작사와 세부 사양은 확인이 제한적이다."
+  },
+  {
+   "layer": "hf",
    "title": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-   "trending": 512,
-   "likes": 4354,
+   "trending": 488,
+   "likes": 4398,
    "downloads": 37639329,
    "topics": [
     "모델릴리스"
@@ -2315,8 +1940,8 @@
    "layer": "hf",
    "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "trending": 503,
-   "likes": 4311,
+   "trending": 487,
+   "likes": 4370,
    "downloads": 15230957,
    "topics": [
     "모델릴리스"
@@ -2326,29 +1951,29 @@
   },
   {
    "layer": "hf",
-   "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "trending": 426,
-   "likes": 2480,
-   "downloads": 6040017,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:ista-daslab/qwen4-35b-a3b-gsq-rco-gguf",
-   "one_line": "이름으로 보아 ISTA-DASLab이 공개한 Qwen 계열 35B(활성 3B) MoE 모델의 GGUF 양자화 버전으로 보이나, 세부 사양과 인기도는 확인하지 못했습니다."
-  },
-  {
-   "layer": "hf",
    "title": "apple/FLiTo",
    "url": "https://huggingface.co/apple/FLiTo",
-   "trending": 407,
-   "likes": 499,
+   "trending": 423,
+   "likes": 538,
    "downloads": 0,
    "topics": [
     "모델릴리스"
    ],
    "story_key": "hf:apple/flito",
    "one_line": "Apple이 Hugging Face에 공개한 apple/FLiTo 모델로, 구체적인 크기와 용도는 확실하지 않아 단정하기 어렵다."
+  },
+  {
+   "layer": "hf",
+   "title": "LoyalAI/loyal-6gb",
+   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+   "trending": 414,
+   "likes": 569,
+   "downloads": 219511,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:loyalai/loyal-6gb",
+   "one_line": "LoyalAI/loyal-6gb는 Hugging Face에 올라온 모델로, 약 6GB 크기이며 제작 주체와 세부 용도는 확인되지 않습니다."
   }
  ],
  "new_repos": [
@@ -2357,7 +1982,7 @@
    "title": "walidboulanouar/freefall",
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "url": "https://github.com/walidboulanouar/freefall",
-   "stars": 33172,
+   "stars": 33902,
    "topics": [
     "에이전트"
    ],
@@ -2369,7 +1994,7 @@
    "title": "anthropics/rattle",
    "desc": "",
    "url": "https://github.com/anthropics/rattle",
-   "stars": 18794,
+   "stars": 21157,
    "topics": [],
    "story_key": "gh:anthropics/rattle",
    "one_line": "anthropics 조직의 rattle 저장소로, 제공된 정보가 없어 구체적인 기능은 확인할 수 없습니다."
@@ -2379,7 +2004,7 @@
    "title": "saadkamal/opensky",
    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offli",
    "url": "https://github.com/saadkamal/opensky",
-   "stars": 6085,
+   "stars": 6208,
    "topics": [
     "모델릴리스",
     "개발도구"
@@ -2392,7 +2017,7 @@
    "title": "jonathanmuller/NoModem",
    "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a ",
    "url": "https://github.com/jonathanmuller/NoModem",
-   "stars": 4481,
+   "stars": 5561,
    "topics": [
     "인프라·칩"
    ],
@@ -2402,9 +2027,9 @@
   {
    "layer": "github",
    "title": "lymvista/DeskDive",
-   "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "url": "https://github.com/lymvista/DeskDive",
-   "stars": 3871,
+   "stars": 4030,
    "topics": [
     "모델릴리스",
     "에이전트",
@@ -2418,7 +2043,7 @@
    "title": "SirilLM/siri-llm",
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "url": "https://github.com/SirilLM/siri-llm",
-   "stars": 2232,
+   "stars": 2257,
    "topics": [
     "모델릴리스"
    ],
@@ -2427,10 +2052,22 @@
   },
   {
    "layer": "github",
+   "title": "the-shop/mitnc",
+   "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "url": "https://github.com/the-shop/mitnc",
+   "stars": 1972,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "gh:the-shop/mitnc",
+   "one_line": "MIT 라이선스와 유사하지만 Anthropic, PBC에는 사용을 허용하지 않는 조건을 담은 라이선스(MITNC-1.0) 문서 저장소이다."
+  },
+  {
+   "layer": "github",
    "title": "nexu-io/opentv",
    "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (",
    "url": "https://github.com/nexu-io/opentv",
-   "stars": 1593,
+   "stars": 1626,
    "topics": [
     "모델릴리스",
     "에이전트"
@@ -2453,28 +2090,47 @@
    "title": "51bodila/101-percent-of-astra-6.3",
    "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
    "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
-   "stars": 1247,
+   "stars": 1285,
    "topics": [
     "모델릴리스",
     "에이전트"
    ],
    "story_key": "gh:51bodila/101-percent-of-astra-6.3",
    "one_line": "GPT-6.3 Astra용 AGENTS.md 설정을 한 번에 설치한다고 소개하지만, '101%' 주장은 검증되지 않았다."
-  },
-  {
-   "layer": "github",
-   "title": "cayden970207/nb3-pixel-character-craft",
-   "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down m",
-   "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-   "stars": 1240,
-   "topics": [
-    "에이전트"
-   ],
-   "story_key": "gh:cayden970207/nb3-pixel-character-craft",
-   "one_line": "2D 게임용 픽셀 캐릭터 스프라이트를 만드는 오픈소스 에이전트 스킬로, 아이소메트릭·탑다운 방향 스프라이트와 2본 IK 애니메이션을 다룹니다."
   }
  ],
  "trust_recent": [
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "at": "2026-12-19T23:56",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/19/datasette-io",
+   "link_keys": [
+    "gh:simonw/datasette.io",
+    "url:datasette.io/",
+    "url:datasette.io/advent",
+    "url:datasette.io/videos/day-19-how-datasette-io-works"
+   ],
+   "is_roundup": false,
+   "one_line": "Simon Willison이 datasette.io 사이트와 Datasette 어드벤트 캘린더가 Datasette 위에서 어떻게 만들어졌는지, MacWhisper와 Claude Code로 transcript 페이지를 구성한 방식을 설명한 글이다."
+  },
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "Quoting Maciej Cegłowski",
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "at": "2026-12-19T21:53",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2026/Dec/19/maciej-ceglowski",
+   "link_keys": [
+    "url:idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
+   ],
+   "is_roundup": false,
+   "one_line": "Maciej Cegłowski가 AI 서밋에서 본 참가자들의 반응을 인용한 글로, 코드·데이터 작업에 AI를 쓴 사람과 인문·사회 분야 사람들 사이의 인식 차이를 다룬다."
+  },
   {
    "layer": "trust",
    "source": "Simon Willison",
@@ -2760,53 +2416,19 @@
    ],
    "is_roundup": false,
    "one_line": "Fly.io의 Sprites 샌드박스를 Datasette Agent의 코드 실행 환경으로 쓰는 새 플러그인 시연 글이며, 데이터 임포트나 SQL로 표현하기 어려운 정제 작업을 안전하게 돌리는 것이 목적이다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "datasette-agent-sandbox-sprites 0.1a0",
-   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-   "at": "2026-12-15T22:58",
-   "topics": [
-    "에이전트"
-   ],
-   "story_key": "url:simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
-   "link_keys": [
-    "gh:datasette/datasette-agent-sandbox-sprites",
-    "url:agent.datasette.io/",
-    "url:fly.io/blog/sprites-2"
-   ],
-   "is_roundup": false,
-   "one_line": "Datasette Agent용 플러그인 datasette-agent-sandbox-sprites 0.1a0 릴리스 소개로, Fly Sprites 2 기반 샌드박스에서 에이전트 세션의 코드를 실행하게 해준다는 내용이다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "datasette-agent-sandbox 0.1a0",
-   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-   "at": "2026-12-15T22:50",
-   "topics": [
-    "에이전트"
-   ],
-   "story_key": "url:simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
-   "link_keys": [
-    "gh:datasette/datasette-agent-sandbox"
-   ],
-   "is_roundup": false,
-   "one_line": "Datasette Agent용 샌드박스 도구와 제공자 인터페이스를 담은 datasette-agent-sandbox 0.1a0 릴리스 소개로, 현재는 sprites 플러그인만 이 추상화를 사용한다고 밝힌다."
   }
  ],
  "enriched": true,
- "enriched_at": "2026-12-19 17:30",
+ "enriched_at": "2026-12-20 01:45",
  "enriched_by": "claude-haiku-5-5",
  "enrich_usage": {
-  "calls": 7,
-  "in": 38876,
-  "out": 4688,
+  "calls": 5,
+  "in": 32619,
+  "out": 2288,
   "refusal": 0,
   "fail": 0,
   "model": "claude-haiku-5-5",
-  "items": 4,
-  "cost_usd": 0.00623
+  "items": 3,
+  "cost_usd": 0.00441
  }
 }
