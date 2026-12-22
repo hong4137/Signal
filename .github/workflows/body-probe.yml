@@ -1,0 +1,36 @@
+name: Body probe (일회성 측정)
+
+# 외신 브리핑 원문 확보 측정 — Actions 회선에서 매체별로 원문이 몇 자 읽히는지. tools/body_probe/README 없음, probe.py 머리 주석 참고.
+# 공개 저장소다: 본문은 남기지 않고 글자 수·상태만 result.json 으로 커밋한다.
+# urls.json 을 push 하면 돈다(이 저장소엔 수동 실행용 토큰이 없다).
+on:
+  push:
+    branches: [main]
+    paths: ['tools/body_probe/urls.json', 'tools/body_probe/probe.py']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: body-probe
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install --quiet requests trafilatura lxml
+      - run: python tools/body_probe/probe.py
+      - name: Commit result (글자 수만)
+        run: |
+          git config user.name "body-probe-bot"
+          git config user.email "body-probe-bot@users.noreply.github.com"
+          git add tools/body_probe/result.json
+          git commit -q -m "원문 확보 측정 결과 $(date -u '+%Y-%m-%d %H:%M') UTC" || exit 0
+          git pull -q --rebase && git push -q
