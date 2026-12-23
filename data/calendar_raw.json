@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-23T01:50:33+09:00",
+ "generated_at": "2026-12-24T00:15:42+09:00",
  "window": {
-  "from": "2026-12-23",
-  "to": "2027-01-04"
+  "from": "2026-12-24",
+  "to": "2027-01-05"
  },
  "sources": {
   "FRED": {
    "ok": true,
-   "count": 5
+   "count": 2
   },
   "Finnhub": {
    "ok": true,
@@ -19,10 +19,10 @@
   },
   "네이버뉴스": {
    "ok": true,
-   "count": 256,
+   "count": 275,
    "per_query": {
     "nv-nextweek": 3,
-    "nv-thisweek": 13,
+    "nv-thisweek": 12,
     "nv-weekly": 3,
     "nv-ir": 30,
     "nv-bok": 2,
@@ -30,12 +30,12 @@
     "nv-export": 30,
     "nv-policy": 30,
     "nv-ipo": 29,
-    "nv-us": 27,
-    "nv-fomc": 24,
+    "nv-us": 29,
+    "nv-fomc": 28,
     "nv-event": 30,
-    "nv-devconf": 24,
-    "nv-keynote": 5,
-    "nv-unpacked": 6
+    "nv-devconf": 30,
+    "nv-keynote": 14,
+    "nv-unpacked": 5
    }
   },
   "FOMC": {
@@ -78,39 +78,6 @@
   }
  ],
  "events": [
-  {
-   "src": "FRED",
-   "kind": "event",
-   "date": "2026-12-23",
-   "time": "22:30",
-   "region": "US",
-   "title": "미국 GDP",
-   "importance": 4,
-   "detail": "Debt to Gross Domestic Product Ratios (미 동부 2026-12-23 08:30 관행 시각)",
-   "url": "https://fred.stlouisfed.org/release?rid=263"
-  },
-  {
-   "src": "FRED",
-   "kind": "event",
-   "date": "2026-12-23",
-   "time": "22:30",
-   "region": "US",
-   "title": "미국 주택착공",
-   "importance": 3,
-   "detail": "New Residential Construction (미 동부 2026-12-23 08:30 관행 시각)",
-   "url": "https://fred.stlouisfed.org/release?rid=27"
-  },
-  {
-   "src": "FRED",
-   "kind": "event",
-   "date": "2026-12-23",
-   "time": "22:30",
-   "region": "US",
-   "title": "미국 개인소득·지출(PCE 물가)",
-   "importance": 5,
-   "detail": "Personal Income and Outlays (미 동부 2026-12-23 08:30 관행 시각)",
-   "url": "https://fred.stlouisfed.org/release?rid=54"
-  },
   {
    "src": "FRED",
    "kind": "event",
@@ -304,17 +271,6 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-thisweek",
-   "date": null,
-   "published": "2026-12-16 09:38",
-   "region": "KR",
-   "title": "코스피, 5000선 또 붕괴..상반기 '5천피' 전망했던 전문가의 '말'",
-   "detail": "가능성 - \"이번주 지나고 나면 증시 흐름 달라질 수도 있어\" - 중, 무역휴전 강력히 원할 것..트럼프... 지수는 하락하지만 이번 주 예정됐고 또 앞으로 우리가 지켜봐야 되는 일정들이 있기 때문에 아마 그 일정을...",
-   "url": "https://www.ytn.co.kr/_ln/0102_202612160938213090"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
    "query_id": "nv-weekly",
    "date": null,
    "published": "2026-12-22 10:26",
@@ -344,6 +300,226 @@
    "title": "[월가 영수증] 페이첵스 EPS 1.29달러…KB홈과 고용·주택 온도계",
    "detail": "StockTitan과 TheStreet Pro의 실적 캘린더에 따르면 22일 페이첵스 주가와 KB홈 주가가 실적 발표로 고용... 단축 주간 일정이 빽빽하다.고용 시장의 온도계로 꼽히는 페이첵스(PAYX)는 22일 개장 전 실적을...",
    "url": "http://coinreaders.com/280001"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 19:14",
+   "region": "KR",
+   "title": "부산 벤처펀드 2030년 2조 조성…‘해양펀드’ 2000억 시동",
+   "detail": "또 지역 유망기업 4곳(뇌건강 설루션 기업 ‘리솔’, 부동산 운영 총회 플랫폼 기업 ‘레디포스트’, 지식재산권(IP) 기반 커머스 기업 ‘에프엑스아이피’, 주거케어 설루션 기업 ‘아이엔’)의 기업설명회(IR)도...",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261224.22009008049"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 18:43",
+   "region": "KR",
+   "title": "1.6조 부산 벤처펀드, 기업 성장 이끈다",
+   "detail": "이날 기업설명회(IR)에 참여한다. 부산시는 2030년까지 벤처펀드 누적 결성 규모를 2조원으로 확대할 방침이다. 이동엽 부산시 금융창업정책관은 “지역에서 발굴·성장한 기업이 부산에서 투자받고 더 큰 기업으로...",
+   "url": "https://www.hankyung.com/article/2026122386951"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 16:28",
+   "region": "KR",
+   "title": "제주도, 중소 화장품 기업 성장지원 프로그램 운영",
+   "detail": "제주도는 23일 오후 2시 제주벤처마루에서 참여 기업을 대상으로 설명회와 전문가 특강을 개최한다. 설명회에서는 향후 일정과 참여 방법을 안내한다. 이어 화장품 브랜드 구축과 수출 실무 전문가들이 해외 소비자의...",
+   "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604335"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 15:32",
+   "region": "KR",
+   "title": "한수원, 체코 두코바니 신규원전 보조기기 최초 입찰 사전공고 시작",
+   "detail": "올해 1월 국내 공급자 간담회를 개최한 데 이어 9월에는 체코 현지 입찰설명회를 열어 잠재 공급자를... 국내 공급자 간담회와 해외 입찰설명회 등을 통해 기업의 참여 기반을 넓히고, 입찰 정보와 기술·품질 요구사항에...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206475"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 14:40",
+   "region": "KR",
+   "title": "포스코인터내셔널 주가 11% 급등…안다만 가스전 인수 지급보증 2607억원",
+   "detail": "회사는 오는 28일 오전 10시 일반투자자와 기관투자자, 언론기관 등을 대상으로 기업설명회를 개최한다. 인도네시아 안다만 가스전 지분 인수 관련 사업전략과 향후 추진계획을 설명할 예정이다.",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307786"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 14:16",
+   "region": "KR",
+   "title": "[Invest] IMM홀딩스, 내년 1월 전주사무소 개소…기관투자자 소통 강화",
+   "detail": "산업 리서치 자료 공유와 주요 투자 사례 및 기업가치 제고 전략 설명회, 국내외 산업 전문가와의 간담회 등도 추진한다.자체 연구개발(R&D) 조직과 외부 산업 전문가 네트워크를 활용한 정기 산업 세미나도 개최한다....",
+   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380136.html"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 14:12",
+   "region": "KR",
+   "title": "IMM홀딩스, 내년 1월 전주사무소 개소…연기금·공제회 접점 확대",
+   "detail": "IMM은 그동안 서울과 전주를 오가며 진행했던 미팅을 현지에서 수시로 개최하고 펀드 운용 현황과... 기관투자자의 관심 분야에 맞춘 산업 리서치 자료 제공과 주요 투자 사례 및 기업가치 제고 전략 설명회 등도...",
+   "url": "https://www.etoday.co.kr/news/view/2664598"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 13:52",
+   "region": "KR",
+   "title": "[건설업계 11월 동향] 롯데건설, 선제적 유동성 확보·사회공헌 활동 진...",
+   "detail": "적극적인 기업설명회(IR)를 통해 시중은행 등 주요 금융기관과 신뢰를 쌓고, 안정적 재무구조를 구축하기... 성과공유회'를 개최했다. 해당 행사는 롯데건설 기술연구원 및 유관 부서와 함께 기술검증(PoC, Proof of Concept)을...",
+   "url": "https://www.wsobi.com/news/articleView.html?idxno=400797"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 13:26",
+   "region": "KR",
+   "title": "방경만號 KT&G 성장 방정식, 연임으로 이어질까",
+   "detail": "KT&G가 3분기 실적 공개 '기업설명회'와 향후 주주환원 계획 및 사업전략을 설명하는 'Capital Markets Day'를 지난 11월 5일 개최한 가운데 방경만 사장이 주주환원 계획을 발표하고 있는 모습.  <사진제공=KT&G> ◆자사주 소각...",
+   "url": "http://www.00news.co.kr/news/articleView.html?idxno=109054"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 11:20",
+   "region": "KR",
+   "title": "CJ대한통운, 주주환원 뒷전?…오히려 배당 힘줬다",
+   "detail": "◇ 투자하고 남은 돈으로 배당하던 구조 바꾼다 23일 투자은행(IB) 업계에 따르면 CJ대한통운은 전날 애널리스트와 기관투자자 대상 기업설명회(IR)를 개최했다. 2027~2029년의 사업 전략과 재무 목표, 주주환원 방안...",
+   "url": "https://www.the-stock.kr/news/articleView.html?idxno=34156"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 10:56",
+   "region": "KR",
+   "title": "삼성전자, 메모리 고객을 파운드리 고객으로…반도체 '턴키 솔루션' 강...",
+   "detail": "전략회의를 개최한다. 주요 사업부장과 해외법인장, 지역총괄 등 국내외 경영진이 참석해 올해... 삼성전자는 지난 9월 기업설명회에서 파운드리 매출 중 고성능컴퓨팅(HPC) 비중이 올해 28%에서 오는 2029년 66%까지...",
+   "url": "http://www.seouleconews.com/news/articleView.html?idxno=95835"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 09:45",
+   "region": "KR",
+   "title": "부산시, 벤처펀드 1조 5,771억 원 조성…2030년 2조 원 시대 연다",
+   "detail": "창업기업의 성장 기반을 강화하고 새로운 벤처투자 거점으로 도약한다는 계획이다. 부산시(시장 전재수)는 23일 오후 2시 30분 부산국제금융센터 2단계 F22에서 '2026년 부산시 펀드 성과공유회 및 모펀드 설명회'를 개최...",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507740"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 09:30",
+   "region": "KR",
+   "title": "부산시 펀드 성과 공유·설명회…2030년까지 2조원 규모로",
+   "detail": "모펀드 설명회'를 개최한다고 밝혔다. 이번 행사는 시 출자 펀드의 조성·운용 성과와 투자·회수 사례를... 업체는 기업설명회(IR)를 열고 신규 투자 유치에 나선다. 행사 마지막 순서로 BNK벤처투자가 올해 시와...",
+   "url": "https://www.nocutnews.co.kr/news/6625893?utm_source=naver&utm_medium=article&utm_campaign=20261223093000"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 09:26",
+   "region": "KR",
+   "title": "부산 벤처펀드 1조5771억원 조성...2030년까지 2조원 확대",
+   "detail": "유망기업의 성장 기반을 강화할 계획이다. 부산시는 23일 오후 부산국제금융센터 2단계에 있는 F22에서 2026년 부산시 펀드 성과공유회 및 모펀드 설명회를 개최한다고 밝혔다. 이 행사에는 한국벤처투자, 한국성장금융...",
+   "url": "https://www.fnnews.com/news/202612230914585039"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 09:15",
+   "region": "KR",
+   "title": "부산시, 벤처펀드 2조 원 시대 연다…출자금 11배 투자한 ‘알짜 운용사...",
+   "detail": "투자 유치를 노리는 지역 유망기업 4곳의 기업설명회(IR)도 이어진다. 뇌 건강 솔루션 기업 ‘리솔’, 부동산 운영 총회 플랫폼 ‘레디포스트’, 지식재산권(IP) 커머스 ‘에프엑스아이피’, 주거 케어 솔루션...",
+   "url": "https://www.sedaily.com/article/20130046?ref=naver"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 08:48",
+   "region": "KR",
+   "title": "부산시, 벤처투자 2조원 시대 도전…지역 스타트업 육성",
+   "detail": "벤처기업 육성을 위해 벤처펀드 규모를 2030년까지 2조원으로 확대한다. 부산시는 23일 부산국제금융센터 2단계 F22에서 '2026년 부산시 펀드 성과공유회 및 모펀드 설명회'를 개최한다고 밝혔다. 행사에는...",
+   "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82933"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 08:42",
+   "region": "KR",
+   "title": "부산시, 올해 펀드 성과공유회·모펀드 설명회…\"정책 소개\"",
+   "detail": "모먼트 설명회'를 개최한다. 이날 시는 그간의 펀드 조성 실적과 주요 운용 성과, 지역 벤처 투자 확대를... 아울러 지역 유망기업 4곳의 기업설명회를 비롯해 BNK벤처투자가 올해 시와 BNK금융그룹이 공동 출자해 조성한...",
+   "url": "https://www.newsis.com/view/NISX20261223_0003920392"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 08:14",
+   "region": "KR",
+   "title": "스타트업 키우는 부산시…벤처펀드 1.5조 넘어 2조로",
+   "detail": "모펀드 설명회를 개최한다. 이 행사에는 한국벤처투자, 한국성장금융 등 정책금융기관과 금융투자협회... 지역 유망기업 4개사의 기업설명회(IR)도 진행한다. 설명회에는 뇌 건강 솔루션 기업 '리솔', 부동산 운영 총회...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517006"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 08:06",
+   "region": "KR",
+   "title": "부산시, 1조5천억원 벤처펀드 조성…2030년까지 2조원 목표",
+   "detail": "모펀드 설명회를 개최한다. 이 행사에는 한국벤처투자, 한국성장금융 등 정책금융기관과 금융투자협회... 지역 유망기업 4개사의 기업설명회(IR)도 진행한다. 설명회에는 뇌 건강 솔루션 기업 '리솔', 부동산 운영 총회...",
+   "url": "https://www.yna.co.kr/view/AKR20261223021300051?input=1195m"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-23 07:32",
+   "region": "KR",
+   "title": "양양부터 청주·부산까지…항공업계 지방공항 공략 '속도'",
+   "detail": "공동 개최했다. 이날 토론회에서는 외국인 관광객의 수도권 집중 현상을 완화하고 지방공항을 지역관광의... 트리니티항공이 공개한 올해 3분기 기업설명회(IR) 자료에 따르면 올해 1~9월 대구공항 국제선 여객 중...",
+   "url": "https://www.news2day.co.kr/article/20261221500208"
   },
   {
    "src": "네이버뉴스",
@@ -458,226 +634,6 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-22 11:42",
-   "region": "KR",
-   "title": "서울IR-유진투자증권 맞손, 비상장 유망기업 투자설명회 성공",
-   "detail": "서울IR네트워크(이하 서울IR)와 유진투자증권은 지난 17일 서울 여의도 유진투자증권 본사 16층 HRD센터에서 '비상장 투자동향 및 유망기업 설명회'를 공동 개최했다고 22일 밝혔다. 양사는 이번 성공에 안주하지 않고...",
-   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308147"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-22 11:42",
-   "region": "KR",
-   "title": "코레일, 부산역 주차빌딩 개발 민간사업자 찾는다… 최대 50년 임대",
-   "detail": "사업 참여를 희망하는 기업을 위한 설명회도 개최한다. 서울에서는 오는 28일, 부산에서는 29일 각각 사업설명회를 열 예정이다. 공모 조건과 사업 세부 내용은 코레일 홈페이지의 '주요사업-자산개발...",
-   "url": "https://www.koreaittimes.com/news/articleView.html?idxno=160420"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-22 11:22",
-   "region": "KR",
-   "title": "'매출 1조' 도전하는 한컴…AI 성장 결실 주주와 나눈다",
-   "detail": "연 1회 전략간담회를 개최하고 최고경영자(CEO) 주주서한을 발행하기로 했다. 기업가치 제고계획의 주요 이행 성과도 정기공시와 기업설명회(IR) 자료에 반영할 계획이다. ◆ 2030년 매출...",
-   "url": "http://www.popcornnews.net/news/articleView.html?idxno=145111"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-22 11:16",
-   "region": "KR",
-   "title": "서울IR·유진투자증권, 비상장기업 투자설명회 정례화",
-   "detail": "및 상장사 IR·PR 컨설팅 경험을 바탕으로 비상장기업의 투자 유치와 상장 준비를 지원하고 있다. 양사는 향후 매월 넷째 주 목요일 비상장기업 설명회를 개최해 유망기업 발굴과 투자자 네트워크 확대에 나설 방침이다.",
-   "url": "http://www.finomy.com/news/articleView.html?idxno=270674"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-22 11:13",
-   "region": "KR",
-   "title": "서울IR·유진투자증권, 비상장 유망기업 투자설명회 개최",
-   "detail": "서울IR과 유진투자증권은 향후 매월 넷째 주 목요일 비상장기업 설명회를 개최할 예정이다. 양사는 정기적인 설명회를 통해 유망 비상장기업을 발굴하고 투자자와의 교류 기회를 지속적으로 확대해 나갈...",
-   "url": "https://biz.heraldcorp.com/article/10977034?ref=naver"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-22 10:51",
-   "region": "KR",
-   "title": "서울IR, 유진투자증권과 비상장 유망기업 투자설명회",
-   "detail": "(사진=서울IR) 서울IR네트워크(이하 서울IR)와 유진투자증권은 지난 17일 서울 여의도 유진투자증권 본사 16층 HRD센터에서 ‘비상장 투자동향 및 유망기업 설명회’를 공동 개최했다고 22일 밝혔다. 양사는 일회성...",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=03404646645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-22 10:15",
-   "region": "KR",
-   "title": "에듀윌, 대한민국 강소기업 대상 수상...AI·평생교육 성과 인정",
-   "detail": "지난달에는 한국강소기업협회와 공동으로 기업 경영진 대상 설명회 'AX 트렌드 2027'을 개최해 중소·중견기업의 AI 도입 방향과 실제 적용 사례를 공유했다. 양형남 에듀윌 대표는 \"합격은 끝이 아니라 한 사람의 인생이...",
-   "url": "https://www.ppss.kr/news/articleView.html?idxno=327999"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-22 09:52",
-   "region": "KR",
-   "title": "기업 30곳 끌어온 이재준…수원 미래도시 판 키웠다",
-   "detail": "관련 국제 산업전을 개최하고 전문인력 양성을 지원하는 한편, 국내외 맞춤형 투자설명회를 통해 해외 기업 유치와 글로벌 네트워크 확대를 추진했다. 해외 교육기관의 투자의향서를 확보하는 등 기업과 인력이 정착할...",
-   "url": "https://www.viva100.com/article/20261222500241"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-22 09:48",
-   "region": "KR",
-   "title": "유진투자증권·서울IR, 비상장기업 투자설명회 정례화…매월 유망기업 ...",
-   "detail": "유진투자증권과 서울IR네트워크(서울IR)이 유망 비상장기업을 발굴하고 투자 유치를 지원하기 위해 매월 기업설명회(IR)를 개최한다. 양사는 지난 17일 서울 여의도 유진투자증권 본사에서 첫 '비상장 투자동향 및...",
-   "url": "https://www.etnews.com/20261222000074"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-22 09:38",
-   "region": "KR",
-   "title": "평택시 평택산업진흥원과 'PYEONGTAEK NEXT 2027' 개최",
-   "detail": "평택시,평택산업진흥원 평택시와 평택산업진흥원이 개최한 'PYEONGTAEK NEXT 2027' 행사모습. 평택시 제공... 행사는 스타트업 기업설명회(IR)와 투자사 밋업, 창업기업 제품·서비스 전시, 창업 토크콘서트, 평택...",
-   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087930"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-22 09:29",
-   "region": "KR",
-   "title": "수원시, 돔구장 건립 추진·기업 30개 유치…미래 성장 기반 마련",
-   "detail": "시는 반도체와 바이오융합산업 육성을 위해 국제산업전을 개최하고 전문인력 양성을 지원했으며, 국내외 투자설명회를 통해 해외 기업 유치에도 나섰다. 8000억여 원 규모로 운용 중인 수원기업 새빛펀드는 지역 기업...",
-   "url": "https://news.tf.co.kr/read/national/2404031.htm"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-22 08:46",
-   "region": "KR",
-   "title": "대구시, ‘청년기업 투자유치’ 지원...780억원 청년창업펀드 만든다",
-   "detail": "21일 개최했다고 밝혔다. 설명회는 지역 유망 청년 창업기업을 발굴하고, 투자사와의 만남을 통해 기업의 성장 가능성을 알리는 한편, 실제 투자로 이어질 수 있는 기회의 장으로 마련됐다. 행사에는 아이엠투자파트너스...",
-   "url": "https://www.etoday.co.kr/news/view/2663753"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-22 08:44",
-   "region": "KR",
-   "title": "서울IR·유진투자증권, 비상장 유망기업 투자설명회 개최…블루캡캔 등...",
-   "detail": "서울IR과 유진투자증권은 향후 매월 넷째 주 목요일 비상장기업 설명회를 개최할 예정이다. 양사는 정기적인 설명회를 통해 유망 비상장기업을 발굴하고 투자자와의 교류 기회를 지속적으로 확대해 나갈 계획이다.",
-   "url": "https://www.sentv.co.kr/article/view/sentv202612220017"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-22 01:28",
-   "region": "KR",
-   "title": "국토교통과학기술진흥원, '2026 국토교통 이노베이션데이' 개최",
-   "detail": "이노베이션데이'를 개최한다. 컨슈머타임스=안성렬 기자 | 국토교통과학기술진흥원(국토교통진흥원)이... 8층 미팅룸에서는 '국토교통 우수 중소벤처기업 투자유치 설명회'가 열려 기업과 투자사 간 1:1 매칭 상담이...",
-   "url": "https://www.cstimes.com/news/articleView.html?idxno=732837"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-21 23:46",
-   "region": "KR",
-   "title": "단국대학교 창업지원단, ‘NEXT WAVE 2026’ 성과공유회·창업기업 통합...",
-   "detail": "단국대학교 창업지원단(단장 남정민)은 지난 11월 30일 더블트리 바이 힐튼 판교에서 ‘NEXT WAVE 2026’을 개최... 이어 진행된 기업설명회(IR)에는 창업보육센터 보육기업 4개사, 스포츠산업 창업지원사업 참여기업 2개사...",
-   "url": "https://magazine.hankyung.com/job-joy/article/202612213999d"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-21 22:39",
-   "region": "KR",
-   "title": "내년 벤처펀드 출자 방향은…초기투자액셀러레이터협회, 출자기관 9곳과...",
-   "detail": "Connect’를 개최했다. 창업 콘퍼런스 ‘BOLD SEOUL 2026’의 공식 프로그램으로 열린 이번 행사에는... 창업기업의 투자설명회(IR), 해외 진출을 준비하는 스타트업의 글로벌 데모데이를 진행했다. 투자설명회 이후에는...",
-   "url": "https://www.venturesquare.net/1139037/"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-21 18:26",
-   "region": "KR",
-   "title": "[핀테크 NOW] 네이버페이·카카오페이·웹케시",
-   "detail": "특히 그동안 경과원이 기업설명회(IR)나 데모데이 등 일회성 오프라인 행사를 중심으로 진행해 온 투자자 매칭을 'Npay 스타트업'을 통해 온라인 상시 체계로 전환한다. 행사 개최 전 플랫폼을 통한 기업·투자자 간 사전...",
-   "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196699"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-21 17:30",
-   "region": "KR",
-   "title": "[인뱅·핀테크 풍향계] 토스뱅크, 장외파생상품 인가…기업금융 확장 발...",
-   "detail": "수료식을 개최했다고 21일 밝혔다. 모두의 멘토링은 카카오뱅크가 사단법인 점프와 함께 지난 3월부터... 전용관에서는 각 기업의 사업 현황과 기술 경쟁력, 성장 전략 등이 담긴 기업설명회(IR) 자료를 상시 제공해...",
-   "url": "https://www.ekn.kr/web/view.php?key=20261221027366198"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-21 17:24",
-   "region": "KR",
-   "title": "Npay, 경기도 혁신기업 투자 유치 지원…온라인 전용관 개설",
-   "detail": "기존에는 경과원이 주관하는 기업설명회와 데모데이 등을 중심으로 기업과 투자자 간 만남이 이뤄졌다. 앞으로는 행사 개최 전부터 'Npay 스타트업'을 통해 참여기업과 투자자를 연결하고 행사 종료 이후에도 교류를...",
-   "url": "http://www.bizwnews.com/news/articleView.html?idxno=155927"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-21 17:13",
-   "region": "KR",
-   "title": "경기 혁신기업에 '자본 가교' 놓는다…경과원·네이버페이, 3년간 협력",
-   "detail": "전용관 운영과 함께 투자 유망기업 발굴·추천, 공동 투자설명회와 제품·사업모델을 투자자에게 소개하는 데모데이 개최, 기업과 투자자 간 만남을 지원하는 프로그램도 추진한다. 기업정보를 연계하고 후속 투자...",
-   "url": "https://www.etnews.com/20261221000374"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
    "query_id": "nv-bok",
    "date": null,
    "published": "2026-12-20 12:02",
@@ -696,6 +652,39 @@
    "title": "한은 내년 기준금리 가늠자 공개…'긴축'으로 시작할까?",
    "detail": "통화정책방향 결정회의를 앞두고 한은의 정책 기조를 가늠할 수 있다. 가장 큰 관전 포인트는 기준금리... 지난달 26일 금통위에서 함께 공개된 6개월 후 조건부 금리전망(점도표)은 중앙값이 3.50%로 올라섰다. 21개 점...",
    "url": "https://news.bizwatch.co.kr/article/finance/2026/12/18/0019"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-export",
+   "date": null,
+   "published": "2026-12-23 11:02",
+   "region": "KR",
+   "title": "[개장 시황] 美 반도체 급락 악재 딛고 코스피 5,200선 탈환…외인·기관...",
+   "detail": "실제로 관세청 통관 기준 잠정치에 따르면 이달 1일부터 20일까지 한국의 총수출액은 789억 달러로 전년 동기 대비 83.5% 급증하며 역대 최대치를 경신했다. 코스닥은 1.38포인트(0.19%) 오른 745.65에 출발해 보합권에서...",
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284485"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-export",
+   "date": null,
+   "published": "2026-12-23 08:52",
+   "region": "KR",
+   "title": "[2026 더파워 결산⑨] 월 수출 절반 넘어선 반도체…철강·석유화학은 사...",
+   "detail": "◆ 수출 1조달러 돌파…반도체 비중 1년 만에 두 배 수준 21일 관세청에 따르면 이달 1~20일 수출액은... 산업부가 지난 1일 발표한 11월 수출입 동향 잠정치에 따르면 전기기기 수출은 19억6000만달러로 전년 동월 대비 53.0...",
+   "url": "https://www.thepowernews.co.kr/view.php?ud=202612211616059782de3f0aa1be_7"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-export",
+   "date": null,
+   "published": "2026-12-23 05:02",
+   "region": "KR",
+   "title": "[2026년 금융결산①] 삼전닉스 반도체 호황이 성장률·경상수지 밀어올...",
+   "detail": "관세청에 따르면 올해 1월 1일부터 12월 20일까지 통관 기준 무역수지 흑자는 3720억 1200만 달러로, 지난해... 한국은행의 3분기 국민소득 잠정치에 따르면 실질 GDP는 전분기보다 1.1% 늘었다. 수출과 설비투자가 각각 2....",
+   "url": "https://www.g-enews.com/view.php?ud=20261222141835979bb91c46fcd_1"
   },
   {
    "src": "네이버뉴스",
@@ -997,365 +986,376 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-export",
+   "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-21 13:52",
+   "published": "2026-12-23 22:46",
    "region": "KR",
-   "title": "12월 중순 수출 역대 최대…789억 달러 중 절반이 반도체",
-   "detail": "21일 관세청에 따르면, 이달 1∼20일 수출액(통관 기준 잠정치)은 789억 달러로 조사됐다. 작년 같은 기간보다 83.5% 늘었는데, 이는 월별 1∼20일 기준 역대 최대 규모(종전 최대치 : 지난달 기록 774억 달러)를...",
-   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190150.html"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-21 12:34",
-   "region": "KR",
-   "title": "12월 1~20일 수출 789억달러 역대 최대… 절반이 반도체",
-   "detail": "21일 관세청이 발표한 '1~20일 수출입 현황'에 따르면 이달 1일부터 20일까지 수출액(통관 기준 잠정치)은 789억달러를 기록했다. 지난해 같은 기간보다 358억9천만달러(83.5%) 증가한 수치다. 이는 월별 1~20일 기준...",
-   "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285935"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-export",
-   "date": null,
-   "published": "2026-12-21 11:48",
-   "region": "KR",
-   "title": "2026년 수출입 성적표…반도체 독주, 車·가전 역성장",
-   "detail": "◆수출 증가액85%반도체·컴퓨터…AI인프라가 견인 올해 수출 구조는 반도체에서 가장 뚜렷하게 나타났다.관세청의1~11월 확정치와 이달 잠정치를 합산한 결과,누적 반도체 수출액은5008억4100만달러(670조2000억원)로...",
-   "url": "https://dealsite.co.kr/articles/175032"
+   "title": "정부, 내년 민생에 약 50조원 투입…일자리·금융·주거 지원 확대",
+   "detail": "정부는 22일 국무회의에서 이 같은 내용을 담은 ‘2027년 경제정책방향’을 확정해 발표했다. 반도체를... 일반 국민에 대한 지원금 지급 여부와 액수는 내년 상반기에 확정할 예정이다. 239만 명이라는 지원 목표는...",
+   "url": "https://www.dailyt.co.kr/article/view/dlt202612230022"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-23 00:16",
+   "published": "2026-12-23 21:48",
    "region": "KR",
-   "title": "'반도체의 숲' 군공항 부지, 백만평 숲 자리 남을까",
-   "detail": "광주 군공항 일대 반도체 국가산업단지 조성 예정 면적이 당초 250만 평에서 438만 평으로 확대되면서... 하지만 지난 6월 호남권 반도체 클러스터 조성계획 발표에 이어 지난 15일 국무회의에서 군공항 일원 438만 평 규모의...",
-   "url": "http://www.gjdream.com/news/articleView.html?idxno=675359"
+   "title": "[아주경제 오늘의 뉴스 종합] 한은 세종행 추진, 산은 부산행 철회…174...",
+   "detail": "계획’을 발표했다. 이번 계획은 2005년 1차 지방이전 계획 발표 이후 21년 만에 마련된 대규모 공공기관... 피치, 한국 신용등급 'AA-' 유지…반도체 호황에 내년 3.7% 성장 전망 ​​​​​​​국제신용평가사 피치...",
+   "url": "https://www.ajunews.com/view/20261223213904984"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 23:19",
+   "published": "2026-12-23 21:34",
    "region": "KR",
-   "title": "12월 4주 주요 제조업 전망",
-   "detail": "□ 11월 자동차 수출액 62억 3,000만 달러 - 산업통상부가 17일 발표한 '2026년 11월 자동차 산업 동향'에... 경영할 예정. 이번 매각 목적은 재무 건전성 개선 □ 여수시, 한국바스프 본사 찾아 반도체 소재산업 육성...",
-   "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=42035"
+   "title": "KIST 등 공공기관 19곳 대전 온다… 허태정 시장 \"혁신도시 조성 본격화...",
+   "detail": "한국발명진흥회, 반도체지식재산보호원 △벤처창업·국방 분야의 한국벤처투자, 국방신속획득기술연구원... 이 밖에 주택 특별공급 등 구체적인 정주여건 지원책에 대해서는 \"정부 발표문에 후속 지원 대책이...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438635"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 21:46",
+   "published": "2026-12-23 19:26",
    "region": "KR",
-   "title": "[아주경제 오늘의 뉴스 종합] 반도체가 이끄는 고성장…내년 경상흑자 ...",
-   "detail": "따른 반도체 수출 물량 증가가 성장세를 뒷받침할 것으로 예상했다. 수출과 투자 호조가 임금과 배당 등을 통해 내수로 점차 확산될 것이라는 전망이다. 다만 한은이 지난달 경제전망을 발표한 이후 나타난 카드 매출...",
-   "url": "https://www.ajunews.com/view/20261222212335786"
+   "title": "閔시장 “통합의 힘 예상보다 커…시민 삶 개선 연결”",
+   "detail": "규모의 반도체 투자도 기대하기 어려웠을 것”이라고 평가했다. 이어 “40년간 나뉘어 있던 경계를 허물고... 정부의 제2차 공공기관 지방이전 계획 발표에 대비한 후속대책 마련도 주문했다. 민 시장은 “공공기관이...",
+   "url": "http://www.kjdaily.com/article.php?aid=1798021213696300002"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 20:58",
+   "published": "2026-12-23 18:38",
    "region": "KR",
-   "title": "경북도, 2027년 AI 행정혁신·미래산업 육성 본격화…민생·세계화에 역...",
-   "detail": "비메모리 반도체와 양자산업 등을 전략적으로 육성한다. 산학협력을 통해 관련 분야 인재 4만2천 명을 양성하고 기회발전특구 등을 활용한 기업 유치도 확대할 예정이다.지역 간 발전 격차를 줄이기 위한 북부권 투자도...",
-   "url": "https://www.ksmnews.co.kr/news/view.php?idx=634546"
+   "title": "공공기관 지방이전에 경기지역 반발…과천 재검토 촉구·마사회 혼란",
+   "detail": "정부가 이날 발표한 이전 대상 174개 기관 가운데 도내 기관은 27곳이다. 도 관계자는 \"반도체 산업의 핵심... 마사회는 올해 초 정부의 과천경마장 부지 주택공급 대책 발표 이후 본사와 경마장의 동반 이전을 목표로...",
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746129"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 20:48",
+   "published": "2026-12-23 18:28",
    "region": "KR",
-   "title": "보편형 임대, 중위소득 200%로 완화…공공일자리 20만개 확대",
-   "detail": "2030년까지 119만호 공급 예정 청년 전월세 대출 39세로 확대 전문가들, 방향 공감하면서도 “양극화 구조적 해법으론 부족” 정부가 22일 발표한 내년 ‘3대 민생프로젝트’는 공공 일자리를 늘리고, 무주택 청년의...",
-   "url": "https://www.khan.co.kr/article/202612222048015"
+   "title": "[더나은미래 경제브리핑] “한국은행 세종·농협 전북 간다” 공공기관...",
+   "detail": "발표에 따르면 기존 혁신도시인 부산, 대구, 울산, 전남광주(나주), 강원(원주), 충북(진천·음성), 전북(전주·완주), 경북(김천), 경남(진주), 제주(서귀포)와 지구 지정 예정인 대전, 충남(홍성·예산 내포신도시)...",
+   "url": "https://futurechosun.com/?p=170583"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 18:26",
+   "published": "2026-12-23 18:18",
    "region": "KR",
-   "title": "[사설] 민생 회복에 50조, 시혜 넘어 자립으로 이어져야",
-   "detail": "반도체 호황의 온기가 특정 기업과 부문에 머무는 'K자 양극화'의 각도가 더욱 벌어진 것이다. 이런 문제를... 주거 대책 성공의 관건은 공급이 얼마나 뒷받침되느냐다. 정부는 내년 공적주택 21만8000가구를 공급할 예정이...",
-   "url": "https://www.fnnews.com/news/202612221825358116"
+   "title": "전남광주 16개 공공기관 유치…환영 속 '통합 우대' 논란",
+   "detail": "특히 지역이 유치를 희망했던 반도체·인공지능(AI) 등 첨단산업 관련 기관이 한 곳도 포함되지 않으면서 추가 유치와 산업 연계 대책을 요구하는 목소리가 커지고 있다. 23일 정부가 발표한 제2차 공공기관 지방이전 계획에...",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=762088"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 18:14",
+   "published": "2026-12-23 17:53",
    "region": "KR",
-   "title": "내년 239만 명 일자리·훈련 기회 열려…공공일자리는 단기직",
-   "detail": "확정·발표했다. 일자리 분야에 투입되는 재정은 11조 5천억 원이다. 최근 반도체 수출 호조 등으로... 대상과 금액을 확대하는 방향으로 제도를 설계하고 있다. 구체적인 지원 금액 등은 내년 상반기 중 발표할 예정이다.",
-   "url": "https://news.cpbc.co.kr/article/1177926?division=NAVER"
+   "title": "[이슈]공공기관 19곳 품는 대전…'과학수도' 넘어 대한민국 혁신성장 중...",
+   "detail": "특히 인공지능(AI), 우주항공, 국방, 바이오, 반도체 등 대전의 미래 전략산업과 이전 기관의 연구·지원... 지난 14일 발표한 7개 분야 28개 과제의 종합지원대책에 따라 임시청사 후보지 14곳을 활용해 2027년부터 조기...",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=358465"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 18:13",
+   "published": "2026-12-23 17:42",
    "region": "KR",
-   "title": "한시적 공공일자리만 150만개… 지속가능한 양질의 정책 빠져 [2027 경제...",
-   "detail": "정부가 22일 발표한 ‘2027년 경제정책방향’은 경제정책의 중심이 기존의 ‘성장’에서 ‘민생’으로 이동한 것이 골자다. 반도체 호황으로 새해 3.9%의 경제성장이 예상되지만, 그 온기가 민생 전반으로 확산하지...",
-   "url": "https://www.segye.com/newsView/20261222516411?OutUrl=naver"
+   "title": "아산시 교육행정의 민낯...수천 명 참여 주장, 시민의 삶은 달라졌나",
+   "detail": "뒤로 예정돼 있고, 평생학습과 도서관 사업 역시 운영 횟수와 참여 인원 중심의 성과 발표에서 벗어나지... 아산다가치교육센터를 중심으로 늘봄부터 진로·취업까지 연계하고 반도체 과학교실, 자율주행 과학캠프 등...",
+   "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725829"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 18:05",
+   "published": "2026-12-23 17:40",
    "region": "KR",
-   "title": "노인일자리 130만개로 늘린다…청년구직수당은 월 65만원 지급",
-   "detail": "대책이 공공일자리 확대에 치중됐다는 지적이 나온다. ◇노인 일자리 ‘역대 최대’ 재정경제부는 22일 발표한 ‘2027년 경제정책방향’에서 일자리 창출을 골자로 하는 ‘3대 민생 프로젝트’를 발표했다. 반도체 수출...",
-   "url": "https://www.hankyung.com/article/2026122261801"
+   "title": "“에너지 특화도시 기대…통합 몫 없고 첨단기관 빠져”",
+   "detail": "더불어민주당 신정훈 의원(나주·화순)은 정부의 제 2차 공공기관 지방이전 계획 발표와 관련... 특히 전남광주에는 대규모 반도체 투자가 예정돼 있으나 시가 ‘반도체·AI 등 첨단산업’ 분야로 요청한 17개 기관은 한 곳도...",
+   "url": "http://www.jndn.com/article.php?aid=1798015060445537001"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 18:02",
+   "published": "2026-12-23 17:26",
    "region": "KR",
-   "title": "[사설] “양극화 대응에 50조”, 속도 높이고 근본대책도 마련을",
-   "detail": "하지만 그 혜택은 반도체 등 일부 산업과 계층에 편중돼 있다. 올해 가계 실질소득과 소비는 오히려... 추가 대책을 차례로 발표하겠다고 했다. 이미 나온 대책은 속도감 있게 집행하되, 구조적 과제에는 더 구체적이고...",
-   "url": "https://www.hani.co.kr/arti/opinion/editorial/1293199.html"
+   "title": "전남광주 공공기관 이전 16곳…특별시·여당·시민단체 엇갈린 시각",
+   "detail": "정부가 23일 발표한 지방이전 대상 기관 174곳 가운데 전남광주통합특별시에 배정된 기관은 수협중앙회 등... 특히 무안국제공항과 반도체 산업의 연계 가능성을 고려할 때 한국공항공사가 다른 지역에 배치된 것을...",
+   "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175324"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 17:18",
+   "published": "2026-12-23 17:20",
    "region": "KR",
-   "title": "전북특별자치도의회 결산 \"성과와 도전의 2026년, 민생 중심 의정 강화...",
-   "detail": "현대 새만금 투자 결정, 국립중앙의료원 남원병원 확정, 반도체 소부장 특화단지 유치 등 주요 성과들에... 건립 예정부지 등을 방문하여 사업 추진 상황과 후속 대책을 살피며 현장 중심의 의정활동을 펼쳤다....",
-   "url": "https://www.domin.co.kr/news/articleView.html?idxno=1579230"
+   "title": "전남광주 공공기관 16곳 이전… 통합 우대 무색, 첨단산업 17곳 전부 미...",
+   "detail": "방안을 발표했다. 특별시가 정부에 이전을 요청한 46개 기관 가운데 실제 반영된 곳은 8곳에 그쳤다. 백 부시장은 반도체 투자와 5조원 규모의 통합재정지원 등 기존 정부 지원이 이번 공공기관 배치에 영향을 미쳤을...",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3460051"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 16:52",
+   "published": "2026-12-23 17:14",
    "region": "KR",
-   "title": "[2027 경제 청사진] 수출 1조달러 시대 지킨다…美 통상압력 대응·공급...",
-   "detail": "반도체를 중심으로 확대된 수출 규모를 유지하기 위해 원전·인프라 등 대형 프로젝트의 해외 수주 지원도 확대한다. 정부는 22일 발표한 '2027년 경제정책방향'에 통상 네트워크 다변화와 경제안보 강화, 전략산업...",
-   "url": "https://www.thepowernews.co.kr/view.php?ud=202612221519384344de3f0aa1be_7"
+   "title": "한국 1인당 GDP 5만달러 시대 열리나…내년 연평균 환율 1388.7원이 관건",
+   "detail": "반도체 수출 호황에 힘입어 한국의 1인당 국내총생산(GDP)이 올해 처음으로 4만달러를 넘어설 전망이다.... ‘3대 민생 프로젝트’를 추진하고, 양극화 해소 대책도 내년 초 발표할 예정이다.",
+   "url": "https://www.betanews.net/article/view/beta202612230137"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 16:14",
+   "published": "2026-12-23 17:05",
    "region": "KR",
-   "title": "서울은 그대로, 남부권은 최대 16.4원 인하…내년 4월 산업용 지역 전기...",
-   "detail": "기후에너지환경부는 22일 산업용 지역요금제 최종안을 발표하고 국무회의에 보고했다. 핵심은 지역별 차등... 호남 반도체 클러스터 운영에도 숨통이 트일 수 있다는 평가도 나온다. 다만 전기요금 인하만으로는...",
-   "url": "https://www.khan.co.kr/article/202612221614001"
+   "title": "허태정 시장 \"공공기관 이전…대전의 동서 고르게 키울 것\"",
+   "detail": "허 시장은 \"지난 50여 년간 대덕에서 나온 기술이 우리나라 반도체와 정보통신산업을 키웠는데 그만큼... 대전시는 정부 발표에 앞서 7개 분야 28개 과제의 종합지원대책을 마련하고 임시청사 후보지 14곳을 추렸다. 내년...",
+   "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2322868"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 16:02",
+   "published": "2026-12-23 17:04",
    "region": "KR",
-   "title": "정부, 공공기관 이전 발표 앞두고 ‘지방성장 청사진’…TK 실익 확보 관...",
-   "detail": "정부가 22일 2차 공공기관 지방이전 계획 발표를 앞두고 ‘2027년 경제정책방향’을 발표했다. 이재명... 인공지능(AI)·로봇과 미래모빌리티, 반도체, 이차전지 등을 미래 성장동력으로 삼고 있는 대구경북으로선 지역...",
-   "url": "https://www.kbmaeil.com/article/20261222500633"
+   "title": "공공기관 20곳 이전 확정…대구·경북, 직원 가족 정착 대책 마련",
+   "detail": "계획' 발표로 대구 8곳, 경북 12곳 등 총 20개 공공기관의 이전이 확정됨에 따라 대구시와 경북도가 후속 대책... 모빌리티·반도체 등 첨단산업 중심의 산업 구조 재편에 속도를 낼 계획이다. 혁신도시 내...",
+   "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095416"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 15:56",
+   "published": "2026-12-23 16:38",
    "region": "KR",
-   "title": "정부, 내년 경제성장률 3.9%…반도체 훈풍 내수로 잇는다",
-   "detail": "확정·발표했다. 정부가 제시한 2027년도 실질 국내총생산(GDP) 성장률 전망치는 3.9%로 지난 7월 하반기... 호남권 반도체 국가산업단지를 지정할 예정이다. 피지컬 AI 분야에서는 AI 로봇 1400여대를 구매해 초기 시장을...",
-   "url": "https://www.newstree.kr/article/view/ntr202612220015"
+   "title": "[사사건건] 거리의 대학생들…DJ라면?",
+   "detail": "참가 대학들이 함께 쓰고 이름을 올리는 공동 시국선언문을 발표하는데요. 시국선언문에는 서울대와... 정부가 대책을 세워야 된다. 지금 대한민국 돈 많잖아요. ◎김용준: 알겠습니다. ▼박지원: 반도체만 돈 벌면 뭐...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746466&ref=A"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 15:52",
+   "published": "2026-12-23 15:38",
    "region": "KR",
-   "title": "안성시 SK하이닉스 방류수 안전대책 발표…바이패스 완공 전까지 관리 ...",
-   "detail": "반도체클러스터에서 발생하는 방류수로부터 고삼저수지와 지역 농업환경을 보호하기 위해 수질관리 기준을 강화하고 농업 피해 보상과 재해예방 대책을 마련했다. 다만 핵심 시설인 바이패스가 2031년 말 완공될 예정인...",
-   "url": "https://www.kgnews.co.kr/news/article.html?no=924699"
+   "title": "전남광주 시민사회, 2차 공공기관 이전 계획에 \"행정통합 인센티브 없다...",
+   "detail": "이날 정부가 발표한 전국 174개 이전 대상 기관 가운데 전남광주에는 수협중앙회 등 16개 기관이 배치된다.... 호남 반도체 클러스터 조성을 이유로 기존 지역 발전 약속의 이행을 요구하지 말아야 한다는 일각의 주장에도...",
+   "url": "https://news.tf.co.kr/read/national/2404911.htm"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 15:34",
+   "published": "2026-12-23 15:06",
    "region": "KR",
-   "title": "김보라 안성시장 \"반도체클러스터 방류수·농업용수 혼합 막겠다\"",
-   "detail": "체결한 '용인 반도체클러스터 일반산업단지 상생협력 강화 협약'의 세부 이행계획을 발표했다. 이번 대책은... 핵심 사업인 바이패스(우회관로)는 고삼저수지와 농업환경 보호를 위해 2031년 말까지 구축할 예정이다....",
-   "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409909"
+   "title": "정부, 데이터센터 전력 수요 전망 2.3배 높였다가 과잉 지적에 하향 시...",
+   "detail": "결정할 예정이다. 정부는 지난 8월 잠정안에서 기업 투자계획의 절반가량을 우선 반영해 2040년... 전망치가 크게 오른 배경에는 정부가 지난 6월 발표한 '3대 메가프로젝트'(반도체·피지컬 AI·AI 데이터센터)와...",
+   "url": "https://www.youthdaily.co.kr/news/article.html?no=231560"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 15:22",
+   "published": "2026-12-23 14:46",
    "region": "KR",
-   "title": "안성시, 용인 반도체 방류수 안전관리 강화…5개기관 상생협약 후속 대...",
-   "detail": "체결한 '용인 반도체클러스터 일반산업단지 상생협력 강화 협약'의 주요 내용과 후속 대책을 발표했다. 주요... 완료할 예정이다. 또한 농업피해 예방과 보상체계도 구체화하기 위해 12명 이내로 구성되는...",
-   "url": "https://www.newspim.com/news/view/20261222000880"
+   "title": "韓, 내년 1인당 GDP 5만달러 시대 눈앞…반도체 호황에도 민생은 '온도차...",
+   "detail": "한국 경제가 반도체 슈퍼사이클에 힘입어 사상 처음으로 1인당 국내총생산(GDP) 4만달러 시대를 열 것으로... 내년 초에는 산업과 계층 간 성장 격차를 완화하기 위한 양극화 해소 대책도 발표할 예정이다. 권대영...",
+   "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51690"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 14:43",
+   "published": "2026-12-23 14:46",
    "region": "KR",
-   "title": "전기차 생산세액공제·철강 저탄소·방산 수출금융…정부, 주력산업 체...",
-   "detail": "국방반도체 기술개발에도 내년 신규 예산 565억원을 투입한다. 소형모듈원자로(SMR)와 핵융합 등 미래... 내년 초 발표될 업종별 후속 대책과 세제지원 기준이 기업들의 실질적인 투자 결정에 영향을 미칠 전망이다.",
-   "url": "https://www.ddaily.co.kr/page/view/2026122214424161711"
+   "title": "공공기관 20곳 품은 대구경북…산업혁신·인구유출 해법 찾는다(종합)",
+   "detail": "후속 대책 마련에 나선다. 이전 기관의 기능을 지역 주력산업과 연계해 산업 경쟁력을 높이고 양질의... 대구시가 유치 대상으로 삼은 한국산업기술진흥원과 한국데이터산업진흥원 등은 AI, 로봇, 미래 모빌리티, 반도체 등...",
+   "url": "https://www.yna.co.kr/view/AKR20261223068851053?input=1195m"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 14:36",
+   "published": "2026-12-23 14:30",
    "region": "KR",
-   "title": "[2027 경방] 전기차 보조금 4000억 더…수소환원제철 지원 두 배",
-   "detail": "반도체 중심의 성장세가 이어지는 가운데 정부가 자동차·배터리·철강·석유화학 등 다른 주력산업의... 정부는 22일 발표한 '2027년 경제정책방향'과 '3대 성장동력 육성 과제'를 통해 주력산업의 고도화와 경쟁력 강화...",
-   "url": "https://www.dailian.co.kr/news/view/1730534/?sc=Naver"
+   "title": "공공기관 이전, 여야 '지역균형 해법 VS 알맹이 없는 졸속' 팽팽",
+   "detail": "계획’을 발표했다. 수도권 잔류 기준을 기존 13개에서 6개로 축소하고, 기존... 서 의원은 “대규모 반도체 투자가 예정됐는데도 첨단산업 분야 요청 기관 17곳 중 한...",
+   "url": "http://www.breaknews.com/1263261"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 14:12",
+   "published": "2026-12-23 13:42",
    "region": "KR",
-   "title": "수원시, 첨단산업·도시개발 속도…기업협약 30건·돔구장·연구단지 추...",
-   "detail": "최종 후보지는 발표·현장평가를 거쳐 이달 말 결정될 예정이다. 시는 종합운동장 일대를 스포츠·공연·문화... 협약 기업에는 반도체·바이오·제약·방산·미래차 분야 등이 포함됐다. 다만 협약 건수만으로 실제...",
-   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907680"
+   "title": "[포커스] 앞자리 바꾼 1인당 GDP, 환율 내려가면 내년 5만달러 전망",
+   "detail": "반도체 호황에 힘입어 한국의 1인당 국내총생산(GDP)이 12년 만에 4만 달러대로 올라설 전망이다.... 규모의 재정을 투입하는 '3대 민생 프로젝트'를 추진하고 내년 초 양극화 해소 대책을 발표할 예정이다. 오늘경제",
+   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822867"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 13:56",
+   "published": "2026-12-23 12:20",
    "region": "KR",
-   "title": "내년 경제정책 키워드는 '민생'…정부, 3대 프로젝트 추진",
-   "detail": "반도체 호황에 힘입어 내년에도 4%에 육박하는 경제성장률이 예상되지만 국민이 체감하는 경기 회복세는... 공공기관의 정규직과 청년인턴 채용 목표도 올해 각각 2만8000명, 2만4000명보다 높여 내년 1월 발표할 예정이...",
-   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897180"
+   "title": "용인특례시, 도시 성장의 두 과제…반도체 에너지 확보와 시민 재산권 ...",
+   "detail": "■ 정책 발표보다 중요한 것은 현장에 남는 결과 이번 두 정책은 용인시가 산업 성장과 기존 도시문제를 동시에 관리해야 하는 상황을 보여준다. 에너지위원회는 반도체 산업 확대에 필요한 공급 기반과 시민 에너지...",
+   "url": "https://www.joongdo.co.kr/web/view.php?key=20261223010008117"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 13:34",
+   "published": "2026-12-23 12:13",
    "region": "KR",
-   "title": "안성시, 용인 반도체 방류수 관리 강화…농업·환경 피해 차단",
-   "detail": "안전대책을 본격 추진한다. 고삼저수지 우회관로 구축과 방류수 수질관리 강화, 농작물 피해 전량 보상... ‘용인 반도체클러스터 일반산업단지 상생협력 강화 협약’의 세부 이행계획을 발표했다. 시는 ▲방류수 수질 및...",
-   "url": "https://www.metroseoul.co.kr/article/20261221501380"
+   "title": "한국 1인당 GDP 올해 4만달러 돌파 전망…내년 5만달러 시대 열리나",
+   "detail": "반도체 수출 호황에 힘입어 한국의 1인당 국내총생산(GDP)이 올해 사상 처음으로 4만달러를 넘어설 것으로... 해소 대책도 발표할 예정이다. 권대영 재경부 1차관은 지난 18일 브리핑에서 경제지표의 착시와 K자형...",
+   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751489"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 13:32",
+   "published": "2026-12-23 11:22",
    "region": "KR",
-   "title": "정부, 내년 성장률 3.9% 전망…민생 안정에 50조 투입",
-   "detail": "[전매DB] 정부가 내년 한국 경제 성장률을 3.9%로 전망하고 반도체와 인공지능(AI) 등 핵심 산업 육성에 정책... 기존 12월과 8월에 더해 4월에도 정책방향을 발표할 예정이다. [전국매일신문] 방지혜기자",
-   "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1325278"
+   "title": "[T나는 경제] 韓 내년 1인당 GDP 5만달러 시대 연다…환율 1,388.7원이 분...",
+   "detail": "올해 4만4천619달러 전망...환율 1,320원이면 내년 5만2천603달러 반도체가 끌어올린 소득 성장…민생 체감... 해소 대책은 내년 초 발표할 예정입니다. 권대영 재경부 1차관은 지난 18일 브리핑에서 \"많은 분들이 숫자...",
+   "url": "https://www.tjb.co.kr/news05/bodo/view/id/107583"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 13:30",
+   "published": "2026-12-23 11:12",
    "region": "KR",
-   "title": "농지은행 강화하고 지역균형개발 속도…정부, ‘2027 경제정책방향’ 발...",
-   "detail": "을 발표했는데, 이번부터 ‘경제정책방향’이란 명칭을 다시 쓰면서 민생 안정에 방점을 찍었다. 반도체가... 이런 기조를 담은 ‘설 민생안정대책’이 다음달 발표될 예정이다. 유통구조 개선도 지속한다. 6월까지...",
-   "url": "https://www.nongmin.com/article/20261222500168"
+   "title": "공공기관 20곳 품은 대구·경북…산업혁신·인구유출 해법 찾는다",
+   "detail": "후속 대책 마련에 나선다. 이전 기관의 기능을 지역 주력산업과 연계해 산업 경쟁력을 높이고 양질의... 대구시가 유치 대상으로 삼은 한국산업기술진흥원과 한국데이터산업진흥원 등은 AI, 로봇, 미래 모빌리티, 반도체...",
+   "url": "https://www.yna.co.kr/view/AKR20261223068800053?input=1195m"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 12:04",
+   "published": "2026-12-23 10:38",
    "region": "KR",
-   "title": "[2027년 경제정책방향]주택 보유공제 거주기간 인정사유에 손자녀 돌봄...",
-   "detail": "정부가 22일 발표한 2027년 경제정책방향은 민생 중심 경제정책 대전환과 양극화 완화, 잠재성장률에 방점이... 방산은 한국형 인큐텔 설립, 국방첨단전력법 제정 등 통해 민간 혁신기술 도입을 촉진하고 국방반도체에...",
-   "url": "https://www.taxtimes.co.kr/news/article.html?no=278372"
+   "title": "韓, 내년 1인당 GDP 5만달러 시대 가시권",
+   "detail": "반도체 호황과 원화 강세가 맞물리면 1년 만에 새로운 이정표를 세울 수 있다는 전망이다. 다만... 분야 '3대 민생 프로젝트'를 추진하고 내년 초 양극화 해소 대책을 발표할 예정이다. [뉴스인사이드 윤아솜 기자 ]",
+   "url": "https://www.newsinside.kr/news/articleView.html?idxno=5077712"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 11:51",
+   "published": "2026-12-23 09:51",
    "region": "KR",
-   "title": "[경제정책 2027] 정부 “내년 초 양극화 대책 공개…3.9%+α 성장 추진”",
-   "detail": "반도체 수출 호조에도 소비와 지방 건설, 골목상권의 회복이 더디다는 판단에서다. 강기룡 재경부 차관보는... 내년 상반기와 하반기에도 다양한 추가 대책을 발표할 예정이다. 소비와 지방 건설경기를 보강하는 정책이...",
-   "url": "https://www.dt.co.kr/article/12101896?ref=naver"
+   "title": "민형배 \"공공기관 2차 이전 기대 이하 일수도…파급효과 극대화해야\"",
+   "detail": "저희에게 특별한 인센티브가 주어질 것으로 기대했다\"며 \"중간에 대규모 반도체 투자 발표가 있었고, 이게... 후속대책을 철저히 마련해 달라\"고 당부했다. 정부는 이날 오전 2차로 이전할 공공기관을 발표할 예정이다....",
+   "url": "https://www.news1.kr/local/gwangju-jeonnam/6396039"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 11:40",
+   "published": "2026-12-23 09:22",
    "region": "KR",
-   "title": "[WIKI 2027 경제정책] 반도체 호황에도 팍팍한 살림...정부, 내년 민생에...",
-   "detail": "현재 한국의 경제는 반도체 수출 호황으로 높은 성장세를 이어가고 있지만, 정작 국민들의 살림살이는... 정부는 이번 민생 대책에 이어 소득과 자산 격차 등을 줄이기 위한 양극화 종합대책을 내년 초 발표할 예정이...",
-   "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196746"
+   "title": "한국, 내년 1인당 GDP 5만달러 가시권…\"환율이 변수\"",
+   "detail": "다만 반도체에 편중된 성장의 성과가 가계소득과 내수 회복으로 충분히 이어지지 못하고 있다는 지적도... 일자리·서민금융·주거 등 3대 민생 프로젝트를 추진하고 내년 초 양극화 해소 대책을 발표할 예정이다.",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517060"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-22 11:30",
+   "published": "2026-12-23 09:20",
    "region": "KR",
-   "title": "정부, 내년 50조 풀어 700만명 지원…민생 중심 경제정책 전환",
-   "detail": "반도체와 인공지능(AI) 등 첨단산업 육성에 속도를 내는 한편 약 700만명을 대상으로 민생 지원을 확대하고... 보강할 예정이다. 국내 주식 장기투자 세제 혜택 검토…증시 안전장치도 손본다 자본시장 선진화 대책으로는...",
-   "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131880"
+   "title": "일자리에 11조 5,000억 원 쏟는데… 공공 일자리 150만 개 중 130만 개는...",
+   "detail": "고용 대책의 관건으로 떠올랐습니다. ■ 공공 일자리 86.7%가 노인 대상… 활동비 인상 검토 23일 정부가 전날 발표한 ‘2027년 경제정책방향’에 따르면 내년 일자리와 서민금융, 주거 등 3대 민생 프로젝트에 총 50조...",
+   "url": "https://www.jibs.co.kr/news/articles/articlesDetail/69030?feed=na"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-policy",
+   "query_id": "nv-ipo",
    "date": null,
-   "published": "2026-12-22 11:26",
+   "published": "2026-12-23 18:16",
    "region": "KR",
-   "title": "[2027 경제방향] 50조 민생 보따리 푼다…700만명 혜택·일자리 239만명 ...",
-   "detail": "반도체 생산시설 건설에 필요한 배관·용접 등 기능인력 양성 과정을 신설하고 삼성·SK 등 민간기업과... 계획\"이라며 \"경제부총리가 팀장을 맡아 민생·양극화 대응방안을 지속 발굴해 차례로 발표할 예정\"이라고 말했다.",
-   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010009102"
+   "title": "[자본시장 말모이] 의무보유확약 뜻, 공모주 받은 기관이 바로 팔지 않...",
+   "detail": "일반 청약으로 받은 공모주에는 확약이 없어 상장 첫날부터 팔 수 있다. 그 대신 확약 비율이 낮으면... 보호예수는 최대주주 같은 기존 주주가 거래소 상장규정에 따라 의무로 일정 기간 주식을 맡겨 두는...",
+   "url": "https://www.junggi.co.kr/news/articleView.html?idxno=39036"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-23 13:02",
+   "region": "KR",
+   "title": "AP위성·한컴위드 회전율 50%대…우주항공·보안주 손바뀜",
+   "detail": "대상 청약에서 약 5조8천억원의 증거금을 모았다. 공모 단계에서 높은 관심을 받은 가운데 상장 첫날부터 활발한 거래가 나타났다. 회전율은 일정 기간 거래량을 상장주식 수로 나눈 비율이다. 동일한 주식이...",
+   "url": "http://www.kjdaily.com/article.php?aid=1797998471696216276"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-23 09:04",
+   "region": "KR",
+   "title": "[속보] 엠디에스코리아 코스닥 상장, 주가 107%↑…샐러드 넘어 간편식...",
+   "detail": "같은 달 17일 증권신고서를 제출했으며 배정공고와 납입, 환불 일정은 이달 17일로 잡혔다.... 공모주 청약 과정에서 높은 경쟁률을 기록했지만 청약 경쟁률이 상장 이후 주가 상승을 보장하는 것은 아니다. 상장 초기...",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638565"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2026-12-23 07:30",
+   "region": "KR",
+   "title": "[Who Is ?] 한상열 인제니아테라퓨틱스 대표이사",
+   "detail": "코스닥 상장식에 앞서 민경욱 한국거래소 코스닥시장본부장과 대화를 나누고 있다. <한국거래소 유튜브... 같은 달 30일과 31일 진행한 일반투자자 대상 공모청약의 경쟁률도 3.09대 1에 그쳤다. 기관투자자에게...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455111"
   },
   {
    "src": "네이버뉴스",
@@ -1635,46 +1635,167 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-19 11:00",
+   "published": "2026-12-23 23:44",
    "region": "KR",
-   "title": "[오경이 뽑은 은행 10대 이슈] 포용금융 속 '역대급 실적'…AI해킹·세대...",
-   "detail": "④ 케이뱅크, 3수 끝에 상장…청약경쟁률 '134.6대 1'불구 공모가 턱걸이 국내 1호 인터넷전문은행... 통합 여부와 방식·조건·일정은 아직 정해지지 않았다. ⑩ 5대 은행 양자내성암호 준비…소비자보호 평가엔 미흡...",
-   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822420"
+   "title": "뉴욕증시 혼조 출발…다우 0.14%↑ vs S&P500·나스닥 하락",
+   "detail": "뉴욕증시. 사진제공/AFP통신 크리스마스를 앞둔 뉴욕증시가 예상보다 뜨거운 물가 지표와 미·중 무역... 함께 나온 3분기 국내총생산(GDP) 확정치는 연율 4.3%로 잠정치와 같았으며, 주간 신규 실업수당 청구...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791666"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-19 09:52",
+   "published": "2026-12-23 22:10",
    "region": "KR",
-   "title": "내주 인터엑스 등 4개사 코스닥 상장…3곳 공모가 희망 범위 하회",
-   "detail": "다음 주 인터엑스와 데스틴파워, 엠디에스코리아, 제논 등 4개 기업이 코스닥시장에 입성한다. 이 가운데... 한편 다음 주에는 신규 상장 외에 기관투자자 대상 수요예측과 일반투자자 대상 공모주 청약 일정은...",
-   "url": "https://www.sentv.co.kr/article/view/sentv202612190009"
+   "title": "뉴욕증시 프리뷰, 美 PCE 물가 앞두고 선물 소폭 상승…반도체주 혼조·...",
+   "detail": "23일(현지시간) 뉴욕 증시 개장 전 미국 주요 주가지수 선물이 소폭 오름세다. 미국 연방준비제도(Fed·연준)... [사진=로이터 뉴스핌] 엔비디아에는 우주기업 ▲스페이스X(SPCX)의 대규모 AI 반도체 구매 전망도 호재로...",
+   "url": "https://www.newspim.com/news/view/20261223001340"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-19 09:00",
+   "published": "2026-12-23 15:52",
    "region": "KR",
-   "title": "[IPO챗] 내주 인터엑스 등 4개사 코스닥 입성",
-   "detail": "공모가 희망 범위 밑돈 제논·최상단 확정 엠디에스코리아 다음 주(21∼24일) 기업공개(IPO) 시장에서는... 대상 공모주 청약 일정은 잡혀 있지 않다. 상장 ▲ 인터엑스, 12월 21일, 코스닥, 공모가 8천원, 대표주관사...",
-   "url": "https://www.yna.co.kr/view/AKR20261216153100008?input=1195m"
+   "title": "반도체 주춤하자 원전·희토류로...코스피 5200선 회복 [마감시황]",
+   "detail": "서울 외환시장에서 원/달러 환율은 전 거래일보다 0.4원 내린 1338.9원으로 주간 거래를 마쳤다.... 간밤 뉴욕증시에서도 나스닥이 1.08%, 필라델피아 반도체지수가 4.57% 하락했다. 엔비디아는 국제신용평가사...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2034777"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-19 06:01",
+   "published": "2026-12-23 13:14",
    "region": "KR",
-   "title": "인터엑스·데스틴파워·제논 등 4곳 상장⋯공모 일정 마무리 [IPO 돋보기...",
-   "detail": "이들 기업과 달리 공모가를 희망밴드 상단에서 확정한 엠디에스코리아 상장도 예정돼있다. 기관투자가 대상 수요예측 및 일반 청약 일정은 없다. 19일 금융투자업계에 따르면 제논은 오는 24일 코스닥에 상장한다....",
-   "url": "http://www.inews24.com/view/2039072"
+   "title": "코스피 5300 찍고 5180선으로…외국인 다시 '팔자'",
+   "detail": "미국의 대중국 반도체 수출통제 강화와 엔비디아의 신용등급 강등으로 뉴욕증시가 하락한 가운데 국내... 등급 전망은 '부정적'으로 유지했다. 내부통제 취약점과 경영진의 감독 문제, 수출통제 위반 가능성에...",
+   "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200883"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-23 09:36",
+   "region": "KR",
+   "title": "환율, 1340원대 재진입…美 반도체주 급락에 외국인 이탈 경계",
+   "detail": "이날 환율은 상승할 것으로 전망됐다. 민경원 우리은행 이코노미스트는 \"아시아장에 이어 뉴욕장에서도 반도체 매도세가 계속되면서 오늘 국내증시도 외국인 자금 이탈이 유지될 가능성이 농후하다\"며 \"연말...",
+   "url": "https://www.ajunews.com/view/20261223082124188"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-23 09:35",
+   "region": "KR",
+   "title": "14일만에 돌아온 외인…美 반도체 폭락 딛고 코스피 2%대↑[개장시황]",
+   "detail": "간밤 뉴욕증시는 미중 무역갈등 재확산과 중동 지역의 지정학적 불안에 하락했다.... 것으로 전망한다\"고 말했다. 같은 시각 코스닥은 전 거래일 대비 0.01p 하락한 744.26을 가리키고 있다. 개인은 1144억 원...",
+   "url": "https://www.news1.kr/finance/market-exr/6396065"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-23 09:30",
+   "region": "KR",
+   "title": "환율, 1330원대 후반서 등락…美 물가지표 발표 앞두고 관망세",
+   "detail": "미국의 추가 긴축 전망에 달러화 강세가 이어지는 가운데 외환시장은 주요 물가지표 발표를 앞두고... 미국 국채금리는 소비심리 악화와 기술주 중심의 뉴욕증시 약세에 소폭 하락했다. 22일(현지시간) 미국 국채...",
+   "url": "https://www.news2day.co.kr/article/20261223500099"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-23 09:26",
+   "region": "KR",
+   "title": "[뉴욕 마켓 브리핑](23일)",
+   "detail": "*12월 22일(현지시간) -뉴욕증시 : 다우 0.04%↓ S&P500 0.42%↓ 나스닥 1.08%↓ 필리지수 4.57%↓ -미 국채... 신용등급 전망은 '부정적'으로 제시하면서 추가 강등 가능성을 열어둠. S&P는 공시된 내부통제의...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450957"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-23 08:37",
+   "region": "KR",
+   "title": "외국인 매도에 다시 5200선 붕괴…반등은 '도돌이표' [어제장 오늘장]",
+   "detail": "6원 90전 오른 1339원 30전에 주간 거래를 마쳤는데요. 미국의 추가 금리 인상 우려가 이어지는 가운데... 밤사이 뉴욕증시가 하락한 가운데, 특히 반도체주 낙폭이 컸습니다. 다만 우리 증시는 관련 악재를 어제 먼저...",
+   "url": "https://biz.sbs.co.kr/article_hub/20000354539?division=NAVER"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-23 08:12",
+   "region": "KR",
+   "title": "환율, 美 반도체株 약세에 1340원대 재진입 시도[외환브리핑]",
+   "detail": "23일 원·달러 환율은 상승 압력이 우위를 보이며 장중 1340원대 진입을 시도할 전망이다. 미국의 대중국... 간밤 뉴욕증시는 미국 의회의 대중국 AI 반도체 수출 규제 강화 법안 통과에 반도체주를 중심으로 하락했다....",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02706006645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-23 08:11",
+   "region": "KR",
+   "title": "[AI MY 증시전망] 코스피, 美 반도체주 급락에 약세 전망",
+   "detail": "보일 전망이다. 다만 수출 규제 관련 악재가 전날 국내 증시에 상당 부분 반영된 가운데 외국인 매도세 완화 여부와 미국 물가 지표 발표를 앞둔 경계감이 지수 흐름을 좌우할 것으로 예상된다. 간밤 미국 뉴욕증시...",
+   "url": "https://www.newspim.com/news/view/20261223000077"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-23 07:33",
+   "region": "KR",
+   "title": "[브라질 증시] 美 기술주 급락·재정 불안에 0.86% 하락…나흘 연속 상승...",
+   "detail": "조정하면서 뉴욕 증시에서는 기술주를 중심으로 매도세가 확대됐다. 이날 뉴욕 증시에서... 전날 브라질 중앙은행이 발표한 주간 경제전망 설문조사인 '포커스(Focus)' 보고서에서도 경기 둔화와 물가 불안이 동시에...",
+   "url": "https://www.newspim.com/news/view/20261223000068"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-23 07:33",
+   "region": "KR",
+   "title": "美 수출규제 우려에 코스피 '휘청'…멀어지는 '산타' [마켓 프리뷰]",
+   "detail": "7조 증안펀드 가동에도 외인 대규모 투매 '휘청' - 달러·원, 주간거래 6.9원 상승…1339.3원 마감 - 美상·하원... 오늘(23일) 장 전망과 함께 연말 투자 전략 부탁드립니다. - 뉴욕증시, 반도체주 매도세에 일제히 하락 마감...",
+   "url": "https://biz.sbs.co.kr/article_hub/20000354530?division=NAVER"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-23 07:26",
+   "region": "KR",
+   "title": "[KFT 모닝 브리프] 2026.12.23 — 오늘 꼭 알아야 할 국내외 경제뉴스",
+   "detail": "간밤 뉴욕증시도 반도체주가 급락하며 나스닥이 1.08% 내렸습니다. 오늘의 핵심 흐름 3가지 ▣ 수출통제... 원/달러 환율은 나흘 만에 상승 전환해 1,330원대 후반에서 주간거래를 마쳤다. ♣수치·데이터: 국고채 3년...",
+   "url": "https://www.fntimes.com/html/view.php?ud=202612230708491738141825007d_18"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-23 06:14",
+   "region": "KR",
+   "title": "뉴욕증시 하락에도 비트코인(BTC) 4만7,000달러 반등…'숏 청산'이 불 지...",
+   "detail": "뉴욕증시가 반도체주 급락으로 하락한 가운데 가상자산은 홀로 반등했고, 숏 청산이 상승을 키웠다.... 마켓메이커 윈터뮤트는 연휴 기간 4만2,500~4만8,000달러 등락을 예상하며, 주간 종가가 4만5,000달러를...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=854407"
   },
   {
    "src": "네이버뉴스",
@@ -1727,9 +1848,9 @@
    "date": null,
    "published": "2026-12-22 11:02",
    "region": "KR",
-   "title": "[개장 시황] 코스피, 0.54% 하락한 5,261.63으로 출발 후 장중 낙폭 확대...",
-   "detail": "22일 국내 증시는 간밤 뉴욕증시의 동반 상승세에도 불구하고 미국발(發) 반도체 규제 악재를 정면으로... 원/달러 환율, 전 거래일 주간 거래 종가보다 1.3원 오른 1333.7원에 시작 이날 오전 9시께 서울 외환시장에서 원...",
-   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284373"
+   "title": "美증시 훈풍에도 코스피 1%대 하락…칩 규제 충격",
+   "detail": "미국 뉴욕증시가 대형 기술주 강세에 힘입어 4거래일 연속 상승했지만, 국내 증시는 미국 의회의 첨단... 같은 시각 원·달러 환율은 전 거래일 주간 거래 종가보다 5.9원 오른 1338.3원을 나타냈다. 관세청에 따르면...",
+   "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200867"
   },
   {
    "src": "네이버뉴스",
@@ -1738,9 +1859,9 @@
    "date": null,
    "published": "2026-12-22 11:02",
    "region": "KR",
-   "title": "美증시 훈풍에도 코스피 1%대 하락…칩 규제 충격",
-   "detail": "미국 뉴욕증시가 대형 기술주 강세에 힘입어 4거래일 연속 상승했지만, 국내 증시는 미국 의회의 첨단... 같은 시각 원·달러 환율은 전 거래일 주간 거래 종가보다 5.9원 오른 1338.3원을 나타냈다. 관세청에 따르면...",
-   "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200867"
+   "title": "[개장 시황] 코스피, 0.54% 하락한 5,261.63으로 출발 후 장중 낙폭 확대...",
+   "detail": "22일 국내 증시는 간밤 뉴욕증시의 동반 상승세에도 불구하고 미국발(發) 반도체 규제 악재를 정면으로... 원/달러 환율, 전 거래일 주간 거래 종가보다 1.3원 오른 1333.7원에 시작 이날 오전 9시께 서울 외환시장에서 원...",
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284373"
   },
   {
    "src": "네이버뉴스",
@@ -1793,9 +1914,9 @@
    "date": null,
    "published": "2026-12-22 07:32",
    "region": "KR",
-   "title": "[굿모닝 오늘의 증시] 10년물의 압박 재개…반도체 수출통제법 영향 ‘...",
-   "detail": "연휴 주간을 맞은 뉴욕증시가 다시 상승하며 한 주를 시작했습니다. 3대 지수는 일제히 오름세를... 다만 애널리스트들은 내년 증시 전망을 여전히 긍정적으로 평가했습니다. 각종 규제와 AI 연구개발 둔화 우려에도...",
-   "url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005989059"
+   "title": "기관 매수세에 코스피 상승 마감…뒤늦게 산타 올까? [마켓 프리뷰]",
+   "detail": "3조 순매수 견인 - 외인 12거래일 연속 매도 우위…매도 강도 약화 - 달러·원, 주간기준 5.7원 하락…1332.4원... 오늘(22일) 장 전망과 함께 전략도 부탁드립니다. - 뉴욕증시, AI 기술주 반등에 나흘 연속 상승 마감...",
+   "url": "https://biz.sbs.co.kr/article_hub/20000354236?division=NAVER"
   },
   {
    "src": "네이버뉴스",
@@ -1804,9 +1925,9 @@
    "date": null,
    "published": "2026-12-22 07:32",
    "region": "KR",
-   "title": "기관 매수세에 코스피 상승 마감…뒤늦게 산타 올까? [마켓 프리뷰]",
-   "detail": "3조 순매수 견인 - 외인 12거래일 연속 매도 우위…매도 강도 약화 - 달러·원, 주간기준 5.7원 하락…1332.4원... 오늘(22일) 장 전망과 함께 전략도 부탁드립니다. - 뉴욕증시, AI 기술주 반등에 나흘 연속 상승 마감...",
-   "url": "https://biz.sbs.co.kr/article_hub/20000354236?division=NAVER"
+   "title": "[굿모닝 오늘의 증시] 10년물의 압박 재개…반도체 수출통제법 영향 ‘...",
+   "detail": "연휴 주간을 맞은 뉴욕증시가 다시 상승하며 한 주를 시작했습니다. 3대 지수는 일제히 오름세를... 다만 애널리스트들은 내년 증시 전망을 여전히 긍정적으로 평가했습니다. 각종 규제와 AI 연구개발 둔화 우려에도...",
+   "url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005989059"
   },
   {
    "src": "네이버뉴스",
@@ -1833,145 +1954,101 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-22 06:43",
+   "published": "2026-12-23 23:03",
    "region": "KR",
-   "title": "[뉴욕증시] 빅테크 강세 나흘째 상승, '산타 랠리' 기대···반도체 혼조...",
-   "detail": "반등해 주간 기준으로 상승 마감했다. 특히 마지막 사흘간 7.7% 급등했다. 자산운용사인 글렌미드는 \"이번 랠리 전 증시 조정이 전반적인 경기 전망의 악화보다는 AI에 대한 기대치 재조정을 반영한 것일 수 있다\"고...",
-   "url": "https://www.seoulfn.com/news/articleView.html?idxno=646414"
+   "title": "美 성장 4.3%에 근원물가 3.4%…연준 1월 인상 '명분' 쌓였다(종합)",
+   "detail": "연말 휴장을 앞두고 나온 올해 마지막 주요 경제지표다. 물가는 쉽게 잡히지 않고 있다. 식품과 에너지를... 금리선물 시장은 연준이 다음 달 26~27일 연방공개시장위원회(FOMC)에서 기준금리를 0.25%포인트 올리는 등...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=06369766645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-22 06:40",
+   "published": "2026-12-23 23:02",
    "region": "KR",
-   "title": "[뉴욕증시] 기술주 훈풍에 나스닥 2만 5,000선 회복…S&P 500 4거래일 연...",
-   "detail": "뉴욕증시 지수들은 이달 초 겪었던 하락세를 만회하며 지난주 상승 마감했다. 한때 다우와 나스닥 지수가 연초 대비 마이너스 수익률로 돌아서기도 했으나, 반등에 힘입어 주간 기준 다우는 1.2%, 나스닥은 5.5%, S&P...",
-   "url": "https://www.g-enews.com/view.php?ud=202612220637567348e250e8e188_1"
+   "title": "[종합] 美 11월 PCE 물가 3.8% 상승, 예상 상회…내년 추가 금리 인상 압...",
+   "detail": "연방공개시장위원회(FOMC) 정례회의에서 기준금리를 25bp(1bp=0.01%포인트) 인상할 가능성을 약 82.7%로... 크리스마스 연휴를 앞두고 연말 '산타클로스 랠리'에 대한 기대가 형성된 가운데 예상보다 강한 물가 상승 압력과...",
+   "url": "https://www.newspim.com/news/view/20261223001389"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-22 04:45",
+   "published": "2026-12-23 22:54",
    "region": "KR",
-   "title": "가상 결혼식 올리고 '딸'까지 만든 AI…오픈AI, 실험 모델 긴급 중단 外...",
-   "detail": "모건스탠리의 마이크 윌슨 미국 주식 수석전략가는 21일(현지시간) 발표한 주간 투자전략 보고서에서 미국... 있다고 전망했습니다. 기술주 반등에도...냉랭한 회사채 시장 '빨간불' 뉴욕증시에서 기술주가 반등하는데도...",
-   "url": "https://biz.sbs.co.kr/article_hub/20000354213?division=NAVER"
+   "title": "美 11월 PCE 3.8% 상승…전망치 웃돌며 금리 인상에 무게",
+   "detail": "12월 연방공개시장위원회(FOMC)를 앞두고 연준 내에서 긴축 강화를 요구하는 목소리가 커지는 가운데 물가 상승 압력이 여전해 기준금리 인상에 무게가 실릴 것이라는 관측이 나온다. PCE 지수는 전달 5개월 만에 가장...",
+   "url": "https://www.sedaily.com/article/20130509?ref=naver"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-22 00:03",
+   "published": "2026-12-23 20:36",
    "region": "KR",
-   "title": "[뉴욕증시]기술주 강세에 3대 지수 일제히 상승",
-   "detail": "지난주 뉴욕증시는 주 초반 급락세를 딛고 반등에 성공했다. 다우지수와 나스닥지수가 한때 연초 대비 하락세로 돌아섰으나 반도체와 사이버 보안 관련주를 중심으로 매수세가 유입되면서 주간 기준 각각 1.2%, 5.5...",
-   "url": "https://view.asiae.co.kr/article/2026122200031147824"
+   "title": "비트코인 5만달러 재도전하나…크리스마스 옵션 만기가 관건",
+   "detail": "만기를 앞두고 연말 가격 변동성이 확대될 수 있다는 전망이 나온다. 23일 블록체인 매체 코인포스트에... 연방공개시장위원회(FOMC) 의사록 공개가 단기 가격 흐름을 좌우할 것으로 보고 있다. 특히 대규모 옵션 만기와...",
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724937"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-21 21:29",
+   "published": "2026-12-23 20:00",
    "region": "KR",
-   "title": "[뉴욕증시 프리뷰] 美 주가지수 선물 상승…반도체·빅테크 강세에 '산...",
-   "detail": "인상 전망 등이 여전히 시장의 불안 요인으로 남아 있다. 미국 동부시간 오전 7시 15분(한국 시간 오후 9시... 지난주 뉴욕 증시의 3대 주요 지수는 기술주를 중심으로 사흘 연속 반등하며 주간 상승세를 기록했다....",
-   "url": "https://www.newspim.com/news/view/20261221001201"
+   "title": "지캐시 840달러까지 폭등…앤트로픽은 왜 지캐시에 주목했나",
+   "detail": "12월 23일(현지시간) 암호화폐 전문매체 크립토포테이토에 따르면, 비트코인은 지난 12월 10일 미국 연방공개시장위원회(FOMC) 회의를 앞두고 5만 달러 돌파를 시도했으나 연방준비제도(Fed)의 추가 금리 인상...",
+   "url": "http://coinreaders.com/280801"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-21 17:51",
+   "published": "2026-12-23 16:59",
    "region": "KR",
-   "title": "올해 232조 판 외국인, 또 ‘팔자’…외국인 없인 '하루짜리 반등'일 뿐...",
-   "detail": "■ 경제현장 오늘 '주간증시전망' - 윤정식 바로자산운용 상무 크리스마스 연휴를 앞두고 우리 증시에 산타랠리가 찾아올까요. 이번 주엔 월요일 뉴욕 증시 개장전 나스닥 100지수의 연례 종목 변경이 이뤄지는데...",
-   "url": "https://biz.sbs.co.kr/article_hub/20000354081?division=NAVER"
+   "title": "코스피, 올해 6월 종가 기준 9114.55까지 상승 [투자 노하우]",
+   "detail": "올해 상반기 9천선을 넘어섰던 코스피가 연말을 앞두고는 5천선 방어를 걱정하는 상황이 됐습니다.... 1~3월 FOMC 전후 동결 기대 확대\" - LS證 \"내년 3월 이후 유가 기저효과로 물가 둔화\" - LS證 \"美 은행 자본규제...",
+   "url": "https://biz.sbs.co.kr/article_hub/20000354694?division=NAVER"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-21 17:51",
+   "published": "2026-12-23 07:27",
    "region": "KR",
-   "title": "[마감시황] 코스피 2.72% 급등해 5290.34 마감…산타랠리 기대감 고조",
-   "detail": "지난 18일 뉴욕증시에서 주가지수·개별주식 선물옵션 만기일이 겹치는 '네 마녀의 날'이 지나면서 증시... 나스닥지수는 주간 기준으로 지난주 5.5% 올랐다. 다만 주말 사이 미국 연방상원에서 중국의 첨단 AI 장비...",
-   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751316"
+   "title": "[채권/외환] 유가 급등·증시 약세에 국채 금리 혼조…달러는 PCE 앞두고...",
+   "detail": "외환시장에서는 크리스마스 연휴를 앞두고 거래량이 줄어든 가운데 달러화가 제한적인 움직임을... 시카고상품거래소(CME) 페드워치에 따르면 연방기금금리 선물시장은 연준이 내년 1월 연방공개시장위원회(FOMC)...",
+   "url": "https://www.newspim.com/news/view/20261223000067"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-21 17:14",
+   "published": "2026-12-23 07:04",
    "region": "KR",
-   "title": "[마감 시황] 기관 1.3조 '사자'에 코스피 5,290선 탈환… 코스닥도 3거래...",
-   "detail": "지난 18일(현지 시간) 뉴욕증시에서 다우존스30산업평균지수는 1.23% 오른 4만 9,574.63, 스탠더드앤드푸어스... 서울 외환시장에서 원·달러 환율은 전 거래일 주간 종가보다 5.7원 내린 1,332.4원으로 주간 거래를 마쳤다....",
-   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284296"
+   "title": "유가 급등에도..뉴욕에선 주요국 환율 '관망', 美국채금리는 '혼조'",
+   "detail": "익일 미국 11월 개인소비지출(PCE) 가격지수 공개를 앞두고 시장참여자들의 관망세가 전일에 이어... 전문가들은 \"익일 발표될 미국 11월 PCE 가격 지수는 연방준비제도(연준)의 12월 FOMC 금리 결정 후 처음 공개되는...",
+   "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174261"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-21 16:44",
+   "published": "2026-12-23 06:02",
    "region": "KR",
-   "title": "기관 1.3조 매수에 코스피 5290선…산타랠리 기대",
-   "detail": "지난 18일(현지시간) 뉴욕증시에서 나스닥종합지수는 1.9% 상승했다. 주간 상승률은 5.5%에 달했다. 미국... 연말 증시의 추가 상승 여부는 외국인의 수급 변화에 따라 달라질 전망이다. 반도체 수출 호조와 미국...",
-   "url": "https://www.the-today.com/news/articleView.html?idxno=95504"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-21 16:22",
-   "region": "KR",
-   "title": "[나이스 증시전망] 아직은 기미 없는 산타 랠리",
-   "detail": "그러나 주간 상승폭은 뉴욕증시에 비해 미미했다. 지난주 뉴욕증시에서 스탠더드앤드푸어스(S&P)500지수는 3.33%, 다우존스30산업지수는 1.19%, 나스닥 종합지수는 5.51% 상승했다. 특히 필라델피아 반도체 지수는 11.20%나...",
-   "url": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92442"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-21 15:56",
-   "region": "KR",
-   "title": "“기관 지속 매입에 산타랠리 기대감↑”…코스피 2.72% 급등, 5300선 턱...",
-   "detail": "지난 18일(현지시간) 뉴욕증시에서 다우존스30산업평균지수는 1.23%, 스탠더드앤드푸어스(S&P)500지수는 1.... 회복될 전망”이라고 분석했다. 이날 서울 외환시장에서 원·달러 환율은 전 거래일보다 5.7원 내린 1332....",
-   "url": "https://www.ddaily.co.kr/page/view/2026122115484687381"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-21 15:22",
-   "region": "KR",
-   "title": "AI·반도체 다시 보는 월가…\"지난 여름 후 처음으로 긍정적 전망\"",
-   "detail": "가동 전망…美 대중 규제는 변수 아주경제=황진현 기자 jinhyun97@ajunews.com 월가 [사진=로이터·연합뉴스] 인공지능(AI) 거품론과 미국의 대중 반도체 수출 규제 강화 우려로 급락했던 뉴욕증시가 반도체주를 중심으로...",
-   "url": "https://www.ajunews.com/view/20261221144411370"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-us",
-   "date": null,
-   "published": "2026-12-21 13:04",
-   "region": "KR",
-   "title": "[이번 주 증시 전망] 기술주 반등에 산타랠리 기대해도 될까…미국 물가...",
-   "detail": "지난주 기술주 반등에 뉴욕증시가 사흘 연속 상승한 가운데 국내 증시 또한 크리스마스 주간 연말 반등... 전월 대비 상승률도 지난달 0.3%에서 0.0%로 둔화할 것으로 전망된다. 변동성이 큰 식품과 에너지를 제외한...",
-   "url": "https://www.naeil.com/news/read/613142?ref=naver"
+   "title": "[금/유가] 호르무즈 인근 유조선 공격 격화에 유가 3% 급등...금값 3주래...",
+   "detail": "크리스마스 연휴를 앞두고 거래가 한산한 가운데 중동의 지정학적 위험이 커지면서 유가 상승세가... 이들 대부분은 이르면 내년 1월 26~27일 열리는 연방공개시장위원회(FOMC) 회의에서 금리 인상이 단행될 것으로...",
+   "url": "https://www.newspim.com/news/view/20261223000043"
   },
   {
    "src": "네이버뉴스",
@@ -1994,6 +2071,17 @@
    "title": "美 국채 10년물 금리 이틀째 5% 상회…PCE 물가 발표 촉각",
    "detail": "발표를 앞두고 관망하는 모습이다. 미 경제전문매체 CNBC에 따르면 이날 글로벌 채권 금리의 벤치마크인... 연방공개시장위원회(FOMC) 정례회의에서 기준금리를 25bp 추가 인상해 연 4.25~4.50%로 높일 가능성을 85%로...",
    "url": "https://www.newspim.com/news/view/20261222001160"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-fomc",
+   "date": null,
+   "published": "2026-12-22 17:36",
+   "region": "KR",
+   "title": "Fed '금리 점도표' 놓고 불붙은 존폐 논쟁",
+   "detail": "점도표를 포함한 경제전망요약(SEP)과 연방공개시장위원회(FOMC) 직후 의장 기자회견, 의사록 작성·공개 방식 등이 검토 대상이다. 케빈 워시 Fed 의장도 지난 9일 FOMC 직후 기자회견에서 “내년에는 소통 방식에 변화가...",
+   "url": "https://www.hankyung.com/article/2026122261241"
   },
   {
    "src": "네이버뉴스",
@@ -2049,6 +2137,17 @@
    "title": "AI끼리 가상 결혼식 올리고 '딸'까지 [외신 헤드라인]",
    "detail": "기업공개를 앞두고 차갑게 돌아선 투심을 돌려보려 안간힘을 쓰고 있습니다. ◇ 구글 핵심연구원, 'AI 재앙... 미국의 중간선거와 앤트로픽의 기업공개, 연준의 마지막 FOMC까지 모두 무난히 소화해냈다고 봤고요. 특히...",
    "url": "https://biz.sbs.co.kr/article_hub/20000354223?division=NAVER"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-fomc",
+   "date": null,
+   "published": "2026-12-22 04:45",
+   "region": "KR",
+   "title": "가상 결혼식 올리고 '딸'까지 만든 AI…오픈AI, 실험 모델 긴급 중단 外...",
+   "detail": "경신을 앞두고 있습니다. 특히 미국 정부와 주요 빅테크 기업들이 현행 암호화 체계의 취약성을 경고하면서... 미국 중간선거와 앤트로픽의 기업공개(IPO), 미국 중앙은행(Fed)의 12월 연방공개시장위원회(FOMC)입니다. 특히...",
+   "url": "https://biz.sbs.co.kr/article_hub/20000354213?division=NAVER"
   },
   {
    "src": "네이버뉴스",
@@ -2163,79 +2262,46 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-fomc",
+   "query_id": "nv-event",
    "date": null,
-   "published": "2026-12-21 00:30",
+   "published": "2026-12-23 16:00",
    "region": "KR",
-   "title": "[천자칼럼] 중앙은행의 주소",
-   "detail": "1990년 독일 통일을 앞두고 중앙은행(분데스방크)의 이전 여부가 논란이 됐다. 연방은행법에 따라 통일... 수도 워싱턴DC에 Fed 이사회를 두고, 연방공개시장위원회(FOMC)에서 기준금리를 결정한다. 그 대신 국채 매매 등을...",
-   "url": "https://www.hankyung.com/article/2026122012801"
+   "title": "삼성전자, CES 2027서 '에이전틱 AI TV' 공개…질문 넘어 작업까지 수행",
+   "detail": "독자 행사다. 삼성전자는 이 자리에서 차세대 AI TV 신제품과 함께 TV·가전·모바일을 연결하는 새로운 인공지능 경험을 공개할 예정이다. 가장 주목되는 변화는 TV의 역할이다. 기존 AI TV가 화질과 음향을 자동으로...",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=573017"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-fomc",
+   "query_id": "nv-event",
    "date": null,
-   "published": "2026-12-20 11:32",
+   "published": "2026-12-23 11:16",
    "region": "KR",
-   "title": "'산타 랠리' 기대감 키우는 코스피",
-   "detail": "사진/연합뉴스 지난 한 주간 5000선 안팎에서 등락을 거듭한 국내 증시가 연말을 앞두고 '산타 랠리'를... 미국 연방공개시장위원회(FOMC)와 주요 물가 지표, AI 관련 기업들의 실적 발표 등 굵직한 이벤트를 소화한...",
-   "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367760"
+   "title": "서울시 'DDP' 대한민국브랜드대상 대통령상 수상·'자활 맞춤지원 실무...",
+   "detail": "DDP는 글로벌 브랜드의 전시와 신제품 공개 행사에 러브콜을 받았다. 샤넬, 크리스챤 디올, 에르메스... 시행할 예정이다. 매뉴얼 개발에는 서울시복지재단 연구진과 지역자활센터 실무자가 함께 참여했다. 보건복지부의...",
+   "url": "https://www.wsobi.com/news/articleView.html?idxno=400793"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-fomc",
+   "query_id": "nv-event",
    "date": null,
-   "published": "2026-12-20 11:19",
+   "published": "2026-12-23 10:41",
    "region": "KR",
-   "title": "한은 지방이전 논란, 도쿄 집중 해소 나선 日은 어땠나",
-   "detail": "정부가 2차 공공기관 지방 이전 계획 발표를 앞두고 한국은행 본점의 지방 이전 가능성을 열어두면서... 뉴욕 연은 총재는 기준금리를 결정하는 연방공개시장위원회(FOMC)에서 지역 연은 총재 가운데 유일하게 상시...",
-   "url": "https://www.fnnews.com/news/202612200954565507"
+   "title": "스마트 TV 넘어 AI 에이전트로···삼성전자, TV 플랫폼 진화 가속",
+   "detail": "내년에는 축구뿐 아니라 야구·농구·골프·테니스 등 총 8개 종목으로 AI 스포츠 모드의 지원 범위를 확대할 예정이다. 삼성전자는 내년 초 개최하는 신제품 공개 행사 '더 퍼스트룩 2027'에서 에이전틱 AI TV를...",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507654"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-fomc",
+   "query_id": "nv-event",
    "date": null,
-   "published": "2026-12-20 09:00",
+   "published": "2026-12-23 09:18",
    "region": "KR",
-   "title": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이...",
-   "detail": "증권가에서는 분배금 지급을 앞두고 발생한 매도 부담이 점차 완화될 것으로 보고 있다. 반도체 업황도... 미국 연방준비제도(Fed·연준)는 지난 9일 올해 마지막 연방공개시장위원회(FOMC)에서 기준금리를 0.25%포인트...",
-   "url": "https://www.ddaily.co.kr/page/view/2026121813354492510"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-20 07:22",
-   "region": "KR",
-   "title": "5000선 지켜낸 코스피…\"연말 반등 올까\" 산타 랠리 기다리는 개미들",
-   "detail": "연말을 앞두고 대외 불확실성이 완화될 가능성이 있다는 점에서 연말 반등을 모색할 수 있을지 주목하고... 이상준 NH투자증권 연구원은 \"미 연방공개시장위원회(FOMC), 물가 데이터, 실적발표 등 대형 이벤트를 소화한...",
-   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200001&t=NN"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-20 07:01",
-   "region": "KR",
-   "title": "지금이 저가매수 타이밍?…코스피 4800~5800 [주간 증시 전망]",
-   "detail": "최근 코스피가 연방공개시장위원회(FOMC)·물가 데이터·실적 발표 등 대형 이벤트를 소화한 가운데 미국... 김유미 키움증권 연구원도 “크리스마스 연휴와 연말을 앞두고 금융시장 거래량과 유동성이 감소하는 만큼...",
-   "url": "https://www.dailian.co.kr/news/view/1729470/?sc=Naver"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-20 07:00",
-   "region": "KR",
-   "title": "[증시 프리즘] 산타랠리 기대 되살아난 美증시…코스피는 외국인 매도·...",
-   "detail": "연말을 앞두고 저가 매수와 기관의 수급 지원, 미국 증시의 반등이 맞물리면 국내 증시도 기술적 반등을... 이상준 NH투자증권 연구원은 \"미 연방공개시장위원회(FOMC), 물가 데이터, 실적발표 등 대형 이벤트를 소화한...",
-   "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9809"
+   "title": "삼성전자, ‘TV 혁신의 역사’ 인포그래픽 공개…스마트 TV서 AI TV까지",
+   "detail": "자체 신제품 공개 행사 ‘더 퍼스트 룩(The First Look) 2027’을 개최한다. 이 자리에서 사용자의 요청을 이해하고 필요한 작업 수행까지 돕는 에이전틱 인공지능(AI) TV를 공개할 예정이다. 이번 인포그래픽에는 2011년...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02942166645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
   },
   {
    "src": "네이버뉴스",
@@ -2526,310 +2592,442 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-event",
+   "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-22 08:33",
+   "published": "2026-12-23 22:18",
    "region": "KR",
-   "title": "삼성전자, 하단서도 소리 나는 ‘3단 입체음향’ 사운드바 CES서 공개",
-   "detail": "삼성전자의 신제품 공개 행사다. HW-Q1000J는 기존 서라운드와 상단 음향에 하단 채널을 더한 13.2.4채널... 삼성전자는 HW-Q1000J를 비롯해 ‘HW-S800J’, ‘HW-S60J’ 등 2027년형 사운드바를 내년 출시할 예정이다....",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=02689606645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-event",
-   "date": null,
-   "published": "2026-12-22 08:23",
-   "region": "KR",
-   "title": "하단까지 소리 채웠다…삼성전자, CES 2027서 사운드바 신제품 공개",
-   "detail": "CES 2027 개막에 앞서 열리는 이번 행사에서 공개되는 신제품은 기존 서라운드 사운드에 하단 채널을... 삼성전자는 HW-Q1000J와 함께 'HW-S800J', 'HW-S60J' 등 2027년형 사운드바 라인업도 내년 출시할 예정이다....",
-   "url": "https://view.asiae.co.kr/article/2026122208234056612"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-event",
-   "date": null,
-   "published": "2026-12-22 08:06",
-   "region": "KR",
-   "title": "위아래·앞뒤 완벽히 감싼다…삼성전자, CES 2027서 '3단 입체음향' 사운...",
-   "detail": "Look)' 행사에서 공개한다고 22일 밝혔다. 'CES 2027' 개막에 앞서 첫선을 보이는 신제품 'HW-Q1000J'의 핵심은... 삼성전자는 내년 중 'HW-Q1000J'와 함께 'HW-S800J' 그리고 'HW-S60J' 등 2027년형 사운드바 라인업을 출시할 예정이며...",
-   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98434"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-event",
-   "date": null,
-   "published": "2026-12-21 21:08",
-   "region": "KR",
-   "title": "삼성전자, CES 앞두고 차세대 AI TV 예고…'더 퍼스트 룩 2027'",
-   "detail": "2027' 행사를 열고 주요 신제품과 사업 비전을 소개할 예정이다. CES 주최 기관인 미국소비자기술협회(CTA)는 최근 공개한 영상에서 삼성전자가 완전히 새로운 AI 기반 TV를 선보일 것으로 전망했다. /지피코리아...",
-   "url": "https://www.gpkorea.com/news/articleView.html?idxno=149847"
+   "title": "[현대기아차] 모셔널 로보택시·아틀라스 영상 공개…내년 2월 개발자 콘...",
+   "detail": "현대자동차그룹, 개발자 콘퍼런스 '플레오스 27' 개최 현대자동차그룹은 2027년 2월 4일 서울 코엑스에서 개최하는 개발자 콘퍼런스 '플레오스 27'의 참가자 모집에 나섰다고 밝혔다. 이번 행사에서는 현대자동차...",
+   "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2428821"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-22 10:50",
+   "published": "2026-12-23 22:08",
    "region": "KR",
-   "title": "[2026 IT결산⑨]AI가 덮친 게임산업···개발 문턱 낮아지고 취업 문턱...",
-   "detail": "지난달 한국콘텐츠진흥원이 개최한 'AI 게임랩 데이 2026'에서 원재호 앵커노드 대표는 게임산업의 기술... 강대현 넥슨 대표 내정자가 지난 6월 넥슨 개발자 콘퍼런스(NDC)에서 AI 시대의 핵심 경쟁력으로 이용자와 함께...",
-   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425933"
+   "title": "현대차그룹, 내년 '플레오스 27'서 자율주행 현주소 공개",
+   "detail": "현대차그룹은 내년 2월 4일 서울 강남구 코엑스에서 개발자 콘퍼런스 '플레오스 27'을 개최한다고 23일 밝혔다. 플레오스 27은 현대차그룹이 소프트웨어 개발자 및 사업 파트너들과 최신 기술과 개발 전략 등을...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2034900"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-22 10:48",
+   "published": "2026-12-23 21:42",
    "region": "KR",
-   "title": "연말 이용자와 만난 게임사들… 새해 업데이트 계획 잇따라 공개",
-   "detail": "국내 게임사들이 연말을 맞아 오프라인 이용자 행사를 개최하고 주요 서비스 게임의 내년도 업데이트... 행사장에서는 개발진이 직접 콘텐츠를 시연하고 제작 과정을 소개하는 개발자 콘퍼런스를 비롯해 토크쇼와...",
-   "url": "https://www.pressman.kr/news/articleView.html?idxno=105079"
+   "title": "미래 모빌리티 기술 공유·서비스 구현 과정 공개",
+   "detail": "현대차그룹은 오는 2월 4일 서울 코엑스에서 개최되는 개발자 콘퍼런스 'Pleos(플레오스) 27'의 홈페이지를 오픈하고 참가자를 모집한다고 밝혔다. Pleos 27은 소프트웨어 개발자와 비즈니스 파트너들이 새로운...",
+   "url": "https://www.ulsanpress.net/news/articleView.html?idxno=589721"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-21 17:23",
+   "published": "2026-12-23 17:44",
    "region": "KR",
-   "title": "메이플·던파·서든·카스…넥슨, 오프라인 열기 신년 업데이트로 잇는...",
-   "detail": "넥슨이 연말을 맞아 자사 핵심 라이브 게임 4종의 대규모 오프라인 행사를 연달아 개최하며 이용자와의... 공개한 개발자 콘퍼런스 'DDC'를 비롯해 토크쇼 '던팟캐스트', 굿즈 스토어 등이 운영돼 호응을 얻었다. '던파...",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=682023"
+   "title": "현대차그룹 개발자 콘퍼런스 ‘플레오스 27’, 내년 2월 4일 개최",
+   "detail": "플레오스 27은 소프트웨어 개발자와 비즈니스 파트너를 위한 현대차그룹의 개발자 콘퍼런스다. 그룹 AVP본부와 포티투닷(42dot)이 추진 중인 SDV와 자율주행 등 미래 모빌리티 기술의 개발 성과를 공유한다. 조만간...",
+   "url": "https://www.seoultimes.news/news/article.html?no=2000103943"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-21 15:22",
+   "published": "2026-12-23 17:38",
    "region": "KR",
-   "title": "넥슨·엔씨, 새해 앞두고 리더십 전환…시장에 던진 메시지",
-   "detail": "지난 6월 개최된 'NDC 26' 현장에서 강 내정자가 AI 시대 경쟁력으로 '맥락'을 강조한 바 있다. 사진=데일리한국... 그는 지난 6월 진행된 '넥슨 개발자 콘퍼런스 2026'의 기조연설에서 AI 시대의 경쟁력으로 '맥락'을 강조한 바...",
-   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437584"
+   "title": "현대차그룹, 내년 2월 개발자 콘퍼런스 '플레오스 27' 개최",
+   "detail": "현대자동차그룹은 내년 2월 4일 서울 코엑스에서 개발자 콘퍼런스 '플레오스(Pleos) 27'을 개최하기로 하고, 23일 공식 홈페이지를 열어 참가자 모집에 나선다고 밝혔다. 플레오스 27은 소프트웨어 개발자와 비즈니스...",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508070"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-21 14:50",
+   "published": "2026-12-23 17:28",
    "region": "KR",
-   "title": "넥슨, '던파 페스티벌'서 새 시즌 '제국 전쟁' 공개",
-   "detail": "넥슨은 지난 18일부터 20일까지 경기 고양시 킨텍스에서 개최한 '2026 던파 페스티벌'을 마무리했다고 21일... 현장에서는 개발자 콘퍼런스 'DDC'가 열려 시나리오와 던전, 캐릭터, 아이템 파밍 등 분야별 개발진이 업데이트...",
-   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891447"
+   "title": "[Car 리포트] 현대차그룹, 개발자 콘퍼런스 참가자 모집 등",
+   "detail": "사진=현대자동차그룹 제공  현대자동차그룹은 오는 2월4일 서울 코엑스에서 개최 예정인 개발자 콘퍼런스 '플레오스(Pleos) 27' 참가자를 모집한다고 23일 밝혔다. '플레오스 27'은 소프트웨어 개발자와 비즈니스...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438548"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-21 13:34",
+   "published": "2026-12-23 17:10",
    "region": "KR",
-   "title": "[분석] 직업 바꾸고 홀로 레이드…메이플·로아·던파가 복귀 문턱 낮춘...",
-   "detail": "쇼케이스'를 개최하고 겨울 업데이트 및 내년도 서비스 계획을 공개했다. 2003년 정식 서비스를 시작한... 실제로 던전앤파이터 개발진은 지난 20일 진행한 던파 개발자 콘퍼런스(DDC)에서 거래 가능한 장비 도입으로 하루...",
-   "url": "http://www.popcornnews.net/news/articleView.html?idxno=144941"
+   "title": "[오늘 뭐했니?] 현대차그룹",
+   "detail": "해당 콘퍼런스는 내년 2월 4일, 서울 코엑스에서 개최된다. Pleos 27은 소프트웨어 개발자와 비즈니스 파트너들이 새로운 소프트웨어 기술, 플랫폼, 개발 도구와 비전을 공유 및 소통하는 행사로, 'Set the Pace, Learn at Scale...",
+   "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47440"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-21 11:50",
+   "published": "2026-12-23 16:30",
    "region": "KR",
-   "title": "[게임스테이션] 넥슨-축구협회 '파트너십 연장'·스토브 '겨울 할인전'·...",
-   "detail": "행사장에서는 분야별 개발진이 새 시즌의 기획 의도를 설명하는 개발자 콘퍼런스와 토크쇼 등이 열렸다.... ◆비버롹스 '역대 최다' 스마일게이트 퓨처랩이 개최한 '비버롹스 2026'에 1만8000명이 다녀갔다. 지난해보다 20...",
-   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907492"
+   "title": "\"SDV·자율주행 기술 공유\"…현대차그룹 'Pleos 27' 참가자 모집",
+   "detail": "현대차그룹은 오는 2월 4일 서울 코엑스에서 개최되는 개발자 콘퍼런스 'Pleos(플레오스) 27'의 홈페이지를 오픈하고 참가자를 모집한다고 23일 밝혔다. Pleos 27은 소프트웨어 개발자와 비즈니스 파트너들이 새로운...",
+   "url": "https://news.tf.co.kr/read/economy/2404929.htm"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-20 06:00",
+   "published": "2026-12-23 15:34",
    "region": "KR",
-   "title": "대대적 변화 앞둔 넥슨 ‘던전앤파이터’… 1만명 팬덤과 만나 기대감 ...",
-   "detail": "넥슨은 지난 18일부터 20일까지 사흘간 일산 킨텍스에서 '2026 던파 페스티벌'을 개최하고 1만명의 게임 팬들을... 개발자 콘퍼런스 'DDC'에서는 시나리오와 던전, 캐릭터, 파밍 등 각 분야의 담당 개발진이 무대에 올라 신규...",
-   "url": "https://www.dt.co.kr/article/12101443?ref=naver"
+   "title": "[모빌리티 ON] 현대차그룹, 개발자 콘퍼런스 ‘플레오스 27’ 참가자 모...",
+   "detail": "현대차그룹은 내년 2월4일 서울 코엑스에서 개최되는 개발자 콘퍼런스 ‘Pleos(플레오스) 27’의 홈페이지를 오픈하고 참가자를 모집한다고 23일 밝혔다. Pleos 27은 소프트웨어 개발자와 비즈니스 파트너들이 새로운...",
+   "url": "https://dealsite.co.kr/articles/175177"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-19 17:22",
+   "published": "2026-12-23 14:58",
    "region": "KR",
-   "title": "[현장] 킨텍스에 차려진 300석 PC방…'던파' 모험가들 \"오래가자, 우리\"",
-   "detail": "메인 무대에서는 모험가들의 궁금증을 풀어줄 개발자 콘퍼런스 'DDC'가 열렸다. 이날 낮 12시 20분부터 약 2시간 동안 열린 DCC '시나리오·던전편'에는 스토리와 콘텐츠, 캐릭터, 파밍·경제 등을 담당하는 개발진이 직접...",
-   "url": "https://www.dailian.co.kr/news/view/1729443/?sc=Naver"
+   "title": "현대차 플레오스 SDV·자율주행 기술공개",
+   "detail": "플레오스 27은 내년 2월 4일 서울 코엑스에서 개최된다. 플레오스 27은 소프트웨어 개발자와 비즈니스... 현대차그룹의 개발자 콘퍼런스다. 지난 2025년 현대차그룹은 플레오스 25를 통해 미래 모빌리티 전략과 차량용...",
+   "url": "https://m.skyedaily.com/news_view.html?ID=316718"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-19 15:00",
+   "published": "2026-12-23 14:54",
    "region": "KR",
-   "title": "\"던파, 파밍 성취감 끝까지 유지하고 반복 피로도 줄인다\"",
-   "detail": "넥슨은 일산 킨텍스에서 개최한 '던파 페스티벌'에서 개발진이 업데이트의 기획 의도와 개발 비화를 시연과 함께 소개하는 개발자 콘퍼런스 'DDC'를 연다. 이번 DDC는 현장을 방문하는 1만여명의 이용자와 함께 온라인...",
-   "url": "https://www.fomos.kr/redirect/news_view?news_cate_id=7&entry_id=158373"
+   "title": "현대차그룹, 내년 2월 SDV·자율주행 기술 개발 성과 공개",
+   "detail": "현대차그룹은 내년 2월 4일 서울 코엑스에서 개최하는 개발자 콘퍼런스 '플레오스 27(Pleos 27)'의 홈페이지를 개설하고 참가자 모집을 시작한다고 23일 밝혔다. 플레오스는 현대차그룹이 개발자 및 비즈니스...",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891745"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-19 12:46",
+   "published": "2026-12-23 13:14",
    "region": "KR",
-   "title": "[현장] 300석 챌린지존·DDC 총출동…킨텍스 가득 메운 모험가들! '던파...",
-   "detail": "넥슨이 19일 경기 고양시 일산 킨텍스 제2전시장 10홀에서 '2026 던파 페스티벌' 2부 오프라인 행사를 개최했다.... 개발진과 이용자가 직접 마주하는 개발자 콘퍼런스 'DDC'에서는 시나리오와 던전, 캐릭터, 파밍 등 분야별...",
-   "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311556"
+   "title": "현대차그룹, 내년 2월 개발자 콘퍼런스 ‘플레오스 27’ 개최",
+   "detail": "현대자동차그룹이 개발자 콘퍼런스를 열고 소프트웨어 중심 차량(SDV)과 인공지능(AI), 자율주행, 로보틱스 등 미래 모빌리티 기술의 개발 성과와 적용 사례를 공개한다. 현대차그룹은 내년 2월 4일 서울 코엑스에서...",
+   "url": "https://www.lawissue.co.kr/view.php?ud=20261223131308249067191f6c6e_12"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-18 19:02",
+   "published": "2026-12-23 12:30",
    "region": "KR",
-   "title": "스마일게이트 ‘비버롹스’ 개막…인디게임 창작자 지원 확대",
-   "detail": "체험하고 개발자들과 이야기를 나눕니다. 스마일게이트의 사회공헌 재단 퓨처랩이 18일 개최한 인디게임... 지난달 참가팀을 대상으로 워크숍과 소규모 콘퍼런스를 진행한데 이어 행사 이후에도 창작자 성장 프로그램을...",
-   "url": "https://www.sentv.co.kr/article/view/sentv202612180095"
+   "title": "기아 PV5 글로벌 판매 목표 조기 달성...유럽서도 돌풍",
+   "detail": "한편 현대자동차그룹은 내년 2월 4일 서울 코엑스에서 개최하는 개발자 콘퍼런스 '플레오스 27' 참가자 모집에 나섰다. 자율주행, 소프트웨어 중심 자동차(SDV), 피지컬 인공지능(AI) 등 5개 분야에서 30여개의...",
+   "url": "https://sateconomy.co.kr/news/view/1065578035873061"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-18 17:18",
+   "published": "2026-12-23 12:22",
    "region": "KR",
-   "title": "국내 로봇 개발자 콘퍼런스 'ROSCon KR 27', 내년 2월 DGIST서 개최",
-   "detail": "로봇 소프트웨어 개발자와 연구자가 참여하는 국내 ROS(Robot Operating System) 콘퍼런스 'ROSCon KR 27(ROSCon Korea 2027)'이 2027년 2월1일부터 3일까지 사흘간 대구 DGIST(대구경북과학기술원)에서 열린다. 행사는 로봇 교육...",
-   "url": "https://www.mt.co.kr/industry/2026/12/18/2026121815535043303"
+   "title": "현대차그룹, CES 2027 앞두고 '아틀라스·로보택시' 티저 공개",
+   "detail": "△ 내년 2월 개발자 콘퍼런스 'Pleos 27' 개최…참가자 모집 한편 현대차그룹은 내년 2월 4일 서울 코엑스에서 열리는 개발자 행사 'Pleos(플레오스) 27' 참가 신청을 공식 홈페이지에서 받는다. '데이터 플라이휠' 기반 개발...",
+   "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89710"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-18 16:41",
+   "published": "2026-12-23 12:15",
    "region": "KR",
-   "title": "인디게임 즐기고 개발자들과 소통…100개팀 모인 '비버롹스'",
-   "detail": "독창적인 인디게임 100여종을 직접 해보고 개발자들과 소통하는 축제의 장이 열렸다. 스마일게이트 퓨처랩은... 앞서 퓨처랩은 지난달 참가팀 대상 온보딩과 미니 콘퍼런스를 열었으며, 자사 게임 플랫폼 '스토브'에서는...",
-   "url": "https://view.asiae.co.kr/article/2026121816410659045"
+   "title": "청사진 넘어 실제 차량 구현으로… 현대차그룹, ‘Pleos 27’ 참가자 모...",
+   "detail": "현대차그룹은 내년 2월 4일(목) 서울 코엑스에서 열리는 개발자 콘퍼런스 ‘Pleos(플레오스) 27’의 전용 홈페이지를 개설하고 참가 신청을 받기 시작했다고 밝혔다. 이 행사는 소프트웨어 개발자와 사업...",
+   "url": "https://www.donga.com/news/Economy/article/all/20261223/135253945/1"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-18 15:32",
+   "published": "2026-12-23 11:30",
    "region": "KR",
-   "title": "[가봤더니] 아이디어에 놀라고 완성도에 반했다…스마일게이트 '비버롹...",
-   "detail": "창작자 발굴과 육성, 시장 진출 지원에 이어 개발자와 이용자가 직접 소통하는 축제의 장까지 마련하며... 스마일게이트 퓨처랩은 지난달 전시 참가팀을 대상으로 온보딩과 미니 콘퍼런스를 진행했으며 스토브를 통해...",
-   "url": "https://dealsite.co.kr/articles/174947"
+   "title": "현대차그룹, 내년 2월 '플레오스 27' 개최…SDV·자율주행 기술 공개",
+   "detail": "23일 현대차그룹에 따르면 내년 2월 4일 서울 강남구 코엑스에서 개발자 콘퍼런스 '플레오스 27(Pleos 27)'을 개최하고 차세대 모빌리티 플랫폼과 소프트웨어 기술을 선보일 예정이다. 플레오스는 현대차그룹이 소프트웨어...",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=573033"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-18 15:24",
+   "published": "2026-12-23 11:07",
    "region": "KR",
-   "title": "[산업소식] HMM, 첫 공정거래 자율준수 등급평가 'AA' 획득",
-   "detail": "체험하고 개발자들과 소통할 수 있다. 퓨처랩은 올해부터 비버롹스를 단발성 전시에서 창작자의 성장을 연중 지원하는 상시 플랫폼으로 전환한다. 11월 전시 참가팀을 대상으로 온보딩과 미니 콘퍼런스를...",
-   "url": "http://www.4th.kr/news/articleView.html?idxno=2124452"
+   "title": "현대차그룹, ‘플레오스 27’서 자율주행 개발 성과 공유",
+   "detail": "현대자동차그룹은 내년 2월 4일 서울 강남구 코엑스에서 개최하는 개발자 콘퍼런스 ‘Pleos(플레오스) 27’의 홈페이지를 열고 고객 참가자 모집을 시작한다고 23일 밝혔다. 플레오스 27은 현대차(005380)그룹의...",
+   "url": "https://www.sedaily.com/article/20130154?ref=naver"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-18 15:03",
+   "published": "2026-12-23 11:04",
    "region": "KR",
-   "title": "수도권 최대 인디게임 축제 ‘비버롹스’ 개막…개발자와 관람객 함께 ...",
-   "detail": "인디 개발자와 관람객들이 함께 호흡하는 축제의 장을 펼칠 예정이다. 이날 현장에서 만난 ‘경계의... 실제 퓨처랩은 지난달 전시팀을 대상으로 온보딩과 미니 콘퍼런스를 열었다. 스토브에서는 이달 말까지 온라인...",
-   "url": "https://www.mk.co.kr/article/12237765"
+   "title": "현대차그룹, SDV·자율주행 개발 성과 공개…개발자 생태계 확장 나서",
+   "detail": "현대차그룹은 내년 2월 4일 서울 코엑스에서 개발자 콘퍼런스 ‘플레오스 27(Pleos 27)’을 개최한다고 23일 밝혔다. 플레오스 27 참가 신청은 공식 홈페이지를 통해 사전 등록 방식으로 진행된다. 플레오스 27은 소프트웨어...",
+   "url": "https://www.metroseoul.co.kr/article/20261223500271"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-18 12:00",
+   "published": "2026-12-23 11:02",
    "region": "KR",
-   "title": "인디게임 100개 집결한 ‘비버롹스’ … 국내외 인디게임 한눈에",
-   "detail": "정식 출시를 마친 작품부터 개발 중인 신작까지 직접 플레이하고 개발자들과 이야기를 나눌 수 있다는 것이... 퓨처랩은 앞서 지난달 전시 참가팀을 대상으로 온보딩과 미니 콘퍼런스를 진행했다. 스토브를 통한 온라인...",
-   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850155.html"
+   "title": "완성차 기술 인력 확보전 두 갈래..현대차는 개발자·BYD는 정비사",
+   "detail": "■현대차그룹 내년 2월 개발자 콘퍼런스로 소프트웨어 생태계 확장 현대차그룹은 '플레오스 27' 참가자를... 회사는 지난 22일부터 이틀간 '테크스타 어워드'를 개최했다. 지난해 첫선에 이어 올해 두 번째 연례행사다....",
+   "url": "https://kpenews.com/View.aspx?No=4371215"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-18 11:43",
+   "published": "2026-12-23 11:02",
    "region": "KR",
-   "title": "스마일게이트 퓨처랩, 인디게임 축제 ‘비버롹스 2026’ 개막",
-   "detail": "관람객은 출품작을 직접 즐기는 것은 물론 게임사 대표와 개발자들을 만나 게임 제작에 관한 이야기도 나눌... 퓨처랩은 지난달 전시 참가팀을 대상으로 온보딩 프로그램과 소규모 콘퍼런스를 진행했다. 게임 플랫폼...",
-   "url": "https://www.seoultimes.news/news/article.html?no=2000103714"
+   "title": "현대차그룹, 개발자 콘퍼런스 'Pleos 27' 참가자 모집",
+   "detail": "현대차그룹은 내년 2월 4일 서울 코엑스에서 개최되는 개발자 콘퍼런스 'Pleos 27'의 홈페이지를 열고 참가자를 모집한다고 오늘 밝혔습니다. Pleos 27은 소프트웨어 개발자와 비즈니스 파트너들이 새로운 소프트웨어...",
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126663"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-18 11:41",
+   "published": "2026-12-23 11:00",
    "region": "KR",
-   "title": "스마일게이트 퓨처랩, 인디게임 축제 '비버롹스 2026' 개막",
-   "detail": "관람객은 현장에서 다양한 인디게임을 직접 경험할 수 있는 것은 물론, 게임사 대표, 개발자들과 게임과... 퓨처랩은 지난달, 전시팀을 대상으로 온보딩과 미니 콘퍼런스를 열었고 스토브에서는 이달 말까지 온라인...",
-   "url": "https://www.nocutnews.co.kr/news/6623978?utm_source=naver&utm_medium=article&utm_campaign=20261218114001"
+   "title": "차가 소프트웨어 플랫폼으로… 현대차그룹, 개발자 콘퍼런스 'Pleos 27'서...",
+   "detail": "현대자동차그룹은 2027년 2월 4일 서울 코엑스에서 개발자 콘퍼런스 'Pleos(플레오스) 27'을 개최한다고 밝혔다. 회사는 행사 홈페이지를 열고 참가자 모집에 들어갔으며, 이번 콘퍼런스를 통해 소프트웨어 중심...",
+   "url": "https://kr.aving.net/news/articleView.html?idxno=1818479"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-18 10:58",
+   "published": "2026-12-23 10:52",
    "region": "KR",
-   "title": "스마일게이트 인디게임 축제 '비버롹스 2026' 개막…100개 팀 참여",
-   "detail": "및 개발자들과 이야기를 나눌 수 있다. 퓨처랩은 올해부터 비버롹스를 단발성 전시에서 연중 창작자를 지원하는 상시 플랫폼으로 확대한다. 지난달 참가팀을 대상으로 사전 교육을 실시하고 소규모 콘퍼런스를 개최했...",
-   "url": "https://www.news1.kr/it-science/game-review/6391365"
+   "title": "현대차그룹, 개발자 콘퍼런스 '플레오스 27' 참가자 모집",
+   "detail": "현대차그룹 개발자 콘퍼런스 'Pleos 27' 포스터. 사진=현대차그룹 현대자동차그룹이 소프트웨어 중심 자동차... 현대차그룹은 2025년 개최한 '플레오스 25'에서 소프트웨어 중심 모빌리티 전략과 차량용 개방형 생태계...",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331095"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-18 10:54",
+   "published": "2026-12-23 10:44",
    "region": "KR",
-   "title": "스마일게이트, '비버롹스 2026' 개최…인디게임 100팀 참가",
-   "detail": "플레이하고 개발자들과 제작 과정에 관한 이야기를 나눈다. 올해부터 창작자 지원 프로그램을 연중 운영하는 방식으로 행사를 개편했다. 퓨처랩은 지난달 참가팀을 대상으로 온보딩과 미니 콘퍼런스를 진행했다. 이달...",
-   "url": "https://www.fnnews.com/news/202612181043342194"
+   "title": "현대차그룹, '플레오스 27' 개최…SDV·자율주행 기술 성과 공개",
+   "detail": "현대차그룹은 내년 2월 4일 서울 코엑스에서 개최하는 개발자 콘퍼런스 '플레오스 27(Pleos 27)'의 홈페이지를 개설하고 참가자 모집에 나섰다. 지난해 '플레오스 25'에서 미래 모빌리티 전략과 차량용 개방형 생태계에...",
+   "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369389"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-18 10:38",
+   "published": "2026-12-23 10:39",
    "region": "KR",
-   "title": "인디게임 100개팀 한자리에…'비버롹스 2026' 막 올랐다",
-   "detail": "관람객들은 현장에서 인디게임을 직접 시연하고 게임사 대표와 개발자들을 만나 작품의 기획 의도와 개발... 퓨처랩은 지난달 전시 참가팀을 대상으로 사전 안내 프로그램과 미니 콘퍼런스를 진행했다. 스마일게이트의...",
-   "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367714"
+   "title": "“SDV·자율주행 기술 성과 공개”…현대차그룹, ‘플레오스 27’ 참가자...",
+   "detail": "현대차그룹은 내년 2월 4일 서울 코엑스에서 개최하는 개발자 콘퍼런스 ‘플레오스(Pleos) 27’의 참가자를 모집한다고 23일 밝혔다. 그룹은 지난해 ‘플레오스 25’에서 미래 모빌리티 전략과 차량용 개방형...",
+   "url": "https://www.mk.co.kr/article/12241052"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
-   "published": "2026-12-17 07:34",
+   "published": "2026-12-23 10:36",
    "region": "KR",
-   "title": "삼성전자, 텍사스 투자 최대 1330억달러로 확대…테일러에 공장 3곳 추가",
-   "detail": "지난 1일 미국 워싱턴DC에서 개최한 엔비디아 개발자 콘퍼런스(GTC)에 참석한 마이클 존스 삼성 오스틴 반도체 수석부사장은 장기적 관점으로 투자하고 있다며 추가 발표가 분명히 있을 것이라고 언급했다. 테일러...",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784582"
+   "title": "현대차그룹, '플레오스 27' 참가자 모집…차량부터 앱 생태계까지",
+   "detail": "현대자동차(이하 현대차)그룹은 내년 2월 4일 서울 코엑스에서 개최되는 개발자 콘퍼런스 '플레오스(이하 Pleos) 27'의 홈페이지를 오픈하고 참가자를 모집한다고 23일 밝혔다. 현대차그룹이 소프트웨어 중심...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308315"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-23 10:31",
+   "region": "KR",
+   "title": "현대차그룹 SDV·자율주행 어디까지 왔나..내년 2월 '플레오스 27' 개최",
+   "detail": "현대차그룹은 내년 2월 4일 서울 코엑스에서 열리는 개발자 콘퍼런스 'Pleos(플레오스) 27'의 홈페이지를 오픈하고 참가자를 모집한다고 23일 밝혔다. 플레오스는 현대차그룹의 소프트웨어 브랜드로, 모든...",
+   "url": "https://www.mt.co.kr/industry/2026/12/23/2026122310272657486"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-23 10:20",
+   "region": "KR",
+   "title": "현대차그룹, 개발자 콘퍼런스 '플레오스 27' 참가자 모집",
+   "detail": "현대차그룹 개발자 콘퍼런스 'Pleos 27' 포스터 (사진=현대차그룹 제공)  현대차그룹은 내년 2월 4일 서울 강남구 코엑스에서 개최하는 개발자 콘퍼런스 'Pleos(플레오스) 27'의 공식 홈페이지를 개설하고 참가자 모집에...",
+   "url": "http://www.econonews.co.kr/news/articleView.html?idxno=449088"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-23 10:19",
+   "region": "KR",
+   "title": "현대차그룹, SDV·자율주행 어디까지 왔나…내년 2월 개발자 콘퍼런스 ...",
+   "detail": "현대차그룹은 내년 2월4일 서울 강남구 코엑스에서 열리는 개발자 콘퍼런스 ‘플레오스 27(Pleos 27)’ 홈페이지를 개설하고 참가자 모집에 나선다고 23일 밝혔다. 현대차그룹은 지난해 ‘플레오스 25’를 통해 미래...",
+   "url": "https://www.ddaily.co.kr/page/view/2026122310155477194"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-23 10:19",
+   "region": "KR",
+   "title": "현대차그룹, 개발자 콘퍼런스 '플레오스 27' 참가자 모집",
+   "detail": "현대자동차그룹은 내년 2월 4일 서울 강남구 코엑스에서 개최하는 개발자 콘퍼런스 '플레오스 27'(Pleos 27)의 참가자를 모집한다고 23일 밝혔다. 플레오스 27은 소프트웨어 개발자와 비즈니스 파트너들이 새로운 기술과...",
+   "url": "https://www.news1.kr/industry/auto-industry/6396175"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
+   "published": "2026-12-23 10:18",
+   "region": "KR",
+   "title": "현대차그룹, 내년 2월 개발자 콘퍼런스 'Pleos 27' 개최…SDV 실제 구현 ...",
+   "detail": "현대차그룹은 내년 2월 4일 서울 코엑스에서 개발자 콘퍼런스 'Pleos(플레오스) 27'을 개최한다고 23일 밝혔다. 'Pleos 27'은 소프트웨어 개발자와 비즈니스 파트너들이 최신 기술과 플랫폼, 개발 도구를 공유하고...",
+   "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51679"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-keynote",
+   "date": null,
+   "published": "2026-12-24 00:04",
+   "region": "KR",
+   "title": "현대차 개발자 콘퍼런스 'Pleos 27' 참여 모집",
+   "detail": "성과를 키노트로 소개하고, 전시·데모 공간을 통해 그 구현 사례를 직접 체험할 수 있도록 할 예정이다. 또 5개 트랙 약 30개로 구성된 기술 발표 세션에서는 현대차·기아 AVP본부와 포티투닷 개발자들이 기술...",
+   "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076090"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-keynote",
+   "date": null,
+   "published": "2026-12-23 20:10",
+   "region": "KR",
+   "title": "현대차, 내년 2월 개발자 콘퍼런스 '플레오스 27'",
+   "detail": "성과를 키노트로 소개하고 구현 사례를 직접 체험할 수 있도록 할 예정이다. 또한 사람-차량 간 상호작용 기술(HMI), 플레오스 플레이그라운드, 자율주행, SDV, 피지컬 AI 생태계 등 5개 트랙 약 30개로 구성된 기술 발표...",
+   "url": "http://www.ujeil.com/news/articleView.html?idxno=397466"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-keynote",
+   "date": null,
+   "published": "2026-12-23 14:10",
+   "region": "KR",
+   "title": "현대차그룹, 개발자 콘퍼런스 'Pleos 27' 참가자 모집",
+   "detail": "공개할 예정이다. 'Set the Pace, Learn at Scale(데이터 기반의 기술 고도화와 모빌리티... 성과를 키노트로 소개한다. 전시·데모 공간에서는 구현 사례를 직접 체험할 수...",
+   "url": "http://www.breaknews.com/1263244"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-keynote",
+   "date": null,
+   "published": "2026-12-23 10:10",
+   "region": "KR",
+   "title": "현대차그룹, 개발자 콘퍼런스 'Pleos 27' 참가자 모집",
+   "detail": "키노트에서는 차량과 서비스에서 수집한 데이터를 AI 학습과 기술 고도화에 활용하는 '데이터 플라이휠' 중심 전략과 성과를 발표하며, 전시·데모 공간에서는 구현 사례를 체험할 수 있다. 기술 발표 세션은 △HMI...",
+   "url": "https://www.etnews.com/20261223000151"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-keynote",
+   "date": null,
+   "published": "2026-12-23 10:02",
+   "region": "KR",
+   "title": "현대차그룹, SDV 개발 성과 공개…외부 개발자 생태계 넓힌다",
+   "detail": "현대차그룹은 키노트 발표와 전시·시연 공간을 통해 관련 전략과 구현 사례를 공개할 예정이다. 기술 발표는 HMI(차량과 사람 간 상호작용), 플레오스 플레이그라운드, 자율주행, SDV, 피지컬 AI 생태계 등 5개 분야에서...",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318380"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-keynote",
+   "date": null,
+   "published": "2026-12-23 09:26",
+   "region": "KR",
+   "title": "현대차그룹, 'Pleos 27'로 SDV·자율주행 성과 첫 대규모 공개",
+   "detail": "30개 발표로 구성된다. 현대차·기아 AVP본부와 포티투닷 소속 개발자들이 직접 연사로 나서 개발 과정에서의 고민과 해결 과정, 실제 적용 사례를 상세히 공유할 예정이다. 실습형 프로그램도 마련된다....",
+   "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70097"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-keynote",
+   "date": null,
+   "published": "2026-12-23 09:20",
+   "region": "KR",
+   "title": "자동차가 AI를 학습한다…현대차그룹, 미래 모빌리티 기술 공개",
+   "detail": "공개할 예정이다. 데이터 플라이휠 전략·5개 분야 기술 발표 이번 행사의 주제는 'Set the Pace, Learn at Scale... 성과를 키노트에서 소개한다. 전시와 시연 공간에서는 관련 기술의 실제 적용 사례를 선보인다. 기술...",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000096667"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-keynote",
+   "date": null,
+   "published": "2026-12-23 09:00",
+   "region": "KR",
+   "title": "현대차그룹, SDV·AI·자율주행 기술 공개…'Pleos 27' 참가자 모집",
+   "detail": "공개할 예정이다. 이번 콘퍼런스의 핵심 주제는 'Set the Pace, Learn at Scale(데이터 기반의 기술 고도화와... 키노트 발표와 기술 전시·시연을 통해 데이터 기반 개발 전략이 실제 기술로 구현되는 사례도 소개한다....",
+   "url": "https://www.press9.kr/news/articleView.html?idxno=90798"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-keynote",
+   "date": null,
+   "published": "2026-12-23 08:56",
+   "region": "KR",
+   "title": "현대차그룹, 내년 2월 개발자콘퍼런스 플레오스 27…참가자 모집",
+   "detail": "성과를 키노트로 소개하고 구현 사례를 직접 체험할 수 있도록 할 예정이다. 사람-차량 간 상호작용 기술(HMI), 플레오스 플레이그라운드, 자율주행, SDV, 피지컬 AI 생태계 등 5개 트랙 약 30개로 구성된 기술 발표...",
+   "url": "https://www.yna.co.kr/view/AKR20261223032000003?input=1195m"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-keynote",
+   "date": null,
+   "published": "2026-12-23 08:41",
+   "region": "KR",
+   "title": "현대차그룹, 내년 2월 '플레오스 27' 개최…SDV·자율주행 한자리에",
+   "detail": "성과를 키노트로 소개하고, 전시 및 데모 공간을 통해 그 구현 사례를 직접 체험할 수 있도록 할 예정이... 기술 발표 세션에서는 현대차·기아 AVP본부와 포티투닷 개발자들이 기술 개발 과정과 실제 사례를...",
+   "url": "https://view.asiae.co.kr/article/2026122308411500978"
   },
   {
    "src": "네이버뉴스",
@@ -2841,6 +3039,17 @@
    "title": "모두의연구소, 연례 인공지능 컨퍼런스 '모두콘 2026' 성료…AI 핵심 트...",
    "detail": "행사의 포문은 카카오 일상AI 포럼 위원인 김덕진 소장의 키노트 강연 'AI도 연구하는 시대, 모두의... 성과를 발표했다. 'AI for Science & NPU' 트랙에서는 연세대학교와 KAIST 연구진, 리벨리온·하이퍼엑셀 등 국내 AI...",
    "url": "https://www.it-b.co.kr/news/articleView.html?idxno=91210"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-keynote",
+   "date": null,
+   "published": "2026-12-17 19:00",
+   "region": "KR",
+   "title": "[청와대 키노트] G20 마친 이 대통령, 페루 거쳐 다시 미국으로…한미 ...",
+   "detail": "네, 이 대통령은 당초 페루 방문을 마치고 캐나다를 거쳐 귀국할 예정이었는데요. 트럼프 대통령의 초청으로... 오늘 산업통상부 발표를 보면 김정관 장관이 미국 상무장관을 만나 기존에 합의한 관세 수준을 지켜달라고...",
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125662"
   },
   {
    "src": "네이버뉴스",
@@ -2863,28 +3072,6 @@
    "title": "카카오, AI 에이전트로 상품 추천부터 주문·결제까지 지원",
    "detail": "연결할 예정이다. 카카오는 '모든 사업자에게 에이전트(Agent)를!'이라는 슬로건 아래 사업자들이 손쉽게... Launch)'에서 키노트를 발표하고 있다. # 카카오톡 채팅방에서 상품 추천부터 결제까지 이용자는 브랜드의...",
    "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93919"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-keynote",
-   "date": null,
-   "published": "2026-12-16 16:30",
-   "region": "KR",
-   "title": "AI 실증은 늘었는데 현장 도입은 더뎌…AX 기업 9곳 뭉쳤다",
-   "detail": "한편 이날 키노트 연사로 나선 민세훈 팔란티어(Palantir) APAC 커머셜 리드는 기업의 사업 성과를 좌우하는 핵심 과제 선정과 데이터, 업무 로직, 실행을 연결하는 AI 전략을 주제로 발표했다. 이 밖에도 베이글코드의...",
-   "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411333"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-keynote",
-   "date": null,
-   "published": "2026-12-16 15:02",
-   "region": "KR",
-   "title": "파트너사에 AI에이전트 제공…카카오 연동플랫폼 공개",
-   "detail": "황준연 카카오비즈니스 도메인 리더가 '카나나 비즈니스 커넥트' 출범식에서 키노트 발표를 하고 있다.... 연동될 예정이다. 사업자는 에이전트가 추가돼도 기존 연동을 변경할 필요 없이 그대로 이용하면 된다....",
-   "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367615"
   },
   {
    "src": "네이버뉴스",
@@ -2940,17 +3127,6 @@
    "title": "갤럭시S27, AI 유료화 '보류' 가닥…삼성 MX 수익성 고민 그대로",
    "detail": "삼성전자 MX사업부의 수익성 개선 카드로 거론돼 온 '갤럭시 인공지능(AI)' 유료화가 내년 초 출시 예정인... 갤럭시 언팩 2026' 행사를 개최해 갤럭시S26 울트라와 갤럭시S26+(플러스), 갤럭시S26 등 세 모델을 공개했다....",
    "url": "https://www.newspim.com/news/view/20261221000480"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-unpacked",
-   "date": null,
-   "published": "2026-12-16 15:42",
-   "region": "KR",
-   "title": "SKT \"적대적 변호사가 과징금 심의까지…중대한 하자\" [법정워치]",
-   "detail": "14일 서울 광진구 파이팩토리에서 열린 '모두의 AI 언팩 행사'에 정재헌 SK텔레콤 대표이사가 참석해 SKT... SKT는 \"LG유플러스의 경우 이름, 주소, 생년월일 등 식별 정보가 유출됐고 해킹 포럼에도 공개됐으나 4년 6개월...",
-   "url": "http://www.newswatch.kr/news/articleView.html?idxno=82370"
   }
  ]
 }
