@@ -1,25 +1,11 @@
 {
- "generated_at": "2026-12-24T06:23:00+09:00",
- "raw_generated_at": "2026-12-24T01:40:01+09:00",
+ "generated_at": "2026-12-25T06:30:00+09:00",
+ "raw_generated_at": "2026-12-25T01:33:09+09:00",
  "window": {
-  "from": "2026-12-24",
-  "to": "2027-01-03"
+  "from": "2026-12-25",
+  "to": "2027-01-04"
  },
  "events": [
-  {
-   "date": "2026-12-24",
-   "time": "22:30",
-   "region": "US",
-   "category": "경제지표",
-   "title": "미국 주간 신규 실업수당 청구",
-   "importance": 3,
-   "why": "연말 주간 고용 흐름을 가장 빨리 보여 주는 지표",
-   "consensus": null,
-   "previous": null,
-   "source": "https://fred.stlouisfed.org/release?rid=180",
-   "verified": true,
-   "note": "FRED 공식 일정 기준(매주 목요일 08:30 ET = 한국 22:30)"
-  },
   {
    "date": "2026-12-25",
    "time": "03:00",
@@ -27,26 +13,12 @@
    "category": "시장",
    "title": "미국 증시 조기 폐장(성탄 전야 오후 1시)",
    "importance": 3,
-   "why": "24일 오후 1시 폐장 뒤 25일 휴장, 거래 공백",
+   "why": "현지 24일 오후 1시 폐장 뒤 25일 휴장, 거래 공백",
    "consensus": null,
    "previous": null,
    "source": "https://www.nyse.com/trade/hours-calendars",
    "verified": true,
-   "note": "NYSE 2026 달력 각주 기준. 한국 시각 12/25 03:00 = 현지 12/24 13:00"
-  },
-  {
-   "date": "2026-12-25",
-   "time": null,
-   "region": "US",
-   "category": "시장",
-   "title": "미국 증시 성탄절 휴장",
-   "importance": 3,
-   "why": "성탄 연휴로 연말 거래 공백이 이어짐",
-   "consensus": null,
-   "previous": null,
-   "source": "https://www.nyse.com/trade/hours-calendars",
-   "verified": true,
-   "note": "NYSE 2026 휴장 표 기준(12/25 금요일)"
+   "note": "한국 시각 12/25 03:00 = 현지 12/24 13:00 (NYSE 휴장·시간 달력)"
   },
   {
    "date": "2026-12-25",
@@ -60,7 +32,21 @@
    "previous": null,
    "source": "https://biz.sbs.co.kr/amp/article/20000353656",
    "verified": true,
-   "note": "12/20 SBS 주간 경제지표 기사와 12/18 증권 주간 기사에서 교차 확인"
+   "note": "SBS 12/20 주간 경제지표 기사에서 휴장 확인"
+  },
+  {
+   "date": "2026-12-25",
+   "time": null,
+   "region": "US",
+   "category": "시장",
+   "title": "미국 증시 성탄절 휴장",
+   "importance": 3,
+   "why": "성탄 연휴로 연말 거래 공백이 이어짐",
+   "consensus": null,
+   "previous": null,
+   "source": "https://www.nyse.com/trade/hours-calendars",
+   "verified": true,
+   "note": "NYSE 2026 휴장 표(12/25 금요일) 기준"
   },
   {
    "date": "2026-12-30",
@@ -74,7 +60,7 @@
    "previous": null,
    "source": "https://biz.sbs.co.kr/amp/article/20000353397",
    "verified": true,
-   "note": "한국거래소 12/17 발표를 전한 SBS·머니투데이 기사에서 교차 확인"
+   "note": "15:30은 정규장 마감 시각. 한국거래소 12/17 발표를 전한 SBS·머니투데이·뉴스퀘이크 보도에서 교차 확인"
   },
   {
    "date": "2026-12-30",
@@ -88,7 +74,7 @@
    "previous": null,
    "source": "https://www.mods.go.kr/lcofNewsPln.es?mid=a70303000000",
    "verified": true,
-   "note": "국가데이터처 통계공표일정 기준(12/30 수)"
+   "note": "국가데이터처 통계공표일정(mods.go.kr) 기준 12/30 수요일. 발표 시각 미확인"
   },
   {
    "date": "2026-12-31",
@@ -130,19 +116,48 @@
    "previous": null,
    "source": "https://www.mods.go.kr/lcofNewsPln.es?mid=a70303000000",
    "verified": true,
-   "note": "국가데이터처 통계공표일정 기준(12/31 목)"
+   "note": "국가데이터처 통계공표일정 기준 12/31 목요일. 발표 시각 미확인"
+  },
+  {
+   "date": "2027-01-01",
+   "time": null,
+   "region": "US",
+   "category": "시장",
+   "title": "미국 증시 신년 휴장",
+   "importance": 3,
+   "why": "1일 뉴욕 증시 휴장, 다음 거래일은 1월 4일(월)",
+   "consensus": null,
+   "previous": null,
+   "source": "https://www.nyse.com/trade/hours-calendars",
+   "verified": true,
+   "note": "NYSE 2027 휴장 표(1/1 금요일) 기준. 재개일은 RoboForex 보도와 일치"
+  },
+  {
+   "date": "2027-01-04",
+   "time": "10:00",
+   "region": "KR",
+   "category": "시장",
+   "title": "국내 증시 새해 첫 거래(10시 개장)",
+   "importance": 3,
+   "why": "연말 휴장 뒤 첫 거래, 증시 재개 흐름 확인",
+   "consensus": null,
+   "previous": null,
+   "source": "https://biz.sbs.co.kr/amp/article/20000353397",
+   "verified": true,
+   "note": "한국거래소 12/17 발표 보도(SBS·머니투데이·뉴스퀘이크)에서 교차 확인. 1/2 개장설은 요일상 불가"
   }
  ],
  "notes": [
-  "연말 구간(12/24~1/3)은 확정 일정이 9건뿐이라 목표 12건에 못 미침. 검색으로 확인된 것만 실음",
-  "미확정으로 뺌: 2027-01-01 산업통상부 12월·연간 수출입동향 — 2027년 발표 안내를 찾지 못함(2026-01-01 선례, 관세청 1/2 보도와 엇갈림). 12/31 재검색 필요",
-  "미확정으로 뺌: 12/31 중국 국가통계국 12월 제조업 PMI — 2026 달력 원문을 읽지 못함(2025-12-31 선례만 확인)",
-  "미확정으로 뺌: 12/28 주 연준 연설·실적 발표·경제지표 — 검색에서 날짜 확인 안 됨",
-  "미확정으로 뺌: 12/29 국회 본회의 반도체 법안 — 검색된 반도체특별법 본회의 기사는 2026-01-29건뿐",
-  "미확정으로 뺌: 2027년 1월 1일 미국 증시 신년 휴장 — NYSE 2027 달력 원문 확인 못 함",
-  "범위 밖 참고: 삼성전자 CES 2027 전 행사 1/4 라스베이거스 저녁(1개 매체 보도, 한국 1/5 정오)",
+  "연말 구간(12/25~1/4)은 확정 일정이 10건뿐이라 목표 12건에 못 미침. 검색으로 확인된 것만 실음",
+  "미확정으로 뺌: 2027-01-01 산업통상부 12월·연간 수출입동향 — 2026-01-01 발표 선례만 확인, 2027년 안내 미확인. 12/31 재검색",
+  "미확정으로 뺌: 12/31 중국 국가통계국 12월 제조업 PMI — 2026 달력 원문 미확인(2025-12-31 선례만 확인). 12/31 재검색",
+  "미확정으로 뺌: 1/4 미국 ISM 제조업 PMI — 2027 발표일 미확인",
+  "확인 실패: 12/28 주 연준 연설·실적 발표·경제지표 — 검색으로 날짜 확인 안 됨. financecalendar 12/28 실적 0건",
+  "확인 실패: 12/29 국회 본회의 반도체 법안·정부 반도체 발표 — 2026년 12월 일정 검색 결과 없음",
+  "확인 실패: 한은 금통위 1월 일정, 중국 CPI·무역, 미국 관세 시한 — 범위 안 확정 날짜 없음",
+  "범위 밖 참고: 2차 공공기관 지방이전 발표는 12/23 10시로 이미 지남. 미국 12월 고용보고서는 2027-01-08 발표로 범위(1/4) 밖. 주간 IR·개발자 키노트 범위 안 없음",
   "BLS 12월 달력: 범위 안 발표는 12/30 메트로 고용뿐이라 중요도 낮아 뺌",
-  "원자료: FRED 2건 사용(12/24·12/31 실업수당). 네이버뉴스 276건 제목 훑기, Finnhub·DART·FOMC 원자료 0건"
+  "원자료: FRED 1건(12/31 실업수당) 사용. 네이버뉴스 274건 제목 훑기, Finnhub·DART·FOMC 원자료 0건. 원자료 신선도 OK(4.8시간 전)"
  ],
- "searches": 25
+ "searches": 26
 }
