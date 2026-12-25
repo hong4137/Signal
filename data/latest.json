@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25 11:56",
+ "updated": "2026-12-25 20:53",
  "window_days": 3,
  "min_comments": 120,
  "counts": {
-  "hn": 32,
+  "hn": 28,
   "reddit": 0,
   "hf": 15,
   "github": 14,
@@ -16,7 +16,7 @@
    "title": "Tell HN: Claude is stopping my everything",
    "url": "https://news.ycombinator.com/item?id=51019938",
    "discussion": "https://news.ycombinator.com/item?id=51019938",
-   "points": 1631,
+   "points": 1639,
    "comments": 737,
    "r": 0.45,
    "at": "2026-12-23",
@@ -56,9 +56,9 @@
    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "discussion": "https://news.ycombinator.com/item?id=51036170",
-   "points": 1104,
-   "comments": 672,
-   "r": 0.61,
+   "points": 1226,
+   "comments": 732,
+   "r": 0.6,
    "at": "2026-12-24",
    "topics": [
     "안전·거버넌스",
@@ -94,80 +94,40 @@
   },
   {
    "layer": "hn",
-   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-   "url": "https://news.ycombinator.com/item?id=51004044",
-   "discussion": "https://news.ycombinator.com/item?id=51004044",
-   "points": 1324,
-   "comments": 586,
-   "r": 0.44,
-   "at": "2026-12-22",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "discussion": "https://news.ycombinator.com/item?id=51027595",
+   "points": 1648,
+   "comments": 583,
+   "r": 0.35,
+   "at": "2026-12-23",
    "topics": [],
-   "story_key": "hn:51004044",
-   "summary_ko": "HN에 AI 관련 글이 프론트페이지를 지배하는 데 피로감을 느껴, 비AI 전용 페이지나 필터를 원한다는 요청이다. 댓글에서는 필터·확장프로그램(uBlock 규칙, unslop.news, 태그 시스템 제안 등)으로 개인이 직접 걸러내자는 쪽이 많았고, 여러 사람이 이미 만든 도구를 공유했다. 반면 AI가 지금의 가장 중요한 주제이고 HN은 그 반응을 보는 곳이라 별도 페이지는 필요 없다는 반대 의견도 적지 않았다.",
+   "story_key": "url:semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "summary_ko": "댓글에서는 오픈소스 AI를 규제로부터 지키려는 움직임에 대한 지지가 대체로 우세했다. 다수는 수학을 금지할 수 없다는 점, 앤트로픽·오픈AI의 독점 우려, 미국 내 가중치 공개 모델 규제가 중국 모델 규제와 맞물린 점 등을 들어 반대했다. 반면 악의적 사용과 고성능 모델 확산의 위험을 들어 규제가 필요하다는 소수 의견도 있었고, 이 쟁점에서는 양쪽 입장이 팽팽하게 맞섰다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "HN 프론트페이지에 AI 외 주제를 위한 별도 필터나 페이지를 공식 도입해야 하는가",
-    "consensus": "AI 글이 프론트페이지를 과도하게 채운다는 피로감은 공감대가 크지만, 공식 해법보다는 개인 필터와 외부 도구로 해결하자는 분위기가 주를 이룬다.",
+    "axis": "고성능 오픈소스(오픈웨이트) AI 모델을 규제해야 하는가, 공개를 유지해야 하는가",
+    "consensus": "댓글 대다수는 오픈소스 AI 옹호에 기울어 있으며 독점과 규제 포획을 경계하지만, 위험한 모델의 악용을 우려하는 목소리도 적지 않다.",
     "sides": [
      {
-      "stance": "공식 필터나 별도 페이지는 불필요하며 개인 필터로 충분하다",
-      "logic": "확장프로그램·RSS·사용자 스크립트로 직접 숨기면 되고, 사이트 차원의 분리는 다양성을 해치거나 부족 현상을 다른 주제로 옮길 뿐이다.",
-      "share": 55
+      "stance": "오픈소스 AI는 보호되어야 하며 규제는 독점을 굳히는 수단이다",
+      "logic": "수학을 금지할 수 없고, 소수 기업이 모델을 독점하면 권력이 집중되며, 모델을 여럿이 공유해야 힘의 균형이 유지된다는 논리.",
+      "share": 70
      },
      {
-      "stance": "AI 주제는 지금 가장 중요한 흐름이라 프론트페이지에 있는 것이 맞다",
-      "logic": "기술 커뮤니티의 현재 관심사를 반영하는 것이 HN의 역할이며, 필터링하면 과거 유행(크립토·NFT)처럼 다른 주제도 걸러내자는 요구로 번진다.",
+      "stance": "고성능 오픈 모델은 악용 위험이 커서 규제나 접근 제한이 필요하다",
+      "logic": "누구나 강력한 모델을 내려받을 수 있으면 악의적 사용을 막기 어렵고, 능력이 충분히 안전성 기준에 맞춰질 때까지는 통제가 필요하다는 논리.",
       "share": 30
      }
     ]
    },
-   "n_comments_read": 101,
+   "n_comments_read": 91,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 519,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Ask HN: Where did you move to from Claude Code",
-   "url": "https://news.ycombinator.com/item?id=51002896",
-   "discussion": "https://news.ycombinator.com/item?id=51002896",
-   "points": 1391,
-   "comments": 557,
-   "r": 0.4,
-   "at": "2026-12-22",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hn:51002896",
-   "summary_ko": "댓글들은 Claude Code를 떠나 다양한 대안으로 옮겨가는 흐름을 보여준다. Google Antigravity(Gemini 'Neon'), OpenAI Codex(Astra), Mistral, DeepSeek·GLM·Kimi 같은 중국계 오픈웨이트 모델을 API나 로컬로 쓰는 사례가 많고, 하니스로는 Pi, OpenCode, Omp 등이 자주 언급된다. 다만 Claude를 떠난 이유는 가드레일과 정책 변화 외에도 사용 한도, 비용, 과도한 말투에 대한 불만 등으로 갈리며, 여전히 Claude를 유지하거나 Opus를 쓰는 이들도 있다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "클라우드 프런티어 모델 구독을 유지할 것인가, 오픈웨이트·저가 모델로 옮길 것인가",
-    "consensus": "대다수는 Claude에서 벗어나 Gemini·Astra·오픈웨이트 모델 등으로 옮겼고, 비용과 자율성, 과도한 제약에 대한 불만이 공통적으로 나타난다.",
-    "sides": [
-     {
-      "stance": "오픈웨이트·저가 모델과 자체 하니스로 옮겨 비용과 데이터 통제를 확보해야 한다",
-      "logic": "토큰당 과금이나 자체 호스팅으로 비용을 낮추고, 데이터 소유권과 모델 선택의 자유를 얻을 수 있다는 논리다.",
-      "share": 55
-     },
-     {
-      "stance": "구글·OpenAI 프런티어 모델 구독이 여전히 성능과 가성비가 좋아 그대로 쓸 만하다",
-      "logic": "Gemini Neon이나 Astra가 작업 속도와 자연스러운 대화에서 Claude보다 낫고, 구독 가격 대비 사용량도 넉넉하다는 판단이다.",
-      "share": 45
-     }
-    ]
-   },
-   "n_comments_read": 100,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 525,
+   "comments_at": 384,
    "model": "claude-haiku-5-5"
   },
   {
@@ -175,8 +135,8 @@
    "title": "Ask HN: Are you going to stop using Claude at work?",
    "url": "https://news.ycombinator.com/item?id=51010756",
    "discussion": "https://news.ycombinator.com/item?id=51010756",
-   "points": 532,
-   "comments": 536,
+   "points": 533,
+   "comments": 537,
    "r": 1.01,
    "at": "2026-12-22",
    "topics": [
@@ -217,40 +177,11 @@
   },
   {
    "layer": "hn",
-   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "discussion": "https://news.ycombinator.com/item?id=51002442",
-   "points": 1761,
-   "comments": 523,
-   "r": 0.3,
-   "at": "2026-12-22",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "summary_ko": "HN 댓글에서는 Anthropic이 보안 감사·취약점 분석을 'Defense Access' 뒤로 막아 두면서 생긴 불만이 주로 오갔다. 자신의 사이트나 로컬 코드도 거절된다는 사례가 많았고, 신원 인증(얼굴 인증·신분증)을 거쳐 승인받았다는 보고와 그 개인정보 활용에 대한 우려도 함께 나왔다. 다른 모델(GLM, DeepSeek, Gemini 등)로 옮기겠다는 반응이 많았지만, 오픈 모델도 취약한 코드를 만들 수 있다는 지적도 있었다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 Anthropic의 과도한 보안 거절과 신원 확인 방식에 불만을 나타내며, 대안 모델로의 이동을 언급한다."
-   },
-   "n_comments_read": 102,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 474,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
    "url": "https://news.ycombinator.com/item?id=51020354",
    "discussion": "https://news.ycombinator.com/item?id=51020354",
-   "points": 533,
-   "comments": 438,
+   "points": 537,
+   "comments": 440,
    "r": 0.82,
    "at": "2026-12-23",
    "topics": [
@@ -291,49 +222,11 @@
   },
   {
    "layer": "hn",
-   "title": "Open-source AI backers are organizing for a Washington fight",
-   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "discussion": "https://news.ycombinator.com/item?id=51027595",
-   "points": 1100,
-   "comments": 384,
-   "r": 0.35,
-   "at": "2026-12-23",
-   "topics": [],
-   "story_key": "url:semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "summary_ko": "댓글에서는 오픈소스 AI를 규제로부터 지키려는 움직임에 대한 지지가 대체로 우세했다. 다수는 수학을 금지할 수 없다는 점, 앤트로픽·오픈AI의 독점 우려, 미국 내 가중치 공개 모델 규제가 중국 모델 규제와 맞물린 점 등을 들어 반대했다. 반면 악의적 사용과 고성능 모델 확산의 위험을 들어 규제가 필요하다는 소수 의견도 있었고, 이 쟁점에서는 양쪽 입장이 팽팽하게 맞섰다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "고성능 오픈소스(오픈웨이트) AI 모델을 규제해야 하는가, 공개를 유지해야 하는가",
-    "consensus": "댓글 대다수는 오픈소스 AI 옹호에 기울어 있으며 독점과 규제 포획을 경계하지만, 위험한 모델의 악용을 우려하는 목소리도 적지 않다.",
-    "sides": [
-     {
-      "stance": "오픈소스 AI는 보호되어야 하며 규제는 독점을 굳히는 수단이다",
-      "logic": "수학을 금지할 수 없고, 소수 기업이 모델을 독점하면 권력이 집중되며, 모델을 여럿이 공유해야 힘의 균형이 유지된다는 논리.",
-      "share": 70
-     },
-     {
-      "stance": "고성능 오픈 모델은 악용 위험이 커서 규제나 접근 제한이 필요하다",
-      "logic": "누구나 강력한 모델을 내려받을 수 있으면 악의적 사용을 막기 어렵고, 능력이 충분히 안전성 기준에 맞춰질 때까지는 통제가 필요하다는 논리.",
-      "share": 30
-     }
-    ]
-   },
-   "n_comments_read": 91,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 384,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Tell HN: Anthropic doesn't need you forever",
    "url": "https://news.ycombinator.com/item?id=51025030",
    "discussion": "https://news.ycombinator.com/item?id=51025030",
-   "points": 260,
-   "comments": 362,
+   "points": 261,
+   "comments": 363,
    "r": 1.39,
    "at": "2026-12-23",
    "topics": [],
@@ -367,38 +260,11 @@
   },
   {
    "layer": "hn",
-   "title": "I'm canceling my Anthropic Max subscription",
-   "url": "https://news.ycombinator.com/item?id=51002983",
-   "discussion": "https://news.ycombinator.com/item?id=51002983",
-   "points": 1311,
-   "comments": 360,
-   "r": 0.27,
-   "at": "2026-12-22",
-   "topics": [],
-   "story_key": "hn:51002983",
-   "summary_ko": "댓글에서는 Anthropic의 수학·연구·생물·보안 분야 제한이 과하다며 구독을 해지하고 Gemini, GPT, DeepSeek 등으로 옮겼다는 경험담이 쏟아졌다. 다만 '이 정도 반발은 과장됐다, 제한은 신중함의 결과'라는 반론도 있었고, 구독 해지만으로는 부족하니 규제 로비에 맞서 공개 목소리를 내야 한다는 주장과 '해지 선언은 아무도 신경 안 쓴다'는 냉소도 함께 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "대다수 댓글은 제한 강화로 제품이 나빠졌다며 해지와 대체 모델 전환에 공감하는 분위기다."
-   },
-   "n_comments_read": 100,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 338,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "The great AI freakout is coming",
    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
    "discussion": "https://news.ycombinator.com/item?id=51022760",
-   "points": 209,
-   "comments": 341,
+   "points": 211,
+   "comments": 343,
    "r": 1.63,
    "at": "2026-12-23",
    "topics": [],
@@ -435,8 +301,8 @@
    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
    "url": "https://mistral.ai/news/mistral-discovery/",
    "discussion": "https://news.ycombinator.com/item?id=51008586",
-   "points": 1583,
-   "comments": 334,
+   "points": 1588,
+   "comments": 335,
    "r": 0.21,
    "at": "2026-12-22",
    "topics": [
@@ -471,40 +337,11 @@
   },
   {
    "layer": "hn",
-   "title": "Claude Opus 5.6 requires data retention by default",
-   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-   "discussion": "https://news.ycombinator.com/item?id=51009951",
-   "points": 669,
-   "comments": 284,
-   "r": 0.42,
-   "at": "2026-12-22",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:claude.com/changelog/claude-opus-5-6-data-retention",
-   "summary_ko": "댓글은 대체로 부정적이다. Opus 5.6이 기본으로 데이터 보관을 요구하면서 ZDR(데이터 보관 없음) 사용자가 바뀐 정책을 신뢰할 수 없다는 반응이 많고, 해지를 예고하거나 OpenAI·오픈웨이트 모델로 옮기겠다는 글이 줄을 잇는다. 특히 법률·의료·기업 사용자는 고객 정보 유출 우려를 제기했다. 일부는 30일 보관과 학습 미사용 옵트아웃은 원래 표준이었고 이번 변경은 ZDR에만 해당한다며 문구가 모호하다고 지적했다.",
-   "is_event": true,
-   "kr_query": "앤트로픽 클로드 오퍼스 5.6 데이터 보관",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 ZDR 정책 변경을 기업·개인 사용자에 대한 신뢰 훼손으로 보고 해지와 대안 모델 이동을 언급하며, 일부는 표현이 모호하다거나 30일 보관은 원래 표준이었다고 정리하는 수준이다."
-   },
-   "n_comments_read": 87,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 217,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
    "discussion": "https://news.ycombinator.com/item?id=51030873",
-   "points": 642,
-   "comments": 284,
+   "points": 652,
+   "comments": 286,
    "r": 0.44,
    "at": "2026-12-23",
    "topics": [
@@ -525,6 +362,35 @@
    "kr": [],
    "v": 3,
    "comments_at": 157,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "discussion": "https://news.ycombinator.com/item?id=51009951",
+   "points": 669,
+   "comments": 285,
+   "r": 0.43,
+   "at": "2026-12-22",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:claude.com/changelog/claude-opus-5-6-data-retention",
+   "summary_ko": "댓글은 대체로 부정적이다. Opus 5.6이 기본으로 데이터 보관을 요구하면서 ZDR(데이터 보관 없음) 사용자가 바뀐 정책을 신뢰할 수 없다는 반응이 많고, 해지를 예고하거나 OpenAI·오픈웨이트 모델로 옮기겠다는 글이 줄을 잇는다. 특히 법률·의료·기업 사용자는 고객 정보 유출 우려를 제기했다. 일부는 30일 보관과 학습 미사용 옵트아웃은 원래 표준이었고 이번 변경은 ZDR에만 해당한다며 문구가 모호하다고 지적했다.",
+   "is_event": true,
+   "kr_query": "앤트로픽 클로드 오퍼스 5.6 데이터 보관",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 ZDR 정책 변경을 기업·개인 사용자에 대한 신뢰 훼손으로 보고 해지와 대안 모델 이동을 언급하며, 일부는 표현이 모호하다거나 30일 보관은 원래 표준이었다고 정리하는 수준이다."
+   },
+   "n_comments_read": 87,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 217,
    "model": "claude-haiku-5-5"
   },
   {
@@ -616,7 +482,7 @@
    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
    "discussion": "https://news.ycombinator.com/item?id=51026332",
-   "points": 487,
+   "points": 488,
    "comments": 241,
    "r": 0.49,
    "at": "2026-12-23",
@@ -651,88 +517,12 @@
   },
   {
    "layer": "hn",
-   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-   "url": "https://news.ycombinator.com/item?id=51027707",
-   "discussion": "https://news.ycombinator.com/item?id=51027707",
-   "points": 563,
-   "comments": 230,
-   "r": 0.41,
-   "at": "2026-12-23",
-   "topics": [],
-   "story_key": "hn:51027707",
-   "summary_ko": "OpenAI의 Daybreak 접근 권한이 있는 사용자가 CTF 문제에서 XOR 암호 분석과 Go 바이너리 분석을 거부당했다는 글에 댓글이 집중됐다. OpenAI 사이버 안전팀 직원은 일부 안전장치가 Daybreak에서도 남아 있고 과잉 거부를 고치는 중이라고 답했다. 댓글 다수는 과잉 거부와 일관성 없는 차단을 비판하며 오픈 웨이트 모델로 옮겨가야 한다고 말했고, 일부는 공격자는 막히지 않으니 방어 작업이 불리하다는 점이나 암호 분석 가드레일의 필요성을 들어 반박했다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "사이버·암호 분야 모델 거부는 과잉 차단인가, 필요한 안전장치인가",
-    "consensus": "댓글 대다수는 OpenAI와 Anthropic의 사이버 관련 거부가 일관성 없이 과도하다고 보고, 오픈 모델이나 로컬 모델로 옮기자는 분위기다.",
-    "sides": [
-     {
-      "stance": "과잉 거부이며 사용자 권리 침해이다",
-      "logic": "정당한 보안 작업과 디버깅까지 막히고 일관성도 없어 유료 서비스의 가치가 떨어지며, 오픈 모델이나 로컬 모델이 대안이다.",
-      "share": 65
-     },
-     {
-      "stance": "암호·사이버 분야는 일부 제한이 불가피하다",
-      "logic": "고위험 역량을 막으려면 가드레일이 필요하고, 기업 입장에선 사이버 차단이 정당화될 수 있다는 의견이다.",
-      "share": 25
-     }
-    ]
-   },
-   "n_comments_read": 70,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 186,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "OpenAI has banned composing music in Codex",
-   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-   "discussion": "https://news.ycombinator.com/item?id=51036911",
-   "points": 345,
-   "comments": 212,
-   "r": 0.61,
-   "at": "2026-12-24",
-   "topics": [],
-   "story_key": "url:reddit.com/r/codex/s/Tgrc4tzo4a",
-   "summary_ko": "HN 댓글에서는 OpenAI Codex가 오리지널 음악 작곡을 막은 것이 실수인지 의도된 제한인지를 두고 논의가 이어졌다. 여러 사용자는 제한이 서버 측에서 주입되며 스킬 파일 수정으로는 우회되지 않는다고 보고했고, 일부는 API에서는 제한이 없어 저작권 때문이라는 설명과 맞지 않는다고 지적했다. 다른 쪽에서는 저작권 리스크 회피, 유료화 전략, 제한 확산에 대한 불만이 주로 나왔고, 오픈 웨이트 모델로 옮겨야 한다는 반응도 많았다.",
-   "is_event": true,
-   "kr_query": "오픈AI 코덱스 음악 작곡 제한",
-   "debate": {
-    "split": true,
-    "axis": "OpenAI의 음악 작곡 제한이 의도된 정책인가, 단순한 실수나 오해인가?",
-    "consensus": "댓글 대다수는 OpenAI가 음악 작곡을 제한한 것에 불만을 드러내며 AI 기업의 제한 확대와 유료화 흐름을 비판했다.",
-    "sides": [
-     {
-      "stance": "의도된 정책이며 제한은 실제로 작동한다",
-      "logic": "서버 측에서 주입되는 지시라 스킬 파일이나 커스텀 설정으로 우회할 수 없고, 여러 사용자가 직접 시도해 실패했다고 보고한다.",
-      "share": 55
-     },
-     {
-      "stance": "실수이거나 제대로 적용되지 않은 오해다",
-      "logic": "제한이 SKILL.md에 적힌 문구에 불과하고, 같은 모델로 직접 코드 작곡을 요청하면 음악이 생성되었다는 경험을 근거로 든다.",
-      "share": 30
-     }
-    ]
-   },
-   "n_comments_read": 68,
-   "article_read": false,
-   "kr": [],
-   "v": 3,
-   "comments_at": 195,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
    "discussion": "https://news.ycombinator.com/item?id=51039008",
-   "points": 428,
-   "comments": 207,
-   "r": 0.48,
+   "points": 508,
+   "comments": 233,
+   "r": 0.46,
    "at": "2026-12-24",
    "topics": [
     "인프라·칩"
@@ -767,12 +557,126 @@
   },
   {
    "layer": "hn",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "discussion": "https://news.ycombinator.com/item?id=51027707",
+   "points": 568,
+   "comments": 231,
+   "r": 0.41,
+   "at": "2026-12-23",
+   "topics": [],
+   "story_key": "hn:51027707",
+   "summary_ko": "OpenAI의 Daybreak 접근 권한이 있는 사용자가 CTF 문제에서 XOR 암호 분석과 Go 바이너리 분석을 거부당했다는 글에 댓글이 집중됐다. OpenAI 사이버 안전팀 직원은 일부 안전장치가 Daybreak에서도 남아 있고 과잉 거부를 고치는 중이라고 답했다. 댓글 다수는 과잉 거부와 일관성 없는 차단을 비판하며 오픈 웨이트 모델로 옮겨가야 한다고 말했고, 일부는 공격자는 막히지 않으니 방어 작업이 불리하다는 점이나 암호 분석 가드레일의 필요성을 들어 반박했다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "사이버·암호 분야 모델 거부는 과잉 차단인가, 필요한 안전장치인가",
+    "consensus": "댓글 대다수는 OpenAI와 Anthropic의 사이버 관련 거부가 일관성 없이 과도하다고 보고, 오픈 모델이나 로컬 모델로 옮기자는 분위기다.",
+    "sides": [
+     {
+      "stance": "과잉 거부이며 사용자 권리 침해이다",
+      "logic": "정당한 보안 작업과 디버깅까지 막히고 일관성도 없어 유료 서비스의 가치가 떨어지며, 오픈 모델이나 로컬 모델이 대안이다.",
+      "share": 65
+     },
+     {
+      "stance": "암호·사이버 분야는 일부 제한이 불가피하다",
+      "logic": "고위험 역량을 막으려면 가드레일이 필요하고, 기업 입장에선 사이버 차단이 정당화될 수 있다는 의견이다.",
+      "share": 25
+     }
+    ]
+   },
+   "n_comments_read": 70,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 186,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "discussion": "https://news.ycombinator.com/item?id=51042083",
+   "points": 491,
+   "comments": 219,
+   "r": 0.45,
+   "at": "2026-12-24",
+   "topics": [],
+   "story_key": "gh:openai/codex",
+   "summary_ko": "OpenAI Codex가 Sound 플러그인 도입 이후 MIDI·악보·코드로 원작 음악 작곡을 거부하게 된 문제를 다룬 GitHub 이슈와 HN 댓글이다. 댓글 대다수는 DAW·MIDI 기반 작업이 막힌 것을 비판하며, 시스템 프롬프트 제약이 의도된 것이라는 OpenAI 직원 확인과 Sound 플러그인 우회 시도를 공유한다. 일부는 이를 버그나 회귀로 보고 오픈웨이트 모델로 옮겨갈 명분으로 본다.",
+   "is_event": true,
+   "kr_query": "오픈AI 코덱스 음악 작곡 거부",
+   "debate": {
+    "split": true,
+    "axis": "음악 작곡 제한이 정당한 정책인가, 사용자 기능을 훼손하는 불필요한 제약인가",
+    "consensus": "댓글 대다수는 MIDI·코드 기반 작곡이 막힌 것을 기능 퇴보로 보고 강하게 비판하며, 의도된 제한이라는 점에 실망하는 분위기다.",
+    "sides": [
+     {
+      "stance": "제한은 부당하며 편집 가능한 MIDI·코드 작곡은 계속 허용되어야 한다",
+      "logic": "오디오 파일은 편집·실시간 제어가 안 되고, 게임 용량 제한이나 DAW 작업 등 실제 워크플로가 깨졌다는 주장이다.",
+      "share": 70
+     },
+     {
+      "stance": "저작권 리스크를 피하려는 조치로 이해되며 어느 정도 불가피하다",
+      "logic": "음악은 저작권 침해 소지가 커서 기업이 모델 출력을 통제하는 것이 이해할 만하다는 입장이다.",
+      "share": 20
+     }
+    ]
+   },
+   "n_comments_read": 73,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 194,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "OpenAI has banned composing music in Codex",
+   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "discussion": "https://news.ycombinator.com/item?id=51036911",
+   "points": 348,
+   "comments": 216,
+   "r": 0.62,
+   "at": "2026-12-24",
+   "topics": [],
+   "story_key": "url:reddit.com/r/codex/s/Tgrc4tzo4a",
+   "summary_ko": "HN 댓글에서는 OpenAI Codex가 오리지널 음악 작곡을 막은 것이 실수인지 의도된 제한인지를 두고 논의가 이어졌다. 여러 사용자는 제한이 서버 측에서 주입되며 스킬 파일 수정으로는 우회되지 않는다고 보고했고, 일부는 API에서는 제한이 없어 저작권 때문이라는 설명과 맞지 않는다고 지적했다. 다른 쪽에서는 저작권 리스크 회피, 유료화 전략, 제한 확산에 대한 불만이 주로 나왔고, 오픈 웨이트 모델로 옮겨야 한다는 반응도 많았다.",
+   "is_event": true,
+   "kr_query": "오픈AI 코덱스 음악 작곡 제한",
+   "debate": {
+    "split": true,
+    "axis": "OpenAI의 음악 작곡 제한이 의도된 정책인가, 단순한 실수나 오해인가?",
+    "consensus": "댓글 대다수는 OpenAI가 음악 작곡을 제한한 것에 불만을 드러내며 AI 기업의 제한 확대와 유료화 흐름을 비판했다.",
+    "sides": [
+     {
+      "stance": "의도된 정책이며 제한은 실제로 작동한다",
+      "logic": "서버 측에서 주입되는 지시라 스킬 파일이나 커스텀 설정으로 우회할 수 없고, 여러 사용자가 직접 시도해 실패했다고 보고한다.",
+      "share": 55
+     },
+     {
+      "stance": "실수이거나 제대로 적용되지 않은 오해다",
+      "logic": "제한이 SKILL.md에 적힌 문구에 불과하고, 같은 모델로 직접 코드 작곡을 요청하면 음악이 생성되었다는 경험을 근거로 든다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 68,
+   "article_read": false,
+   "kr": [],
+   "v": 3,
+   "comments_at": 195,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
    "discussion": "https://news.ycombinator.com/item?id=51019266",
-   "points": 228,
-   "comments": 201,
-   "r": 0.88,
+   "points": 231,
+   "comments": 202,
+   "r": 0.87,
    "at": "2026-12-23",
    "topics": [
     "에이전트"
@@ -812,48 +716,10 @@
   },
   {
    "layer": "hn",
-   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-   "url": "https://github.com/openai/codex/issues/70477",
-   "discussion": "https://news.ycombinator.com/item?id=51042083",
-   "points": 461,
-   "comments": 194,
-   "r": 0.42,
-   "at": "2026-12-24",
-   "topics": [],
-   "story_key": "gh:openai/codex",
-   "summary_ko": "OpenAI Codex가 Sound 플러그인 도입 이후 MIDI·악보·코드로 원작 음악 작곡을 거부하게 된 문제를 다룬 GitHub 이슈와 HN 댓글이다. 댓글 대다수는 DAW·MIDI 기반 작업이 막힌 것을 비판하며, 시스템 프롬프트 제약이 의도된 것이라는 OpenAI 직원 확인과 Sound 플러그인 우회 시도를 공유한다. 일부는 이를 버그나 회귀로 보고 오픈웨이트 모델로 옮겨갈 명분으로 본다.",
-   "is_event": true,
-   "kr_query": "오픈AI 코덱스 음악 작곡 거부",
-   "debate": {
-    "split": true,
-    "axis": "음악 작곡 제한이 정당한 정책인가, 사용자 기능을 훼손하는 불필요한 제약인가",
-    "consensus": "댓글 대다수는 MIDI·코드 기반 작곡이 막힌 것을 기능 퇴보로 보고 강하게 비판하며, 의도된 제한이라는 점에 실망하는 분위기다.",
-    "sides": [
-     {
-      "stance": "제한은 부당하며 편집 가능한 MIDI·코드 작곡은 계속 허용되어야 한다",
-      "logic": "오디오 파일은 편집·실시간 제어가 안 되고, 게임 용량 제한이나 DAW 작업 등 실제 워크플로가 깨졌다는 주장이다.",
-      "share": 70
-     },
-     {
-      "stance": "저작권 리스크를 피하려는 조치로 이해되며 어느 정도 불가피하다",
-      "logic": "음악은 저작권 침해 소지가 커서 기업이 모델 출력을 통제하는 것이 이해할 만하다는 입장이다.",
-      "share": 20
-     }
-    ]
-   },
-   "n_comments_read": 73,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 194,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
    "discussion": "https://news.ycombinator.com/item?id=51022703",
-   "points": 595,
+   "points": 596,
    "comments": 188,
    "r": 0.32,
    "at": "2026-12-23",
@@ -935,8 +801,8 @@
    "url": "https://skepticalscience.com/ai-worse-for-climate.html",
    "discussion": "https://news.ycombinator.com/item?id=51013474",
    "points": 247,
-   "comments": 166,
-   "r": 0.67,
+   "comments": 167,
+   "r": 0.68,
    "at": "2026-12-22",
    "topics": [],
    "story_key": "url:skepticalscience.com/ai-worse-for-climate.html",
@@ -972,9 +838,9 @@
    "title": "Beating optimized CUDA with ordinary Rust",
    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
    "discussion": "https://news.ycombinator.com/item?id=51025260",
-   "points": 416,
+   "points": 419,
    "comments": 152,
-   "r": 0.37,
+   "r": 0.36,
    "at": "2026-12-23",
    "topics": [
     "인프라·칩",
@@ -1013,9 +879,9 @@
    "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
    "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
    "discussion": "https://news.ycombinator.com/item?id=51027369",
-   "points": 139,
+   "points": 141,
    "comments": 140,
-   "r": 1.01,
+   "r": 0.99,
    "at": "2026-12-23",
    "topics": [
     "개발도구"
@@ -1054,8 +920,8 @@
    "url": "https://news.ycombinator.com/item?id=51017485",
    "discussion": "https://news.ycombinator.com/item?id=51017485",
    "points": 86,
-   "comments": 135,
-   "r": 1.57,
+   "comments": 137,
+   "r": 1.59,
    "at": "2026-12-23",
    "topics": [],
    "story_key": "hn:51017485",
@@ -1088,11 +954,49 @@
   },
   {
    "layer": "hn",
+   "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+   "discussion": "https://news.ycombinator.com/item?id=51022204",
+   "points": 188,
+   "comments": 133,
+   "r": 0.71,
+   "at": "2026-12-23",
+   "topics": [],
+   "story_key": "url:wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai",
+   "summary_ko": "댓글의 대다수는 Riley Walz가 교수를 속이고 그 과정을 기사로 쓴 것을 비판했고, 교수에게 동정을 보냈다. 반면 이 실험이 AI로 학위를 취득할 수 있다는 점을 증명했다며 문제는 교수 개인이 아니라 시스템에 있다고 보는 의견도 있었다. 교육의 가치는 학위가 아니라 배움과 인간관계에 있다는 데는 대체로 공감대가 形성되어 있었다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "Riley Walz의 AI 과제 실험은 기만적이고 비윤리적인 행위인가, 아니면 AI 부정행위 실태를 드러낸 정당한 폭로인가?",
+    "consensus": "댓글 대부분은 교수를 속인 실험 방식과 이를 기사화한 NYT의 태도를 비판하며, 교육의 본질은 학위 취득만이 아니라는 데 공감한다.",
+    "sides": [
+     {
+      "stance": "비판: 실험은 기만이며 교수에게 피해를 준 비윤리적 행위다",
+      "logic": "교수가 정보를 모른 채 대화에 끌려 들어갔고 공개적으로 망신을 당했으며, 학위를 이런 식으로 얻은 것 자체가 교육을 무의미하게 만든다는 논리다.",
+      "share": 70
+     },
+     {
+      "stance": "옹호: 실험은 학위 제도의 허점을 보여준 유효한 문제 제기다",
+      "logic": "원론적으로 원격 학위는 부정행위에 취약하며 그 사실을 드러낸 것 자체가 의미 있다, 문제의 책임은 감시 체계를 갖추지 못한 대학과 제도에 있다는 논리다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 29,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 130,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Ask HN: What is your experience with DeepSeek harness?",
    "url": "https://news.ycombinator.com/item?id=51021542",
    "discussion": "https://news.ycombinator.com/item?id=51021542",
-   "points": 226,
-   "comments": 131,
+   "points": 228,
+   "comments": 132,
    "r": 0.58,
    "at": "2026-12-23",
    "topics": [
@@ -1128,40 +1032,80 @@
   },
   {
    "layer": "hn",
-   "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "discussion": "https://news.ycombinator.com/item?id=51022204",
-   "points": 183,
-   "comments": 130,
-   "r": 0.71,
-   "at": "2026-12-23",
-   "topics": [],
-   "story_key": "url:wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai",
-   "summary_ko": "댓글의 대다수는 Riley Walz가 교수를 속이고 그 과정을 기사로 쓴 것을 비판했고, 교수에게 동정을 보냈다. 반면 이 실험이 AI로 학위를 취득할 수 있다는 점을 증명했다며 문제는 교수 개인이 아니라 시스템에 있다고 보는 의견도 있었다. 교육의 가치는 학위가 아니라 배움과 인간관계에 있다는 데는 대체로 공감대가 形성되어 있었다.",
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "url": "https://mistral.ai/pricing/",
+   "discussion": "https://news.ycombinator.com/item?id=51014479",
+   "points": 417,
+   "comments": 128,
+   "r": 0.31,
+   "at": "2026-12-22",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:mistral.ai/pricing",
+   "summary_ko": "댓글에서는 Max 요금제가 Pro의 5배 사용량을 주면서 가격도 5배라 실질적 이득이 없다는 지적이 가장 많았다. 반면 Mistral 하네스(Vibe CLI 등) 외의 도구에서 구독을 쓰게 해달라는 요구가 여럿 나왔고, 이는 구독 목적이 모델 개선용 로그 확보라는 추측과 맞물렸다. 모델 성능에 대해서는 Mistral 5 Flash를 쓸 만하다는 긍정적 경험담과 DeepSeek 대비 우위 주장이 이어졌다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "Riley Walz의 AI 과제 실험은 기만적이고 비윤리적인 행위인가, 아니면 AI 부정행위 실태를 드러낸 정당한 폭로인가?",
-    "consensus": "댓글 대부분은 교수를 속인 실험 방식과 이를 기사화한 NYT의 태도를 비판하며, 교육의 본질은 학위 취득만이 아니라는 데 공감한다.",
+    "axis": "Mistral이 구독에서 자체 하네스 외 도구 사용을 막는 것이 정당한가",
+    "consensus": "Max 요금제의 가격 대비 사용량이 나쁘다는 불만이 공통적이고, 외부 하네스 허용을 요구하는 목소리가 많다.",
     "sides": [
      {
-      "stance": "비판: 실험은 기만이며 교수에게 피해를 준 비윤리적 행위다",
-      "logic": "교수가 정보를 모른 채 대화에 끌려 들어갔고 공개적으로 망신을 당했으며, 학위를 이런 식으로 얻은 것 자체가 교육을 무의미하게 만든다는 논리다.",
+      "stance": "외부 하네스 사용을 막는 것은 부당하니 허용해야 한다",
+      "logic": "구독료를 내는 만큼 원하는 도구로 쓸 수 있어야 하며, 다른 업체는 이미 허용하는 사례가 있다는 주장이다.",
+      "share": 60
+     },
+     {
+      "stance": "자체 하네스 강제는 모델 개선용 클린 로그를 위한 합리적 조치다",
+      "logic": "구독이 보조금 성격이라 여러 모델이 섞인 대화를 막아야 학습 데이터 품질을 지킬 수 있다는 주장이다.",
+      "share": 25
+     }
+    ]
+   },
+   "n_comments_read": 31,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 127,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "discussion": "https://news.ycombinator.com/item?id=51039208",
+   "points": 133,
+   "comments": 127,
+   "r": 0.95,
+   "at": "2026-12-24",
+   "topics": [],
+   "story_key": "hn:51039208",
+   "summary_ko": "원글은 Apple M5 Ultra 256GB를 36개월 리스(월 224.16달러)로 들여 로컬 오픈웨이트 모델을 돌리는 게 합리적인지 묻는다. 댓글 반응은 대체로 회의적이다. 구독형 프론티어 모델이 성능·속도에서 크게 앞서고, 로컬 모델은 여전히 뒤처지며, 하드웨어 감가와 모델 발전 속도를 고려하면 비용 대비 효율이 낮다는 지적이 많았다. 반면 프라이버시, 검열·거부 회피, 이미 로컬 장비를 운용해 비용을 회수했다는 사례도 함께 언급됐다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "로컬 하드웨어 구매·리스가 클라우드 구독보다 경제적이고 실용적인가?",
+    "consensus": "댓글 대다수는 성능·속도·비용 면에서 구독형 프론티어 모델이 낫다고 보며, 로컬 장비는 프라이버시나 특정 용도에 한해 정당화된다고 본다.",
+    "sides": [
+     {
+      "stance": "로컬 장비는 비용 대비 손해이거나 투자로 부적절하다",
+      "logic": "구독형 모델이 성능과 속도에서 훨씬 앞서고, 장비 가격을 회수하려면 수년간 24시간 가동이 필요하며, 모델·칩 발전으로 자산 가치가 빠르게 떨어진다.",
       "share": 70
      },
      {
-      "stance": "옹호: 실험은 학위 제도의 허점을 보여준 유효한 문제 제기다",
-      "logic": "원론적으로 원격 학위는 부정행위에 취약하며 그 사실을 드러낸 것 자체가 의미 있다, 문제의 책임은 감시 체계를 갖추지 못한 대학과 제도에 있다는 논리다.",
+      "stance": "로컬 장비가 프라이버시·검열 회피·장기 자산 측면에서 가치가 있다",
+      "logic": "외부 서비스의 거부나 정책 변경을 피할 수 있고, 데이터가 밖으로 나가지 않으며, 이미 전기·장비 비용을 회수했다는 사례도 있다.",
       "share": 30
      }
     ]
    },
-   "n_comments_read": 29,
+   "n_comments_read": 81,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 130,
+   "comments_at": 121,
    "model": "claude-haiku-5-5"
   }
  ],
@@ -1171,8 +1115,8 @@
    "title": "The great AI freakout is coming",
    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
    "discussion": "https://news.ycombinator.com/item?id=51022760",
-   "points": 209,
-   "comments": 341,
+   "points": 211,
+   "comments": 343,
    "r": 1.63,
    "at": "2026-12-23",
    "topics": [],
@@ -1210,8 +1154,8 @@
    "url": "https://news.ycombinator.com/item?id=51017485",
    "discussion": "https://news.ycombinator.com/item?id=51017485",
    "points": 86,
-   "comments": 135,
-   "r": 1.57,
+   "comments": 137,
+   "r": 1.59,
    "at": "2026-12-23",
    "topics": [],
    "story_key": "hn:51017485",
@@ -1247,8 +1191,8 @@
    "title": "Tell HN: Anthropic doesn't need you forever",
    "url": "https://news.ycombinator.com/item?id=51025030",
    "discussion": "https://news.ycombinator.com/item?id=51025030",
-   "points": 260,
-   "comments": 362,
+   "points": 261,
+   "comments": 363,
    "r": 1.39,
    "at": "2026-12-23",
    "topics": [],
@@ -1285,8 +1229,8 @@
    "title": "Ask HN: Are you going to stop using Claude at work?",
    "url": "https://news.ycombinator.com/item?id=51010756",
    "discussion": "https://news.ycombinator.com/item?id=51010756",
-   "points": 532,
-   "comments": 536,
+   "points": 533,
+   "comments": 537,
    "r": 1.01,
    "at": "2026-12-22",
    "topics": [
@@ -1330,9 +1274,9 @@
    "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
    "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
    "discussion": "https://news.ycombinator.com/item?id=51027369",
-   "points": 139,
+   "points": 141,
    "comments": 140,
-   "r": 1.01,
+   "r": 0.99,
    "at": "2026-12-23",
    "topics": [
     "개발도구"
@@ -1370,9 +1314,9 @@
    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
    "url": "https://news.ycombinator.com/item?id=51039208",
    "discussion": "https://news.ycombinator.com/item?id=51039208",
-   "points": 121,
-   "comments": 121,
-   "r": 1.0,
+   "points": 133,
+   "comments": 127,
+   "r": 0.95,
    "at": "2026-12-24",
    "topics": [],
    "story_key": "hn:51039208",
@@ -1408,9 +1352,9 @@
    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
    "discussion": "https://news.ycombinator.com/item?id=51019266",
-   "points": 228,
-   "comments": 201,
-   "r": 0.88,
+   "points": 231,
+   "comments": 202,
+   "r": 0.87,
    "at": "2026-12-23",
    "topics": [
     "에이전트"
@@ -1453,8 +1397,8 @@
    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
    "url": "https://news.ycombinator.com/item?id=51020354",
    "discussion": "https://news.ycombinator.com/item?id=51020354",
-   "points": 533,
-   "comments": 438,
+   "points": 537,
+   "comments": 440,
    "r": 0.82,
    "at": "2026-12-23",
    "topics": [
@@ -1498,8 +1442,8 @@
    "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
    "discussion": "https://news.ycombinator.com/item?id=51022204",
-   "points": 183,
-   "comments": 130,
+   "points": 188,
+   "comments": 133,
    "r": 0.71,
    "at": "2026-12-23",
    "topics": [],
@@ -1537,8 +1481,8 @@
    "url": "https://skepticalscience.com/ai-worse-for-climate.html",
    "discussion": "https://news.ycombinator.com/item?id=51013474",
    "points": 247,
-   "comments": 166,
-   "r": 0.67,
+   "comments": 167,
+   "r": 0.68,
    "at": "2026-12-22",
    "topics": [],
    "story_key": "url:skepticalscience.com/ai-worse-for-climate.html",
@@ -1571,12 +1515,50 @@
   },
   {
    "layer": "hn",
+   "title": "OpenAI has banned composing music in Codex",
+   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "discussion": "https://news.ycombinator.com/item?id=51036911",
+   "points": 348,
+   "comments": 216,
+   "r": 0.62,
+   "at": "2026-12-24",
+   "topics": [],
+   "story_key": "url:reddit.com/r/codex/s/Tgrc4tzo4a",
+   "summary_ko": "HN 댓글에서는 OpenAI Codex가 오리지널 음악 작곡을 막은 것이 실수인지 의도된 제한인지를 두고 논의가 이어졌다. 여러 사용자는 제한이 서버 측에서 주입되며 스킬 파일 수정으로는 우회되지 않는다고 보고했고, 일부는 API에서는 제한이 없어 저작권 때문이라는 설명과 맞지 않는다고 지적했다. 다른 쪽에서는 저작권 리스크 회피, 유료화 전략, 제한 확산에 대한 불만이 주로 나왔고, 오픈 웨이트 모델로 옮겨야 한다는 반응도 많았다.",
+   "is_event": true,
+   "kr_query": "오픈AI 코덱스 음악 작곡 제한",
+   "debate": {
+    "split": true,
+    "axis": "OpenAI의 음악 작곡 제한이 의도된 정책인가, 단순한 실수나 오해인가?",
+    "consensus": "댓글 대다수는 OpenAI가 음악 작곡을 제한한 것에 불만을 드러내며 AI 기업의 제한 확대와 유료화 흐름을 비판했다.",
+    "sides": [
+     {
+      "stance": "의도된 정책이며 제한은 실제로 작동한다",
+      "logic": "서버 측에서 주입되는 지시라 스킬 파일이나 커스텀 설정으로 우회할 수 없고, 여러 사용자가 직접 시도해 실패했다고 보고한다.",
+      "share": 55
+     },
+     {
+      "stance": "실수이거나 제대로 적용되지 않은 오해다",
+      "logic": "제한이 SKILL.md에 적힌 문구에 불과하고, 같은 모델로 직접 코드 작곡을 요청하면 음악이 생성되었다는 경험을 근거로 든다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 68,
+   "article_read": false,
+   "kr": [],
+   "v": 3,
+   "comments_at": 195,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "discussion": "https://news.ycombinator.com/item?id=51036170",
-   "points": 1104,
-   "comments": 672,
-   "r": 0.61,
+   "points": 1226,
+   "comments": 732,
+   "r": 0.6,
    "at": "2026-12-24",
    "topics": [
     "안전·거버넌스",
@@ -1612,49 +1594,11 @@
   },
   {
    "layer": "hn",
-   "title": "OpenAI has banned composing music in Codex",
-   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-   "discussion": "https://news.ycombinator.com/item?id=51036911",
-   "points": 345,
-   "comments": 212,
-   "r": 0.61,
-   "at": "2026-12-24",
-   "topics": [],
-   "story_key": "url:reddit.com/r/codex/s/Tgrc4tzo4a",
-   "summary_ko": "HN 댓글에서는 OpenAI Codex가 오리지널 음악 작곡을 막은 것이 실수인지 의도된 제한인지를 두고 논의가 이어졌다. 여러 사용자는 제한이 서버 측에서 주입되며 스킬 파일 수정으로는 우회되지 않는다고 보고했고, 일부는 API에서는 제한이 없어 저작권 때문이라는 설명과 맞지 않는다고 지적했다. 다른 쪽에서는 저작권 리스크 회피, 유료화 전략, 제한 확산에 대한 불만이 주로 나왔고, 오픈 웨이트 모델로 옮겨야 한다는 반응도 많았다.",
-   "is_event": true,
-   "kr_query": "오픈AI 코덱스 음악 작곡 제한",
-   "debate": {
-    "split": true,
-    "axis": "OpenAI의 음악 작곡 제한이 의도된 정책인가, 단순한 실수나 오해인가?",
-    "consensus": "댓글 대다수는 OpenAI가 음악 작곡을 제한한 것에 불만을 드러내며 AI 기업의 제한 확대와 유료화 흐름을 비판했다.",
-    "sides": [
-     {
-      "stance": "의도된 정책이며 제한은 실제로 작동한다",
-      "logic": "서버 측에서 주입되는 지시라 스킬 파일이나 커스텀 설정으로 우회할 수 없고, 여러 사용자가 직접 시도해 실패했다고 보고한다.",
-      "share": 55
-     },
-     {
-      "stance": "실수이거나 제대로 적용되지 않은 오해다",
-      "logic": "제한이 SKILL.md에 적힌 문구에 불과하고, 같은 모델로 직접 코드 작곡을 요청하면 음악이 생성되었다는 경험을 근거로 든다.",
-      "share": 30
-     }
-    ]
-   },
-   "n_comments_read": 68,
-   "article_read": false,
-   "kr": [],
-   "v": 3,
-   "comments_at": 195,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Ask HN: What is your experience with DeepSeek harness?",
    "url": "https://news.ycombinator.com/item?id=51021542",
    "discussion": "https://news.ycombinator.com/item?id=51021542",
-   "points": 226,
-   "comments": 131,
+   "points": 228,
+   "comments": 132,
    "r": 0.58,
    "at": "2026-12-23",
    "topics": [
@@ -1817,7 +1761,7 @@
    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
    "discussion": "https://news.ycombinator.com/item?id=51026332",
-   "points": 487,
+   "points": 488,
    "comments": 241,
    "r": 0.49,
    "at": "2026-12-23",
@@ -1855,9 +1799,9 @@
    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
    "discussion": "https://news.ycombinator.com/item?id=51039008",
-   "points": 428,
-   "comments": 207,
-   "r": 0.48,
+   "points": 508,
+   "comments": 233,
+   "r": 0.46,
    "at": "2026-12-24",
    "topics": [
     "인프라·칩"
@@ -1895,7 +1839,7 @@
    "title": "Tell HN: Claude is stopping my everything",
    "url": "https://news.ycombinator.com/item?id=51019938",
    "discussion": "https://news.ycombinator.com/item?id=51019938",
-   "points": 1631,
+   "points": 1639,
    "comments": 737,
    "r": 0.45,
    "at": "2026-12-23",
@@ -1932,108 +1876,12 @@
   },
   {
    "layer": "hn",
-   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-   "url": "https://news.ycombinator.com/item?id=51004044",
-   "discussion": "https://news.ycombinator.com/item?id=51004044",
-   "points": 1324,
-   "comments": 586,
-   "r": 0.44,
-   "at": "2026-12-22",
-   "topics": [],
-   "story_key": "hn:51004044",
-   "summary_ko": "HN에 AI 관련 글이 프론트페이지를 지배하는 데 피로감을 느껴, 비AI 전용 페이지나 필터를 원한다는 요청이다. 댓글에서는 필터·확장프로그램(uBlock 규칙, unslop.news, 태그 시스템 제안 등)으로 개인이 직접 걸러내자는 쪽이 많았고, 여러 사람이 이미 만든 도구를 공유했다. 반면 AI가 지금의 가장 중요한 주제이고 HN은 그 반응을 보는 곳이라 별도 페이지는 필요 없다는 반대 의견도 적지 않았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "HN 프론트페이지에 AI 외 주제를 위한 별도 필터나 페이지를 공식 도입해야 하는가",
-    "consensus": "AI 글이 프론트페이지를 과도하게 채운다는 피로감은 공감대가 크지만, 공식 해법보다는 개인 필터와 외부 도구로 해결하자는 분위기가 주를 이룬다.",
-    "sides": [
-     {
-      "stance": "공식 필터나 별도 페이지는 불필요하며 개인 필터로 충분하다",
-      "logic": "확장프로그램·RSS·사용자 스크립트로 직접 숨기면 되고, 사이트 차원의 분리는 다양성을 해치거나 부족 현상을 다른 주제로 옮길 뿐이다.",
-      "share": 55
-     },
-     {
-      "stance": "AI 주제는 지금 가장 중요한 흐름이라 프론트페이지에 있는 것이 맞다",
-      "logic": "기술 커뮤니티의 현재 관심사를 반영하는 것이 HN의 역할이며, 필터링하면 과거 유행(크립토·NFT)처럼 다른 주제도 걸러내자는 요구로 번진다.",
-      "share": 30
-     }
-    ]
-   },
-   "n_comments_read": 101,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 519,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-   "discussion": "https://news.ycombinator.com/item?id=51030873",
-   "points": 642,
-   "comments": 284,
-   "r": 0.44,
-   "at": "2026-12-23",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:micjm.com/blog/opus-5.6-most-condescending",
-   "summary_ko": "댓글에서는 Opus 5.6이 실제로 더 건방진지 자체를 두고 의견이 엇갈렸다. 일부는 직접 써본 경험상 건방지다고 느꼈다고 하고, 다른 일부는 기사 본문이 객관적 건방짐은 아니라고 명시했다는 점과 예시가 전혀 없다는 점을 문제 삼았다. 판정에 쓰인 Jev와 Astra가 같은 방식으로 편향됐을 수 있다는 평가자 신뢰성 지적도 많았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 기사 방법론이 약하다고 보며, Opus 5.6의 건방짐 자체에 대해서도 예시 없이는 판단하기 어렵다는 회의적 반응이다."
-   },
-   "n_comments_read": 59,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 157,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Claude Opus 5.6 requires data retention by default",
-   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-   "discussion": "https://news.ycombinator.com/item?id=51009951",
-   "points": 669,
-   "comments": 284,
-   "r": 0.42,
-   "at": "2026-12-22",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "url:claude.com/changelog/claude-opus-5-6-data-retention",
-   "summary_ko": "댓글은 대체로 부정적이다. Opus 5.6이 기본으로 데이터 보관을 요구하면서 ZDR(데이터 보관 없음) 사용자가 바뀐 정책을 신뢰할 수 없다는 반응이 많고, 해지를 예고하거나 OpenAI·오픈웨이트 모델로 옮기겠다는 글이 줄을 잇는다. 특히 법률·의료·기업 사용자는 고객 정보 유출 우려를 제기했다. 일부는 30일 보관과 학습 미사용 옵트아웃은 원래 표준이었고 이번 변경은 ZDR에만 해당한다며 문구가 모호하다고 지적했다.",
-   "is_event": true,
-   "kr_query": "앤트로픽 클로드 오퍼스 5.6 데이터 보관",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 ZDR 정책 변경을 기업·개인 사용자에 대한 신뢰 훼손으로 보고 해지와 대안 모델 이동을 언급하며, 일부는 표현이 모호하다거나 30일 보관은 원래 표준이었다고 정리하는 수준이다."
-   },
-   "n_comments_read": 87,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 217,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
    "url": "https://github.com/openai/codex/issues/70477",
    "discussion": "https://news.ycombinator.com/item?id=51042083",
-   "points": 461,
-   "comments": 194,
-   "r": 0.42,
+   "points": 491,
+   "comments": 219,
+   "r": 0.45,
    "at": "2026-12-24",
    "topics": [],
    "story_key": "gh:openai/codex",
@@ -2066,11 +1914,69 @@
   },
   {
    "layer": "hn",
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "discussion": "https://news.ycombinator.com/item?id=51030873",
+   "points": 652,
+   "comments": 286,
+   "r": 0.44,
+   "at": "2026-12-23",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:micjm.com/blog/opus-5.6-most-condescending",
+   "summary_ko": "댓글에서는 Opus 5.6이 실제로 더 건방진지 자체를 두고 의견이 엇갈렸다. 일부는 직접 써본 경험상 건방지다고 느꼈다고 하고, 다른 일부는 기사 본문이 객관적 건방짐은 아니라고 명시했다는 점과 예시가 전혀 없다는 점을 문제 삼았다. 판정에 쓰인 Jev와 Astra가 같은 방식으로 편향됐을 수 있다는 평가자 신뢰성 지적도 많았다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 기사 방법론이 약하다고 보며, Opus 5.6의 건방짐 자체에 대해서도 예시 없이는 판단하기 어렵다는 회의적 반응이다."
+   },
+   "n_comments_read": 59,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 157,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "discussion": "https://news.ycombinator.com/item?id=51009951",
+   "points": 669,
+   "comments": 285,
+   "r": 0.43,
+   "at": "2026-12-22",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:claude.com/changelog/claude-opus-5-6-data-retention",
+   "summary_ko": "댓글은 대체로 부정적이다. Opus 5.6이 기본으로 데이터 보관을 요구하면서 ZDR(데이터 보관 없음) 사용자가 바뀐 정책을 신뢰할 수 없다는 반응이 많고, 해지를 예고하거나 OpenAI·오픈웨이트 모델로 옮기겠다는 글이 줄을 잇는다. 특히 법률·의료·기업 사용자는 고객 정보 유출 우려를 제기했다. 일부는 30일 보관과 학습 미사용 옵트아웃은 원래 표준이었고 이번 변경은 ZDR에만 해당한다며 문구가 모호하다고 지적했다.",
+   "is_event": true,
+   "kr_query": "앤트로픽 클로드 오퍼스 5.6 데이터 보관",
+   "debate": {
+    "split": false,
+    "axis": "",
+    "sides": [],
+    "consensus": "댓글 대다수는 ZDR 정책 변경을 기업·개인 사용자에 대한 신뢰 훼손으로 보고 해지와 대안 모델 이동을 언급하며, 일부는 표현이 모호하다거나 30일 보관은 원래 표준이었다고 정리하는 수준이다."
+   },
+   "n_comments_read": 87,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 217,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
    "url": "https://news.ycombinator.com/item?id=51027707",
    "discussion": "https://news.ycombinator.com/item?id=51027707",
-   "points": 563,
-   "comments": 230,
+   "points": 568,
+   "comments": 231,
    "r": 0.41,
    "at": "2026-12-23",
    "topics": [],
@@ -2104,52 +2010,12 @@
   },
   {
    "layer": "hn",
-   "title": "Ask HN: Where did you move to from Claude Code",
-   "url": "https://news.ycombinator.com/item?id=51002896",
-   "discussion": "https://news.ycombinator.com/item?id=51002896",
-   "points": 1391,
-   "comments": 557,
-   "r": 0.4,
-   "at": "2026-12-22",
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hn:51002896",
-   "summary_ko": "댓글들은 Claude Code를 떠나 다양한 대안으로 옮겨가는 흐름을 보여준다. Google Antigravity(Gemini 'Neon'), OpenAI Codex(Astra), Mistral, DeepSeek·GLM·Kimi 같은 중국계 오픈웨이트 모델을 API나 로컬로 쓰는 사례가 많고, 하니스로는 Pi, OpenCode, Omp 등이 자주 언급된다. 다만 Claude를 떠난 이유는 가드레일과 정책 변화 외에도 사용 한도, 비용, 과도한 말투에 대한 불만 등으로 갈리며, 여전히 Claude를 유지하거나 Opus를 쓰는 이들도 있다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "클라우드 프런티어 모델 구독을 유지할 것인가, 오픈웨이트·저가 모델로 옮길 것인가",
-    "consensus": "대다수는 Claude에서 벗어나 Gemini·Astra·오픈웨이트 모델 등으로 옮겼고, 비용과 자율성, 과도한 제약에 대한 불만이 공통적으로 나타난다.",
-    "sides": [
-     {
-      "stance": "오픈웨이트·저가 모델과 자체 하니스로 옮겨 비용과 데이터 통제를 확보해야 한다",
-      "logic": "토큰당 과금이나 자체 호스팅으로 비용을 낮추고, 데이터 소유권과 모델 선택의 자유를 얻을 수 있다는 논리다.",
-      "share": 55
-     },
-     {
-      "stance": "구글·OpenAI 프런티어 모델 구독이 여전히 성능과 가성비가 좋아 그대로 쓸 만하다",
-      "logic": "Gemini Neon이나 Astra가 작업 속도와 자연스러운 대화에서 Claude보다 낫고, 구독 가격 대비 사용량도 넉넉하다는 판단이다.",
-      "share": 45
-     }
-    ]
-   },
-   "n_comments_read": 100,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 525,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Beating optimized CUDA with ordinary Rust",
    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
    "discussion": "https://news.ycombinator.com/item?id=51025260",
-   "points": 416,
+   "points": 419,
    "comments": 152,
-   "r": 0.37,
+   "r": 0.36,
    "at": "2026-12-23",
    "topics": [
     "인프라·칩",
@@ -2188,8 +2054,8 @@
    "title": "Open-source AI backers are organizing for a Washington fight",
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "discussion": "https://news.ycombinator.com/item?id=51027595",
-   "points": 1100,
-   "comments": 384,
+   "points": 1648,
+   "comments": 583,
    "r": 0.35,
    "at": "2026-12-23",
    "topics": [],
@@ -2226,7 +2092,7 @@
    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
    "discussion": "https://news.ycombinator.com/item?id=51022703",
-   "points": 595,
+   "points": 596,
    "comments": 188,
    "r": 0.32,
    "at": "2026-12-23",
@@ -2304,31 +2170,41 @@
   },
   {
    "layer": "hn",
-   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "discussion": "https://news.ycombinator.com/item?id=51002442",
-   "points": 1761,
-   "comments": 523,
-   "r": 0.3,
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "discussion": "https://news.ycombinator.com/item?id=51008586",
+   "points": 1588,
+   "comments": 335,
+   "r": 0.21,
    "at": "2026-12-22",
    "topics": [
+    "안전·거버넌스",
     "모델릴리스"
    ],
-   "story_key": "url:comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "summary_ko": "HN 댓글에서는 Anthropic이 보안 감사·취약점 분석을 'Defense Access' 뒤로 막아 두면서 생긴 불만이 주로 오갔다. 자신의 사이트나 로컬 코드도 거절된다는 사례가 많았고, 신원 인증(얼굴 인증·신분증)을 거쳐 승인받았다는 보고와 그 개인정보 활용에 대한 우려도 함께 나왔다. 다른 모델(GLM, DeepSeek, Gemini 등)로 옮기겠다는 반응이 많았지만, 오픈 모델도 취약한 코드를 만들 수 있다는 지적도 있었다.",
-   "is_event": false,
-   "kr_query": "",
+   "story_key": "url:mistral.ai/news/mistral-discovery",
+   "summary_ko": "Hacker News 댓글은 미스트랄이 미국·중국이 아닌 대안으로서 오픈 웨이트 모델과 과학 연구 공개를 내세운 점을 대체로 긍정적으로 받아들였다. 일부 사용자는 Nano 모델의 성능과 가성비에 놀라움을 표했고, 다른 이들은 OpenAI의 과학 협업 프로그램과 비슷하다며 차별점은 공개성과 신뢰라고 봤다. 반면 벤치마크를 선별했다는 비판과 앤트로픽 대비 논문·성과가 적다는 지적, 제품(Vibe) 불만도 소수 있었다.",
+   "is_event": true,
+   "kr_query": "미스트랄 AI 과학 연구팀",
    "debate": {
     "split": false,
     "axis": "",
     "sides": [],
-    "consensus": "댓글 대다수는 Anthropic의 과도한 보안 거절과 신원 확인 방식에 불만을 나타내며, 대안 모델로의 이동을 언급한다."
+    "consensus": "미국·중국 양대 진영 밖의 오픈 웨이트 대안으로서 미스트랄을 응원하는 반응이 대체로 우세하며, 벤치마크 선별이나 실제 성과에 대한 회의는 소수 의견에 그쳤다."
    },
-   "n_comments_read": 102,
+   "n_comments_read": 50,
    "article_read": true,
-   "kr": [],
+   "kr": [
+    {
+     "t": "[AI는 지금] 삼성·네이버 손잡은 미스트랄, 연내 한국 법인 설립하나",
+     "u": "https://zdnet.co.kr/view/?no=20260930170219",
+     "d": "Wed, 30 Sep 2026",
+     "why": [
+      "Claude 판정"
+     ]
+    }
+   ],
    "v": 3,
-   "comments_at": 474,
+   "comments_at": 170,
    "model": "claude-haiku-5-5"
   }
  ],
@@ -2339,9 +2215,9 @@
    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
    "discussion": "https://news.ycombinator.com/item?id=51019266",
-   "points": 228,
-   "comments": 201,
-   "r": 0.88,
+   "points": 231,
+   "comments": 202,
+   "r": 0.87,
    "at": "2026-12-23",
    "topics": [
     "에이전트"
@@ -2385,8 +2261,8 @@
    "layer": "hf",
    "title": "meta-models/Muse-Glimmer-1.5-30B",
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-   "trending": 1497,
-   "likes": 1807,
+   "trending": 1534,
+   "likes": 1860,
    "downloads": 54301,
    "topics": [
     "모델릴리스"
@@ -2398,8 +2274,8 @@
    "layer": "hf",
    "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "trending": 1483,
-   "likes": 2700,
+   "trending": 1209,
+   "likes": 2722,
    "downloads": 38728,
    "topics": [
     "모델릴리스"
@@ -2411,8 +2287,8 @@
    "layer": "hf",
    "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "trending": 850,
-   "likes": 5025,
+   "trending": 798,
+   "likes": 5058,
    "downloads": 195267,
    "topics": [
     "모델릴리스"
@@ -2424,8 +2300,8 @@
    "layer": "hf",
    "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "trending": 758,
-   "likes": 1037,
+   "trending": 779,
+   "likes": 1061,
    "downloads": 16410,
    "topics": [
     "인프라·칩"
@@ -2437,8 +2313,8 @@
    "layer": "hf",
    "title": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "trending": 755,
-   "likes": 11627,
+   "trending": 725,
+   "likes": 11669,
    "downloads": 516189,
    "topics": [
     "모델릴리스"
@@ -2450,8 +2326,8 @@
    "layer": "hf",
    "title": "zai-org/GLM-5.4",
    "url": "https://huggingface.co/zai-org/GLM-5.4",
-   "trending": 691,
-   "likes": 795,
+   "trending": 714,
+   "likes": 822,
    "downloads": 4275,
    "topics": [
     "모델릴리스"
@@ -2463,8 +2339,8 @@
    "layer": "hf",
    "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
    "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-   "trending": 660,
-   "likes": 918,
+   "trending": 675,
+   "likes": 935,
    "downloads": 2784389,
    "topics": [
     "모델릴리스"
@@ -2474,23 +2350,10 @@
   },
   {
    "layer": "hf",
-   "title": "apple/FLiTo",
-   "url": "https://huggingface.co/apple/FLiTo",
-   "trending": 536,
-   "likes": 1001,
-   "downloads": 83371,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:apple/flito",
-   "one_line": "Apple이 Hugging Face에 공개한 apple/FLiTo 모델로, 구체적인 크기와 용도는 확실하지 않아 단정하기 어렵다."
-  },
-  {
-   "layer": "hf",
    "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-   "trending": 493,
-   "likes": 1042,
+   "trending": 508,
+   "likes": 1067,
    "downloads": 3311434,
    "topics": [
     "모델릴리스"
@@ -2500,16 +2363,29 @@
   },
   {
    "layer": "hf",
-   "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "trending": 399,
-   "likes": 979,
-   "downloads": 9847,
+   "title": "apple/FLiTo",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "trending": 462,
+   "likes": 1009,
+   "downloads": 83371,
    "topics": [
     "모델릴리스"
    ],
-   "story_key": "hf:mistralai/nemochonk-flash-422b-a24b-preview",
-   "one_line": "mistralai/NemoChonk-Flash-422B-A24B-Preview는 Mistral AI가 공개한 것으로 알려진 대규모 언어 모델 프리뷰 버전이나, 구체적인 정보는 확인되지 않았다."
+   "story_key": "hf:apple/flito",
+   "one_line": "Apple이 Hugging Face에 공개한 apple/FLiTo 모델로, 구체적인 크기와 용도는 확실하지 않아 단정하기 어렵다."
+  },
+  {
+   "layer": "hf",
+   "title": "Lightricks/LTX-2.5",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5",
+   "trending": 355,
+   "likes": 17204,
+   "downloads": 3746539,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:lightricks/ltx-2.5",
+   "one_line": "Lightricks가 만든 LTX 계열 영상 생성 모델로 알려져 있으며, 2.5 버전의 세부 내용은 확인되지 않습니다."
   }
  ],
  "new_repos": [
@@ -2518,7 +2394,7 @@
    "title": "the-shop/mitnc",
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "url": "https://github.com/the-shop/mitnc",
-   "stars": 24202,
+   "stars": 24501,
    "topics": [
     "모델릴리스"
    ],
@@ -2527,10 +2403,23 @@
   },
   {
    "layer": "github",
+   "title": "yetone/alma",
+   "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "url": "https://github.com/yetone/alma",
+   "stars": 3468,
+   "topics": [
+    "에이전트",
+    "개발도구"
+   ],
+   "story_key": "gh:yetone/alma",
+   "one_line": "herdr용 AI 에이전트 하네스이자 macOS, Windows, Linux, iPhone, Android에서 동작하는 GUI 클라이언트 도구입니다."
+  },
+  {
+   "layer": "github",
    "title": "PycKamil/skyfall",
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
    "url": "https://github.com/PycKamil/skyfall",
-   "stars": 2681,
+   "stars": 2825,
    "topics": [
     "에이전트",
     "인프라·칩"
@@ -2543,7 +2432,7 @@
    "title": "Sudhendra/pretrain-index",
    "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
    "url": "https://github.com/Sudhendra/pretrain-index",
-   "stars": 1798,
+   "stars": 1804,
    "topics": [
     "안전·거버넌스",
     "에이전트"
@@ -2553,23 +2442,10 @@
   },
   {
    "layer": "github",
-   "title": "yetone/alma",
-   "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-   "url": "https://github.com/yetone/alma",
-   "stars": 1776,
-   "topics": [
-    "에이전트",
-    "개발도구"
-   ],
-   "story_key": "gh:yetone/alma",
-   "one_line": "herdr용 AI 에이전트 하네스이자 macOS, Windows, Linux, iPhone, Android에서 동작하는 GUI 클라이언트 도구입니다."
-  },
-  {
-   "layer": "github",
    "title": "vunokfertoas/codex-jailbreak",
    "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
    "url": "https://github.com/vunokfertoas/codex-jailbreak",
-   "stars": 1557,
+   "stars": 1569,
    "topics": [
     "모델릴리스",
     "보안·사고",
@@ -2583,27 +2459,17 @@
    "title": "RitOnchain/opentick",
    "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
    "url": "https://github.com/RitOnchain/opentick",
-   "stars": 1536,
+   "stars": 1561,
    "topics": [],
    "story_key": "gh:ritonchain/opentick",
    "one_line": "TradingView를 대체하는 것을 목표로 한 오픈소스 차트 도구로, 설명에 따르면 하나의 네이티브 바이너리로 제공되며 가입이나 API 키가 필요 없다고 합니다."
   },
   {
    "layer": "github",
-   "title": "khang99kl/ai-pentest",
-   "desc": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
-   "url": "https://github.com/khang99kl/ai-pentest",
-   "stars": 1173,
-   "topics": [],
-   "story_key": "gh:khang99kl/ai-pentest",
-   "one_line": "승인된 웹 자산을 대상으로 수동 점검, 엔드포인트 열거, 퍼징, 보고서 출력을 돕는 보안 평가 도구모음이다."
-  },
-  {
-   "layer": "github",
    "title": "whstudio123/ChipCell",
    "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo",
    "url": "https://github.com/whstudio123/ChipCell",
-   "stars": 1168,
+   "stars": 1183,
    "topics": [
     "인프라·칩"
    ],
@@ -2612,10 +2478,20 @@
   },
   {
    "layer": "github",
+   "title": "khang99kl/ai-pentest",
+   "desc": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+   "url": "https://github.com/khang99kl/ai-pentest",
+   "stars": 1175,
+   "topics": [],
+   "story_key": "gh:khang99kl/ai-pentest",
+   "one_line": "승인된 웹 자산을 대상으로 수동 점검, 엔드포인트 열거, 퍼징, 보고서 출력을 돕는 보안 평가 도구모음이다."
+  },
+  {
+   "layer": "github",
    "title": "adaptyteam/paywall-expert",
    "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
    "url": "https://github.com/adaptyteam/paywall-expert",
-   "stars": 1105,
+   "stars": 1167,
    "topics": [
     "모델릴리스"
    ],
@@ -2627,7 +2503,7 @@
    "title": "qybaihe/skyphone",
    "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes v",
    "url": "https://github.com/qybaihe/skyphone",
-   "stars": 1095,
+   "stars": 1132,
    "topics": [
     "인프라·칩",
     "개발도구"
@@ -2637,6 +2513,25 @@
   }
  ],
  "trust_recent": [
+  {
+   "layer": "trust",
+   "source": "Simon Willison",
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "at": "2026-12-25T11:31",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:simonwillison.net/2026/Dec/25/building-datasette-plugins",
+   "link_keys": [
+    "gh:datasette/datasette-sparklines",
+    "gh:simonw/datasette-plugin",
+    "url:datasette.io/videos/day-25-building-datasette-plugins",
+    "url:pypi.org/project/datasette-sparklines"
+   ],
+   "is_roundup": false,
+   "one_line": "Simon Willison이 Datasette 플러그인을 만들고 배포하는 과정을 정리한 글로, datasette-plugin 쿠키커터 템플릿, GitHub Actions, Claude Code를 활용한 방법을 소개한다."
+  },
   {
    "layer": "trust",
    "source": "Simon Willison",
@@ -2950,31 +2845,19 @@
    ],
    "is_roundup": false,
    "one_line": "모든 요청을 root 사용자로 취급하는 개발용 Datasette 플러그인 datasette-unsafe-root-for-all 0.1a0 릴리스다. 보안상 위험하므로 로컬 테스트용으로만 쓰도록 되어 있다."
-  },
-  {
-   "layer": "trust",
-   "source": "Simon Willison",
-   "title": "Quoting Hang Xu",
-   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-   "at": "2026-12-18T08:03",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2026/Dec/18/hang-xu",
-   "link_keys": [],
-   "is_roundup": false,
-   "one_line": "Hang Xu의 인용문으로, AI 디자인 도구가 넓고 복잡하게 먼저 만들어내면 디자이너는 기능을 덜어내는 '해체자' 역할을 맡게 된다는 주장을 담고 있다."
   }
  ],
  "enriched": true,
- "enriched_at": "2026-12-25 02:57",
+ "enriched_at": "2026-12-25 11:53",
  "enriched_by": "claude-haiku-5-5",
  "enrich_usage": {
-  "calls": 7,
-  "in": 55373,
-  "out": 4672,
+  "calls": 1,
+  "in": 1275,
+  "out": 110,
   "refusal": 0,
   "fail": 0,
   "model": "claude-haiku-5-5",
-  "items": 5,
-  "cost_usd": 0.00787
+  "items": 0,
+  "cost_usd": 0.00018
  }
 }
