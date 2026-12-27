@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T00:43:41+09:00",
+ "generated_at": "2026-12-28T00:15:42+09:00",
  "window": {
-  "from": "2026-12-27",
-  "to": "2027-01-08"
+  "from": "2026-12-28",
+  "to": "2027-01-09"
  },
  "sources": {
   "FRED": {
@@ -19,19 +19,19 @@
   },
   "네이버뉴스": {
    "ok": true,
-   "count": 273,
+   "count": 265,
    "per_query": {
     "nv-nextweek": 2,
-    "nv-thisweek": 11,
+    "nv-thisweek": 10,
     "nv-weekly": 4,
     "nv-ir": 30,
-    "nv-bok": 3,
+    "nv-bok": 1,
     "nv-stats": 0,
     "nv-export": 30,
     "nv-policy": 30,
     "nv-ipo": 30,
-    "nv-us": 30,
-    "nv-fomc": 27,
+    "nv-us": 28,
+    "nv-fomc": 24,
     "nv-event": 30,
     "nv-devconf": 30,
     "nv-keynote": 11,
@@ -75,6 +75,14 @@
    "title": "삼성전자·LG전자 분기 잠정실적 시즌",
    "importance": 5,
    "rule": "분기 끝난 뒤 첫 주(대개 5~8일) — 보도로 날짜 확인"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "22:30",
+   "region": "US",
+   "title": "미국 주간 신규 실업수당 청구",
+   "importance": 3,
+   "rule": "매주 목요일 08:30 ET"
   }
  ],
  "events": [
@@ -97,6 +105,17 @@
    "kind": "news",
    "query_id": "nv-nextweek",
    "date": null,
+   "published": "2026-12-27 07:00",
+   "region": "KR",
+   "title": "[글로벌 경제지표] \"굿바이 2026·반갑다 2027\"…마무리와 시작의 한 주",
+   "detail": "주요국 증시는 1월 1일, 모두 휴장입니다. <다음주 주요 경제 일정> 28일(월) -미국 11월 상품 무역수지 -미국 11월 도매재고 -한국 대주주 양도세 기준일 -영국 휴장(박싱데이) 29일(화) -미국 10월 대도시 주택가격 -한국...",
+   "url": "https://biz.sbs.co.kr/article_hub/20000354813?division=NAVER"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-nextweek",
+   "date": null,
    "published": "2026-12-24 11:22",
    "region": "KR",
    "title": "[다음주 경제일정] \"굿바이 2026·반갑다 2027\"…마무리와 시작의 한 주",
@@ -106,13 +125,35 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-nextweek",
+   "query_id": "nv-thisweek",
    "date": null,
-   "published": "2026-12-20 07:00",
+   "published": "2026-12-27 16:26",
    "region": "KR",
-   "title": "[글로벌 경제지표] 美 11월 PCE 가격지수 주목…크리스마스 주간 거래량...",
-   "detail": "그리고 크리스마스인 25일은 특별한 이벤트 없이 우리나라와 미국, 유럽 등 주요국 증시 모두 휴장입니다. <다음주 주요 경제 일정> 21일(월) -중국 인민은행 대출우대금리 -한국 1~20일 수출 -앤트로픽 나스닥100 편입...",
-   "url": "https://biz.sbs.co.kr/article_hub/20000353656?division=NAVER"
+   "title": "[마켓 ING]연말 한산한 증시, 배당락 등 주목",
+   "detail": "연말 폐장을 앞두고 증시는 한산한 모습을 보였다. 이번주에도 관망세가 지속되며 전반적으로 한산한... 이번주 주요 일정으로는 30일 미국 12월 연방공개시장위원회(FOMC) 의사록이 공개된다. 31일에는 중국 12월...",
+   "url": "https://view.asiae.co.kr/article/2026122716262428093"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-thisweek",
+   "date": null,
+   "published": "2026-12-27 08:52",
+   "region": "KR",
+   "title": "[이번주 증시 전망]연말 수급·반도체 규제 촉각",
+   "detail": "결국 AI 투자 지속 가능성과 기업 이익 개선, 주요국 중앙은행의 통화정책 방향이 연말뿐 아니라 내년 글로벌 증시의 향방을 좌우할 전망이다. ◇ 이번 주 국내외 주요 일정 ■ 12월 28일(월) -한국 대주주 양도소득세...",
+   "url": "http://www.kjdaily.com/article.php?aid=1798329009696379276"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-thisweek",
+   "date": null,
+   "published": "2026-12-27 07:00",
+   "region": "KR",
+   "title": "연말 증시 관망세…배당락·美금리·FOMC 의사록 주목[주간증시전망]",
+   "detail": "올해 마지막 거래 주간을 맞은 이번주 국내 증시는 연말 북클로징에 따른 거래량 감소로 한산한 장세가... ◇주요 경제지표 발표 및 이벤트 일정 ▲28일 = 한국 연내 결제 마지막 매매일, 미국 11월 도매재고, 일본 11월...",
+   "url": "https://www.newsis.com/view/NISX20261224_0003923372"
   },
   {
    "src": "네이버뉴스",
@@ -194,46 +235,13 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-thisweek",
+   "query_id": "nv-weekly",
    "date": null,
-   "published": "2026-12-20 20:06",
+   "published": "2026-12-27 15:30",
    "region": "KR",
-   "title": "[주간 IR 일정] CJ대한통운·롯데렌탈 등 9개사",
-   "detail": "7% 감소 -22일 4건으로 최다…24~25일 예정된 일정 없어 이번주(12월21~25일) 국내 증시에서는 CJ대한통운과 롯데렌탈, 강원랜드, 디앤디파마텍 등 주요 상장기업의 기업설명회(IR)가 열린다. 20일 한국거래소에 따르면...",
-   "url": "http://www.kjdaily.com/article.php?aid=1797764584695975276"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-thisweek",
-   "date": null,
-   "published": "2026-12-20 14:48",
-   "region": "KR",
-   "title": "[주간증시전망] 숨 고른 국내 증시, 이번주 연말 ‘산타랠리’ 시험대",
-   "detail": "뉴시스 지난주 국내 증시는 인공지능(AI) 투자 지속 가능성과 미국 정치권발 규제 불확실성, 추가 긴축 우려... 큼직한 일정들이 마무리됐고 미국 의회도 이번주를 끝으로 연말 휴회에 들어간다. 엔비디아 청문회와...",
-   "url": "http://www.segyebiz.com/newsView/20261220506729?OutUrl=naver"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-thisweek",
-   "date": null,
-   "published": "2026-12-20 08:42",
-   "region": "KR",
-   "title": "[이번주 증시 전망]산타랠리 기대…美 PCE 주목",
-   "detail": "◇ 이번주(12월 21~25일) 국내외 증시 주요 일정 및 연설 ▲ 21일(월) -한국 12월 1~20일 수출 -도널드 트럼프 미국 대통령 언론 발표 예정(내용 미공개) ▲ 22일(화) -미국 ADP 주간 민간고용 증감 -미국 12월 콘퍼런스보드...",
-   "url": "http://www.kjdaily.com/article.php?aid=1797723361695837276"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-thisweek",
-   "date": null,
-   "published": "2026-12-20 07:00",
-   "region": "KR",
-   "title": "[주간증시전망]굵직한 이벤트 넘긴 코스피…뒤늦은 '산타랠리' 펼쳐질까",
-   "detail": "이번주 국내 증시는 주요 대형 이벤트를 소화한 가운데 연말 반등을 모색할 것으로 전망된다. 인공지능(AI)... ◇주요 경제지표 발표 및 이벤트 일정 ▲12월21일=(한) 12월 1~20일 수출 ▲12월22일=(유) 12월 유럽위원회...",
-   "url": "https://www.newsis.com/view/NISX20261218_0003915222"
+   "title": "[뉴욕증시 주간전망] 연준 의사록 31일 새벽 공개…지난주 외국인 1조9,...",
+   "detail": "31일에는 주간 신규 실업수당 청구 건수가 나온다. 예상치는 18만9,000건으로 이전 18만1,000건보다 많다. ■ 실적·증권가 시각: 대형주 실적 없어…\"최근 반등 이어질지가 관심\" 인베스팅닷컴 실적 캘린더(25일...",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98963"
   },
   {
    "src": "네이버뉴스",
@@ -271,13 +279,46 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-weekly",
+   "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-20 00:02",
+   "published": "2026-12-28 00:01",
    "region": "KR",
-   "title": "[뉴욕증시 주간결산] AI주 사흘 반등에 나스닥 5.5%↑…엔비디아 10.7%·오...",
-   "detail": "뉴욕증시는 거래일이 짧다. 뉴욕증권거래소(NYSE) 휴장 일정에 따르면 24일은 오후 1시(한국 시간 25일 오전 3시)에 조기 폐장하고, 25일은 성탄절로 휴장한다. 인베스팅닷컴 경제 캘린더에 따르면 23일 오전 8시...",
-   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98230"
+   "title": "“취준생인 척 하면 4만원 드려요” 일본 채용박람회 무슨 일이",
+   "detail": "26일 요미우리신문에 따르면 2023년 6월부터 2026년 11월까지 히메지시가 18차례 개최한 합동 채용설명회와... 3월 1일은 일본 기업들이 채용설명회 등 신입사원 모집 홍보를 시작할 수 있는 첫날이다. 이날 기준 취업...",
+   "url": "https://www.joongang.co.kr/article/25491117"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-27 15:34",
+   "region": "KR",
+   "title": "“4만원 드릴게, 취준생인 척해달라” 日 채용박람회 무슨 일이",
+   "detail": "18차례 개최한 합동 채용설명회와 직업 체험 행사에 참가한 연인원 420명 중 171명(40.7%)이 돈을 받고 동원된 것으로 드러났다. 신입사원을 뽑기 위해 행사에 나온 지역 기업 120곳은 취준생 10명 중 4명이 돈을 받고 온...",
+   "url": "https://www.joongang.co.kr/article/25491064"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-27 12:01",
+   "region": "KR",
+   "title": "행안부, 공공기관 민간 SaaS 도입 속도…28일 설명회 개최",
+   "detail": "행정안전부는 28일 명동 포스트타워에서 '민간 SaaS 연계공통기반 이용지원 설명회'를 개최한다고 27일 밝혔다. 이번 설명회에는 행정·공공기관 및 교육기관 담당자와 민간 SaaS 기업 관계자 등 300여 명이 참석할...",
+   "url": "https://www.etnews.com/20261227000051"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2026-12-27 06:00",
+   "region": "KR",
+   "title": "[제약공시 책갈피] 12월 4주차 - 일동제약·대원제약·ABL바이오 外",
+   "detail": "이 시기 실적(잠정포함), 기업설명회 등은 제외한다. - 일동제약-대원제약, 공동개발 P-CAB 위식도역류질환... 임시주주총회 개최일을 2026년 12월 24일에서 내년 1월 8일로 연기했다. 이외 소집 장소와 의결권 행사...",
+   "url": "https://www.medipana.com/news/articleView.html?idxno=425139"
   },
   {
    "src": "네이버뉴스",
@@ -568,50 +609,6 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-23 09:30",
-   "region": "KR",
-   "title": "부산시 펀드 성과 공유·설명회…2030년까지 2조원 규모로",
-   "detail": "모펀드 설명회'를 개최한다고 밝혔다. 이번 행사는 시 출자 펀드의 조성·운용 성과와 투자·회수 사례를... 업체는 기업설명회(IR)를 열고 신규 투자 유치에 나선다. 행사 마지막 순서로 BNK벤처투자가 올해 시와...",
-   "url": "https://www.nocutnews.co.kr/news/6625893?utm_source=naver&utm_medium=article&utm_campaign=20261223093000"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-23 09:26",
-   "region": "KR",
-   "title": "부산 벤처펀드 1조5771억원 조성...2030년까지 2조원 확대",
-   "detail": "유망기업의 성장 기반을 강화할 계획이다. 부산시는 23일 오후 부산국제금융센터 2단계에 있는 F22에서 2026년 부산시 펀드 성과공유회 및 모펀드 설명회를 개최한다고 밝혔다. 이 행사에는 한국벤처투자, 한국성장금융...",
-   "url": "https://www.fnnews.com/news/202612230914585039"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-23 09:15",
-   "region": "KR",
-   "title": "부산시, 벤처펀드 2조 원 시대 연다…출자금 11배 투자한 ‘알짜 운용사...",
-   "detail": "투자 유치를 노리는 지역 유망기업 4곳의 기업설명회(IR)도 이어진다. 뇌 건강 솔루션 기업 ‘리솔’, 부동산 운영 총회 플랫폼 ‘레디포스트’, 지식재산권(IP) 커머스 ‘에프엑스아이피’, 주거 케어 솔루션...",
-   "url": "https://www.sedaily.com/article/20130046?ref=naver"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ir",
-   "date": null,
-   "published": "2026-12-23 08:48",
-   "region": "KR",
-   "title": "부산시, 벤처투자 2조원 시대 도전…지역 스타트업 육성",
-   "detail": "벤처기업 육성을 위해 벤처펀드 규모를 2030년까지 2조원으로 확대한다. 부산시는 23일 부산국제금융센터 2단계 F22에서 '2026년 부산시 펀드 성과공유회 및 모펀드 설명회'를 개최한다고 밝혔다. 행사에는...",
-   "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82933"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
    "query_id": "nv-bok",
    "date": null,
    "published": "2026-12-25 10:24",
@@ -623,24 +620,13 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-bok",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-20 12:02",
+   "published": "2026-12-27 16:28",
    "region": "KR",
-   "title": "한은 \"현재 고물가 국면 진입 경계\"…긴축 기조 유지 필요",
-   "detail": "커지면 기준금리를 더 높이더라도 물가 안정 시점이 늦춰질 수 있다는 분석이다. 한은이 20일 공개한 BOK... 한편 이번 보고서는 지난달 26일 금융통화위원회 통화정책방향 결정 회의를 앞두고 통화정책국이 금통위원들에...",
-   "url": "https://www.ajunews.com/view/20261218183039681"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-bok",
-   "date": null,
-   "published": "2026-12-20 10:00",
-   "region": "KR",
-   "title": "한은 내년 기준금리 가늠자 공개…'긴축'으로 시작할까?",
-   "detail": "통화정책방향 결정회의를 앞두고 한은의 정책 기조를 가늠할 수 있다. 가장 큰 관전 포인트는 기준금리... 지난달 26일 금통위에서 함께 공개된 6개월 후 조건부 금리전망(점도표)은 중앙값이 3.50%로 올라섰다. 21개 점...",
-   "url": "https://news.bizwatch.co.kr/article/finance/2026/12/18/0019"
+   "title": "[주간 재계동향] 철강·소재 정보량 42% 증가...고려아연 2.6배·한화에어...",
+   "detail": "포인트 관세청이 지난 21일 발표한 12월 1~20일 수출액(잠정치)은 788억5800만달러로 전년 동기보다 83.5% 증가했다. 반도체 수출은 392억7900만달러로 237.3% 늘어 전체 수출의 49.8%를 차지했다. 산업통상부는 1월 1일...",
+   "url": "https://www.thebigdata.co.kr/view.php?ud=202612271611261267d0a8833aad_23"
   },
   {
    "src": "네이버뉴스",
@@ -964,13 +950,46 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-export",
+   "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-21 16:10",
+   "published": "2026-12-27 23:06",
    "region": "KR",
-   "title": "삼성전자, 반도체 수출 '성적표'에 4.2%↑… 하이닉스도 1.8% 따라 웃었다",
-   "detail": "관세청이 이날 발표한 통관 기준 잠정치에서 12월 1~20일 수출은 789억달러로 전년 같은 기간보다 83.5% 늘었다. 반도체 수출은 393억달러로 237.3% 증가했다. 관세청은 두 수치 모두 같은 기간 기준 역대 최대라고...",
-   "url": "http://www.kdfnews.com/news/articleView.html?idxno=192591"
+   "title": "[김병철 시선·기획②] 반도체 방류수에서 안성 농업을 지킨다…고삼저...",
+   "detail": "용인 반도체클러스터에서 발생하는 방류수와 안성지역 농업용수를 분리하기 위한 관계기관의 역할이... 복구, SK하이닉스의 비용 부담 등을 중심으로 농업인의 생산 기반을 보호하기 위한 세부 대책을 조명할 예정이다.",
+   "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726885"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-policy",
+   "date": null,
+   "published": "2026-12-27 18:02",
+   "region": "KR",
+   "title": "[사설] 한은 새해도 ‘금리인상’ 시사, 취약계층 고통 살피길",
+   "detail": "무엇보다 현재 일부 대기업과 노동자, 지역에 쏠려 있는 반도체 호황의 과실이 좀더 많은 기업과 계층, 지역에도 공유될 수 있도록, 내년 예산을 신속하게 집행하는 한편 노동시장 이중구조 개선 등 근본 대책 발굴에도...",
+   "url": "https://www.hani.co.kr/arti/opinion/editorial/1293845.html"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-policy",
+   "date": null,
+   "published": "2026-12-27 16:50",
+   "region": "KR",
+   "title": "2026년 충남·대전·세종 10대 뉴스",
+   "detail": "용인반도체 국가산업단지에 전력을 공급하기 위한 345㎸ 초고압 송전선로 건설사업 역시 지역사회의 거센... 강화 대책을 발표했다. 하지만 사후 수습을 넘어 실질적 예방과 교내 안전망 재구축이 시급하다는 지적이...",
+   "url": "https://www.jbnews.com/news/articleView.html?idxno=1518966"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-policy",
+   "date": null,
+   "published": "2026-12-27 04:11",
+   "region": "KR",
+   "title": "내년 1인당 GDP 5만 달러 '눈앞'...민생 체감은 미흡",
+   "detail": "반도체 호황으로 1인당 국내총생산이 올해 4만 달러를 넘어 내년에는 5만 달러 시대를 열 가능성이 커지고... 신속히 추진하고, 양극화 완화 대책도 내년 초에 발표할 예정입니다. YTN 오인석입니다. 영상편집 : 이영훈",
+   "url": "https://www.ytn.co.kr/_ln/0102_202612270411045678"
   },
   {
    "src": "네이버뉴스",
@@ -1261,46 +1280,13 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-policy",
+   "query_id": "nv-ipo",
    "date": null,
-   "published": "2026-12-24 13:55",
+   "published": "2026-12-27 07:02",
    "region": "KR",
-   "title": "화성특례시, '그냥드림' 연계 폐업 소상공인 지원 선제 추진",
-   "detail": "중앙정부는 지난 22일 제54회 국무회의에서 '2027년 경제정책방향'을 확정·발표했다. 2026년 반도체, IT 산업을... 시는 보유 중인 폐업·위기 정보와 민원 창구를 활용해 내년 6월 정부 대책 발표에 앞서 폐업 위기 가구를...",
-   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508514"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-policy",
-   "date": null,
-   "published": "2026-12-24 13:54",
-   "region": "KR",
-   "title": "경기도, 민선9기 6개월 성과 발표",
-   "detail": "■ 반도체·AI 산업기반 강화 추미애 지사가 1호로 결재한 'K-반도체 혁신 대책... 신청할 예정이다. 아래는 위 기사를 '구글 번역'으로 번역한 영문 기사의 [전문]...",
-   "url": "http://www.breaknews.com/1263719"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-policy",
-   "date": null,
-   "published": "2026-12-24 13:46",
-   "region": "KR",
-   "title": "세제개편 입법 추진부터 반도체·피지컬 AI까지…경기도 민선 9기 초반 ...",
-   "detail": "전략을 발표했다. 지방소비세율을 25.3%에서 40.3%로 단계적으로 높이고 법인세의 5%를 광역지방정부... 담은 반도체 혁신 대책에 서명했다. 도는 용인·평택 등 생산거점의 인허가를 지원하고 전력·용수·교통...",
-   "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175628"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-policy",
-   "date": null,
-   "published": "2026-12-24 12:59",
-   "region": "KR",
-   "title": "[생생뉴스] 공공기관 2차 이전 계획 발표…평가와 과제는?",
-   "detail": "v=e7IMVe1Mx98 ▶조영호 기자 (이하 조영호) 어제 정부가 2차 공공기관의 지방 이전 계획을 발표했습니다. 2020년... 충남의 경우에 또 반도체, 디스플레이, 자동차 같은 산업들이 발달해 있고 전국 수출 2위 지역이거든요....",
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747480&ref=A"
+   "title": "[2026 증시 결산] ④ 9천피 찍고도 IPO '꽁꽁'…코스피 상장 1곳 그쳐",
+   "detail": "지난달 코스닥시장에 입성한 이동통신 장비업체 유캐스트는 3년 10개월 만에 일반기업 공모주 청약 미달... 기관이 배정받은 공모주를 상장 후 일정 기간 팔지 않겠다고 약속하는 의무보유확약 비율은 올해 상반기 평균...",
+   "url": "https://www.yna.co.kr/view/AKR20261225032900008?input=1195m"
   },
   {
    "src": "네이버뉴스",
@@ -1624,13 +1610,123 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-21 14:50",
+   "published": "2026-12-27 17:00",
    "region": "KR",
-   "title": "IPO 공모시장 54% 위축에도 하반기 예심 청구 3년래 최대…내년 반등할...",
-   "detail": "하반기 증시 급락과 공모주 투자심리 위축으로 공모를 철회하거나 상장 일정을 연기한 기업들의 재도전... 해외송금업체 이나인페이는 당초 이달 16~17일로 예정했던 일반청약 일정을 내년 1월 19~20일로 조정했다....",
-   "url": "https://www.greened.kr/news/articleView.html?idxno=358087"
+   "title": "[주간증시전망] 5200선 되찾은 코스피···배당락·美中 반도체 갈등 '...",
+   "detail": "대신증권은 코스피의 주간 박스권 상단으로 5290선, 1차 지지선으로 20일 이동평균선이 지나는 5181선을... 같은 날 뉴욕증시에서도 반도체주만 약했다. S&P500지수는 0.71% 올랐지만 필라델피아 반도체지수는 0.90...",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=646915"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-27 16:22",
+   "region": "KR",
+   "title": "[뉴욕환시-주간] 연말 모드 속 中에 촉각…반도체 보복하면 강달러 관측",
+   "detail": "달러 강세 장기화에 대한 피로감 속에 뉴욕증시 산타 랠리 기대감이 위험선호 심리를 지원했다.... ◇이번 주 달러 전망 미국 경제지표 일정은 한산한 편이다. 11월 상품 무역수지 속보치와 같은 달 도·소매재고...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451377"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-27 16:08",
+   "region": "KR",
+   "title": "[뉴욕채권-주간] 반도체 중국 보복시 인플레 여파는…연말 유동성도 주...",
+   "detail": "2주 연속 상승하면서 주간 종가 기준으로 6주 만의 최고치로 올라섰다. 연준 통화정책에 민감한 2년물... 뉴욕증시 3대 지수가 2주 연속 동반 상승하면서 '산타 랠리' 현실화 기대감이 높아졌다. 대표지수인 S&P 500은...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451375"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-27 15:52",
+   "region": "KR",
+   "title": "[이번주 증시] 마지막 주 3거래일…미중 반도체 갈등·배당락 '주목'",
+   "detail": "반등하며 주간 기준 상승으로 마감했다. 유가증권시장에서 기관은 지난주 3조8220억원을 순매수했다.... 인상 전망이 달러 강세와 채권시장 부담으로 이어지고 있다고 전했다. 뉴욕증시는 이날 주요 지수가 상승했지만...",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103911"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-27 13:02",
+   "region": "KR",
+   "title": "[외환-주간] 송구영신(送舊迎新)…14조원 배당과 새 환율의 기준",
+   "detail": "이번 주(28일∼1월 1일) 서울외환시장은 올해 마지막 주간을 맞이해 유동성이 크게 위축된 가운데... 미·중 무역 휴전 연장을 계기로 나타난 뉴욕증시의 산타 랠리가 국내 반도체주에 대한 외국인 매수세로 이어질지...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451372"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-27 09:28",
+   "region": "KR",
+   "title": "[서학개미 레이더] 인상 확률 83%·10년물 5%대…FOMC 의사록이 시험대",
+   "detail": "매체의 주간 전망에 따르면 의사록은 30일(수) 19:00 UTC, 한국시간 31일 새벽 4시에 공개된다. 미국 증시와... 뉴욕증시는 31일 정상 개장한 뒤 1월 1일(금) 신정에 휴장한다.*면책 조항: 이 기사는 투자 참고용으로...",
+   "url": "http://coinreaders.com/281411"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-27 08:56",
+   "region": "KR",
+   "title": "반도체 이익 전망 3주째 하향…새해 코스피 반등 조건은",
+   "detail": "7조원 순매도 1월 강세 업종, 상반기 주도주로…저평가株 주목 올해 마지막 거래 주간을 맞은 국내 증시가... 24일(현지시간) 뉴욕증시에서 스탠더드앤드푸어스(S&P)500지수와 나스닥지수가 각각 0.71%, 0.63% 상승했지만...",
+   "url": "https://www.etoday.co.kr/news/view/2665439"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-27 08:34",
+   "region": "KR",
+   "title": "외국인은 삼성전자·SK하이닉스 팔았다…새해 코스피 반등 가를 중국의...",
+   "detail": "뉴욕증시가 크리스마스 연휴를 앞두고 상승세를 보였지만 도널드 트럼프 미국 대통령이 대중국 반도체... 전주보다 95.95포인트 상승해 주간 기준 1.86% 올랐다. 기관투자가들이 3조8221억원을 순매수하며 지수 상승을...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518050"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-27 07:46",
+   "region": "KR",
+   "title": "美中 반도체 갈등에 발목 잡힌 코스피…연말 증시 '살얼음판'",
+   "detail": "등이 증시 방향성을 좌우할 것으로 전망된다. 27일 한국거래소에 따르면 지난 24일 코스피는 전주보다 95.... 미국 뉴욕증시는 성탄절 연휴를 앞두고 상승세를 나타냈다. 지난 24일 다우존스30 산업평균지수는 0.86...",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270005&t=NN"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-27 07:02",
+   "region": "KR",
+   "title": "[뉴욕증시-주간전망] 안갯속 새해 문턱…산타 뒷심, 연준·칩 법안에 달...",
+   "detail": "전망 분열 이재헌 연합인포맥스 특파원 = 이번 주(12월 28일~내년 1월 1일·이하 미 동부시간) 뉴욕증시는... 31일 주간 신규 실업수당 청구 건수가 예정됐다. 연말 일정이 압축되면서 28일 국채 2년물(690억달러)...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451353"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-us",
+   "date": null,
+   "published": "2026-12-27 06:10",
+   "region": "KR",
+   "title": "[주간증시전망] 연말 한산한 장세… 배당락·수급 공백 변수",
+   "detail": "이번 주 국내 증시는 연말 거래량 감소 속 배당과 산타랠리 기대감에 힘입어 제한적인 등락을 이어갈 전망... 이후 저가 매수세가 유입되면서 3거래일 연속 상승으로 주간 거래를 마쳤다. 뉴욕 증시는 산타랠리 기대감...",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004128"
   },
   {
    "src": "네이버뉴스",
@@ -1822,145 +1918,189 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-24 15:42",
+   "published": "2026-12-28 00:00",
    "region": "KR",
-   "title": "미·중 휴전에 올랐지만 외국인은 '팔자'...코스피 0.44%↑ [마감시황]",
-   "detail": "서울 외환시장에서 원/달러 환율은 전 거래일보다 3.5원 내린 1335.4원으로 주간 거래를 마쳤다.... 이에 간밤 뉴욕증시에서 엔비디아와 브로드컴이 각각 4.36%, 2.75% 반등했고 필라델피아 반도체지수도 1.75% 상승했다. 국내...",
-   "url": "https://www.m-i.kr/news/articleView.html?idxno=2035255"
+   "title": "AI 주도 산타 랠리, 새해에도 이어질까…국내 반도체·전력기기 수혜주...",
+   "detail": "뉴욕증시가 성탄절을 앞두고 상승세를 이어가면서 연말 산타 랠리에 대한 기대를 키우고 있다. 그러나... 30일 공개되는 연방공개시장위원회(FOMC) 의사록에는 위원들의 금리 판단과 향후 정책 방향에 대한 논의가 담길...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518055"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-24 15:42",
+   "published": "2026-12-27 20:58",
    "region": "KR",
-   "title": "[주간 게임주 동향] 美 반도체 반등 속 저점 매수 유입",
-   "detail": "23일(현지시간) 뉴욕증시에서 엔비디아가 4.36% 반등하고 나스닥지수가 1.14% 상승한 여파로, 24일 코스피는... 될 전망이다. 크래프톤 역시 주가순자산비율(PBR) 1.56배, PER 15.94배 수준의 안정적인 지표 속에서 20만 원...",
-   "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311694"
+   "title": "[서학개미 생존공식] 국채 입찰·FOMC·중국 보복 경고…연말 ‘고비 주...",
+   "detail": "국채 입찰과 연방공개시장위원회(FOMC) 12월 의사록, 중국 상무부의 미국 반도체법 보복 경고가... 31일에는 삼성전자 시안 공장과 SK하이닉스 우시·다롄 공장의 장비 라이선스가 만료를 앞두고 있다.연말...",
+   "url": "http://coinreaders.com/281463"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-24 14:00",
+   "published": "2026-12-27 19:06",
    "region": "KR",
-   "title": "원/달러 1,335.80원…무역휴전·연말 네고에 하루 만에 4원 하락",
-   "detail": "서울외환시장의 전일 주간거래 종가(15시 30분 기준가)는 1,338.90원이었고, 이날 오전 9시 10분에는 1... 이어질 전망이다. 간밤 뉴욕증시에서 다우는 0.65%, 스탠더드앤드푸어스(S&P)500지수는 0.82%, 나스닥은...",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639005"
+   "title": "[이번주 증시] 연말 앞두고 한산할 듯...수급 변동성은 유의",
+   "detail": "30일에는 한국의 11월 소매판매와 산업생산이 발표되며, 미국의 12월 연방공개시장위원회(FOMC) 의사록이 공개된다. 31일에는 한국의 12월 CPI와 중국의 제조업 및 서비스업 PMI가 발표된다. 1월 1일에는 한국의 12월 수출입...",
+   "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148891"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-24 11:04",
+   "published": "2026-12-27 13:02",
    "region": "KR",
-   "title": "[개장 시황] 성탄절 전야 '산타랠리' 불씨…코스피 5260~5270선 강세, 외...",
-   "detail": "성탄절 휴장을 앞둔 12월 24일 국내 증시가 간밤 뉴욕증시의 기술주 반등과 미·중 무역 휴전 연장이라는... 거래일 주간거래 종가 대비 소폭(1.2원) 내린 1,337.7원을 기록했다. 역외 차액결제선물환(NDF) 시장에서도 1...",
-   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284610"
+   "title": "[채권-주간] 연말 수급 장세 지속…연초효과 기대도 유효",
+   "detail": "조용구 신영증권 연구원은 \"내년 1월 국채 발행 재개를 앞두고 있지만 기관투자자들의 수요가 우세해... 미 연방공개시장위원회(FOMC) 의사록과 한은의 긴축적 메시지, 여전한 물가 압력 등에 시장이 주목할 것으로...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451373"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-24 10:34",
+   "published": "2026-12-27 12:10",
    "region": "KR",
-   "title": "미중 무역휴전 연장…되살아난 산타랠리 기대감",
-   "detail": "미·중 무역휴전 연장 소식과 인공지능(AI)·반도체주 반등에 힘입어 뉴욕증시가 하루 만에 상승세로... 연준은 이달 공개한 경제전망에서 내년 말 기준금리 전망치 중간값을 기존 4.1%에서 4.6%로 높이며 두 차례...",
-   "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200893"
+   "title": "(주간증시전망)배당락 부담에 '산타랠리' 주춤…코스닥 순환매 주목",
+   "detail": "뉴스토마토 = 김현경 기자 |  연말 폐장 주간을 앞두고 외국인 매도세와 배당락 부담이 겹치면서 코스피... 31일 휴장 속 미국 12월 연방공개시장위원회(FOMC) 의사록(오전 4시), 한국 12월 및 연간 소비자물가, 중국...",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1325344&inflow=N"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-24 09:56",
+   "published": "2026-12-27 11:58",
    "region": "KR",
-   "title": "[신윤우의 외환분석] 올해 산타는 트럼프…원화도 웃을까",
-   "detail": "상하방 요인이 모두 존재하는 가운데 누그러진 위험 회피 심리는 달러-원 하락 재료로 소화될 전망이다.... 중심의 뉴욕증시 상승세를 유발했다. 그는 해당 법안이 \"대규모 무역전쟁을 초래할 가능성이 크고, 그보다...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451177"
+   "title": "비트코인(BTC) 5만 달러 벽…국채 5%에 눌렸나",
+   "detail": "이어 연준이 30일 오후 2시(미 동부시간, 한국시간 31일 오전 4시) 12월 FOMC 의사록을 공개해 1월 인상 신호의 강도를 보여 준다.*면책 조항: 이 기사는 투자 참고용으로 이를 근거로 한 투자 손실에 대해 책임을 지지...",
+   "url": "http://coinreaders.com/281429"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-24 09:48",
+   "published": "2026-12-27 11:12",
    "region": "KR",
-   "title": "美 증시 반등에 위험선호 회복…환율 1330원대 중반 하락",
-   "detail": "간밤 뉴욕증시 반등으로 위험선호 심리가 살아나면서 원·달러 환율이 하락세를 보이고 있다. 24일 오전 9시 17분 현재 서울 외환시장에서 원·달러 환율은 전날 주간거래 종가(1338.9원)보다 4.1원 내린 1334.8원에...",
-   "url": "https://www.ajunews.com/view/20261224084245397"
+   "title": "뉴욕증시, 연말 산타 랠리 이어갈까...FOMC 의사록·AI 칩 규제법 주목",
+   "detail": "연말 거래량 감소 속에 미국 연방공개시장위원회(FOMC) 의사록 공개와 국채 입찰, 대중국 인공지능(AI)... 다만 내년 1월 5일 최대 3억300만주에 대한 보호예수 해제를 앞두고 있어 주식 매도 물량 증가에 따른 변동성...",
+   "url": "https://www.m-economynews.com/news/article.html?no=74836"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-24 09:30",
+   "published": "2026-12-27 10:42",
    "region": "KR",
-   "title": "위험선호 심리 회복에 달러·원 1330원대 중반 소폭 하락",
-   "detail": "달러·원 환율은 크리스마스 연휴를 앞두고 뉴욕증시 상승 등 대외 불확실성 완화, 위험회피심리 개선, 적은 거래량 등에 전일과 유사한 1330원과 40원 사이에서 좁은 박스권 등락이 예상된다\"고 전망했다.",
-   "url": "https://www.news1.kr/finance/market-exr/6397514"
+   "title": "[주간증시전망]올해 마지막 거래 주간…코스피 상승세 이어갈까",
+   "detail": "오는 30일 공개되는 미국 연방공개시장위원회(FOMC) 의사록도 투자심리를 좌우할 요인으로 꼽힌다. 근원... 등을 앞두고 반도체를 중심으로 매수세가 확대될 것\"이라고 내다봤다. 한편 이번 주 주요 경제지표 발표...",
+   "url": "https://www.namdonews.com/news/articleView.html?idxno=933210"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-24 09:26",
+   "published": "2026-12-27 10:39",
    "region": "KR",
-   "title": "원·달러 환율, 1.2원 내린 1337.7원",
-   "detail": "직전 거래일 주간 종가보다 1.2원(0.09%) 내렸다. 이날 환율은 연말을 앞두고 큰 변동성 없이 1330원대를... 등락할 전망”이라고 했다. 이날 국내 유가증권 시장에서 외국인 자금이 유입될 수 있다. 간밤 뉴욕 증시가...",
-   "url": "https://biz.chosun.com/policy/policy_sub/2026/12/24/VTQC7SXMKBHKBPQYFK2JFI7HME/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+   "title": "1월 코스피 상승 확률 70%라는데…\"내년엔 기대 낮춰야\"",
+   "detail": "시카고상품거래소(CME) 페드워치에 따르면 지난 24일 보고서 작성 당시 내년 1월 연방공개시장위원회(FOMC)... 컨퍼런스를 앞두고 로봇, 제약·바이오 등 차별화된 모멘텀이 기대되는 업종에 주목할 필요가 있다”고...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01341526645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-24 08:50",
+   "published": "2026-12-27 09:57",
    "region": "KR",
-   "title": "[뉴욕마켓워치] 물가 불안에도 산타 랠리 다시 시동…주식·달러↑채권...",
-   "detail": "뉴욕증권거래소[연합뉴스 사진 제공] 뉴욕증시의 3대 주가지수는 동반 상승했다. 트럼프 대통령이... 역시 시장 전망과 일치했다. 스콧 베선트 미국 재무부 장관은 이날 장 마감께 미국과 중국이 내년 1월 10일...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451146"
+   "title": "사흘 남은 올해 증시… 배당락 앞두고 외국인 수급에 쏠리는 눈",
+   "detail": "미국 연방준비제도(Fed·연준)도 오는 30일(현지 시각) 연방공개시장위원회(FOMC) 의사록을 내놓는다. 이달 기준금리를 올린 양국 중앙은행이 추가 인상에 얼마나 적극적인 태도를 보일지가 관심사다. 긍정적인 점은...",
+   "url": "https://biz.chosun.com/stock/market_trend/2026/12/27/UIPN44KB3JFUHCBXUUA7RVDQJI/?utm_source=naver&utm_medium=original&utm_campaign=biz"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-24 08:12",
+   "published": "2026-12-27 09:39",
    "region": "KR",
-   "title": "미·중 무역휴전 연장에 연말 네고까지…환율 1330원대 중반 등락[외환...",
-   "detail": "등락할 전망이다. 23일 서울 중구 하나은행 본점 딜링룸에 원/달러 환율, 코스피, 코스닥 지수가 표시돼... 뉴욕증시에선 엔비디아(4.4%)와 브로드컴(2.8%) 등 반도체주가 반등했다. 전날 4.57% 급락했던 필라델피아...",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=02683046645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+   "title": "[증시전망대] 한산한 연말 증시, FOMC 의사록·배당락에 쏠린 눈",
+   "detail": "30일 공개되는 미국 연방공개시장위원회(FOMC) 의사록과 미국 국채금리 흐름, 대중국 반도체 수출규제... 연초 CES와 삼성전자 잠정실적 발표 등을 앞두고 반도체를 중심으로 매수세가 확대될 것”이라고 내다봤다.",
+   "url": "https://www.dt.co.kr/article/12102472?ref=naver"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-24 07:36",
+   "published": "2026-12-27 09:02",
    "region": "KR",
-   "title": "[브라질증시] 차기 경제팀 인선에 투심 개선…이보베스파 0.63% 상승",
-   "detail": "브라질 증시가 차기 정부의 경제팀 인선에 대한 시장의 긍정적인 평가와 뉴욕 증시의 강세에 힘입어... 앞서 브라질 중앙은행이 발표한 주간 경제전망 설문조사인 '포커스(Focus)' 보고서에서 금융시장 전문가들은...",
-   "url": "https://www.newspim.com/news/view/20261224000032"
+   "title": "금시세·금값 27일",
+   "detail": "달러화 강세와 약세, 글로벌 중앙은행의 금 매입, 제롬 파월 연준 의장의 발언과 FOMC 회의 내용, 전쟁 등이... 03% 수준을 유지하는 등 고금리 부담이 이어졌고, 일부 투자자들은 연휴를 앞두고 차익 실현에 나서면서...",
+   "url": "https://www.bntnews.co.kr/article/view/bnt202612270007"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-24 07:34",
+   "published": "2026-12-27 08:44",
    "region": "KR",
-   "title": "[오늘의 이슈] 성탄 전 마지막 장…소비심리·서울 집값 지표 발표",
-   "detail": "주 주간 아파트 가격 동향을 내놓는다. 재정경제부는 내년 1월분 국채 발행계획을 발표한다. 25일... [연합뉴스] ◇뉴욕증시 반등…미 근원물가 3.4% 23일(현지시간) 뉴욕증시 3대 지수가 모두 올랐다....",
-   "url": "http://www.newskr.kr/news/articleView.html?idxno=109230"
+   "title": "[증시전망] 29일 배당락·30일 폐장...연말 수급 개선 기대",
+   "detail": "28~29일(현지시간) 진행되는 미국 2년물·5년물·7년물 국채 입찰과 30일 연방공개시장위원회(FOMC) 의사록... 연초 CES와 삼성전자 잠정실적 발표 등을 앞두고 반도체를 중심으로 매수세가 확대될 것\"이라고 전망했다.",
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725502"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-fomc",
+   "date": null,
+   "published": "2026-12-27 06:22",
+   "region": "KR",
+   "title": "[밤사이 외신] 5만 달러 하루 천하…외신 눈은 31일 새벽 연준 의사록",
+   "detail": "28일(현지시간) 미국 현물 ETF 정규 거래 재개와 30일 공개되는 연방공개시장위원회(FOMC) 의사록이다.26일... 순유출을 앞두고 있다고 전했다. 블랙록·피델리티가 상품을 내놓은 2024년 1월 이후의 상승분이 12월 급락으로...",
+   "url": "http://coinreaders.com/281383"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-fomc",
+   "date": null,
+   "published": "2026-12-27 06:00",
+   "region": "KR",
+   "title": "[마켓인사이트] 가시지 않는 美中 반도체 전운…코스피 향배는",
+   "detail": "서 상무는 \"연초 세계 최대 가전·IT 전시회 CES 2027과 삼성전자 잠정실적 발표 등을 앞두고 반도체 실적... 미국 연방공개시장위원회(FOMC) 의사록 공개 ▲ 31일(목) = 중국 12월 제조업 구매관리자지수(PMI), 중국 12월...",
+   "url": "https://www.yna.co.kr/view/AKR20261226031300008?input=1195m"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-fomc",
+   "date": null,
+   "published": "2026-12-27 06:00",
+   "region": "KR",
+   "title": "올해 증시 남은 사흘…코스피, 배당락에 '수급 시험대'",
+   "detail": "올해 국내 증시가 마지막 사흘간의 거래를 앞두고 있다. 대주주 양도소득세 회피를 위한 매도와 연말... 30일(현지시간)에는 미국 연방공개시장위원회(FOMC) 의사록이 공개된다. 이달 기준금리를 0.25%포인트(p) 인상한...",
+   "url": "https://www.news1.kr/finance/general-stock/6398537"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-fomc",
+   "date": null,
+   "published": "2026-12-27 05:46",
+   "region": "KR",
+   "title": "[투자전략]삼성전자 등 배당락·FOMC 의사록…연말 장세 점검",
+   "detail": "연방공개시장위원회(FOMC) 의사록 공개, 국내 주요 경제지표 발표가 맞물리며 변동성이 확대될 전망이다. 27일 증권가에 따르면 이번 주는 28일 배당기준일 마감과 29일 배당락일, 연말연초 지표 발표를 앞두고...",
+   "url": "https://www.jasm.co.kr/news/view/329191/?sc=Naver"
   },
   {
    "src": "네이버뉴스",
@@ -2038,226 +2178,6 @@
    "title": "'제2의 파월' 되나…인플레 속 트럼프 금리인하 압박 마주한 케빈 워시",
    "detail": "이러한 상황에서 지난 9월 연방공개시장위원회(FOMC)를 앞두고 시장이 주목한 것은 취임 4개월을 맞은 케빈 워시 연준 의장의 기자회견 발언이었다. 이란 전쟁으로 높아진 체감 물가에 금리 인상을 더이상 미룰 수 없다는...",
    "url": "https://www.mt.co.kr/world/2026/12/26/2026122117110416039"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-25 20:56",
-   "region": "KR",
-   "title": "[야간 브리핑] 옵션 만기 끝나자 비트코인 5만 달러 뚫었다",
-   "detail": "연말 마지막 거래 주간인 28~31일에는 다음 주 공개되는 연방공개시장위원회(FOMC) 의사록과 미·중 기술 수출 통제 후속 움직임, 5%대 상단을 유지 중인 미 10년물 국채금리 방향이 시장을 가를 변수다.*면책 조항...",
-   "url": "http://coinreaders.com/281223"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-25 11:28",
-   "region": "KR",
-   "title": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑",
-   "detail": "뉴욕증시가 크리스마스 연휴를 앞두고 이틀 연속 상승했다. 미국과 중국의 무역 휴전 연장으로... 시카고상품거래소(CME) 페드워치에 따르면 연방기금금리 선물시장은 내년 1월 연방공개시장위원회(FOMC)에서...",
-   "url": "http://www.newsprime.co.kr/news/article.html?no=760795"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-25 11:00",
-   "region": "KR",
-   "title": "산타랠리 기대감 '솔솔'…美·中 증시 연말 반등 이어갈까",
-   "detail": "31일에는 미국 연방공개시장위원회(FOMC) 의사록 공개와 중국 제조업 구매관리자지수(PMI) 발표가... 하나증권 리서치센터는 \"내년 초 CES, MWC, 엔비디아 GTC 등 주요 행사와 빅테크 실적 발표를 앞두고 있는 만큼 2027년...",
-   "url": "https://www.dailian.co.kr/news/view/1732041/?sc=Naver"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-25 09:04",
-   "region": "KR",
-   "title": "금시세·금값 25일",
-   "detail": "달러화 강세와 약세, 글로벌 중앙은행의 금 매입, 제롬 파월 연준 의장의 발언과 FOMC 회의 내용, 전쟁... 03% 수준을 유지하는 등 고금리 부담이 이어졌고, 일부 투자자들은 연휴를 앞두고 차익 실현에 나섰다. 물가...",
-   "url": "https://www.bntnews.co.kr/article/view/bnt202612250095"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-25 08:26",
-   "region": "KR",
-   "title": "[금리·물가 예측] '내년 인하 제로' 과반 깨졌다…48%, 8%p 급락",
-   "detail": "연준은 기준금리를 4.00~4.25%로 올렸고, 1월 추가 인상을 앞두고 있다.미 경제분석국(BEA)에 따르면 11월... 인상 여부는 1월 26~27일 연방공개시장위원회(FOMC)에서 가려진다. 그에 앞서 나오는 12월 물가 지표가 내년...",
-   "url": "http://coinreaders.com/281103"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-24 21:02",
-   "region": "KR",
-   "title": "[주간 증권가] 코스피 한 주간 1.86% 올라 5,240선...현대차 19.8% 급등, 삼...",
-   "detail": "현대차는 CES 2027을 앞두고 휴머노이드 로봇 '아틀라스' 등 로보틱스 사업 기대가 커지며 19.82... 30일(수)은 올해 증시 폐장일로 11월 산업활동동향이 나오고, 미국에서는 12월 FOMC 의사록이 공개된다. 31일(목)...",
-   "url": "https://www.thebigdata.co.kr/view.php?ud=202612241920473136d0a8833aad_23"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-24 19:08",
-   "region": "KR",
-   "title": "[증시와이드] 연말 증시, 배당 챙기고 성장주 살펴라",
-   "detail": "내년 1월 말 FOMC를 앞두고 무리한 레버리지 매수는 자제해야 한다. 보유 종목의 28일 매수 마감 여부와 내년 봄 배당기준일 변경 여부를 구분해 세후 실질 수익률 관점에서 보유 및 교체를 결정하는 것을 권한다.",
-   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261225.22012007526"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-24 06:22",
-   "region": "KR",
-   "title": "[밤사이 외신] 물가 상승 속도 꺾였는데…비트코인은 왜 밀렸나",
-   "detail": "연준은 이미 이달 9일 연방공개시장위원회(FOMC)에서 기준금리 목표 범위를 0.25%포인트 올린 4.00~4.25%로... 샤리프는 \"연준이 연휴를 앞두고 원치 않던 선물을 받았다\"며 근원물가가 둔화 조짐을 보이지 않았다고...",
-   "url": "http://coinreaders.com/280869"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-24 06:08",
-   "region": "KR",
-   "title": "미국 11월 PCE 물가는 3.8% 올라…근원 물가 3.4%로 '3년 만에 최고'",
-   "detail": "가계 소비는 연말을 앞두고 견조했다. 11월 명목 개인소비지출은 지난달보다 892억 달러(0.4%) 늘어 10월... 로이터가 전한 CME 페드워치에서는 내년 1월 26~27일 연방공개시장위원회(FOMC)에서 0.25%포인트 인상이 이뤄질...",
-   "url": "https://www.jemin.com/news/articleView.html?idxno=854731"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-24 00:22",
-   "region": "KR",
-   "title": "예상 웃돈 PCE에도 뉴욕증시 상승 출발…나스닥 0.45%↑",
-   "detail": "금리선물 시장에서는 내년 1월 연방공개시장위원회(FOMC)에서 기준금리가 0.25%포인트 인상될 가능성을... 성탄절을 앞두고 거래량이 감소하는 데다 24일은 뉴욕증시가 조기 폐장하고 25일은 휴장한다. AP통신은...",
-   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103777"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-23 23:03",
-   "region": "KR",
-   "title": "美 성장 4.3%에 근원물가 3.4%…연준 1월 인상 '명분' 쌓였다(종합)",
-   "detail": "연말 휴장을 앞두고 나온 올해 마지막 주요 경제지표다. 물가는 쉽게 잡히지 않고 있다. 식품과 에너지를... 금리선물 시장은 연준이 다음 달 26~27일 연방공개시장위원회(FOMC)에서 기준금리를 0.25%포인트 올리는 등...",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=06369766645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-23 23:02",
-   "region": "KR",
-   "title": "[종합] 美 11월 PCE 물가 3.8% 상승, 예상 상회…내년 추가 금리 인상 압...",
-   "detail": "연방공개시장위원회(FOMC) 정례회의에서 기준금리를 25bp(1bp=0.01%포인트) 인상할 가능성을 약 82.7%로... 크리스마스 연휴를 앞두고 연말 '산타클로스 랠리'에 대한 기대가 형성된 가운데 예상보다 강한 물가 상승 압력과...",
-   "url": "https://www.newspim.com/news/view/20261223001389"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-23 22:54",
-   "region": "KR",
-   "title": "美 11월 PCE 3.8% 상승…전망치 웃돌며 금리 인상에 무게",
-   "detail": "12월 연방공개시장위원회(FOMC)를 앞두고 연준 내에서 긴축 강화를 요구하는 목소리가 커지는 가운데 물가 상승 압력이 여전해 기준금리 인상에 무게가 실릴 것이라는 관측이 나온다. PCE 지수는 전달 5개월 만에 가장...",
-   "url": "https://www.sedaily.com/article/20130509?ref=naver"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-23 22:10",
-   "region": "KR",
-   "title": "뉴욕증시 프리뷰, 美 PCE 물가 앞두고 선물 소폭 상승…반도체주 혼조·...",
-   "detail": "미국 연방준비제도(Fed·연준)가 선호하는 물가지표인 11월 개인소비지출(PCE) 물가지수 발표를 앞두고... CNBC에 따르면 시카고상품거래소(CME) 페드워치 기준 연준이 내년 1월 26~27일 열리는 연방공개시장위원회(FOMC)...",
-   "url": "https://www.newspim.com/news/view/20261223001340"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-23 20:36",
-   "region": "KR",
-   "title": "비트코인 5만달러 재도전하나…크리스마스 옵션 만기가 관건",
-   "detail": "만기를 앞두고 연말 가격 변동성이 확대될 수 있다는 전망이 나온다. 23일 블록체인 매체 코인포스트에... 연방공개시장위원회(FOMC) 의사록 공개가 단기 가격 흐름을 좌우할 것으로 보고 있다. 특히 대규모 옵션 만기와...",
-   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724937"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-23 20:00",
-   "region": "KR",
-   "title": "지캐시 840달러까지 폭등…앤트로픽은 왜 지캐시에 주목했나",
-   "detail": "12월 23일(현지시간) 암호화폐 전문매체 크립토포테이토에 따르면, 비트코인은 지난 12월 10일 미국 연방공개시장위원회(FOMC) 회의를 앞두고 5만 달러 돌파를 시도했으나 연방준비제도(Fed)의 추가 금리 인상...",
-   "url": "http://coinreaders.com/280801"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-23 16:59",
-   "region": "KR",
-   "title": "코스피, 올해 6월 종가 기준 9114.55까지 상승 [투자 노하우]",
-   "detail": "올해 상반기 9천선을 넘어섰던 코스피가 연말을 앞두고는 5천선 방어를 걱정하는 상황이 됐습니다.... 1~3월 FOMC 전후 동결 기대 확대\" - LS證 \"내년 3월 이후 유가 기저효과로 물가 둔화\" - LS證 \"美 은행 자본규제...",
-   "url": "https://biz.sbs.co.kr/article_hub/20000354694?division=NAVER"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-23 07:27",
-   "region": "KR",
-   "title": "[채권/외환] 유가 급등·증시 약세에 국채 금리 혼조…달러는 PCE 앞두고...",
-   "detail": "외환시장에서는 크리스마스 연휴를 앞두고 거래량이 줄어든 가운데 달러화가 제한적인 움직임을... 시카고상품거래소(CME) 페드워치에 따르면 연방기금금리 선물시장은 연준이 내년 1월 연방공개시장위원회(FOMC)...",
-   "url": "https://www.newspim.com/news/view/20261223000067"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-23 07:04",
-   "region": "KR",
-   "title": "유가 급등에도..뉴욕에선 주요국 환율 '관망', 美국채금리는 '혼조'",
-   "detail": "익일 미국 11월 개인소비지출(PCE) 가격지수 공개를 앞두고 시장참여자들의 관망세가 전일에 이어... 전문가들은 \"익일 발표될 미국 11월 PCE 가격 지수는 연방준비제도(연준)의 12월 FOMC 금리 결정 후 처음 공개되는...",
-   "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174261"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-23 06:02",
-   "region": "KR",
-   "title": "[금/유가] 호르무즈 인근 유조선 공격 격화에 유가 3% 급등...금값 3주래...",
-   "detail": "크리스마스 연휴를 앞두고 거래가 한산한 가운데 중동의 지정학적 위험이 커지면서 유가 상승세가... 이들 대부분은 이르면 내년 1월 26~27일 열리는 연방공개시장위원회(FOMC) 회의에서 금리 인상이 단행될 것으로...",
-   "url": "https://www.newspim.com/news/view/20261223000043"
   },
   {
    "src": "네이버뉴스",
@@ -2594,6 +2514,17 @@
    "kind": "news",
    "query_id": "nv-devconf",
    "date": null,
+   "published": "2026-12-27 17:01",
+   "region": "KR",
+   "title": "[DD 주간브리핑] 제주항공 참사 2주기 맞아 유가족 기억식… AIDC 특별법...",
+   "detail": "팬사인회를 개최한다. 사회·에너지 및 유통 업계 소식도 맞물려 있다. 오는 29일에는 12·29 제주항공... 지난 10월 개발자 콘퍼런스 ‘이프 카카오 2026’에서 카나나 스페이스라는 이름으로 처음 공개한 서비스다....",
+   "url": "https://www.ddaily.co.kr/page/view/2026122711292049344"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-devconf",
+   "date": null,
    "published": "2026-12-24 07:02",
    "region": "KR",
    "title": "[Who Is ?] 윤풍영 SK하이닉스 코퍼레이트 센터 총괄 사장",
@@ -2896,17 +2827,6 @@
    "title": "현대차그룹, 개발자 콘퍼런스 '플레오스 27' 참가자 모집",
    "detail": "현대차그룹 개발자 콘퍼런스 'Pleos 27' 포스터 (사진=현대차그룹 제공)  현대차그룹은 내년 2월 4일 서울 강남구 코엑스에서 개최하는 개발자 콘퍼런스 'Pleos(플레오스) 27'의 공식 홈페이지를 개설하고 참가자 모집에...",
    "url": "http://www.econonews.co.kr/news/articleView.html?idxno=449088"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-devconf",
-   "date": null,
-   "published": "2026-12-23 10:19",
-   "region": "KR",
-   "title": "현대차그룹, SDV·자율주행 어디까지 왔나…내년 2월 개발자 콘퍼런스 ...",
-   "detail": "현대차그룹은 내년 2월4일 서울 강남구 코엑스에서 열리는 개발자 콘퍼런스 ‘플레오스 27(Pleos 27)’ 홈페이지를 개설하고 참가자 모집에 나선다고 23일 밝혔다. 현대차그룹은 지난해 ‘플레오스 25’를 통해 미래...",
-   "url": "https://www.ddaily.co.kr/page/view/2026122310155477194"
   },
   {
    "src": "네이버뉴스",
