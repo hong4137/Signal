@@ -1,7 +1,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Signal 기록</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;600&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151411" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="SharkTalk Signal 기록">
+<meta property="og:image" content="https://signal.sharktalk.co.kr/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="stylesheet" href="st-v1.css"><!-- SharkTalk 디자인 꾸러미 st-v1.1. 고치지 않고 복사만 한다 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap">
 <style>
 :root{
   --ground:#EDF0F3; --panel:#FFFFFF; --panel-2:#F6F8FA;
@@ -10,8 +20,8 @@
   --heat:#E2264F; --heat-15:#E2264F26; --heat-08:#E2264F14;
   --weight:#3D63F0; --weight-15:#3D63F026; --weight-08:#3D63F010;
   --shadow:0 1px 2px rgba(13,17,23,.05);
-  --serif:"Sora","IBM Plex Sans KR",sans-serif;
-  --sans:"IBM Plex Sans KR",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Sora",var(--st-font);
+  --sans:var(--st-font);
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
 }
 @media (prefers-color-scheme:dark){
@@ -38,14 +48,12 @@ body{background:var(--ground);color:var(--ink);font-family:var(--sans);
 .wrap{max-width:1140px;margin:0 auto;padding-inline:24px;padding-block:0 80px}
 @media(max-width:600px){.wrap{padding-inline:16px}}
 a{color:inherit}
-header{padding-block:48px 24px}
+.wrap>header{padding-block:10px 24px}
+@media(max-width:600px){.wrap>header{padding-block:6px 14px}.wrap>header+section{margin-top:28px}}
 .brand{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
 h1{font-family:var(--serif);font-weight:400;font-size:clamp(38px,6.4vw,62px);
   line-height:.9;margin:0;letter-spacing:-.015em}
 h1 em{font-style:italic;color:var(--heat)}
-.back{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;color:var(--weight);
-  text-decoration:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px}
-.back:hover{border-color:var(--weight)}
 .sub{font-family:var(--mono);font-size:11.5px;color:var(--muted);letter-spacing:.1em;
   margin-top:14px;padding-top:13px;border-top:1px solid var(--rule)}
 
@@ -65,7 +73,7 @@ svg{display:block;width:100%;height:auto;max-width:100%}
 .lg{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;padding-top:12px;
   border-top:1px solid var(--rule-2);font-size:12px}
 .lg button{font-family:var(--sans);font-size:12px;background:none;cursor:pointer;
-  border:1px solid var(--rule);border-radius:999px;padding:3px 11px;color:var(--muted)}
+  border:1px solid var(--rule);border-radius:var(--st-r-md);min-height:32px;padding:3px 11px;color:var(--muted)}
 .lg button.on{color:var(--panel);border-color:transparent}
 .tip{position:absolute;pointer-events:none;opacity:0;transition:opacity .12s;
   background:var(--ink);color:var(--ground);padding:8px 11px;border-radius:2px;
@@ -107,9 +115,9 @@ ol.feed li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:20px;
 
 /* 패널 기록 */
 .pfilter{display:flex;gap:7px;flex-wrap:wrap;margin-top:20px}
-.pfilter button{font-family:var(--mono);font-size:11px;background:none;cursor:pointer;
-  border:1px solid var(--rule);border-radius:999px;padding:4px 12px;color:var(--muted)}
-.pfilter button.on{color:var(--weight);border-color:var(--weight);background:var(--weight-08)}
+.pfilter button{font-family:var(--sans);font-weight:var(--st-fw-label);font-size:var(--st-fs-xs);background:none;cursor:pointer;
+  border:1px solid var(--rule);border-radius:var(--st-r-md);min-height:32px;padding:4px 12px;color:var(--muted)}
+.pfilter button.on{color:var(--st-on-brand);border-color:transparent;background:var(--st-brand)}
 .plist{margin-top:16px;display:grid;gap:12px}
 .pitem{background:var(--panel);border:1px solid var(--rule);border-radius:12px;
   border-top-left-radius:4px;padding:14px 16px}
@@ -118,20 +126,32 @@ ol.feed li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:20px;
 .pitem .hd{font-family:var(--mono);font-size:11px;color:var(--weight);text-decoration:none}
 .pitem .when{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-left:auto}
 .pitem p{margin:0;font-size:13.5px;line-height:1.72;color:var(--ink-2);font-weight:300}
-.more{display:block;margin:18px auto 0;font-family:var(--mono);font-size:11.5px;
-  background:none;border:1px solid var(--rule);border-radius:999px;padding:7px 20px;
-  color:var(--muted);cursor:pointer}
-.more:hover{border-color:var(--weight);color:var(--weight)}
+.more{display:block;margin:18px auto 0;font-family:var(--sans);font-weight:700;font-size:var(--st-fs-sm);min-height:40px;
+  background:var(--panel);border:1px solid var(--rule);border-radius:var(--st-r-md);padding:7px 20px;
+  color:var(--ink);cursor:pointer}
+.more:hover{background:var(--panel-2)}
 .empty{color:var(--muted);font-size:14px;padding:26px 0}
 footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--rule);
   font-family:var(--mono);font-size:11px;color:var(--muted)}
+
+/* ── SharkTalk 머리띠와 단추 (꾸러미 st-v1.1) ── */
+body{margin:0}
+.st-head>.st-wrap{max-width:1140px;padding:0 24px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:none;box-shadow:var(--st-focus);border-radius:var(--st-r-sm)}
+@media(max-width:600px){.st-head>.st-wrap{padding-inline:16px}}
+/* 이 쪽은 doctype 이 없어(호환 모드) height:100% 가 화면 높이로 잡힌다. 폰에서만 풀어 준다 */
+@media(max-width:560px){.st-head{position:relative}.st-head>.st-wrap{height:auto;padding-top:8px}}
 </style>
+
+<header class="st-head"><div class="st-wrap">
+  <a class="st-brand" href="https://sharktalk.co.kr/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="28" height="28" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#51B4F8"/><path d="M84 74 C74 52 60 32 36 12 C41 34 39 54 22 74 C30 68 38 68 46 74 C54 80 62 80 70 74 C76 70 80 70 84 74 Z" fill="#11242D" stroke="#11242D" stroke-width="4" stroke-linejoin="round"/></svg>SharkTalk</a><span class="st-service">Signal</span>
+  <nav class="st-nav" aria-label="Signal 메뉴"><a href="./">← 지금</a><a href="front.html">1면</a></nav>
+</div></header>
 
 <div class="wrap">
   <header>
     <div class="brand">
       <h1>기록<em>.</em></h1>
-      <a class="back" href="./">← 지금</a> <a class="back" href="front.html">1면</a>
     </div>
     <div class="sub" id="sub">불러오는 중…</div>
   </header>

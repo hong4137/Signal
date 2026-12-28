@@ -71,3 +71,7 @@ python enrich.py  --rematch                     # LLM 없이 국내 매칭만 �
   (`military` 하나로 "미군 AI 환각" ↔ "병역특례 부활" 이 붙었다)
 
 설계 근거 전문은 `RESUME_SIGNAL_LAYER_20260914.md` 참조.
+
+## 화면 디자인
+
+SharkTalk 디자인 꾸러미 st-v1.1 (`st-v1.css`, 아이콘, `site.webmanifest`). 꾸러미 파일은 고치지 않는다. `index.html`·`archive.html` 에만 쓴다.

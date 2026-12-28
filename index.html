@@ -1,7 +1,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Signal Layer</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151411" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="SharkTalk Signal">
+<meta property="og:image" content="https://signal.sharktalk.co.kr/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="stylesheet" href="st-v1.css"><!-- SharkTalk 디자인 꾸러미 st-v1.1. 고치지 않고 복사만 한다 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap">
 <style>
 /* ─────────────────────────────────────────────────────────────
    Signal Layer — 관측소
@@ -17,8 +27,8 @@
   --weight:#3D63F0; --weight-15:#3D63F026; --weight-08:#3D63F010;
   --ridge:#3D63F0; --ridge-op:.085;
   --glow:none; --glow-t:none; --shadow:0 1px 2px rgba(13,17,23,.05);
-  --serif:"Sora","IBM Plex Sans KR",sans-serif;
-  --sans:"IBM Plex Sans KR",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Sora",var(--st-font);
+  --sans:var(--st-font);
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
 }
 /* 다크 — 관측소(console).
@@ -72,31 +82,26 @@ a{color:inherit}
 #ridge svg{width:100%;height:100%;display:block}
 
 /* ── masthead ── */
-header{padding-block:56px 26px}
-@media(max-width:600px){header{padding-block:34px 18px}}
+.wrap>header{padding-block:22px 20px}
+@media(max-width:600px){.wrap>header{padding-block:4px 10px}}
 .brand{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap}
 h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,8.4vw,86px);
   line-height:.86;letter-spacing:-.018em;margin:0}
 h1 em{font-style:italic;color:var(--heat);text-shadow:var(--glow)}
-.archlink{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--weight);
-  text-decoration:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;
-  margin-bottom:11px}
-.archlink:hover{border-color:var(--weight)}
 .tagline{font-family:var(--mono);font-size:11.5px;color:var(--weight);
   padding-bottom:13px;letter-spacing:.14em;text-transform:none}
-.stampline{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;
+.stampline{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;
   padding-top:13px;border-top:1px solid var(--rule);
   font-family:var(--mono);font-size:11.5px;color:var(--muted);align-items:baseline}
 .stampline b{color:var(--ink-2);font-weight:500}
 .dot{width:5px;height:5px;border-radius:50%;background:var(--heat);
   display:inline-block;margin-right:7px;vertical-align:1px;box-shadow:var(--glow)}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin-left:auto;align-items:center}
-.tgl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;cursor:pointer;
-  background:none;color:var(--muted);border:1px solid var(--rule);border-radius:999px;
-  padding:4px 11px;display:inline-flex;align-items:center;gap:7px;
+.tgl{font-family:var(--sans);font-weight:var(--st-fw-label);font-size:var(--st-fs-xs);line-height:1;min-height:32px;cursor:pointer;
+  background:var(--panel);color:var(--ink);border:1px solid var(--rule);border-radius:var(--st-r-md);
+  padding:0 12px;display:inline-flex;align-items:center;gap:7px;
   transition:color .15s,border-color .15s}
-.tgl:hover{color:var(--weight);border-color:var(--weight)}
-.tgl:focus-visible{outline:2px solid var(--weight);outline-offset:2px}
+.tgl:hover{background:var(--panel-2)}
 .tgl .sw{width:20px;height:11px;border-radius:999px;border:1px solid currentColor;
   position:relative;display:inline-block}
 .tgl .sw::after{content:"";position:absolute;top:1px;left:1px;width:7px;height:7px;
@@ -159,15 +164,16 @@ svg{display:block;width:100%;height:auto;max-width:100%}
 .temp{margin-top:22px;display:flex;flex-direction:column;gap:1px;
   background:var(--rule);border:1px solid var(--rule)}
 .trow{background:var(--panel);display:grid;
-  grid-template-columns:122px minmax(0,1fr) 64px;align-items:center;gap:14px;
+  grid-template-columns:122px minmax(0,1fr) 68px;align-items:center;gap:14px;
   padding:11px 16px}
-@media(max-width:560px){.trow{grid-template-columns:96px minmax(0,1fr) 52px;
+@media(max-width:560px){.trow{grid-template-columns:96px minmax(0,1fr) 60px;
   gap:9px;padding:9px 11px}}
 .trow .g{font-family:var(--sans);font-weight:500;font-size:13.5px;letter-spacing:.01em}
 .trow .bar{height:26px;position:relative}
 .trow .bar svg{height:26px}
 .trow .d{font-family:var(--mono);font-size:13px;text-align:right;font-weight:500}
-.trow .d.up{color:var(--heat)}
+.trow .d.up{color:var(--st-up)} .trow .d.up::before{content:"▲ ";font-size:.8em}
+.trow .d.down{color:var(--st-down)} .trow .d.down::before{content:"▼ ";font-size:.8em}
 .trow .d.dn{color:var(--muted);font-weight:400}
 
 /* ── feed ── */
@@ -308,6 +314,14 @@ code{font-family:var(--mono);font-size:.9em}
 .dv.one{border-left-color:var(--weight)}
 .dv.one .lab2{color:var(--weight)}
 .dv.one .axt{font-weight:400;color:var(--ink-2)}
+
+/* ── SharkTalk 머리띠와 단추 (꾸러미 st-v1.1) ── */
+body{margin:0}
+.st-head>.st-wrap{max-width:1140px;padding:0 24px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:none;box-shadow:var(--st-focus);border-radius:var(--st-r-sm)}
+@media(max-width:600px){.st-head>.st-wrap{padding-inline:16px}}
+/* 이 쪽은 doctype 이 없어(호환 모드) height:100% 가 화면 높이로 잡힌다. 폰에서만 풀어 준다 */
+@media(max-width:560px){.st-head{position:relative}.st-head>.st-wrap{height:auto;padding-top:8px}}
 </style>
 <script>
 /* 페인트 전에 저장된 테마를 먼저 씌운다 — 다크→라이트 깜빡임 방지.
@@ -319,13 +333,16 @@ code{font-family:var(--mono);font-size:.9em}
 <div id="grid" aria-hidden="true"></div>
 <div id="ridge" aria-hidden="true"></div>
 
+<header class="st-head"><div class="st-wrap">
+  <a class="st-brand" href="https://sharktalk.co.kr/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="28" height="28" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#51B4F8"/><path d="M84 74 C74 52 60 32 36 12 C41 34 39 54 22 74 C30 68 38 68 46 74 C54 80 62 80 70 74 C76 70 80 70 84 74 Z" fill="#11242D" stroke="#11242D" stroke-width="4" stroke-linejoin="round"/></svg>SharkTalk</a><span class="st-service">Signal</span>
+  <nav class="st-nav" aria-label="Signal 메뉴"><a href="front.html">Daily UptoDate →</a><a href="archive.html">기록 →</a></nav>
+</div></header>
+
 <div class="wrap">
   <header>
     <div class="brand">
       <h1>Signal<em>.</em></h1>
       <span class="tagline">DISCOURSE OBSERVATORY</span>
-      <a class="archlink" href="front.html">Daily UptoDate →</a>
-      <a class="archlink" href="archive.html">기록 →</a>
     </div>
     <div class="stampline">
       <span><span class="dot"></span>관측 <b id="s-upd"></b></span>
@@ -616,7 +633,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;','<':'&lt;','>'
       const n = t.v.length, W = 460, H = 26;
       const px = i => i / (n - 1) * W, py = v => H - v / max * (H - 3) - 1;
       const pts = t.v.map((v, i) => `${px(i).toFixed(1)},${py(v).toFixed(1)}`).join(' ');
-      const rise = t.d >= 1.2;
+      const rise = t.d >= 1.2, fall = t.d <= 0.8, col = rise ? '--st-up' : fall ? '--st-down' : '--muted';
       // 진행 중인 오늘은 점선으로 — 완료된 날과 같은 선으로 그으면 급락처럼 보인다
       const tail = t.partial && n >= 2
         ? `<polyline points="${px(n-2).toFixed(1)},${py(t.v[n-2]).toFixed(1)} ${px(n-1).toFixed(1)},${py(t.v[n-1]).toFixed(1)}"
@@ -625,13 +642,13 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;','<':'&lt;','>'
       return `<div class="trow">
         <span class="g">${esc(t.g)}</span>
         <span class="bar"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
-          <polygon points="0,${H} ${pts} ${W},${H}" fill="var(${rise ? '--heat-15' : '--rule-2'})"/>
+          <polygon points="0,${H} ${pts} ${W},${H}" fill="var(${rise || fall ? col : '--rule-2'})"${rise || fall ? ' fill-opacity=".14"' : ''}/>
           <polyline points="${t.partial ? t.v.slice(0,-1).map((v,i)=>`${px(i).toFixed(1)},${py(v).toFixed(1)}`).join(' ') : pts}"
-            fill="none" stroke="var(${rise ? '--heat' : '--muted'})"
+            fill="none" stroke="var(${col})"
             stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>${tail}
-          <circle cx="${W}" cy="${py(t.v[n - 1])}" r="2.6" fill="var(${rise ? '--heat' : '--muted'})"/>
+          <circle cx="${W}" cy="${py(t.v[n - 1])}" r="2.6" fill="var(${col})"/>
         </svg></span>
-        <span class="d ${rise ? 'up' : 'dn'}">×${t.d.toFixed(1)}</span></div>`;
+        <span class="d ${rise ? 'up' : fall ? 'down' : 'dn'}">×${t.d.toFixed(1)}</span></div>`;
     }).join('');
   })();
 

@@ -1,0 +1,246 @@
+/* SharkTalk 디자인 꾸러미 st-v1.1 (2026-12-28)
+   정본: sharktalk-brand/step7-system (12-28 사용자 확정). 이 파일은 step8-kit/make_kit.py 가 만든다. 손으로 고치지 않는다.
+   서비스에는 복사해 넣고, 판 번호를 서비스 README에 적는다. 값은 확정판과 같다.
+   글꼴: Wanted Sans Variable 1.0.3 (SIL OFL 1.1), 대체 Pretendard (SIL OFL 1.1)
+   확정판에서 바꾼 것(모습은 같다, 이름 충돌만 막음):
+   ① 원색 이름 --c-* → --st-c-*
+   ② 전체 * box-sizing → st- 부품 안에서만
+   ③ .is-ok/.is-warn/.is-danger → .st-ok/.st-warn/.st-danger
+   ④ 움직임 줄이기 설정의 * → st- 부품 안에서만
+   ⑤ 새 부품: .st-nav(서비스 메뉴), .st-rank(순위 목록), .st-fold(펼침 목록)
+   v1.1: 순위 모양을 --st-rank-* 토큰으로 뽑음(모습 같음), manifest 상대 경로 */
+@import url("https://cdn.jsdelivr.net/npm/wanted-sans@1.0.3/fonts/webfonts/variable/split/WantedSansVariable.css");
+:root {
+  --st-c-sky-500: #51B4F8;
+  --st-c-sky-700: #1F6CB0;
+  --st-c-sky-100: #D8EFFF;
+  --st-c-sky-900: #042F54;
+  --st-c-ink-900: #11242D;
+  --st-c-ink-600: #4D5E66;
+  --st-c-ink-400: #7A8990;
+  --st-c-ink-200: #D8E3EA;
+  --st-c-ink-100: #F0F4F7;
+  --st-c-white: #FFFFFF;
+  --st-c-mok-950: #151411;
+  --st-c-mok-900: #24211D;
+  --st-c-mok-800: #32302C;
+  --st-c-mok-600: #6B6864;
+  --st-c-fog-100: #E9F0F3;
+  --st-c-fog-300: #A5B4BB;
+  --st-c-red-600: #C92E3B;
+  --st-c-red-400: #F17070;
+  --st-c-green-600: #21763C;
+  --st-c-green-400: #62C37A;
+  --st-c-amber-700: #875814;
+  --st-c-amber-400: #F3B94C;
+  --st-c-amber-100: #FEEDC9;
+
+  
+  --st-font: 'Wanted Sans Variable', 'Pretendard Variable', system-ui, -apple-system, 'Apple SD Gothic Neo', sans-serif;
+  --st-font-mono: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  --st-fs-xs: 0.75rem; 
+  --st-fs-sm: 0.875rem; 
+  --st-fs-md: 1rem; 
+  --st-fs-lg: 1.125rem; 
+  --st-fs-xl: 1.375rem; 
+  --st-fs-2xl: 1.875rem; 
+  --st-fs-3xl: 2.5rem; 
+  --st-lh-body: 1.7;   --st-lh-title: 1.3;
+  --st-fw-body: 400;   --st-fw-label: 600;  --st-fw-title: 750;  --st-fw-brand: 800;
+  --st-track-title: -0.015em;
+
+  
+  --st-sp-1: 4px;
+  --st-sp-2: 8px;
+  --st-sp-3: 12px;
+  --st-sp-4: 16px;
+  --st-sp-6: 24px;
+  --st-sp-8: 32px;
+  --st-sp-12: 48px;
+  --st-sp-16: 64px;
+  --st-gutter: 16px;   
+  --st-maxw: 1080px;   --st-measure: 40em; 
+
+  
+  --st-r-sm: 6px;  --st-r-md: 10px;  --st-r-lg: 16px;  --st-r-pill: 999px;
+  --st-logo-r: 24%;
+
+  
+  --st-shadow-pop: 0 6px 24px rgb(17 36 45 / .16);
+  --st-focus: 0 0 0 3px var(--st-bg), 0 0 0 5px var(--st-accent);
+  --st-head-h: 52px;
+}
+
+:root, [data-theme="light"] {
+  color-scheme: light;
+  --st-bg: var(--st-c-white);
+  --st-surface: var(--st-c-ink-100);
+  --st-surface-2: var(--st-c-white);
+  --st-line: var(--st-c-ink-200);
+  --st-text: var(--st-c-ink-900);
+  --st-text-muted: var(--st-c-ink-600);
+  --st-accent: var(--st-c-sky-700);
+  --st-brand: var(--st-c-sky-500);
+  --st-on-brand: var(--st-c-ink-900);
+  --st-highlight: var(--st-c-sky-100);
+  --st-up: var(--st-c-red-600);
+  --st-down: var(--st-c-sky-700);
+  --st-ok: var(--st-c-green-600);
+  --st-warn: var(--st-c-amber-700);
+  --st-warn-bg: var(--st-c-amber-100);
+  --st-danger: var(--st-c-red-600);
+  --st-chart-1: var(--st-c-sky-700);
+  --st-chart-2: var(--st-c-ink-400);
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --st-bg: var(--st-c-mok-950);
+  --st-surface: var(--st-c-mok-900);
+  --st-surface-2: var(--st-c-mok-800);
+  --st-line: var(--st-c-mok-800);
+  --st-text: var(--st-c-fog-100);
+  --st-text-muted: var(--st-c-fog-300);
+  --st-accent: var(--st-c-sky-500);
+  --st-brand: var(--st-c-sky-500);
+  --st-on-brand: var(--st-c-ink-900);
+  --st-highlight: var(--st-c-sky-900);
+  --st-up: var(--st-c-red-400);
+  --st-down: var(--st-c-sky-500);
+  --st-ok: var(--st-c-green-400);
+  --st-warn: var(--st-c-amber-400);
+  --st-warn-bg: var(--st-c-mok-800);
+  --st-danger: var(--st-c-red-400);
+  --st-chart-1: var(--st-c-sky-500);
+  --st-chart-2: var(--st-c-mok-600);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+  --st-bg: var(--st-c-mok-950);
+  --st-surface: var(--st-c-mok-900);
+  --st-surface-2: var(--st-c-mok-800);
+  --st-line: var(--st-c-mok-800);
+  --st-text: var(--st-c-fog-100);
+  --st-text-muted: var(--st-c-fog-300);
+  --st-accent: var(--st-c-sky-500);
+  --st-brand: var(--st-c-sky-500);
+  --st-on-brand: var(--st-c-ink-900);
+  --st-highlight: var(--st-c-sky-900);
+  --st-up: var(--st-c-red-400);
+  --st-down: var(--st-c-sky-500);
+  --st-ok: var(--st-c-green-400);
+  --st-warn: var(--st-c-amber-400);
+  --st-warn-bg: var(--st-c-mok-800);
+  --st-danger: var(--st-c-red-400);
+  --st-chart-1: var(--st-c-sky-500);
+  --st-chart-2: var(--st-c-mok-600);
+  }
+}
+
+:where([class^="st-"],[class*=" st-"]),:where([class^="st-"],[class*=" st-"]) *,:where([class^="st-"],[class*=" st-"]) *::before,:where([class^="st-"],[class*=" st-"]) *::after{box-sizing:border-box}
+.st-body{margin:0;font-family:var(--st-font);font-size:var(--st-fs-md);line-height:var(--st-lh-body);color:var(--st-text);background:var(--st-bg);
+  -webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+.st-wrap{max-width:var(--st-maxw);margin:0 auto;padding:0 var(--st-gutter)}
+.st-body a:not([class]),.st-link{color:var(--st-accent);text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+:where(.st-body) :focus-visible{outline:none;box-shadow:var(--st-focus);border-radius:var(--st-r-sm)}
+
+.st-head{position:sticky;top:0;z-index:10;height:var(--st-head-h);background:var(--st-bg);border-bottom:1px solid var(--st-line)}
+.st-head>.st-wrap{display:flex;align-items:center;gap:var(--st-sp-3);height:100%}
+.st-brand{display:inline-flex;align-items:center;gap:8px;color:var(--st-text);text-decoration:none;font-weight:var(--st-fw-brand);letter-spacing:-.01em;font-size:var(--st-fs-lg);flex:none}
+.st-brand svg{width:28px;height:28px;flex:none}
+.st-service{color:var(--st-text-muted);font-weight:var(--st-fw-label);font-size:var(--st-fs-sm);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.st-service::before{content:"|";margin-right:8px;color:var(--st-line)}
+.st-head-tools{margin-left:auto;display:flex;gap:var(--st-sp-2);flex:none}
+
+.st-hero{background:var(--st-brand);color:var(--st-on-brand);position:relative;overflow:hidden;isolation:isolate}
+.st-hero::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.13;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='20'%3E%3Cpath d='M0 10 C10 4 20 4 30 10 C40 16 50 16 60 10' fill='none' stroke='%2311242D' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-size:60px 20px}
+.st-hero>.st-wrap{padding-top:var(--st-sp-8);padding-bottom:var(--st-sp-8)}
+.st-hero .st-kicker{font-size:var(--st-fs-sm);font-weight:var(--st-fw-label)}
+.st-hero h1{font-size:var(--st-fs-2xl);line-height:var(--st-lh-title);letter-spacing:var(--st-track-title);font-weight:var(--st-fw-title);margin:var(--st-sp-2) 0}
+.st-hero .st-big{font-size:var(--st-fs-3xl);font-weight:var(--st-fw-brand);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.st-hero mark,.st-body .st-hero mark{background:var(--st-c-ink-900);color:var(--st-c-sky-500);padding:0 .15em;border-radius:3px}
+
+.st-bg-dots{background-image:radial-gradient(color-mix(in oklab,var(--st-line) 90%,transparent) 1.1px,transparent 1.2px);background-size:16px 16px}
+.st-bg-ruled{background-image:linear-gradient(var(--st-line) 1px,transparent 1px),linear-gradient(90deg,var(--st-line) 1px,transparent 1px);background-size:24px 24px}
+.st-bg-scan{background-image:repeating-linear-gradient(0deg,color-mix(in oklab,var(--st-line) 70%,transparent) 0 1px,transparent 1px 5px)}
+
+.st-card{background:var(--st-bg);border:1px solid var(--st-line);border-radius:var(--st-r-lg);padding:var(--st-sp-4)}
+.st-card.is-sunk{background:var(--st-surface);border-color:transparent}
+.st-card h2,.st-card h3{font-size:var(--st-fs-lg);line-height:var(--st-lh-title);font-weight:var(--st-fw-title);letter-spacing:var(--st-track-title);margin:0 0 var(--st-sp-2)}
+.st-meta{font-size:var(--st-fs-xs);color:var(--st-text-muted);font-weight:var(--st-fw-label)}
+
+.st-btn{font:inherit;font-weight:700;font-size:var(--st-fs-sm);display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 var(--st-sp-4);
+  border-radius:var(--st-r-md);border:1px solid transparent;cursor:pointer;text-decoration:none;background:var(--st-brand);color:var(--st-on-brand)}
+.st-btn:hover{filter:brightness(1.06)}
+.st-btn.is-quiet{background:transparent;color:var(--st-text);border-color:var(--st-line)}
+.st-btn.is-quiet:hover{background:var(--st-surface)}
+.st-btn.is-text{background:none;color:var(--st-accent);padding:0 var(--st-sp-1)}
+.st-btn.is-kid{min-height:52px;border-radius:var(--st-r-pill);font-size:var(--st-fs-lg);padding:0 var(--st-sp-6)}
+
+.st-num{display:inline-grid;place-items:center;min-width:1.6em;height:1.6em;padding:0 .3em;margin-right:.4em;border:1.5px solid currentColor;border-radius:var(--st-r-sm);font:inherit;font-variant-numeric:tabular-nums;vertical-align:.05em;line-height:1}
+
+.st-tag{display:inline-flex;align-items:center;gap:6px;font-size:var(--st-fs-xs);font-weight:var(--st-fw-label);padding:2px 8px;border-radius:var(--st-r-pill);background:var(--st-surface);color:var(--st-text-muted)}
+.st-dot{width:8px;height:8px;border-radius:50%;background:currentColor;display:inline-block}
+.st-ok{color:var(--st-ok)}.st-warn{color:var(--st-warn)}.st-danger{color:var(--st-danger)}
+.st-note{background:var(--st-warn-bg);color:var(--st-text);border-radius:var(--st-r-md);padding:var(--st-sp-3) var(--st-sp-4);font-size:var(--st-fs-sm)}
+.st-note b{color:var(--st-warn)}
+
+.st-body mark,.st-mark{background:var(--st-highlight);color:var(--st-text);padding:0 .12em;border-radius:2px}
+
+.st-table{width:100%;border-collapse:collapse;font-size:var(--st-fs-sm)}
+.st-table th{text-align:left;font-size:var(--st-fs-xs);font-weight:var(--st-fw-label);color:var(--st-text-muted);padding:var(--st-sp-2) var(--st-sp-3);border-bottom:1px solid var(--st-line)}
+.st-table td{padding:var(--st-sp-2) var(--st-sp-3);border-bottom:1px solid var(--st-line)}
+.st-table .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.st-up{color:var(--st-up)}.st-up::before{content:"▲ ";font-size:.8em}
+.st-down{color:var(--st-down)}.st-down::before{content:"▼ ";font-size:.8em}
+
+.st-quote{margin:var(--st-sp-4) 0;padding:var(--st-sp-4);border-radius:var(--st-r-md);background:var(--st-surface);border-left:3px solid var(--st-accent)}
+.st-quote::before{content:"\201C";display:block;font-size:2.2em;line-height:.6;color:var(--st-accent);font-weight:800}
+.st-quote p{margin:var(--st-sp-1) 0 0;font-size:var(--st-fs-md)}
+.st-quote cite{display:block;margin-top:var(--st-sp-2);font-style:normal;font-size:var(--st-fs-xs);color:var(--st-text-muted)}
+
+.st-bars{display:flex;align-items:flex-end;gap:6px;height:120px;border-bottom:1px solid var(--st-line)}
+.st-bars>i{flex:1;background:var(--st-chart-2);border-radius:3px 3px 0 0}
+.st-bars>i.is-main{background:var(--st-chart-1)}
+
+@media (prefers-reduced-motion:reduce){:where([class^="st-"],[class*=" st-"]),:where([class^="st-"],[class*=" st-"]) *{animation:none!important;transition:none!important}}
+
+/* 서비스 메뉴: 머리띠 오른쪽. 폰(560px 아래)에서는 머리띠 둘째 줄로 내려가 칸을 나눠 쓴다 */
+.st-nav{display:flex;gap:2px;margin-left:auto;flex:none}
+.st-nav a,.st-body .st-nav a{display:inline-flex;align-items:center;min-height:36px;padding:0 var(--st-sp-3);border-radius:var(--st-r-md);color:var(--st-text-muted);font-weight:var(--st-fw-label);font-size:var(--st-fs-sm);text-decoration:none;white-space:nowrap}
+.st-nav a:hover,.st-body .st-nav a:hover{background:var(--st-surface);color:var(--st-text)}
+.st-nav a[aria-current="page"],.st-body .st-nav a[aria-current="page"]{color:var(--st-text);box-shadow:inset 0 -2px 0 var(--st-accent);border-radius:var(--st-r-md) var(--st-r-md) 0 0}
+@media (max-width:560px){
+  .st-head{height:auto}
+  .st-head>.st-wrap{flex-wrap:wrap;row-gap:0;padding-top:8px}
+  .st-head .st-brand{min-height:36px}
+  .st-nav{order:9;flex:1 0 100%;margin:4px calc(-1*var(--st-gutter)) 0;padding:0 var(--st-gutter);border-top:1px solid var(--st-line)}
+  .st-nav a,.st-body .st-nav a{flex:1 1 0;justify-content:center;min-height:42px;padding:0 4px}
+}
+
+/* 순위 모양 토큰: .st-rank 와, 클래스를 못 바꾸는 서비스 마크업이 같은 값을 쓴다(README '순위 모양 빌려 쓰기') */
+:root,[data-theme]{--st-rank-row-pad:var(--st-sp-3) 0;--st-rank-line:1px solid var(--st-line);--st-rank-gap:var(--st-sp-1) var(--st-sp-3);
+  --st-rank-num-size:var(--st-fs-lg);--st-rank-num-weight:var(--st-fw-title);--st-rank-num-border:1.5px solid currentColor;--st-rank-num-radius:var(--st-r-sm);--st-rank-num-box:1.6em;
+  --st-rank-title-size:var(--st-fs-lg);--st-rank-title-weight:var(--st-fw-title);--st-rank-title-lh:var(--st-lh-title);--st-rank-title-track:var(--st-track-title);
+  --st-rank-sub-size:var(--st-fs-sm)}
+/* 순위 목록: 번호 = 제목(같은 글꼴·크기·색, 둘레 선만). 오른쪽 값(.st-rank-val)은 고를 수 있다: 값이 작은 부가 정보면 설명 줄에 둔다 */
+.st-rank{list-style:none;margin:0;padding:0;border-top:var(--st-rank-line)}
+.st-rank>li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:var(--st-rank-gap);align-items:start;padding:var(--st-rank-row-pad);border-bottom:var(--st-rank-line)}
+.st-rank .st-num{font-size:var(--st-rank-num-size);font-weight:var(--st-rank-num-weight);border:var(--st-rank-num-border);border-radius:var(--st-rank-num-radius);min-width:var(--st-rank-num-box);height:var(--st-rank-num-box);margin:0}
+.st-rank-title{font-size:var(--st-rank-title-size);line-height:var(--st-rank-title-lh);font-weight:var(--st-rank-title-weight);letter-spacing:var(--st-rank-title-track);color:var(--st-text);text-decoration:none;margin:2px 0 0;display:block}
+a.st-rank-title:hover{text-decoration:underline;text-decoration-color:var(--st-accent)}
+.st-rank-sub{margin:var(--st-sp-1) 0 0;font-size:var(--st-rank-sub-size);color:var(--st-text-muted);line-height:1.55}
+.st-rank-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:var(--st-sp-2)}
+.st-rank-val{font-variant-numeric:tabular-nums;font-weight:var(--st-fw-title);font-size:var(--st-fs-lg);white-space:nowrap;padding-top:2px}
+.st-rank-val small{display:block;text-align:right;font-size:var(--st-fs-xs);font-weight:var(--st-fw-label);color:var(--st-text-muted)}
+
+/* 펼침 목록: <details class="st-fold"><summary>…</summary>…</details>. 열림 표시는 ▸ 회전 하나 */
+.st-fold{border-bottom:1px solid var(--st-line)}
+.st-fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:var(--st-sp-2);min-height:44px;padding:var(--st-sp-2) 0;font-weight:var(--st-fw-label)}
+.st-fold>summary::-webkit-details-marker{display:none}
+.st-fold>summary::before{content:"▸";color:var(--st-accent);transition:transform .15s;flex:none}
+.st-fold[open]>summary::before{transform:rotate(90deg)}
+.st-fold>summary .st-meta{margin-left:auto}
+.st-fold>:not(summary){margin:0 0 var(--st-sp-3) calc(1em + var(--st-sp-2))}
