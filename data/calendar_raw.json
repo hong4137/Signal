@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-02T02:28:50+09:00",
+ "generated_at": "2027-01-03T00:15:46+09:00",
  "window": {
-  "from": "2027-01-02",
-  "to": "2027-01-14"
+  "from": "2027-01-03",
+  "to": "2027-01-15"
  },
  "sources": {
   "FRED": {
@@ -11,7 +11,7 @@
   },
   "Finnhub": {
    "ok": true,
-   "count": 4
+   "count": 5
   },
   "DART": {
    "ok": true,
@@ -19,22 +19,22 @@
   },
   "네이버뉴스": {
    "ok": true,
-   "count": 271,
+   "count": 282,
    "per_query": {
     "nv-nextweek": 2,
     "nv-thisweek": 9,
     "nv-weekly": 2,
-    "nv-prelim": 29,
+    "nv-prelim": 30,
     "nv-earnings": 27,
     "nv-ir": 30,
     "nv-bok": 0,
-    "nv-stats": 0,
+    "nv-stats": 1,
     "nv-export": 15,
     "nv-policy": 30,
-    "nv-ipo": 22,
+    "nv-ipo": 30,
     "nv-us": 30,
-    "nv-fomc": 26,
-    "nv-event": 21,
+    "nv-fomc": 25,
+    "nv-event": 23,
     "nv-devconf": 20,
     "nv-keynote": 6,
     "nv-unpacked": 2
@@ -140,6 +140,18 @@
    "importance": 4,
    "detail": "WFC · 장 마감 후 · EPS 예상 1.87달러 · 매출 예상 225.9억달러",
    "consensus": "EPS 예상 1.87달러 · 매출 예상 225.9억달러",
+   "url": "https://finnhub.io/"
+  },
+  {
+   "src": "Finnhub",
+   "kind": "event",
+   "date": "2027-01-15",
+   "time": "21:00",
+   "region": "US",
+   "title": "뱅크오브아메리카 4분기 실적",
+   "importance": 4,
+   "detail": "BAC · 장 시작 전 · EPS 예상 1.10달러 · 매출 예상 306.5억달러",
+   "consensus": "EPS 예상 1.10달러 · 매출 예상 306.5억달러",
    "url": "https://finnhub.io/"
   }
  ],
@@ -287,6 +299,61 @@
    "title": "[뉴욕증시 주간전망] 연준 의사록 31일 새벽 공개…지난주 외국인 1조9,...",
    "detail": "31일에는 주간 신규 실업수당 청구 건수가 나온다. 예상치는 18만9,000건으로 이전 18만1,000건보다 많다. ■ 실적·증권가 시각: 대형주 실적 없어…\"최근 반등 이어질지가 관심\" 인베스팅닷컴 실적 캘린더(25일...",
    "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98963"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-prelim",
+   "date": null,
+   "published": "2027-01-02 11:02",
+   "region": "KR",
+   "title": "삼성전자 4분기 실적 8일 예상… 중국 장비 허가 공백에 눈높이 126조원...",
+   "detail": "최종 인도 예정일은 2028년 12월 31일입니다. 곽노정 SK하이닉스 대표이사 사장은 2일 신년사에서 기술과... 삼성전자 4분기 잠정실적은 1월 8일, SK하이닉스 실적 발표는 1월 28일에 나옵니다. 두 회사 중국 공장의...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089716"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-prelim",
+   "date": null,
+   "published": "2027-01-02 10:50",
+   "region": "KR",
+   "title": "AI 거품? 삼전닉스 영업이익 230조 현실… 100원 팔아 81원 남겼다",
+   "detail": "10시 국내 증시 개장과 6~9일 CES 2027, 14일 한국은행 금융통화위원회로 이어집니다. 삼성전자는 8일 잠정실적에서 매출과 영업이익을, SK하이닉스는 28일 실적 발표에서 4분기 확정실적을 각각 공개할 예정입니다.",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089719"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-prelim",
+   "date": null,
+   "published": "2027-01-02 10:00",
+   "region": "KR",
+   "title": "'분기 영업익 100조' 삼성전자 주주환원은",
+   "detail": "이경민 대신증권 연구원은 \"삼성전자 4분기 잠정실적 발표(1월 8일 예상)를 앞두고 실적시즌에 대한 기대감... 회사는 잔여 재원 환원에 현금배당과 상당 규모의 자사주 매입·소각을 포함할 예정이다. 최종 환원...",
+   "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=368328"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-prelim",
+   "date": null,
+   "published": "2027-01-02 07:08",
+   "region": "KR",
+   "title": "나흘간 문 닫은 증시…새해 첫 거래는 어떻게 시작될까[주린이 투자지침...",
+   "detail": "안내될 예정이다. 다만 올빼미 공시로 분류됐다고 해서 모두 기업에 불리한 소식인 것은 아니다. 공시가... 4분기 잠정실적 발표를 앞두고 12월 한국 수출을 통해 이익 신뢰성을 다시 높여갈 수 있는지가 관건\"이라고...",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026122915542366430"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-prelim",
+   "date": null,
+   "published": "2027-01-02 06:00",
+   "region": "KR",
+   "title": "[주간증시전망] 코스피, 연초 반등 시험대…美 추가 긴축·반도체 변수...",
+   "detail": "삼성전자 4분기 잠정실적 발표도 예정돼 있어 반도체 실적 기대감이 투자심리 회복으로 이어질지 주목된다. 이 연구원은 \"한국 12월 수출은 메모리 업황 정점 논란을 완화할 주요 변수\"라며 \"31일 발표 예정인 D램...",
+   "url": "https://www.ajunews.com/view/20261231134917708"
   },
   {
    "src": "네이버뉴스",
@@ -566,46 +633,13 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-prelim",
+   "query_id": "nv-earnings",
    "date": null,
-   "published": "2026-12-28 07:00",
+   "published": "2027-01-02 07:02",
    "region": "KR",
-   "title": "[올해의 금융이슈] 상장 7개월 만에 퇴출 기로...단일종목 레버리지 ETF...",
-   "detail": "이에 금융당국은 출시 두 달도 지나지 않아 신규 상장을 잠정 중단하고 관련 광고를 금지하는 등 규제... 6월 초에는 미국 브로드컴의 실적 발표 이후 반도체 업종 투자심리가 위축되기 시작했고, 6월 하순에는 AI...",
-   "url": "https://www.thepublic.kr/news/articleView.html?idxno=333169"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-prelim",
-   "date": null,
-   "published": "2026-12-27 13:22",
-   "region": "KR",
-   "title": "SK하이닉스, 8단 HBM4E 조기 양산…삼성과 AI 메모리 선점 경쟁",
-   "detail": "당초 내년 초로 예정했던 생산 일정을 앞당겨 글로벌 고객사의 수요 변화에 대응하기 위해서다.... SK하이닉스는 지난 10월 28일 3분기 잠정 실적 발표에서 HBM4 판매 확대와 서버용 D램 수요 증가 등에 힘입어 분기...",
-   "url": "https://www.dailyt.co.kr/article/view/dlt202612270004"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-prelim",
-   "date": null,
-   "published": "2026-12-27 11:30",
-   "region": "KR",
-   "title": "“지금이 가장 저렴하다”는 李대통령…코스피, 내년에 웃을까 [머니+]",
-   "detail": "새해 초에는 세계 최대 가전·정보기술(IT) 전시회 'CES 2027'과 삼성전자의 올해 4분기 잠정실적 발표가 예정돼 있다. 글로벌 AI 산업의 성장 전망과 국내 반도체 업황을 가늠할 수 있는 주요 이벤트라는 점에서 연초...",
-   "url": "https://www.ekn.kr/web/view.php?key=20261227026208395"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-prelim",
-   "date": null,
-   "published": "2026-12-27 10:42",
-   "region": "KR",
-   "title": "[주간증시전망]올해 마지막 거래 주간…코스피 상승세 이어갈까",
-   "detail": "28~29일 미국의 2년물과 5년물, 7년물 국채 입찰이 예정된 가운데 채권 투자 수요가 확대될 경우 금리 상승... 삼성전자 잠정실적 발표 등을 앞두고 반도체를 중심으로 매수세가 확대될 것\"이라고 내다봤다. 한편 이번 주...",
-   "url": "https://www.namdonews.com/news/articleView.html?idxno=933210"
+   "title": "카톡에 AI만 4개…카카오의 수천억 신규 매출 실험",
+   "detail": "적용할 예정이다. 외부 서비스에 대한 수요 검증은 AI 비서의 운영비용을 낮추기 위해서도 필요하다. 카카오가 지난 11월 3분기 실적 발표 컨퍼런스콜에서 제시한 사례에 따르면 AI가 웹브라우저를 직접 조작해...",
+   "url": "https://dealsite.co.kr/articles/175682"
   },
   {
    "src": "네이버뉴스",
@@ -896,13 +930,24 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-earnings",
+   "query_id": "nv-ir",
    "date": null,
-   "published": "2026-12-26 08:00",
+   "published": "2027-01-02 19:48",
    "region": "KR",
-   "title": "[겜플]NC 김택진의 '천하제일검' 박병무",
-   "detail": "이를 인지한 듯 NC는 실적발표 등 여러 장면에서 '(구조조정 관련)인위적 계획은 없다'고 했다. 인력 감축... 박병무 공동대표는 컨퍼런스콜에서 개발에 전념하겠다며 자취를 감춘 김택진 공동대표를 대신해 경영...",
-   "url": "https://www.mt.co.kr/tech/2026/12/26/2026122414255972804"
+   "title": "서울여대, 수협은행 채용설명회 개최",
+   "detail": "채용설명회’를 개최했다. 이번 설명회는 2027년 상반기 수협은행 공개채용을 앞두고 재학생과 휴학생... 참가자 39명이 참석한 가운데 양기태 수협은행 리스크관리그룹 부행장보의 강연과 기업 소개, 주요 직무 및 채용...",
+   "url": "https://www.naeil.com/news/read/614355?ref=naver"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ir",
+   "date": null,
+   "published": "2027-01-02 08:01",
+   "region": "KR",
+   "title": "공장 사고 광고사 품고…뷰티 업계, 성장 동력 확보 경쟁 '치열' [뷰티풀...",
+   "detail": "지난해 3분기 기업설명회(IR) 자료에 따르면 2026년 예상 연간 생산능력은 2교대 근무 기준 약 13억개로 이... 식품 기업과 중남미 지역 전문가들이 참석한 가운데 'K-소비재 중남미 산·관·학 포럼'을 개최하고 국내...",
+   "url": "http://www.joseilbo.com/news/news_read.php?uid=582990&class=17&grp="
   },
   {
    "src": "네이버뉴스",
@@ -1215,24 +1260,35 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-stats",
    "date": null,
-   "published": "2026-12-30 00:32",
+   "published": "2027-01-02 10:02",
    "region": "KR",
-   "title": "한투증권, 글로벌 동맹 확대… 세계로 사업 확장",
-   "detail": "파트너십 네트워크 확장에는 글로벌 IR(투자자 기업설명회)인 ‘키스 나이트(KIS Night)’가 중심 역할을 한다. 2024년 뉴욕에서 처음 열리고 홍콩으로 무대를 넓힌 뒤 올 9월 뉴욕에서 개최한 키스 나이트에는 글로벌...",
-   "url": "https://www.donga.com/news/Economy/article/all/20261229/135285623/2"
+   "title": "[서학개미 레이더] 나스닥 2.76% 털린 채 새해로…첫 장은 4일",
+   "detail": "미국 노동통계국(BLS)은 5일 오전 10시 11월 구인·이직 조사, 8일 오전 8시 30분 12월 고용 동향, 13일 오전 8시 30분 12월 소비자물가지수(CPI)를 발표할 예정이다. 한국시간으로는 각각 6일 자정, 8일 오후 10시 30분...",
+   "url": "http://coinreaders.com/282584"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ir",
+   "query_id": "nv-export",
    "date": null,
-   "published": "2026-12-29 18:27",
+   "published": "2027-01-02 17:42",
    "region": "KR",
-   "title": "알짜 스타트업 발굴하는 벤처기업확인제도",
-   "detail": "기존 열린 벤처기업확인제도 설명회와 더불어 지역순회 벤처 정책, 벤처 투자 설명회 등 올해만 전국 각지에서 24차례 설명회를 열었다. 작년 11월 말 3만8021곳이던 인증 벤처기업은 지난달 말 4만2205곳으로 11% 늘어났다.",
-   "url": "https://www.hankyung.com/article/2026122991901"
+   "title": "수출 1조달러 시대 열었다…증가분 4분의 3이 반도체",
+   "detail": "1일 관세청이 발표한 '2026년 12월 및 연간 수출입 현황'(잠정치)에 따르면 지난해 수출은 전년보다 68.2% 증가했다. 수입은 24.7% 늘어난 7천883억달러였다. 무역수지는 4천48억달러 흑자로 전년 774억3천만달러의 5....",
+   "url": "https://www.imaeil.com/page/view/2027010217411542875"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-export",
+   "date": null,
+   "published": "2027-01-02 10:28",
+   "region": "KR",
+   "title": "반도체 날개 단 한국 수출…1조1931억달러 사상 최대",
+   "detail": "관세청이 1일 발표한 '2026년 12월 및 연간 수출입 현황' 잠정치에 따르면 2026년 우리나라 수출액은 1조1931억달러로 전년 7093억달러보다 68.2% 증가했다. 수입은 전년 대비 24.7% 늘어난 7883억달러를 기록했다. 수출...",
+   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2459411"
   },
   {
    "src": "네이버뉴스",
@@ -1380,24 +1436,79 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-export",
+   "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-26 09:39",
+   "published": "2027-01-02 15:52",
    "region": "KR",
-   "title": "“미·중 관계, 그 어느 때보다 강해졌다”[이주의 한마디]",
-   "detail": "관세청이 21일 발표한 ‘12월 1~20일 수출입 현황(잠정치)’에 따르면 이 기간 수출액은 전년 동기 대비 83.5% 늘어난 789억달러로 집계됐다. 같은 기간 수입액은 501억달러(전년 동기 대비 27.8% 증가)를 기록해...",
-   "url": "https://magazine.hankyung.com/business/article/202612240925b"
+   "title": "박정주 홍성군수, '한국발전 본사 충남 유치' 충남시장군수협의회 안건...",
+   "detail": "등이 최종 발표에서 빠진 점도 언급하며, 충남혁신도시 내포신도시에 공공기관과 관련 기업을 집적해 충남 서남부권까지 아우르는 균형발전 대책이 필요하다고 덧붙였다. /홍성",
+   "url": "http://www.cctimes.kr/news/articleView.html?idxno=945013"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-export",
+   "query_id": "nv-policy",
    "date": null,
-   "published": "2026-12-26 09:24",
+   "published": "2027-01-02 12:38",
    "region": "KR",
-   "title": "내년 환율 '1280원 vs 1460원'···국내 대형은행들 조차 전망 엇갈렸다",
-   "detail": "21일 관세청에 따르면 이달 1~20일 수출액(잠정치)은 788억5800만달러로 전년 동기보다 83.5% 늘었다. 반도체 수출도 237.3% 증가한 약 393억달러로 전체의 49.8%를 차지했다. 모두 월별 1~20일 기준 역대 최대다. 내년 초는...",
-   "url": "https://www.newsway.co.kr/news/view?ud=2026122314481801976"
+   "title": "2027년 부동산 정책 종부세 14억… 전세대출 규제·토지거래허가구역 6월...",
+   "detail": "사진=뉴스클레임분당 수내동 양지마을 정비사업위원회가 재건축초과이익환수제 폐지 공동성명을 발표했... 용산정비창과 인근은 1년 더 연장됐고, 호남 반도체 국가산단 주변은 364㎢에서 21㎢로 줄여 2년간...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089742"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-policy",
+   "date": null,
+   "published": "2027-01-02 11:58",
+   "region": "KR",
+   "title": "[새해 집값 향방] '팔고' vs '버티고'…2027년 집값 가를 세금·전세난",
+   "detail": "수원 영통과 용인 기흥, 화성 동탄 등 반도체 산업벨트 주변은 삼성전자와 SK하이닉스의 실적 개선과 성과급... 부동산R114에 따르면 서울 아파트 입주 예정 물량은 지난해 2만4682가구에서 올해 2만2378가구로 줄어든다....",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519936"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-policy",
+   "date": null,
+   "published": "2027-01-02 08:30",
+   "region": "KR",
+   "title": "반도체 수출이 끌고 온라인 소비가 받친다…삼성전자· SK하이닉스 눈여...",
+   "detail": "넘어설지, 반도체 수출 호조에 힘입은 경상수지 흑자 행진이 이어질지가 핵심이다. 금융당국의 은행 상장지수펀드(ETF) 신탁 판매 제도 개선과 공인회계사 시험의 인공지능(AI) 부정행위 방지 대책도 발표된다. 수출과...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519898"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-policy",
+   "date": null,
+   "published": "2027-01-02 08:16",
+   "region": "KR",
+   "title": "[2027 달라지는 산업] 車세금부터 최저임금까지…정미년에 새롭게 바뀌...",
+   "detail": "도입될 예정이다. ◆ 반도체·AI…국내서 생산하고 판매하면 세금 깎아준다 올해 산업계가 주목할 만한 세제... 정부는 올해 1분기 중 배터리 산업 경쟁력 강화방안을 발표할 계획이다. 전고체 배터리와 건식전극 등...",
+   "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=323086"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-policy",
+   "date": null,
+   "published": "2027-01-02 08:08",
+   "region": "KR",
+   "title": "온라인쇼핑 25조원 시대 눈앞…CJ대한통운·NHN KCP 주목을",
+   "detail": "수출 호조에 힘입어 외환보유액이 4500억달러를 넘어설지 관심이 쏠리는 가운데 반도체 수출을 중심으로... 방지 대책도 관심을 모은다. 금융위원회는 오는 10일 공인회계사 시험 감독 강화 방안을 발표할 예정이다....",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519890"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-policy",
+   "date": null,
+   "published": "2027-01-02 07:49",
+   "region": "KR",
+   "title": "[다음주 경제] 수출 호황에 외환보유액 4천500억달러 넘었나",
+   "detail": "회계사 시험 AI 활용 부정 대책도 발표 이대희 배영경 채새롬 기자 = 다음 주(1월 4∼10일)에는 한국의... 8일에는 작년 11월 국제수지도 발표한다. 작년 10월 경상수지는 반도체 등 정보기술(IT) 품목의 수출 호조에...",
+   "url": "https://www.yna.co.kr/view/AKR20270102010400002?input=1195m"
   },
   {
    "src": "네이버뉴스",
@@ -1655,79 +1766,134 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-policy",
+   "query_id": "nv-ipo",
    "date": null,
-   "published": "2026-12-31 11:06",
+   "published": "2027-01-02 17:50",
    "region": "KR",
-   "title": "고유가에 물가 다시 '들썩'",
-   "detail": "반도체 가격 상승의 영향으로 컴퓨터도 24.8% 비싸졌다. 같은 고유가에도 지역에 따라 물가가 오른 폭은... 정부는 내년 1월 중 설 민생안정대책을 내놓을 예정이다. 석유류 비중이 큰 경남처럼 지역마다 물가를...",
-   "url": "http://www.00news.co.kr/news/articleView.html?idxno=109190"
+   "title": "새해 첫 주 IPO 수요예측에 제이앤티지·태석광학·이나인페이 3곳 도전",
+   "detail": "사진=연합뉴스  기업공개(IPO) 시장이 새해 첫 주(4∼8일)부터 분주해진다. 제이앤티지·태석광학... 기관 수요예측 일정 코스닥 상장을 준비하는 제이앤티지는 수요예측을 4∼8일 진행하고, 공모주청약은 13∼14일...",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640728"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-policy",
+   "query_id": "nv-ipo",
    "date": null,
-   "published": "2026-12-31 10:48",
+   "published": "2027-01-02 17:08",
    "region": "KR",
-   "title": "올해 물가 2.7%↑ 3년 만에 최고…석유최고가격제 없었다면 3.2%",
-   "detail": "반도체 가격 상승에 따라 컴퓨터 가격이 24.8% 급등했기 때문입니다. 지출목적별 중 오락·문화는 1년 전에... 민생안정대책'을 마련할 예정\"이라고 말했습니다. 재경부는 석유 최고가격제가 올해 소비자물가...",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917946&plink=ORI&cooper=NAVER"
+   "title": "공모 미뤘던 3개사 새해 상장 재도전…스팩 합병 2곳 코스닥 입성",
+   "detail": "새해 첫 주 기업공개(IPO) 시장에서는 지난해 공모 일정을 미뤘던 기업들이 잇따라 상장 절차를 재개한다.... 새해 첫 주에는 일반투자자 대상 공모주 청약과 스팩 합병을 제외한 공모 방식의 신규 상장 일정은...",
+   "url": "https://www.metroseoul.co.kr/article/20270102500067"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-policy",
+   "query_id": "nv-ipo",
    "date": null,
-   "published": "2026-12-31 10:46",
+   "published": "2027-01-02 12:08",
    "region": "KR",
-   "title": "올해 소비자물가 2.7% 올라 3년만에 최고…12월 2.9%↑(종합2보)",
-   "detail": "올해 연간 소비자물가상승률은 중동전쟁과 반도체 가격 상승 등의 영향으로 2.7% 올라 2023년 이후 가장... 민생안정대책'을 마련할 예정\"이라고 밝혔다. 내년 물가상승률은 올해보다 낮은 2.4%를 전망하고 있다....",
-   "url": "https://www.newsis.com/view/NISX20261231_0003930912"
+   "title": "피지티 공모가 1만5000~1만8000원… 밴드 낮춰 오는 15일 수요예측",
+   "detail": "피지티,피지티 공모주,피지티 공모가 피지티가 공개한 공장 전경. 사진=피지티 피지티가 코스닥 상장... 18일까지 청약을 받을 예정이었습니다. 12월 16일 정정으로 일정이 한 달여 뒤로 밀렸고 희망 공모가...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089736"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-policy",
+   "query_id": "nv-ipo",
    "date": null,
-   "published": "2026-12-31 10:26",
+   "published": "2027-01-02 12:02",
    "region": "KR",
-   "title": "물가 2.7% 올라 3년만에 최고…석유최고가격제가 0.5%p 낮춰",
-   "detail": "반도체 가격상승에 따라 컴퓨터 가격이 24.8% 급등했기 때문이다. 지출목적별 중 오락·문화는 1년 전에... 민생안정대책'을 마련할 예정\"이라고 말했다. 재경부는 석유 최고가격제가 올해 소비자물가 상승률을 0.5...",
-   "url": "http://www.seouleconews.com/news/articleView.html?idxno=95970"
+   "title": "범한메카텍 공모가 2만2800~2만8000원… 적자 딛고 코스닥 상장 도전",
+   "detail": "공모 주식수는 870만주입니다. 회사는 당초 12월에 잡았던 수요예측을 한 달 미뤄 공모 일정을... 이익미실현기업 특례 상장이라 일반청약자는 상장일부터 3개월간 공모가격의 90%로 주식을 인수회사에...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089734"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-policy",
+   "query_id": "nv-ipo",
    "date": null,
-   "published": "2026-12-31 10:03",
+   "published": "2027-01-02 11:50",
    "region": "KR",
-   "title": "올해 물가 2.7%↑ 3년 만에 최고…석유최고가격제 없었다면 3.2%(종합2보...",
-   "detail": "9%로 반등…정부, 내년 1월 설 민생안정대책 발표 이대희 김수현 이미령 기자 = 올해 소비자물가 상승률이... 반도체 가격 상승에 따라 컴퓨터 가격이 24.8% 급등했기 때문이다. 지출목적별 중 오락·문화는 1년 전에...",
-   "url": "https://www.yna.co.kr/view/AKR20261231017353002?input=1195m"
+   "title": "씨아이에스케미칼 공모가 5000~6000원… 밴드 12% 낮춰 1월 11일 수요예측",
+   "detail": "일반청약자의 청약증거금률은 50%입니다. 청약은 1월 21일부터 22일까지 이틀간 오전 10시부터 오후... 증권신고서는 상장일이 아직 정해지지 않았다고 적었습니다. 이번 공모 일정은 원래 2026년 12월에 잡혀...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089732"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-policy",
+   "query_id": "nv-ipo",
    "date": null,
-   "published": "2026-12-31 09:39",
+   "published": "2027-01-02 11:48",
    "region": "KR",
-   "title": "올해 소비자물가 2.7% 올라 3년만에 최고…12월 2.9%↑(종합)",
-   "detail": "반도체 가격 상승의 영향으로 컴퓨터(34.5%), 휴대전화기(10.7%) 등 IT 기기 가격이 고공행진을 지속했다.... 나가는 한편, 국민의 설 명절 부담 완화를 위해 1월중 '2027년 설 민생안정대책'을 마련할 예정\"이라고 밝혔다.",
-   "url": "https://www.newsis.com/view/NISX20261231_0003930675"
+   "title": "이나인페이 공모주 19일 청약… 258명 정보유출·25억 해킹 피해 회수 미...",
+   "detail": "일반청약을 받습니다. 지난해 11월 서버 침해사고로 공모 일정을 한 달 미루고 정정신고서를 두 차례 제출한 뒤 다시 코스닥 상장 절차를 밟는 것입니다. 금융감독원 전자공시시스템에 지난해 12월 21일...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089730"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-policy",
+   "query_id": "nv-ipo",
    "date": null,
-   "published": "2026-12-31 09:05",
+   "published": "2027-01-02 11:36",
    "region": "KR",
-   "title": "올해 물가 상승률 2.7%, 3년 만에 최고…중동전쟁에 기름값 뛰었다",
-   "detail": "반도체 가격이 오르면서 컴퓨터 가격도 24.8% 뛰었다. 서비스 물가는 2.9% 올라 연간 물가 상승률에 1.66%p를... 여건에 맞춰 최고가격제를 운영한다는 방침이다. 제15차 석유 최고가격은 이날 오후 6시 발표할 예정이다.",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=02004086645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+   "title": "태석광학 공모가 1만7500~2만200원… 한 달 늦춘 수요예측 7일 돌입",
+   "detail": "매매개시일(상장일)은 아직 정해지지 않았습니다. 공모 일정은 한 번 밀렸습니다. 11월 12일 최초 신고서는 수요예측을 12월 3~9일, 청약을 12월 14~15일, 납입·환불을 12월 17일로 잡았습니다. 12월 2일 1차...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089725"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2027-01-02 11:34",
+   "region": "KR",
+   "title": "제이앤티지 공모가 2만1000~2만6000원… 1월 4일 수요예측 돌입",
+   "detail": "지난해 11월 수요예측을 마치고 공모를 접은 뒤 한 달 만에 다시 코스닥 상장에 도전하는 것으로... 제이앤티지 공모주 청약은 1월 13일부터 14일까지 대신증권과 NH투자증권에서 받습니다. 청약단위는 10주...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089722"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2027-01-02 10:56",
+   "region": "KR",
+   "title": "새해 첫 주 IPO시장, 제이앤티지 등 3개사 기관 수요예측",
+   "detail": "다음 주 일반투자자 대상 공모주 청약과 신규 상장 일정은 잡혀 있지 않습니다. ◇ 기관 수요예측 ▲ 제이앤티지, 코스닥, 4∼8일 수요예측, 13∼14일 공모주청약, 공모 희망 밴드 2만1천∼2만6천원(1월 12일 확정 예정)...",
+   "url": "https://biz.sbs.co.kr/article_hub/20000356292?division=NAVER"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2027-01-02 09:00",
+   "region": "KR",
+   "title": "1월 청약 공모주 7곳, 5350억 모은다 … 2133억은 회사 아닌 '최대주주 측...",
+   "detail": "일반청약을 받는 코스닥 상장 추진 기업 7곳의 공모액 5350억원 가운데 2133억원(39.9%)이 구주매출이다.... 겹친다 청약은 내년 1월 13일부터 27일까지 보름 안에 몰려 있다. 7곳 중 6곳이 앞서 잡았던 일정을 미루거나...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150038.html"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2027-01-02 09:00",
+   "region": "KR",
+   "title": "[IPO챗] 새해 첫 주 제이앤티지 등 3개사 기관 수요예측",
+   "detail": "다음 주 일반투자자 대상 공모주 청약과 신규 상장 일정은 잡혀 있지 않다. 기관 수요예측 ▲ 제이앤티지, 코스닥, 4∼8일 수요예측, 13∼14일 공모주청약, 공모 희망 밴드 2만1천∼2만6천원(1월 12일 확정 예정)...",
+   "url": "https://www.yna.co.kr/view/AKR20261231144300008?input=1195m"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-ipo",
+   "date": null,
+   "published": "2027-01-02 06:00",
+   "region": "KR",
+   "title": "막 오른 2027년 공모 시장⋯제이앤티지·태석광학·이나인페이 수요예측...",
+   "detail": "아이웨어 전문기업 태석광학도 지난해 12월 예정됐던 수요예측과 일반 청약 일정을 이달로 연기했다. 오는 7일 코스닥 상장을 위한 기관 수요예측을 실시한다. 13일 종료 후 그 결과와 시장 상황 등을 고려해 공모가...",
+   "url": "http://www.inews24.com/view/9994063"
   },
   {
    "src": "네이버뉴스",
@@ -1930,46 +2096,35 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-28 10:08",
+   "published": "2027-01-02 21:02",
    "region": "KR",
-   "title": "SK하이닉스, 세계 최초 HBM4E 양산…루빈 울트라 공급 선점",
-   "detail": "반면 내년에는 소노인터내셔널이 1분기 코스피 상장을 준비 중이고 무신사·구다이글로벌 등 몸값 10조 원대 유니콘 입성도 예고돼 있다. 공모주 투자자는 올해 철회 기업들의 재도전과 대어급 종목 청약 일정을...",
-   "url": "https://www.sedaily.com/article/20131517?ref=naver"
+   "title": "[서학개미 레이더] 10년물 5%대 버티는데…8일 고용지표가 서학개미 분...",
+   "detail": "Admiral Markets와 FXLeaders 전망에 따르면 미국 증시는 10년물 국채금리 5%대 부담 속에 고용지표 주간과 테슬라(TSLA) 인도량 발표를 한꺼번에 맞는다. 뉴욕증시와 채권시장이 주말 휴장이어서 2일 밤에는...",
+   "url": "http://coinreaders.com/282655"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-28 04:30",
+   "published": "2027-01-02 12:14",
    "region": "KR",
-   "title": "[IPO 워치] 피지티 상장 연기…올해 IPO 시장 ‘조용한 마침표’",
-   "detail": "12월 마지막 주 상장·청약·수요예측 일정 없어 피지티 상장 내년 연기…희망 공모가도 하향 올해 상장 60곳·공모액 2.5조…내년 반등 주목 위 이미지는 기사 이해를 돕기 위해 AI(인공지능)를 활용해 제작했습니다....",
-   "url": "https://www.news2day.co.kr/article/20261226500053"
+   "title": "[다음주 환율전망] 연준 추가 긴축에 강달러 지속…연초 수급·美 경제지...",
+   "detail": "전망이다. 미국 경제가 견조한 흐름을 유지할 경우 연준의 추가 금리 인상 기대가 강화되면서 달러화 강세를 뒷받침할 수 있다. 미국 증시를 비롯한 글로벌 위험자산 투자심리 회복 여부도 주요 변수다. 최근 뉴욕증시...",
+   "url": "https://www.goodkyung.com/news/articleView.html?idxno=295026"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-ipo",
+   "query_id": "nv-us",
    "date": null,
-   "published": "2026-12-27 07:02",
+   "published": "2027-01-02 10:06",
    "region": "KR",
-   "title": "[2026 증시 결산] ④ 9천피 찍고도 IPO '꽁꽁'…코스피 상장 1곳 그쳐",
-   "detail": "지난달 코스닥시장에 입성한 이동통신 장비업체 유캐스트는 3년 10개월 만에 일반기업 공모주 청약 미달... 기관이 배정받은 공모주를 상장 후 일정 기간 팔지 않겠다고 약속하는 의무보유확약 비율은 올해 상반기 평균...",
-   "url": "https://www.yna.co.kr/view/AKR20261225032900008?input=1195m"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-ipo",
-   "date": null,
-   "published": "2026-12-26 09:02",
-   "region": "KR",
-   "title": "연말 상장 시장 숨고르기…내년 공모시장 반등 기대 [주간 IPO]",
-   "detail": "26일 금융투자업계에 따르면 다음 주(12월 28일~1월 1일)에는 신규상장과 일반투자자 대상 공모청약, 기관투자자 대상 수요예측 일정이 없다. 당초 이달 29일 코스닥 상장을 추진했던 피지티가 공모 일정을 내년으로...",
-   "url": "https://www.etoday.co.kr/news/view/2665147"
+   "title": "오늘 금(금값, 금시세) 1월 2일 순금 '살 때' '팔 때' 얼마?",
+   "detail": "새해 금값 전망에서 가장 큰 변수는 연준의 추가 인상 횟수다. 다만 글로벌 투자은행의 시각은 크게... 30분) 뉴욕증시가 문을 연다. 이어 8일(금) 미국 12월 비농업 고용보고서, 13일(수) 미국 12월 소비자물가지수...",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640706"
   },
   {
    "src": "네이버뉴스",
@@ -2271,35 +2426,46 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-30 16:32",
+   "published": "2027-01-02 20:48",
    "region": "KR",
-   "title": "[이브닝컷] 올해 증시 마지막 날, 코스피-코스닥 온도차···반도체 내리...",
-   "detail": "30분 주간거래 종가와는 다른 수치입니다. 미국 국채금리 상승과 간밤 뉴욕증시의 반도체주 약세는 국내... 미국 금리 전망은 새해 국내 증시의 투자심리에도 영향을 줄 수 있습니다. [이브닝컷]은 기자가 기획하고...",
-   "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262896"
+   "title": "새해 더 센 '중동發 쇼크' 오나 … ①유가 급등 ②환율 불안 ③추가 긴...",
+   "detail": "정부와 금융당국은 오는 4일 금융시장 개장을 앞두고 24시간 비상 점검체제를 가동했다. 권대영 재정경제부... 시장에서는 오는 4일 금융시장 재개에 이어 이달 한은 금융통화위원회와 연준 연방공개시장위원회(FOMC)에...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250050.html"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-30 16:21",
+   "published": "2027-01-02 10:58",
    "region": "KR",
-   "title": "달러·원, 2.7원 오른 1333원…반도체 배당금 환전 수요(종합)",
-   "detail": "30일 서울 외환시장에서 달러·원 환율은 오후 3시 30분 기준 전 거래일보다 2.7원 오른 1333.0원에 주간 거래를... 뉴욕증시 약세 등 위험자산 회피 분위기까지 더해지며 달러·원 환율은 상방 압력을 받을 전망\"이라며...",
-   "url": "https://www.news1.kr/finance/market-exr/6403373"
+   "title": "[금시세] 국제 금값 순금ㆍ18K 금시세 얼마?",
+   "detail": "국제 금시세 역시 3,580달러선에서 보합세를 나타내며 새해 첫 거래를 앞두고 방향을 탐색하는 모습이다.... 12월 FOMC 의사록에서는 물가 상승 압력이 여전히 높은 수준이라는 판단이 이어졌으며, 2027년 추가 금리...",
+   "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=114449"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-us",
+   "query_id": "nv-fomc",
    "date": null,
-   "published": "2026-12-30 11:08",
+   "published": "2027-01-02 08:32",
    "region": "KR",
-   "title": "[개장 시황] 코스피, 반도체 한파에 1.49% 하락 개장해 5,100선 후퇴…코...",
-   "detail": "간밤 뉴욕증시에서 불어온 반도체 업황 둔화 우려와 미 장기 국채금리 상승의 직격탄을 맞으며 무거운... 여기에 대만 시장조사업체 트렌드포스가 \"D램 계약가격의 상승세가 내년 초부터 둔화할 것\"이라는 전망을...",
-   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284951"
+   "title": "[글로벌 리스크 예측] 홍해 관문 폐쇄 확률 17%…후티 기뢰 주장에 8%p 뛰...",
+   "detail": "미국 금리선물 기반의 CME 페드워치는 연준이 1월 26~27일 연방공개시장위원회(FOMC)에서 금리를 0.25%p 올릴 확률을 85%로 본다. 유가가 오르면 금리 경로에 부담이 더해질 수 있다.다음 변수는 후티의 추가 공격과...",
+   "url": "http://coinreaders.com/282552"
+  },
+  {
+   "src": "네이버뉴스",
+   "kind": "news",
+   "query_id": "nv-fomc",
+   "date": null,
+   "published": "2027-01-02 06:01",
+   "region": "KR",
+   "title": "[인터뷰] 박세익 체슬리자문 대표 “바이오·소부장·2차전지 주목… 삼...",
+   "detail": "급락을 앞두고 현금 비중을 늘렸다. “재작년 말부터 ‘5월까지 현금을 50% 만들라’고 했다. 지난해 7월 27일 창신메모리 상장과 29일 미국 연방공개시장위원회(FOMC)라는 두 가지 ‘회색 코뿔소(예견되지만 간과하는...",
+   "url": "https://biz.chosun.com/stock/stock_general/2027/01/02/ARFB433T4FEXBFBRQB3CX4OJOQ/?utm_source=naver&utm_medium=original&utm_campaign=biz"
   },
   {
    "src": "네이버뉴스",
@@ -2535,57 +2701,24 @@
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-fomc",
+   "query_id": "nv-event",
    "date": null,
-   "published": "2026-12-31 13:06",
+   "published": "2027-01-02 18:16",
    "region": "KR",
-   "title": "亞 증시, 올해 마지막 날 혼조…美 금리 인상·반도체 규제 부담",
-   "detail": "시행을 앞두고 반도체주에 대한 투자심리가 위축된 모습이다. 미국 연방준비제도(Fed·연준)의 추가... 파이낸셜타임스(FT)에 따르면 30일 공개된 연준의 12월 연방공개시장위원회(FOMC) 의사록에서 거의 모든...",
-   "url": "https://www.newsis.com/view/NISX20261231_0003931141"
+   "title": "[분석] 중국은 로봇, 미국은 로보택시, 독일은 전기차…CES 2027로 본 세계...",
+   "detail": "삼성전자는 '더 퍼스트 룩' 행사에서 인공지능(AI) TV와 가전 신제품을 공개한다. 여러 국내 매체는 자체... 선보일 예정이다. 기술력을 보여 주는 혁신상에서는 한국이 앞섰다. 삼정KPMG에 따르면 지난해 11월 9일 1차로...",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99634"
   },
   {
    "src": "네이버뉴스",
    "kind": "news",
-   "query_id": "nv-fomc",
+   "query_id": "nv-event",
    "date": null,
-   "published": "2026-12-31 11:30",
+   "published": "2027-01-02 09:58",
    "region": "KR",
-   "title": "산타 랠리 대신 찾아온 긴축 공포…뉴욕증시, 3거래일째 하락",
-   "detail": "앞두고 4개월 연속 하락 기로에 놓인 셈이다. 대형 기술주 중심의 나스닥100지수도 4분기에만 약 10% 하락해 2022년 이후 최악의 분기 성적을 기록할 가능성이 커졌다. 이날 공개된 12월 연방공개시장위원회(FOMC)...",
-   "url": "https://www.thepublic.kr/news/articleView.html?idxno=334013"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-31 11:24",
-   "region": "KR",
-   "title": "뉴욕증시 사흘 연속 하락…다우 0.98% 내려 5만선 깨져",
-   "detail": "5%)로 돌아서며 31일 마지막 거래일을 앞두고 4개월 연속 하락 기로에 섰다. 거대 기술주로 구성된 나스닥 100지수도 4분기 약 10% 밀려 2022년 이후 최악의 분기 성적을 기록할 가능성이 커졌다. 12월 FOMC 의사록에...",
-   "url": "https://www.gokorea.kr/news/articleView.html?idxno=891106"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-31 11:24",
-   "region": "KR",
-   "title": "[외환] '아듀 2026' 막바지 네고에 하락 전환",
-   "detail": "간밤 달러인덱스는 매파적인 12월 연방공개시장위원회(FOMC) 의사록과 증시발 위험회피 심리에 지난해... 특히 새로운 매매기준율 도입을 앞두고 대기업을 중심으로 TWAP 가격 및 물량 처리와 관련한 문의가 이어진...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452092"
-  },
-  {
-   "src": "네이버뉴스",
-   "kind": "news",
-   "query_id": "nv-fomc",
-   "date": null,
-   "published": "2026-12-31 11:02",
-   "region": "KR",
-   "title": "새해 첫 거래 앞둔 코스피, 악재 겹쳤다…美 반도체 하락·금리 인상 압...",
-   "detail": "5200선을 내주고 한 해를 마무리한 코스피가 새해 첫 거래를 앞두고 대내외 악재에 직면했다. 미국의... 이날 공개된 12월 연방공개시장위원회(FOMC) 의사록에 따르면 거의 모든 참석자가 현재의 경제 전망이 유지될...",
-   "url": "https://www.news1.kr/finance/general-stock/6404211"
+   "title": "위드포인츠, 'CES 2027' 참가···3D 비전 제조 자동화 플랫폼 'NOONVIT' 공...",
+   "detail": "CES 2027은 미국 소비자기술협회(CTA)가 주최하는 글로벌 기술 전시회로, 인공지능(AI), 로봇, 모빌리티, 디지털 헬스케어 등 다양한 산업 분야의 기업과 스타트업이 참가해 혁신 기술과 신제품을 공개하는 행사다....",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=57974"
   },
   {
    "src": "네이버뉴스",
