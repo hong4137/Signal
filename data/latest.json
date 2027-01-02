@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02 20:51",
+ "updated": "2027-01-03 03:53",
  "window_days": 3,
  "min_comments": 120,
  "counts": {
-  "hn": 23,
+  "hn": 22,
   "reddit": 0,
   "hf": 15,
-  "github": 8,
+  "github": 7,
   "trust": 100
  },
  "reddit_mode": "none",
@@ -16,9 +16,9 @@
    "title": "Ask HN: What career will you switch to when AI replaces developers?",
    "url": "https://news.ycombinator.com/item?id=51146328",
    "discussion": "https://news.ycombinator.com/item?id=51146328",
-   "points": 568,
-   "comments": 1109,
-   "r": 1.95,
+   "points": 600,
+   "comments": 1157,
+   "r": 1.93,
    "at": "2027-01-01",
    "topics": [],
    "story_key": "hn:51146328",
@@ -43,8 +43,8 @@
    "title": "ChatGPT Desktop uploads local code with training and analytics off",
    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
    "discussion": "https://news.ycombinator.com/item?id=51133672",
-   "points": 1494,
-   "comments": 743,
+   "points": 1506,
+   "comments": 749,
    "r": 0.5,
    "at": "2026-12-31",
    "topics": [],
@@ -78,11 +78,49 @@
   },
   {
    "layer": "hn",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "discussion": "https://news.ycombinator.com/item?id=51147014",
+   "points": 716,
+   "comments": 641,
+   "r": 0.9,
+   "at": "2027-01-01",
+   "topics": [],
+   "story_key": "hn:51147014",
+   "summary_ko": "댓글 대다수는 벤더 락인을 과장된 걱정으로 보고, 모델과 하네스를 쉽게 바꿀 수 있도록 마크다운·CLI 같은 공용 형식으로 작업 자산을 분리해 두는 방식을 권했다. 반면 하네스 자체를 직접 만들어야 한다는 의견, 하네스 생태계와 MCP 설정 때문에 전환이 번거롭다는 반론, 그리고 소규모 기업은 직원들이 쓰는 Claude 연동과 구독 약관 때문에 전환이 어렵다는 지적도 있었다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "락인을 실질적 위험으로 볼 것인가, 과장된 걱정으로 볼 것인가",
+    "consensus": "댓글 대부분은 모델과 하네스를 쉽게 바꿀 수 있도록 작업 자산을 이식 가능한 형태로 분리해 두자는 데 동의하며, 특정 도구 하나에 기대는 것이 더 큰 함정이라는 반응이 많다.",
+    "sides": [
+     {
+      "stance": "락인은 과장됐고 전환은 쉽다",
+      "logic": "모델·API 교체는 사실상 소프트웨어 마이그레이션이라 에이전트에게 맡기면 되고, 특정 도구를 고르는 것 자체가 새로운 락인을 낳는다.",
+      "share": 60
+     },
+     {
+      "stance": "락인은 실재하며 하네스·기억·연동이 핵심 위험이다",
+      "logic": "하네스 생태계와 MCP 설정, 훅·권한 규칙, 메모리 파일은 전환 시 그대로 옮겨지지 않고, 소규모 기업은 직원들이 쓰는 구독 도구를 바꾸기 어렵다.",
+      "share": 30
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 641,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Claude Sift Beacon Evidence",
    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
    "discussion": "https://news.ycombinator.com/item?id=51134890",
-   "points": 970,
-   "comments": 623,
+   "points": 977,
+   "comments": 625,
    "r": 0.64,
    "at": "2026-12-31",
    "topics": [
@@ -110,8 +148,8 @@
    "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
    "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
    "discussion": "https://news.ycombinator.com/item?id=51130327",
-   "points": 535,
-   "comments": 550,
+   "points": 537,
+   "comments": 551,
    "r": 1.03,
    "at": "2026-12-31",
    "topics": [],
@@ -145,99 +183,12 @@
   },
   {
    "layer": "hn",
-   "title": "Ask HN: What tools are you using to avoid AI lock in?",
-   "url": "https://news.ycombinator.com/item?id=51147014",
-   "discussion": "https://news.ycombinator.com/item?id=51147014",
-   "points": 587,
-   "comments": 518,
-   "r": 0.88,
-   "at": "2027-01-01",
-   "topics": [],
-   "story_key": "hn:51147014",
-   "summary_ko": "댓글의 대다수는 '벤더 종속'이 실제로는 큰 문제가 아니라고 보며, 모델과 하네스를 자유롭게 바꿀 수 있도록 직접 하네스(harness)를 만들거나 여러 제공자를 섞어 쓰는 방식을 소개했다. 다만 하네스 생태계(MCP, 훅, 권한 규칙, 메모리 파일)와 조직 단위의 거버넌스 설정은 옮기기 어렵다는 반론도 있었고, 일부는 벤더 기능 대신 마크다운·git 같은 중립 포맷에 상태를 두라고 권했다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "자체 하네스를 만들어 벤더 종속을 피하는 것이 실용적인가, 아니면 전환이 쉬우니 굳이 신경 쓸 필요가 없는가",
-    "consensus": "댓글 대부분은 모델·제공자 교체는 비교적 쉽다는 데 동의하며, 종속을 피하려면 특정 도구에 기대지 말고 상태를 중립 파일이나 자체 도구에 두라는 방향으로 모인다.",
-    "sides": [
-     {
-      "stance": "자체 하네스·메타 하네스를 직접 만들어 여러 모델을 한곳에서 쓰는 것이 필수적이다",
-      "logic": "하네스를 직접 짜면 워크플로에 맞고 모델 간 전환이 한 번의 클릭으로 가능하며, 에이전트 동작을 더 잘 이해하게 된다.",
-      "share": 45
-     },
-     {
-      "stance": "종속은 실질적으로 거의 없거나 과장되었고, 하네스보다 상태를 중립 형식으로 두면 충분하다",
-      "logic": "모델 교체는 API 키만 바꾸면 되고, 새 모델에게 맥락만 알려주면 작업이 이어지므로 특정 도구에 맞춘 설정이 오히려 새로운 종속을 만든다.",
-      "share": 35
-     },
-     {
-      "stance": "하네스 생태계(MCP·훅·권한·메모리)는 옮기기 어려워 실제 종속이 존재한다",
-      "logic": "같은 MCP도 하네스마다 동작이 다르고 훅·권한 규칙·메모리 파일은 모델을 바꾸면 달라지므로, 조직 차원의 전환 비용은 무시할 수 없다.",
-      "share": 20
-     }
-    ]
-   },
-   "n_comments_read": 101,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 304,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "SpaceX used Anthropic AI to train Grok",
-   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "discussion": "https://news.ycombinator.com/item?id=51121955",
-   "points": 571,
-   "comments": 447,
-   "r": 0.78,
-   "at": "2026-12-30",
-   "topics": [],
-   "story_key": "url:nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "summary_ko": "댓글에서는 스페이스X가 Anthropic 모델을 증류해 Grok 학습에 썼다는 보도를 두고, 증류 자체는 문제없다는 반응이 대부분이었다. 저작권 데이터로 모델을 키운 Anthropic이 이제 와서 남의 모델 사용을 문제 삼는 것은 위선이라는 비판이 많았고, NYT가 Anthropic은 고소하지 않고 OpenAI와 스페이스X만 고소한 점을 두고 언론의 이해관계를 의심하는 목소리도 있었다. 머스크를 옹호하는 글은 드물었다.",
-   "is_event": true,
-   "kr_query": "스페이스X 그록 앤트로픽 증류",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 증류는 정당하다고 보며, 저작권 데이터로 성장한 Anthropic이 이를 문제 삼는 것은 이중잣대라는 쪽에 기울어 있다."
-   },
-   "n_comments_read": 95,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "스페이스X, 앤트로픽 AI 무단도용했다 적발…앤트로픽, 접속차단",
-     "u": "https://www.yna.co.kr/view/AKR20261231005500091?input=1195m",
-     "d": "Thu, 31 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    },
-    {
-     "t": "스페이스X, 앤트로픽 AI 몰래 활용해 그록 훈련…항의에 프로젝트 중단",
-     "u": "https://www.newsis.com/view/NISX20261231_0003930386",
-     "d": "Thu, 31 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 393,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
    "discussion": "https://news.ycombinator.com/item?id=51147543",
-   "points": 459,
-   "comments": 404,
-   "r": 0.88,
+   "points": 474,
+   "comments": 445,
+   "r": 0.94,
    "at": "2027-01-01",
    "topics": [],
    "story_key": "url:thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
@@ -273,9 +224,9 @@
    "title": "Ask HN: Good alternatives to Claude?",
    "url": "https://news.ycombinator.com/item?id=51139409",
    "discussion": "https://news.ycombinator.com/item?id=51139409",
-   "points": 544,
-   "comments": 355,
-   "r": 0.65,
+   "points": 545,
+   "comments": 358,
+   "r": 0.66,
    "at": "2026-12-31",
    "topics": [
     "모델릴리스"
@@ -310,12 +261,50 @@
   },
   {
    "layer": "hn",
+   "title": "AI doesn't seem to have lifted productivity",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+   "discussion": "https://news.ycombinator.com/item?id=51161766",
+   "points": 249,
+   "comments": 316,
+   "r": 1.27,
+   "at": "2027-01-02",
+   "topics": [],
+   "story_key": "url:economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+   "summary_ko": "댓글에서는 AI가 생산성을 끌어올렸다는 개인 체감과 거시 통계에서는 안 보인다는 주장이 맞섰다. 개인 사이드 프로젝트나 코딩에서는 큰 효과를 봤다는 글이 많았지만, 대기업 업무에서는 복잡도 증가, 잘못된 것을 빨리 만드는 문제, 슬롭 문서 증가 등으로 이득이 줄었다는 반응이 많았다. 생산성 지표 자체가 부정확하다는 지적도 다수였다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI가 개인·업무 생산성을 실제로 끌어올렸는가",
+    "consensus": "개인 프로젝트에서는 효과가 크다는 데 대체로 동의하지만, 조직·거시 통계에서 생산성 향상이 드러나는지는 불확실하다는 반응이 지배적이다.",
+    "sides": [
+     {
+      "stance": "개인·소규모 작업에서는 생산성이 크게 올랐다",
+      "logic": "솔로 개발이나 사이드 프로젝트에서 몇 배의 결과물을 냈고, 통계가 잡지 못할 뿐 효과는 실재한다는 주장",
+      "share": 45
+     },
+     {
+      "stance": "조직·거시 통계에서는 생산성 향상이 보이지 않는다",
+      "logic": "대기업은 프로세스·관료제 때문에 이득을 흡수하지 못하고, 잘못된 결과물과 검토 부담이 늘어 순이득이 작다는 주장",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": false,
+   "kr": [],
+   "v": 3,
+   "comments_at": 316,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Tell HN: You can't ever change your Anthropic email",
    "url": "https://news.ycombinator.com/item?id=51145835",
    "discussion": "https://news.ycombinator.com/item?id=51145835",
-   "points": 426,
-   "comments": 291,
-   "r": 0.68,
+   "points": 431,
+   "comments": 297,
+   "r": 0.69,
    "at": "2027-01-01",
    "topics": [],
    "story_key": "hn:51145835",
@@ -337,49 +326,11 @@
   },
   {
    "layer": "hn",
-   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-   "discussion": "https://news.ycombinator.com/item?id=51133791",
-   "points": 265,
-   "comments": 273,
-   "r": 1.03,
-   "at": "2026-12-31",
-   "topics": [],
-   "story_key": "url:247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-   "summary_ko": "댓글에서는 오픈AI의 분기 손실 규모가 보도 신뢰성 문제와 함께 논의됐다. 한 편은 오픈AI가 영상 생성 등 수익과 직결되지 않는 사업에 광범위하게 투자한 탓이라 보고, 다른 편은 기업 시장에 집중한 앤트로픽과 달리 소비자 중심이던 점을 짚는다. 반면 손실을 감수한 성장이 과거 아마존 사례와 같다는 의견과 차입에 기대는 현재 AI 기업은 다르다는 반론도 함께 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "오픈AI의 막대한 손실은 성장을 위한 투자인가, 지속 불가능한 구조적 문제인가",
-    "consensus": "댓글 대다수는 오픈AI의 손실 규모에 놀라면서도, 수익 모델이 불투명하다는 점과 보도 출처의 신뢰성에 의문을 제기했다.",
-    "sides": [
-     {
-      "stance": "손실은 성장 투자이며 시간이 지나면 해소될 수 있다",
-      "logic": "아마존도 십 년간 적자를 감수하다 흑자로 전환했고, 사업 범위를 넓히는 과정의 손실은 자연스럽다는 논리다.",
-      "share": 35
-     },
-     {
-      "stance": "차입과 무분별한 확장에 기댄 구조라 지속 가능성이 낮다",
-      "logic": "아마존은 이익 재투자로 성장했지만 이 AI 기업들은 빌려서 확장하고 있고, 수익화 경로가 불분명하다는 주장이다.",
-      "share": 50
-     }
-    ]
-   },
-   "n_comments_read": 34,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 227,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "url": "https://river.ai/river-1-base",
    "discussion": "https://news.ycombinator.com/item?id=51136885",
-   "points": 1120,
-   "comments": 269,
+   "points": 1150,
+   "comments": 275,
    "r": 0.24,
    "at": "2026-12-31",
    "topics": [
@@ -419,31 +370,40 @@
   },
   {
    "layer": "hn",
-   "title": "How LLMs work, an intuitive and visual guide",
-   "url": "https://www.jonathanlhuang.com/llms/",
-   "discussion": "https://news.ycombinator.com/item?id=51120884",
-   "points": 1152,
-   "comments": 248,
-   "r": 0.22,
-   "at": "2026-12-30",
-   "topics": [
-    "개발도구"
-   ],
-   "story_key": "url:jonathanlhuang.com/llms",
-   "summary_ko": "댓글은 기사 본문의 시각화와 설명 방식 자체에 대한 평가가 주를 이뤘다. 시각화가 직관적이고 교육적이라는 칭찬이 많았지만, 모바일에서 그림이 글을 가리고 회색 흐림 효과가 읽기를 방해한다는 불만이 더 많았다. 또 기사가 '어떻게'는 다루지만 '왜' 이런 구조인지, 프롬프트 응답이나 추론 능력은 설명하지 않는다는 지적도 나왔다.",
+   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+   "discussion": "https://news.ycombinator.com/item?id=51133791",
+   "points": 265,
+   "comments": 275,
+   "r": 1.04,
+   "at": "2026-12-31",
+   "topics": [],
+   "story_key": "url:247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+   "summary_ko": "댓글에서는 오픈AI의 분기 손실 규모가 보도 신뢰성 문제와 함께 논의됐다. 한 편은 오픈AI가 영상 생성 등 수익과 직결되지 않는 사업에 광범위하게 투자한 탓이라 보고, 다른 편은 기업 시장에 집중한 앤트로픽과 달리 소비자 중심이던 점을 짚는다. 반면 손실을 감수한 성장이 과거 아마존 사례와 같다는 의견과 차입에 기대는 현재 AI 기업은 다르다는 반론도 함께 나왔다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "시각화와 입문용 설명은 좋다는 평이 많지만, 모바일 렌더링 문제와 기사가 설명하지 않는 부분(학습 원리, 추론, 프롬프트 응답)에 대한 아쉬움이 함께 나왔다."
+    "split": true,
+    "axis": "오픈AI의 막대한 손실은 성장을 위한 투자인가, 지속 불가능한 구조적 문제인가",
+    "consensus": "댓글 대다수는 오픈AI의 손실 규모에 놀라면서도, 수익 모델이 불투명하다는 점과 보도 출처의 신뢰성에 의문을 제기했다.",
+    "sides": [
+     {
+      "stance": "손실은 성장 투자이며 시간이 지나면 해소될 수 있다",
+      "logic": "아마존도 십 년간 적자를 감수하다 흑자로 전환했고, 사업 범위를 넓히는 과정의 손실은 자연스럽다는 논리다.",
+      "share": 35
+     },
+     {
+      "stance": "차입과 무분별한 확장에 기댄 구조라 지속 가능성이 낮다",
+      "logic": "아마존은 이익 재투자로 성장했지만 이 AI 기업들은 빌려서 확장하고 있고, 수익화 경로가 불분명하다는 주장이다.",
+      "share": 50
+     }
+    ]
    },
-   "n_comments_read": 55,
+   "n_comments_read": 34,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 173,
+   "comments_at": 227,
    "model": "claude-haiku-5-5"
   },
   {
@@ -451,9 +411,9 @@
    "title": "The frustrations of Show HN in the AI age",
    "url": "https://timjansen.id/p/feed/post/21",
    "discussion": "https://news.ycombinator.com/item?id=51147905",
-   "points": 405,
-   "comments": 240,
-   "r": 0.59,
+   "points": 451,
+   "comments": 263,
+   "r": 0.58,
    "at": "2027-01-01",
    "topics": [
     "개발도구"
@@ -491,9 +451,9 @@
    "title": "Nobody asked for this AI future",
    "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
    "discussion": "https://news.ycombinator.com/item?id=51123733",
-   "points": 201,
+   "points": 202,
    "comments": 227,
-   "r": 1.13,
+   "r": 1.12,
    "at": "2026-12-30",
    "topics": [],
    "story_key": "url:natesilver.net/p/nobody-asked-for-this-ai-future",
@@ -526,42 +486,44 @@
   },
   {
    "layer": "hn",
-   "title": "Shrooms.md – recreational drugs for your agent",
-   "url": "https://github.com/xraymemory/shrooms.md",
-   "discussion": "https://news.ycombinator.com/item?id=51120843",
-   "points": 715,
-   "comments": 192,
-   "r": 0.27,
-   "at": "2026-12-30",
-   "topics": [
-    "에이전트"
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "discussion": "https://news.ycombinator.com/item?id=51154827",
+   "points": 417,
+   "comments": 216,
+   "r": 0.52,
+   "at": "2027-01-02",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2027/Jan/1/2026-in-llms",
+   "trust": [
+    "Simon Willison"
    ],
-   "story_key": "gh:xraymemory/shrooms.md",
-   "summary_ko": "Shrooms.md는 에이전트에게 '환각제'를 먹이듯 특정 텍스트를 주입해 창의성을 끌어내는 장난스러운 스킬이다. 댓글에서는 창작 작업(텍스처·3D 모델링 등)에서 결과물이 밋밋할 때 써볼 만하다는 실용적 반응과, 효과는 '한 번 이상한 결과 뒤 원래대로 돌아온다'거나 '무작위 단어 몇 개와 다를 게 없다'는 회의론이 함께 나왔다. 일부는 Claude·GPT·Mistral 등에서 안전장치에 막혔다는 보고도 올렸다.",
+   "trust_match": "key",
+   "summary_ko": "이 글은 2026년 LLM 동향을 정리한 회고로, 댓글에서는 '이미지네이션급' 모델이 정말 무엇이든 만들 수 있는지에 대한 회의와 에이전트의 실용성에 대한 평가가 주로 오갔다. 한편 2027년 전망, 오픈웨이트 모델 격차, 글쓴이의 관점이 지나치게 자기중심적이라는 비판 등 다양한 반응이 함께 나왔다. 다만 댓글 대부분은 에이전트가 유용하다는 데 동의하는 분위기다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "에이전트에게 환각제 스타일 프롬프트를 주는 것이 실제로 창의적 결과를 개선하는가",
-    "consensus": "장난스러운 아이디어로 재미있게 보지만 실제 효과는 확신하기 어렵다는 반응이 많다.",
+    "axis": "최신 모델과 에이전트가 사실상 무엇이든 만들 수 있는 수준에 이르렀는가",
+    "consensus": "댓글은 에이전트와 코딩 도구의 실용성에는 대체로 동의하지만, 글의 과장된 낙관론과 '무엇이든 만들 수 있다'는 주장에는 회의적인 반응이 많다.",
     "sides": [
      {
-      "stance": "창의성·결과물 개선에 쓸모 있다",
-      "logic": "3D 모델링이나 텍스처 작업에서 밋밋한 출력을 뒤집어 더 실험적인 결과를 얻었다는 실사용 경험을 근거로 든다.",
-      "share": 40
+      "stance": "아직 대규모 소프트웨어는 인간 개입이 필요하다",
+      "logic": "브라우저나 OS 재구현처럼 복잡한 대형 소프트웨어는 실제로 완성된 사례가 없어 '무엇이든 상상하면 만든다'는 말은 과장이라는 주장이다.",
+      "share": 45
      },
      {
-      "stance": "효과가 없거나 무작위 자극과 다를 바 없다",
-      "logic": "한 번 이상한 출력을 낸 뒤 바로 평소로 돌아오고, 무작위 단어를 넣는 것과 차이가 없다고 본다.",
-      "share": 45
+      "stance": "에이전트와 최신 모델은 이미 실용적이고 영향이 크다",
+      "logic": "에이전트가 대다수 사용자에게 객관적으로 유용하며 2027년에는 더 큰 변화가 올 것이라는 입장이다.",
+      "share": 40
      }
     ]
    },
-   "n_comments_read": 77,
+   "n_comments_read": 34,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 136,
+   "comments_at": 142,
    "model": "claude-haiku-5-5"
   },
   {
@@ -569,9 +531,9 @@
    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
    "discussion": "https://news.ycombinator.com/item?id=51139415",
-   "points": 213,
-   "comments": 179,
-   "r": 0.84,
+   "points": 216,
+   "comments": 183,
+   "r": 0.85,
    "at": "2026-12-31",
    "topics": [],
    "story_key": "url:science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
@@ -607,8 +569,8 @@
    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
    "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
    "discussion": "https://news.ycombinator.com/item?id=51137223",
-   "points": 339,
-   "comments": 177,
+   "points": 341,
+   "comments": 178,
    "r": 0.52,
    "at": "2026-12-31",
    "topics": [],
@@ -638,6 +600,51 @@
    "kr": [],
    "v": 3,
    "comments_at": 145,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+   "url": "https://data.pewdiepie.com/",
+   "discussion": "https://news.ycombinator.com/item?id=51159124",
+   "points": 190,
+   "comments": 169,
+   "r": 0.89,
+   "at": "2027-01-02",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:data.pewdiepie.com/",
+   "summary_ko": "유튜버 PewDiePie가 Qwen 3.5 9B를 미세조정한 에이전트 모델 'Ajax'가 화제가 됐다. 댓글에서는 그의 영향력 덕에 주목받는다는 반응과, 이런 미세조정은 에이전트로 누구나 쉽게 할 수 있어 성과의 의미가 작다는 반응이 함께 나왔다. 모델 성능은 '작은데 쓸 만하다'는 평과 '실제로는 쓰기 어렵다'는 평이 엇갈린다. 이름이 기존 프로젝트와 겹쳐 혼란을 준다는 불만도 적지 않다.",
+   "is_event": true,
+   "kr_query": "페우디파이 Ajax 모델 공개",
+   "debate": {
+    "split": true,
+    "axis": "PewDiePie의 Ajax 모델이 의미 있는 성과인가, 아니면 누구나 쉽게 할 수 있는 수준인가",
+    "consensus": "작은 모델치고 에이전트 성능이 괜찮다는 점은 인정되지만, 유명 유튜버가 만들었다는 사실이 주목의 대부분을 차지한다는 반응이 많다.",
+    "sides": [
+     {
+      "stance": "의미 있는 성과이고 영향력도 크다",
+      "logic": "9B 규모로 GAIA 점수를 크게 올렸고, 영향력 있는 인물이 기술적 작업을 공개한 것 자체가 가치 있다는 논리다.",
+      "share": 45
+     },
+     {
+      "stance": "누구나 하는 쉬운 작업이라 특별하지 않다",
+      "logic": "에이전트로 GPU를 빌려 미세조정하는 건 간단한 프롬프트로 가능하고, 벤치마크도 믿기 어려워 검증된 성과로 보기 힘들다는 논리다.",
+      "share": 35
+     },
+     {
+      "stance": "성능 평가는 유보적이다",
+      "logic": "실제 사용해보니 날짜 같은 기본 질문에서도 틀리는 등 쓸 만하지 않다는 지적이다.",
+      "share": 20
+     }
+    ]
+   },
+   "n_comments_read": 33,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 169,
    "model": "claude-haiku-5-5"
   },
   {
@@ -682,87 +689,11 @@
   },
   {
    "layer": "hn",
-   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-   "discussion": "https://news.ycombinator.com/item?id=51127182",
-   "points": 622,
-   "comments": 162,
-   "r": 0.26,
-   "at": "2026-12-31",
-   "topics": [],
-   "story_key": "url:reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
-   "summary_ko": "댓글에서는 Anthropic이 브라우저 핑거프린팅 목적의 추적 코드를 심었다는 주장에 대해 격한 비판이 대부분이었다. 한편 기사 제목처럼 '교체'된 것이 아니라 두 기능이 이미 함께 있었고, 흔한 브라우저 핑거프린팅 수준이라는 반론도 상위 댓글로 제기됐다. 다만 이런 코드를 임의로 배포할 수 있는 능력 자체가 문제라는 지적이 많았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "Anthropic의 추적 코드가 단순 브라우저 핑거프린팅 수준인지, 그리고 이를 신뢰 훼손 수준의 문제로 볼지",
-    "consensus": "댓글 대다수는 Anthropic의 행위를 신뢰할 수 없다고 보고 비판하지만, 제목의 '교체' 표현과 사실관계를 문제 삼는 목소리도 일부 있다.",
-    "sides": [
-     {
-      "stance": "심각한 신뢰 훼손이자 위험한 행위로 본다",
-      "logic": "임의의 불투명한 실행 페이로드를 고객 기기에 배포할 능력 자체가 문제이며, 오늘은 핑거프린팅이지만 내일은 더 나쁜 용도가 될 수 있다는 논리.",
-      "share": 75
-     },
-     {
-      "stance": "사실 왜곡이거나 과장된 문제 제기로 본다",
-      "logic": "기사 제목과 달리 두 코드는 교체된 것이 아니라 같은 시기에 이미 존재했고, 브라우저 핑거프린팅은 캡차나 턴스타일도 수집하는 흔한 방식이라는 논리.",
-      "share": 25
-     }
-    ]
-   },
-   "n_comments_read": 39,
-   "article_read": false,
-   "kr": [],
-   "v": 3,
-   "comments_at": 136,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "\"Good Enough\" Local Inference on Mac",
-   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-   "discussion": "https://news.ycombinator.com/item?id=51132881",
-   "points": 281,
-   "comments": 158,
-   "r": 0.56,
-   "at": "2026-12-31",
-   "topics": [],
-   "story_key": "url:wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac",
-   "summary_ko": "댓글은 이 글이 쓴 모델(Qwen 3.6, Q2 양자화)과 24GB 맥을 대체로 낡은 조합으로 보는 반응이 많았다. 더 새로운 Qwen 4나 Glimmer, Mistral Nano 같은 모델을 쓰라는 조언이 이어졌고, 같은 속도 지표로 '충분하다'고 하기엔 근거가 부족하다는 지적도 나왔다. 반면 로컬 모델이 단순 코딩이나 보조 작업에는 쓸만하다는 경험담도 적지 않았다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "로컬 모델이 실무 코딩에 '충분히 좋은가'가 찬반이 갈리는 질문인가",
-    "consensus": "글의 모델 선택과 양자화 수준이 낡았다는 지적이 많고, 로컬 추론은 단순 작업에는 쓸만하지만 고난도 작업이나 토큰 속도만으로 충분하다고 보기는 어렵다는 반응이 중심이다.",
-    "sides": [
-     {
-      "stance": "로컬 모델은 단순 코딩·보조 작업에 이미 충분하다",
-      "logic": "Qwen 4, Glimmer, Mistral Nano 등을 실제로 돌려 보고 리팩터링, 스코프가 정해진 기능 구현, 노트 관리 등에 쓸만하다고 평가한다.",
-      "share": 55
-     },
-     {
-      "stance": "토큰 속도와 Q2 양자화 조건으로는 충분하다고 볼 수 없다",
-      "logic": "Q2는 출력이 그럴듯해 보여도 실제 작업 품질이 낮고, 속도만으로 좋은지 판단하면 안 되며 아키텍처 판단이나 긴 맥락에서는 클라우드 모델과 격차가 크다고 본다.",
-      "share": 45
-     }
-    ]
-   },
-   "n_comments_read": 60,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 148,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Crusader Kings III and AI Use",
    "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
    "discussion": "https://news.ycombinator.com/item?id=51148392",
-   "points": 114,
-   "comments": 154,
+   "points": 122,
+   "comments": 165,
    "r": 1.35,
    "at": "2027-01-01",
    "topics": [],
@@ -813,12 +744,88 @@
   },
   {
    "layer": "hn",
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+   "discussion": "https://news.ycombinator.com/item?id=51127182",
+   "points": 622,
+   "comments": 162,
+   "r": 0.26,
+   "at": "2026-12-31",
+   "topics": [],
+   "story_key": "url:reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
+   "summary_ko": "댓글에서는 Anthropic이 브라우저 핑거프린팅 목적의 추적 코드를 심었다는 주장에 대해 격한 비판이 대부분이었다. 한편 기사 제목처럼 '교체'된 것이 아니라 두 기능이 이미 함께 있었고, 흔한 브라우저 핑거프린팅 수준이라는 반론도 상위 댓글로 제기됐다. 다만 이런 코드를 임의로 배포할 수 있는 능력 자체가 문제라는 지적이 많았다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "Anthropic의 추적 코드가 단순 브라우저 핑거프린팅 수준인지, 그리고 이를 신뢰 훼손 수준의 문제로 볼지",
+    "consensus": "댓글 대다수는 Anthropic의 행위를 신뢰할 수 없다고 보고 비판하지만, 제목의 '교체' 표현과 사실관계를 문제 삼는 목소리도 일부 있다.",
+    "sides": [
+     {
+      "stance": "심각한 신뢰 훼손이자 위험한 행위로 본다",
+      "logic": "임의의 불투명한 실행 페이로드를 고객 기기에 배포할 능력 자체가 문제이며, 오늘은 핑거프린팅이지만 내일은 더 나쁜 용도가 될 수 있다는 논리.",
+      "share": 75
+     },
+     {
+      "stance": "사실 왜곡이거나 과장된 문제 제기로 본다",
+      "logic": "기사 제목과 달리 두 코드는 교체된 것이 아니라 같은 시기에 이미 존재했고, 브라우저 핑거프린팅은 캡차나 턴스타일도 수집하는 흔한 방식이라는 논리.",
+      "share": 25
+     }
+    ]
+   },
+   "n_comments_read": 39,
+   "article_read": false,
+   "kr": [],
+   "v": 3,
+   "comments_at": 136,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
+   "title": "\"Good Enough\" Local Inference on Mac",
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+   "discussion": "https://news.ycombinator.com/item?id=51132881",
+   "points": 282,
+   "comments": 159,
+   "r": 0.56,
+   "at": "2026-12-31",
+   "topics": [],
+   "story_key": "url:wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac",
+   "summary_ko": "댓글은 이 글이 쓴 모델(Qwen 3.6, Q2 양자화)과 24GB 맥을 대체로 낡은 조합으로 보는 반응이 많았다. 더 새로운 Qwen 4나 Glimmer, Mistral Nano 같은 모델을 쓰라는 조언이 이어졌고, 같은 속도 지표로 '충분하다'고 하기엔 근거가 부족하다는 지적도 나왔다. 반면 로컬 모델이 단순 코딩이나 보조 작업에는 쓸만하다는 경험담도 적지 않았다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "로컬 모델이 실무 코딩에 '충분히 좋은가'가 찬반이 갈리는 질문인가",
+    "consensus": "글의 모델 선택과 양자화 수준이 낡았다는 지적이 많고, 로컬 추론은 단순 작업에는 쓸만하지만 고난도 작업이나 토큰 속도만으로 충분하다고 보기는 어렵다는 반응이 중심이다.",
+    "sides": [
+     {
+      "stance": "로컬 모델은 단순 코딩·보조 작업에 이미 충분하다",
+      "logic": "Qwen 4, Glimmer, Mistral Nano 등을 실제로 돌려 보고 리팩터링, 스코프가 정해진 기능 구현, 노트 관리 등에 쓸만하다고 평가한다.",
+      "share": 55
+     },
+     {
+      "stance": "토큰 속도와 Q2 양자화 조건으로는 충분하다고 볼 수 없다",
+      "logic": "Q2는 출력이 그럴듯해 보여도 실제 작업 품질이 낮고, 속도만으로 좋은지 판단하면 안 되며 아키텍처 판단이나 긴 맥락에서는 클라우드 모델과 격차가 크다고 본다.",
+      "share": 45
+     }
+    ]
+   },
+   "n_comments_read": 60,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 148,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
    "url": "https://news.ycombinator.com/item?id=51140488",
    "discussion": "https://news.ycombinator.com/item?id=51140488",
-   "points": 157,
-   "comments": 144,
-   "r": 0.92,
+   "points": 159,
+   "comments": 145,
+   "r": 0.91,
    "at": "2026-12-31",
    "topics": [],
    "story_key": "hn:51140488",
@@ -847,48 +854,6 @@
    "kr": [],
    "v": 3,
    "comments_at": 129,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "2026 in LLMs: The year of tools in a loop",
-   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-   "discussion": "https://news.ycombinator.com/item?id=51154827",
-   "points": 291,
-   "comments": 142,
-   "r": 0.49,
-   "at": "2027-01-02",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2027/Jan/1/2026-in-llms",
-   "trust": [
-    "Simon Willison"
-   ],
-   "trust_match": "key",
-   "summary_ko": "이 글은 2026년 LLM 동향을 정리한 회고로, 댓글에서는 '이미지네이션급' 모델이 정말 무엇이든 만들 수 있는지에 대한 회의와 에이전트의 실용성에 대한 평가가 주로 오갔다. 한편 2027년 전망, 오픈웨이트 모델 격차, 글쓴이의 관점이 지나치게 자기중심적이라는 비판 등 다양한 반응이 함께 나왔다. 다만 댓글 대부분은 에이전트가 유용하다는 데 동의하는 분위기다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "최신 모델과 에이전트가 사실상 무엇이든 만들 수 있는 수준에 이르렀는가",
-    "consensus": "댓글은 에이전트와 코딩 도구의 실용성에는 대체로 동의하지만, 글의 과장된 낙관론과 '무엇이든 만들 수 있다'는 주장에는 회의적인 반응이 많다.",
-    "sides": [
-     {
-      "stance": "아직 대규모 소프트웨어는 인간 개입이 필요하다",
-      "logic": "브라우저나 OS 재구현처럼 복잡한 대형 소프트웨어는 실제로 완성된 사례가 없어 '무엇이든 상상하면 만든다'는 말은 과장이라는 주장이다.",
-      "share": 45
-     },
-     {
-      "stance": "에이전트와 최신 모델은 이미 실용적이고 영향이 크다",
-      "logic": "에이전트가 대다수 사용자에게 객관적으로 유용하며 2027년에는 더 큰 변화가 올 것이라는 입장이다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 34,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 142,
    "model": "claude-haiku-5-5"
   }
  ],
@@ -898,9 +863,9 @@
    "title": "Ask HN: What career will you switch to when AI replaces developers?",
    "url": "https://news.ycombinator.com/item?id=51146328",
    "discussion": "https://news.ycombinator.com/item?id=51146328",
-   "points": 568,
-   "comments": 1109,
-   "r": 1.95,
+   "points": 600,
+   "comments": 1157,
+   "r": 1.93,
    "at": "2027-01-01",
    "topics": [],
    "story_key": "hn:51146328",
@@ -925,8 +890,8 @@
    "title": "Crusader Kings III and AI Use",
    "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
    "discussion": "https://news.ycombinator.com/item?id=51148392",
-   "points": 114,
-   "comments": 154,
+   "points": 122,
+   "comments": 165,
    "r": 1.35,
    "at": "2027-01-01",
    "topics": [],
@@ -977,12 +942,50 @@
   },
   {
    "layer": "hn",
+   "title": "AI doesn't seem to have lifted productivity",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+   "discussion": "https://news.ycombinator.com/item?id=51161766",
+   "points": 249,
+   "comments": 316,
+   "r": 1.27,
+   "at": "2027-01-02",
+   "topics": [],
+   "story_key": "url:economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+   "summary_ko": "댓글에서는 AI가 생산성을 끌어올렸다는 개인 체감과 거시 통계에서는 안 보인다는 주장이 맞섰다. 개인 사이드 프로젝트나 코딩에서는 큰 효과를 봤다는 글이 많았지만, 대기업 업무에서는 복잡도 증가, 잘못된 것을 빨리 만드는 문제, 슬롭 문서 증가 등으로 이득이 줄었다는 반응이 많았다. 생산성 지표 자체가 부정확하다는 지적도 다수였다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "AI가 개인·업무 생산성을 실제로 끌어올렸는가",
+    "consensus": "개인 프로젝트에서는 효과가 크다는 데 대체로 동의하지만, 조직·거시 통계에서 생산성 향상이 드러나는지는 불확실하다는 반응이 지배적이다.",
+    "sides": [
+     {
+      "stance": "개인·소규모 작업에서는 생산성이 크게 올랐다",
+      "logic": "솔로 개발이나 사이드 프로젝트에서 몇 배의 결과물을 냈고, 통계가 잡지 못할 뿐 효과는 실재한다는 주장",
+      "share": 45
+     },
+     {
+      "stance": "조직·거시 통계에서는 생산성 향상이 보이지 않는다",
+      "logic": "대기업은 프로세스·관료제 때문에 이득을 흡수하지 못하고, 잘못된 결과물과 검토 부담이 늘어 순이득이 작다는 주장",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 100,
+   "article_read": false,
+   "kr": [],
+   "v": 3,
+   "comments_at": 316,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Nobody asked for this AI future",
    "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
    "discussion": "https://news.ycombinator.com/item?id=51123733",
-   "points": 201,
+   "points": 202,
    "comments": 227,
-   "r": 1.13,
+   "r": 1.12,
    "at": "2026-12-30",
    "topics": [],
    "story_key": "url:natesilver.net/p/nobody-asked-for-this-ai-future",
@@ -1015,11 +1018,49 @@
   },
   {
    "layer": "hn",
+   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+   "discussion": "https://news.ycombinator.com/item?id=51133791",
+   "points": 265,
+   "comments": 275,
+   "r": 1.04,
+   "at": "2026-12-31",
+   "topics": [],
+   "story_key": "url:247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+   "summary_ko": "댓글에서는 오픈AI의 분기 손실 규모가 보도 신뢰성 문제와 함께 논의됐다. 한 편은 오픈AI가 영상 생성 등 수익과 직결되지 않는 사업에 광범위하게 투자한 탓이라 보고, 다른 편은 기업 시장에 집중한 앤트로픽과 달리 소비자 중심이던 점을 짚는다. 반면 손실을 감수한 성장이 과거 아마존 사례와 같다는 의견과 차입에 기대는 현재 AI 기업은 다르다는 반론도 함께 나왔다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "오픈AI의 막대한 손실은 성장을 위한 투자인가, 지속 불가능한 구조적 문제인가",
+    "consensus": "댓글 대다수는 오픈AI의 손실 규모에 놀라면서도, 수익 모델이 불투명하다는 점과 보도 출처의 신뢰성에 의문을 제기했다.",
+    "sides": [
+     {
+      "stance": "손실은 성장 투자이며 시간이 지나면 해소될 수 있다",
+      "logic": "아마존도 십 년간 적자를 감수하다 흑자로 전환했고, 사업 범위를 넓히는 과정의 손실은 자연스럽다는 논리다.",
+      "share": 35
+     },
+     {
+      "stance": "차입과 무분별한 확장에 기댄 구조라 지속 가능성이 낮다",
+      "logic": "아마존은 이익 재투자로 성장했지만 이 AI 기업들은 빌려서 확장하고 있고, 수익화 경로가 불분명하다는 주장이다.",
+      "share": 50
+     }
+    ]
+   },
+   "n_comments_read": 34,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 227,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
    "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
    "discussion": "https://news.ycombinator.com/item?id=51130327",
-   "points": 535,
-   "comments": 550,
+   "points": 537,
+   "comments": 551,
    "r": 1.03,
    "at": "2026-12-31",
    "topics": [],
@@ -1053,40 +1094,40 @@
   },
   {
    "layer": "hn",
-   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-   "discussion": "https://news.ycombinator.com/item?id=51133791",
-   "points": 265,
-   "comments": 273,
-   "r": 1.03,
-   "at": "2026-12-31",
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "discussion": "https://news.ycombinator.com/item?id=51147543",
+   "points": 474,
+   "comments": 445,
+   "r": 0.94,
+   "at": "2027-01-01",
    "topics": [],
-   "story_key": "url:247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-   "summary_ko": "댓글에서는 오픈AI의 분기 손실 규모가 보도 신뢰성 문제와 함께 논의됐다. 한 편은 오픈AI가 영상 생성 등 수익과 직결되지 않는 사업에 광범위하게 투자한 탓이라 보고, 다른 편은 기업 시장에 집중한 앤트로픽과 달리 소비자 중심이던 점을 짚는다. 반면 손실을 감수한 성장이 과거 아마존 사례와 같다는 의견과 차입에 기대는 현재 AI 기업은 다르다는 반론도 함께 나왔다.",
+   "story_key": "url:thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+   "summary_ko": "댓글들은 실리콘밸리의 AI 열풍을 종교에 빗댄 기사 취지에 대체로 공감하면서도, 그 비유가 얼마나 적절한지를 두고 갈렸다. 일부는 AI 낙관론자와 종말론자(특히 AGI·ASI 신봉자)의 믿음 구조가 종교와 닮았다고 보는 반면, 다른 이들은 종교 비유가 AI의 위험이나 영향력을 무시하는 핑계가 된다며 AI는 그냥 강력한 기술일 뿐이라고 반박했다. 또 기술 유행이 늘 종교처럼 신봉되어 왔다는 역사적 비교도 많이 나왔다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "오픈AI의 막대한 손실은 성장을 위한 투자인가, 지속 불가능한 구조적 문제인가",
-    "consensus": "댓글 대다수는 오픈AI의 손실 규모에 놀라면서도, 수익 모델이 불투명하다는 점과 보도 출처의 신뢰성에 의문을 제기했다.",
+    "axis": "AI 열풍을 종교로 볼 수 있는가, 아니면 비유가 위험 논의를 무시하는 핑계인가",
+    "consensus": "AI 업계의 열광과 종말론적 분위기가 종교적이라는 데에는 상당수가 동의하지만, 그 비유가 AI 자체의 중요성이나 위험성을 얼마나 설명하는지는 의견이 엇갈린다.",
     "sides": [
      {
-      "stance": "손실은 성장 투자이며 시간이 지나면 해소될 수 있다",
-      "logic": "아마존도 십 년간 적자를 감수하다 흑자로 전환했고, 사업 범위를 넓히는 과정의 손실은 자연스럽다는 논리다.",
-      "share": 35
+      "stance": "AI 열풍은 실제로 종교적이다",
+      "logic": "AGI 구원론, 종말론, 신앙적 결속과 사제 계급 같은 구조가 실리콘밸리 AI 담론에 그대로 보이며, 일부 집단은 컬트에 가깝다.",
+      "share": 55
      },
      {
-      "stance": "차입과 무분별한 확장에 기댄 구조라 지속 가능성이 낮다",
-      "logic": "아마존은 이익 재투자로 성장했지만 이 AI 기업들은 빌려서 확장하고 있고, 수익화 경로가 불분명하다는 주장이다.",
-      "share": 50
+      "stance": "종교 비유는 AI의 실체와 위험을 무시하는 성급한 일반화다",
+      "logic": "'종교 같다'는 말로 X-risk나 기술의 실제 영향을 묵살하는 것은 근거가 안 되며, AI는 소프트웨어이자 실제로 강력한 기술이다.",
+      "share": 45
      }
     ]
    },
-   "n_comments_read": 34,
-   "article_read": true,
+   "n_comments_read": 89,
+   "article_read": false,
    "kr": [],
    "v": 3,
-   "comments_at": 227,
+   "comments_at": 332,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1094,9 +1135,9 @@
    "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
    "url": "https://news.ycombinator.com/item?id=51140488",
    "discussion": "https://news.ycombinator.com/item?id=51140488",
-   "points": 157,
-   "comments": 144,
-   "r": 0.92,
+   "points": 159,
+   "comments": 145,
+   "r": 0.91,
    "at": "2026-12-31",
    "topics": [],
    "story_key": "hn:51140488",
@@ -1132,80 +1173,82 @@
    "title": "Ask HN: What tools are you using to avoid AI lock in?",
    "url": "https://news.ycombinator.com/item?id=51147014",
    "discussion": "https://news.ycombinator.com/item?id=51147014",
-   "points": 587,
-   "comments": 518,
-   "r": 0.88,
+   "points": 716,
+   "comments": 641,
+   "r": 0.9,
    "at": "2027-01-01",
    "topics": [],
    "story_key": "hn:51147014",
-   "summary_ko": "댓글의 대다수는 '벤더 종속'이 실제로는 큰 문제가 아니라고 보며, 모델과 하네스를 자유롭게 바꿀 수 있도록 직접 하네스(harness)를 만들거나 여러 제공자를 섞어 쓰는 방식을 소개했다. 다만 하네스 생태계(MCP, 훅, 권한 규칙, 메모리 파일)와 조직 단위의 거버넌스 설정은 옮기기 어렵다는 반론도 있었고, 일부는 벤더 기능 대신 마크다운·git 같은 중립 포맷에 상태를 두라고 권했다.",
+   "summary_ko": "댓글 대다수는 벤더 락인을 과장된 걱정으로 보고, 모델과 하네스를 쉽게 바꿀 수 있도록 마크다운·CLI 같은 공용 형식으로 작업 자산을 분리해 두는 방식을 권했다. 반면 하네스 자체를 직접 만들어야 한다는 의견, 하네스 생태계와 MCP 설정 때문에 전환이 번거롭다는 반론, 그리고 소규모 기업은 직원들이 쓰는 Claude 연동과 구독 약관 때문에 전환이 어렵다는 지적도 있었다.",
    "is_event": false,
    "kr_query": "",
    "debate": {
     "split": true,
-    "axis": "자체 하네스를 만들어 벤더 종속을 피하는 것이 실용적인가, 아니면 전환이 쉬우니 굳이 신경 쓸 필요가 없는가",
-    "consensus": "댓글 대부분은 모델·제공자 교체는 비교적 쉽다는 데 동의하며, 종속을 피하려면 특정 도구에 기대지 말고 상태를 중립 파일이나 자체 도구에 두라는 방향으로 모인다.",
+    "axis": "락인을 실질적 위험으로 볼 것인가, 과장된 걱정으로 볼 것인가",
+    "consensus": "댓글 대부분은 모델과 하네스를 쉽게 바꿀 수 있도록 작업 자산을 이식 가능한 형태로 분리해 두자는 데 동의하며, 특정 도구 하나에 기대는 것이 더 큰 함정이라는 반응이 많다.",
     "sides": [
      {
-      "stance": "자체 하네스·메타 하네스를 직접 만들어 여러 모델을 한곳에서 쓰는 것이 필수적이다",
-      "logic": "하네스를 직접 짜면 워크플로에 맞고 모델 간 전환이 한 번의 클릭으로 가능하며, 에이전트 동작을 더 잘 이해하게 된다.",
-      "share": 45
+      "stance": "락인은 과장됐고 전환은 쉽다",
+      "logic": "모델·API 교체는 사실상 소프트웨어 마이그레이션이라 에이전트에게 맡기면 되고, 특정 도구를 고르는 것 자체가 새로운 락인을 낳는다.",
+      "share": 60
      },
      {
-      "stance": "종속은 실질적으로 거의 없거나 과장되었고, 하네스보다 상태를 중립 형식으로 두면 충분하다",
-      "logic": "모델 교체는 API 키만 바꾸면 되고, 새 모델에게 맥락만 알려주면 작업이 이어지므로 특정 도구에 맞춘 설정이 오히려 새로운 종속을 만든다.",
-      "share": 35
-     },
-     {
-      "stance": "하네스 생태계(MCP·훅·권한·메모리)는 옮기기 어려워 실제 종속이 존재한다",
-      "logic": "같은 MCP도 하네스마다 동작이 다르고 훅·권한 규칙·메모리 파일은 모델을 바꾸면 달라지므로, 조직 차원의 전환 비용은 무시할 수 없다.",
-      "share": 20
+      "stance": "락인은 실재하며 하네스·기억·연동이 핵심 위험이다",
+      "logic": "하네스 생태계와 MCP 설정, 훅·권한 규칙, 메모리 파일은 전환 시 그대로 옮겨지지 않고, 소규모 기업은 직원들이 쓰는 구독 도구를 바꾸기 어렵다.",
+      "share": 30
      }
     ]
    },
-   "n_comments_read": 101,
+   "n_comments_read": 100,
    "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 304,
+   "comments_at": 641,
    "model": "claude-haiku-5-5"
   },
   {
    "layer": "hn",
-   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-   "discussion": "https://news.ycombinator.com/item?id=51147543",
-   "points": 459,
-   "comments": 404,
-   "r": 0.88,
-   "at": "2027-01-01",
-   "topics": [],
-   "story_key": "url:thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-   "summary_ko": "댓글들은 실리콘밸리의 AI 열풍을 종교에 빗댄 기사 취지에 대체로 공감하면서도, 그 비유가 얼마나 적절한지를 두고 갈렸다. 일부는 AI 낙관론자와 종말론자(특히 AGI·ASI 신봉자)의 믿음 구조가 종교와 닮았다고 보는 반면, 다른 이들은 종교 비유가 AI의 위험이나 영향력을 무시하는 핑계가 된다며 AI는 그냥 강력한 기술일 뿐이라고 반박했다. 또 기술 유행이 늘 종교처럼 신봉되어 왔다는 역사적 비교도 많이 나왔다.",
-   "is_event": false,
-   "kr_query": "",
+   "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+   "url": "https://data.pewdiepie.com/",
+   "discussion": "https://news.ycombinator.com/item?id=51159124",
+   "points": 190,
+   "comments": 169,
+   "r": 0.89,
+   "at": "2027-01-02",
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "url:data.pewdiepie.com/",
+   "summary_ko": "유튜버 PewDiePie가 Qwen 3.5 9B를 미세조정한 에이전트 모델 'Ajax'가 화제가 됐다. 댓글에서는 그의 영향력 덕에 주목받는다는 반응과, 이런 미세조정은 에이전트로 누구나 쉽게 할 수 있어 성과의 의미가 작다는 반응이 함께 나왔다. 모델 성능은 '작은데 쓸 만하다'는 평과 '실제로는 쓰기 어렵다'는 평이 엇갈린다. 이름이 기존 프로젝트와 겹쳐 혼란을 준다는 불만도 적지 않다.",
+   "is_event": true,
+   "kr_query": "페우디파이 Ajax 모델 공개",
    "debate": {
     "split": true,
-    "axis": "AI 열풍을 종교로 볼 수 있는가, 아니면 비유가 위험 논의를 무시하는 핑계인가",
-    "consensus": "AI 업계의 열광과 종말론적 분위기가 종교적이라는 데에는 상당수가 동의하지만, 그 비유가 AI 자체의 중요성이나 위험성을 얼마나 설명하는지는 의견이 엇갈린다.",
+    "axis": "PewDiePie의 Ajax 모델이 의미 있는 성과인가, 아니면 누구나 쉽게 할 수 있는 수준인가",
+    "consensus": "작은 모델치고 에이전트 성능이 괜찮다는 점은 인정되지만, 유명 유튜버가 만들었다는 사실이 주목의 대부분을 차지한다는 반응이 많다.",
     "sides": [
      {
-      "stance": "AI 열풍은 실제로 종교적이다",
-      "logic": "AGI 구원론, 종말론, 신앙적 결속과 사제 계급 같은 구조가 실리콘밸리 AI 담론에 그대로 보이며, 일부 집단은 컬트에 가깝다.",
-      "share": 55
+      "stance": "의미 있는 성과이고 영향력도 크다",
+      "logic": "9B 규모로 GAIA 점수를 크게 올렸고, 영향력 있는 인물이 기술적 작업을 공개한 것 자체가 가치 있다는 논리다.",
+      "share": 45
      },
      {
-      "stance": "종교 비유는 AI의 실체와 위험을 무시하는 성급한 일반화다",
-      "logic": "'종교 같다'는 말로 X-risk나 기술의 실제 영향을 묵살하는 것은 근거가 안 되며, AI는 소프트웨어이자 실제로 강력한 기술이다.",
-      "share": 45
+      "stance": "누구나 하는 쉬운 작업이라 특별하지 않다",
+      "logic": "에이전트로 GPU를 빌려 미세조정하는 건 간단한 프롬프트로 가능하고, 벤치마크도 믿기 어려워 검증된 성과로 보기 힘들다는 논리다.",
+      "share": 35
+     },
+     {
+      "stance": "성능 평가는 유보적이다",
+      "logic": "실제 사용해보니 날짜 같은 기본 질문에서도 틀리는 등 쓸 만하지 않다는 지적이다.",
+      "share": 20
      }
     ]
    },
-   "n_comments_read": 89,
-   "article_read": false,
+   "n_comments_read": 33,
+   "article_read": true,
    "kr": [],
    "v": 3,
-   "comments_at": 332,
+   "comments_at": 169,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1213,9 +1256,9 @@
    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
    "discussion": "https://news.ycombinator.com/item?id=51139415",
-   "points": 213,
-   "comments": 179,
-   "r": 0.84,
+   "points": 216,
+   "comments": 183,
+   "r": 0.85,
    "at": "2026-12-31",
    "topics": [],
    "story_key": "url:science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
@@ -1248,56 +1291,12 @@
   },
   {
    "layer": "hn",
-   "title": "SpaceX used Anthropic AI to train Grok",
-   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "discussion": "https://news.ycombinator.com/item?id=51121955",
-   "points": 571,
-   "comments": 447,
-   "r": 0.78,
-   "at": "2026-12-30",
-   "topics": [],
-   "story_key": "url:nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "summary_ko": "댓글에서는 스페이스X가 Anthropic 모델을 증류해 Grok 학습에 썼다는 보도를 두고, 증류 자체는 문제없다는 반응이 대부분이었다. 저작권 데이터로 모델을 키운 Anthropic이 이제 와서 남의 모델 사용을 문제 삼는 것은 위선이라는 비판이 많았고, NYT가 Anthropic은 고소하지 않고 OpenAI와 스페이스X만 고소한 점을 두고 언론의 이해관계를 의심하는 목소리도 있었다. 머스크를 옹호하는 글은 드물었다.",
-   "is_event": true,
-   "kr_query": "스페이스X 그록 앤트로픽 증류",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "댓글 대다수는 증류는 정당하다고 보며, 저작권 데이터로 성장한 Anthropic이 이를 문제 삼는 것은 이중잣대라는 쪽에 기울어 있다."
-   },
-   "n_comments_read": 95,
-   "article_read": true,
-   "kr": [
-    {
-     "t": "스페이스X, 앤트로픽 AI 무단도용했다 적발…앤트로픽, 접속차단",
-     "u": "https://www.yna.co.kr/view/AKR20261231005500091?input=1195m",
-     "d": "Thu, 31 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    },
-    {
-     "t": "스페이스X, 앤트로픽 AI 몰래 활용해 그록 훈련…항의에 프로젝트 중단",
-     "u": "https://www.newsis.com/view/NISX20261231_0003930386",
-     "d": "Thu, 31 Dec 2026",
-     "why": [
-      "Claude 판정"
-     ]
-    }
-   ],
-   "v": 3,
-   "comments_at": 393,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
    "title": "Tell HN: You can't ever change your Anthropic email",
    "url": "https://news.ycombinator.com/item?id=51145835",
    "discussion": "https://news.ycombinator.com/item?id=51145835",
-   "points": 426,
-   "comments": 291,
-   "r": 0.68,
+   "points": 431,
+   "comments": 297,
+   "r": 0.69,
    "at": "2027-01-01",
    "topics": [],
    "story_key": "hn:51145835",
@@ -1322,9 +1321,9 @@
    "title": "Ask HN: Good alternatives to Claude?",
    "url": "https://news.ycombinator.com/item?id=51139409",
    "discussion": "https://news.ycombinator.com/item?id=51139409",
-   "points": 544,
-   "comments": 355,
-   "r": 0.65,
+   "points": 545,
+   "comments": 358,
+   "r": 0.66,
    "at": "2026-12-31",
    "topics": [
     "모델릴리스"
@@ -1362,8 +1361,8 @@
    "title": "Claude Sift Beacon Evidence",
    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
    "discussion": "https://news.ycombinator.com/item?id=51134890",
-   "points": 970,
-   "comments": 623,
+   "points": 977,
+   "comments": 625,
    "r": 0.64,
    "at": "2026-12-31",
    "topics": [
@@ -1391,9 +1390,9 @@
    "title": "The frustrations of Show HN in the AI age",
    "url": "https://timjansen.id/p/feed/post/21",
    "discussion": "https://news.ycombinator.com/item?id=51147905",
-   "points": 405,
-   "comments": 240,
-   "r": 0.59,
+   "points": 451,
+   "comments": 263,
+   "r": 0.58,
    "at": "2027-01-01",
    "topics": [
     "개발도구"
@@ -1431,8 +1430,8 @@
    "title": "\"Good Enough\" Local Inference on Mac",
    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
    "discussion": "https://news.ycombinator.com/item?id=51132881",
-   "points": 281,
-   "comments": 158,
+   "points": 282,
+   "comments": 159,
    "r": 0.56,
    "at": "2026-12-31",
    "topics": [],
@@ -1466,11 +1465,53 @@
   },
   {
    "layer": "hn",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "discussion": "https://news.ycombinator.com/item?id=51154827",
+   "points": 417,
+   "comments": 216,
+   "r": 0.52,
+   "at": "2027-01-02",
+   "topics": [],
+   "story_key": "url:simonwillison.net/2027/Jan/1/2026-in-llms",
+   "trust": [
+    "Simon Willison"
+   ],
+   "trust_match": "key",
+   "summary_ko": "이 글은 2026년 LLM 동향을 정리한 회고로, 댓글에서는 '이미지네이션급' 모델이 정말 무엇이든 만들 수 있는지에 대한 회의와 에이전트의 실용성에 대한 평가가 주로 오갔다. 한편 2027년 전망, 오픈웨이트 모델 격차, 글쓴이의 관점이 지나치게 자기중심적이라는 비판 등 다양한 반응이 함께 나왔다. 다만 댓글 대부분은 에이전트가 유용하다는 데 동의하는 분위기다.",
+   "is_event": false,
+   "kr_query": "",
+   "debate": {
+    "split": true,
+    "axis": "최신 모델과 에이전트가 사실상 무엇이든 만들 수 있는 수준에 이르렀는가",
+    "consensus": "댓글은 에이전트와 코딩 도구의 실용성에는 대체로 동의하지만, 글의 과장된 낙관론과 '무엇이든 만들 수 있다'는 주장에는 회의적인 반응이 많다.",
+    "sides": [
+     {
+      "stance": "아직 대규모 소프트웨어는 인간 개입이 필요하다",
+      "logic": "브라우저나 OS 재구현처럼 복잡한 대형 소프트웨어는 실제로 완성된 사례가 없어 '무엇이든 상상하면 만든다'는 말은 과장이라는 주장이다.",
+      "share": 45
+     },
+     {
+      "stance": "에이전트와 최신 모델은 이미 실용적이고 영향이 크다",
+      "logic": "에이전트가 대다수 사용자에게 객관적으로 유용하며 2027년에는 더 큰 변화가 올 것이라는 입장이다.",
+      "share": 40
+     }
+    ]
+   },
+   "n_comments_read": 34,
+   "article_read": true,
+   "kr": [],
+   "v": 3,
+   "comments_at": 142,
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "layer": "hn",
    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
    "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
    "discussion": "https://news.ycombinator.com/item?id=51137223",
-   "points": 339,
-   "comments": 177,
+   "points": 341,
+   "comments": 178,
    "r": 0.52,
    "at": "2026-12-31",
    "topics": [],
@@ -1507,8 +1548,8 @@
    "title": "ChatGPT Desktop uploads local code with training and analytics off",
    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
    "discussion": "https://news.ycombinator.com/item?id=51133672",
-   "points": 1494,
-   "comments": 743,
+   "points": 1506,
+   "comments": 749,
    "r": 0.5,
    "at": "2026-12-31",
    "topics": [],
@@ -1538,48 +1579,6 @@
    "kr": [],
    "v": 3,
    "comments_at": 390,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "2026 in LLMs: The year of tools in a loop",
-   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-   "discussion": "https://news.ycombinator.com/item?id=51154827",
-   "points": 291,
-   "comments": 142,
-   "r": 0.49,
-   "at": "2027-01-02",
-   "topics": [],
-   "story_key": "url:simonwillison.net/2027/Jan/1/2026-in-llms",
-   "trust": [
-    "Simon Willison"
-   ],
-   "trust_match": "key",
-   "summary_ko": "이 글은 2026년 LLM 동향을 정리한 회고로, 댓글에서는 '이미지네이션급' 모델이 정말 무엇이든 만들 수 있는지에 대한 회의와 에이전트의 실용성에 대한 평가가 주로 오갔다. 한편 2027년 전망, 오픈웨이트 모델 격차, 글쓴이의 관점이 지나치게 자기중심적이라는 비판 등 다양한 반응이 함께 나왔다. 다만 댓글 대부분은 에이전트가 유용하다는 데 동의하는 분위기다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "최신 모델과 에이전트가 사실상 무엇이든 만들 수 있는 수준에 이르렀는가",
-    "consensus": "댓글은 에이전트와 코딩 도구의 실용성에는 대체로 동의하지만, 글의 과장된 낙관론과 '무엇이든 만들 수 있다'는 주장에는 회의적인 반응이 많다.",
-    "sides": [
-     {
-      "stance": "아직 대규모 소프트웨어는 인간 개입이 필요하다",
-      "logic": "브라우저나 OS 재구현처럼 복잡한 대형 소프트웨어는 실제로 완성된 사례가 없어 '무엇이든 상상하면 만든다'는 말은 과장이라는 주장이다.",
-      "share": 45
-     },
-     {
-      "stance": "에이전트와 최신 모델은 이미 실용적이고 영향이 크다",
-      "logic": "에이전트가 대다수 사용자에게 객관적으로 유용하며 2027년에는 더 큰 변화가 올 것이라는 입장이다.",
-      "share": 40
-     }
-    ]
-   },
-   "n_comments_read": 34,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 142,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1620,46 +1619,6 @@
    "kr": [],
    "v": 3,
    "comments_at": 143,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "Shrooms.md – recreational drugs for your agent",
-   "url": "https://github.com/xraymemory/shrooms.md",
-   "discussion": "https://news.ycombinator.com/item?id=51120843",
-   "points": 715,
-   "comments": 192,
-   "r": 0.27,
-   "at": "2026-12-30",
-   "topics": [
-    "에이전트"
-   ],
-   "story_key": "gh:xraymemory/shrooms.md",
-   "summary_ko": "Shrooms.md는 에이전트에게 '환각제'를 먹이듯 특정 텍스트를 주입해 창의성을 끌어내는 장난스러운 스킬이다. 댓글에서는 창작 작업(텍스처·3D 모델링 등)에서 결과물이 밋밋할 때 써볼 만하다는 실용적 반응과, 효과는 '한 번 이상한 결과 뒤 원래대로 돌아온다'거나 '무작위 단어 몇 개와 다를 게 없다'는 회의론이 함께 나왔다. 일부는 Claude·GPT·Mistral 등에서 안전장치에 막혔다는 보고도 올렸다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": true,
-    "axis": "에이전트에게 환각제 스타일 프롬프트를 주는 것이 실제로 창의적 결과를 개선하는가",
-    "consensus": "장난스러운 아이디어로 재미있게 보지만 실제 효과는 확신하기 어렵다는 반응이 많다.",
-    "sides": [
-     {
-      "stance": "창의성·결과물 개선에 쓸모 있다",
-      "logic": "3D 모델링이나 텍스처 작업에서 밋밋한 출력을 뒤집어 더 실험적인 결과를 얻었다는 실사용 경험을 근거로 든다.",
-      "share": 40
-     },
-     {
-      "stance": "효과가 없거나 무작위 자극과 다를 바 없다",
-      "logic": "한 번 이상한 출력을 낸 뒤 바로 평소로 돌아오고, 무작위 단어를 넣는 것과 차이가 없다고 본다.",
-      "share": 45
-     }
-    ]
-   },
-   "n_comments_read": 77,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 136,
    "model": "claude-haiku-5-5"
   },
   {
@@ -1705,8 +1664,8 @@
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "url": "https://river.ai/river-1-base",
    "discussion": "https://news.ycombinator.com/item?id=51136885",
-   "points": 1120,
-   "comments": 269,
+   "points": 1150,
+   "comments": 275,
    "r": 0.24,
    "at": "2026-12-31",
    "topics": [
@@ -1742,35 +1701,6 @@
    "kr": [],
    "v": 3,
    "comments_at": 160,
-   "model": "claude-haiku-5-5"
-  },
-  {
-   "layer": "hn",
-   "title": "How LLMs work, an intuitive and visual guide",
-   "url": "https://www.jonathanlhuang.com/llms/",
-   "discussion": "https://news.ycombinator.com/item?id=51120884",
-   "points": 1152,
-   "comments": 248,
-   "r": 0.22,
-   "at": "2026-12-30",
-   "topics": [
-    "개발도구"
-   ],
-   "story_key": "url:jonathanlhuang.com/llms",
-   "summary_ko": "댓글은 기사 본문의 시각화와 설명 방식 자체에 대한 평가가 주를 이뤘다. 시각화가 직관적이고 교육적이라는 칭찬이 많았지만, 모바일에서 그림이 글을 가리고 회색 흐림 효과가 읽기를 방해한다는 불만이 더 많았다. 또 기사가 '어떻게'는 다루지만 '왜' 이런 구조인지, 프롬프트 응답이나 추론 능력은 설명하지 않는다는 지적도 나왔다.",
-   "is_event": false,
-   "kr_query": "",
-   "debate": {
-    "split": false,
-    "axis": "",
-    "sides": [],
-    "consensus": "시각화와 입문용 설명은 좋다는 평이 많지만, 모바일 렌더링 문제와 기사가 설명하지 않는 부분(학습 원리, 추론, 프롬프트 응답)에 대한 아쉬움이 함께 나왔다."
-   },
-   "n_comments_read": 55,
-   "article_read": true,
-   "kr": [],
-   "v": 3,
-   "comments_at": 173,
    "model": "claude-haiku-5-5"
   }
  ],
@@ -1781,8 +1711,8 @@
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "url": "https://river.ai/river-1-base",
    "discussion": "https://news.ycombinator.com/item?id=51136885",
-   "points": 1120,
-   "comments": 269,
+   "points": 1150,
+   "comments": 275,
    "r": 0.24,
    "at": "2026-12-31",
    "topics": [
@@ -1825,9 +1755,9 @@
    "title": "2026 in LLMs: The year of tools in a loop",
    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
    "discussion": "https://news.ycombinator.com/item?id=51154827",
-   "points": 291,
-   "comments": 142,
-   "r": 0.49,
+   "points": 417,
+   "comments": 216,
+   "r": 0.52,
    "at": "2027-01-02",
    "topics": [],
    "story_key": "url:simonwillison.net/2027/Jan/1/2026-in-llms",
@@ -1868,9 +1798,9 @@
    "layer": "hf",
    "title": "TelegramMessenger/TinyASR",
    "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-   "trending": 3567,
-   "likes": 4391,
-   "downloads": 284439,
+   "trending": 3679,
+   "likes": 4282,
+   "downloads": 391379,
    "topics": [
     "모델릴리스"
    ],
@@ -1881,9 +1811,9 @@
    "layer": "hf",
    "title": "openbmb/MiniCPM-o-5_5",
    "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-   "trending": 937,
-   "likes": 1136,
-   "downloads": 6204,
+   "trending": 958,
+   "likes": 1051,
+   "downloads": 11573,
    "topics": [
     "모델릴리스"
    ],
@@ -1894,9 +1824,9 @@
    "layer": "hf",
    "title": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "trending": 646,
-   "likes": 12931,
-   "downloads": 657885,
+   "trending": 663,
+   "likes": 12091,
+   "downloads": 687671,
    "topics": [
     "모델릴리스"
    ],
@@ -1907,9 +1837,9 @@
    "layer": "hf",
    "title": "sand-ai/MAGI-2",
    "url": "https://huggingface.co/sand-ai/MAGI-2",
-   "trending": 602,
-   "likes": 780,
-   "downloads": 3198,
+   "trending": 608,
+   "likes": 643,
+   "downloads": 3764,
    "topics": [
     "모델릴리스"
    ],
@@ -1920,9 +1850,9 @@
    "layer": "hf",
    "title": "neuphonic/neutts-mini-1",
    "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-   "trending": 494,
-   "likes": 1127,
-   "downloads": 24637,
+   "trending": 500,
+   "likes": 891,
+   "downloads": 27243,
    "topics": [
     "모델릴리스"
    ],
@@ -1933,9 +1863,9 @@
    "layer": "hf",
    "title": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-   "trending": 470,
-   "likes": 5584,
-   "downloads": 53237403,
+   "trending": 475,
+   "likes": 4837,
+   "downloads": 54443922,
    "topics": [
     "모델릴리스"
    ],
@@ -1944,11 +1874,37 @@
   },
   {
    "layer": "hf",
+   "title": "riverai-org/River-1-Base",
+   "url": "https://huggingface.co/riverai-org/River-1-Base",
+   "trending": 432,
+   "likes": 455,
+   "downloads": 944,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:riverai-org/river-1-base",
+   "one_line": "riverai-org/River-1-Base는 Hugging Face에 공개된 모델이지만, 제가 확실히 아는 정보가 없어 크기·세부 용도·제작자를 단정하기 어렵습니다."
+  },
+  {
+   "layer": "hf",
+   "title": "Lightricks/LTX-2.5",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5",
+   "trending": 413,
+   "likes": 17702,
+   "downloads": 3965429,
+   "topics": [
+    "모델릴리스"
+   ],
+   "story_key": "hf:lightricks/ltx-2.5",
+   "one_line": "Lightricks가 만든 LTX 계열 영상 생성 모델로 알려져 있으며, 2.5 버전의 세부 내용은 확인되지 않습니다."
+  },
+  {
+   "layer": "hf",
    "title": "FermionResearch/Neutrino-2",
    "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-   "trending": 439,
-   "likes": 1350,
-   "downloads": 22745,
+   "trending": 412,
+   "likes": 1117,
+   "downloads": 24029,
    "topics": [
     "모델릴리스"
    ],
@@ -1959,40 +1915,14 @@
    "layer": "hf",
    "title": "meta-models/Muse-Glimmer-1.5-30B",
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-   "trending": 425,
-   "likes": 2709,
-   "downloads": 120281,
+   "trending": 402,
+   "likes": 2328,
+   "downloads": 127356,
    "topics": [
     "모델릴리스"
    ],
    "story_key": "hf:meta-models/muse-glimmer-1.5-30b",
    "one_line": "이름상 300억 파라미터 규모로 보이나, 제작자와 용도 등 세부 정보는 확인되지 않는다."
-  },
-  {
-   "layer": "hf",
-   "title": "Lightricks/LTX-2.5",
-   "url": "https://huggingface.co/Lightricks/LTX-2.5",
-   "trending": 408,
-   "likes": 18533,
-   "downloads": 3978334,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:lightricks/ltx-2.5",
-   "one_line": "Lightricks가 만든 LTX 계열 영상 생성 모델로 알려져 있으며, 2.5 버전의 세부 내용은 확인되지 않습니다."
-  },
-  {
-   "layer": "hf",
-   "title": "riverai-org/River-1-Base",
-   "url": "https://huggingface.co/riverai-org/River-1-Base",
-   "trending": 406,
-   "likes": 461,
-   "downloads": 15,
-   "topics": [
-    "모델릴리스"
-   ],
-   "story_key": "hf:riverai-org/river-1-base",
-   "one_line": "riverai-org/River-1-Base는 Hugging Face에 공개된 모델이지만, 제가 확실히 아는 정보가 없어 크기·세부 용도·제작자를 단정하기 어렵습니다."
   }
  ],
  "new_repos": [
@@ -2001,7 +1931,7 @@
    "title": "DeadInternetStudios/wet-pixels",
    "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
    "url": "https://github.com/DeadInternetStudios/wet-pixels",
-   "stars": 5790,
+   "stars": 6037,
    "topics": [
     "에이전트",
     "개발도구"
@@ -2014,7 +1944,7 @@
    "title": "colombo-77/Trapman",
    "desc": "Endless honeypot maze for AI attack agents",
    "url": "https://github.com/colombo-77/Trapman",
-   "stars": 2906,
+   "stars": 3340,
    "topics": [
     "에이전트",
     "보안·사고"
@@ -2027,7 +1957,7 @@
    "title": "anomalyco/bleed",
    "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
    "url": "https://github.com/anomalyco/bleed",
-   "stars": 2435,
+   "stars": 2690,
    "topics": [
     "에이전트"
    ],
@@ -2036,10 +1966,20 @@
   },
   {
    "layer": "github",
+   "title": "indahcajames65/wan-video-cost-comparison",
+   "desc": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
+   "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+   "stars": 2242,
+   "topics": [],
+   "story_key": "gh:indahcajames65/wan-video-cost-comparison",
+   "one_line": "Wan 2.2 텍스트·이미지 기반 영상 생성의 실행 비용을 사용 가능한 초당 단가로 비교하는 도구입니다."
+  },
+  {
+   "layer": "github",
    "title": "andrew-babo/gflow4ai",
    "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google F",
    "url": "https://github.com/andrew-babo/gflow4ai",
-   "stars": 2185,
+   "stars": 2189,
    "topics": [
     "모델릴리스",
     "에이전트"
@@ -2049,30 +1989,10 @@
   },
   {
    "layer": "github",
-   "title": "indahcajames65/wan-video-cost-comparison",
-   "desc": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
-   "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
-   "stars": 1765,
-   "topics": [],
-   "story_key": "gh:indahcajames65/wan-video-cost-comparison",
-   "one_line": "Wan 2.2 텍스트·이미지 기반 영상 생성의 실행 비용을 사용 가능한 초당 단가로 비교하는 도구입니다."
-  },
-  {
-   "layer": "github",
-   "title": "destacalestari56/wan-motion-review",
-   "desc": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
-   "url": "https://github.com/destacalestari56/wan-motion-review",
-   "stars": 1744,
-   "topics": [],
-   "story_key": "gh:destacalestari56/wan-motion-review",
-   "one_line": "AI 이미지 및 영상 생성 도구를 소개한다고 적혀 있으나 저장소 설명만으로는 실제 기능을 확인하기 어렵고, 설명에 성인 사이트 링크가 포함되어 있다."
-  },
-  {
-   "layer": "github",
    "title": "yasirnoori/unslop-dashboard",
    "desc": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
    "url": "https://github.com/yasirnoori/unslop-dashboard",
-   "stars": 1608,
+   "stars": 1863,
    "topics": [
     "모델릴리스"
    ],
@@ -2081,16 +2001,13 @@
   },
   {
    "layer": "github",
-   "title": "EddizEge/nobody",
-   "desc": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no i",
-   "url": "https://github.com/EddizEge/nobody",
-   "stars": 1318,
-   "topics": [
-    "인프라·칩",
-    "개발도구"
-   ],
-   "story_key": "gh:eddizege/nobody",
-   "one_line": "브라우저에서 실시간으로 그려지는 가상의 인물로, 볼을 당기거나 물을 튀기고 눈을 내리게 하며 나이를 조절할 수 있는 TypeScript·WebGPU 기반 웹 프로젝트다."
+   "title": "destacalestari56/wan-motion-review",
+   "desc": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+   "url": "https://github.com/destacalestari56/wan-motion-review",
+   "stars": 1625,
+   "topics": [],
+   "story_key": "gh:destacalestari56/wan-motion-review",
+   "one_line": "AI 이미지 및 영상 생성 도구를 소개한다고 적혀 있으나 저장소 설명만으로는 실제 기능을 확인하기 어렵고, 설명에 성인 사이트 링크가 포함되어 있다."
   }
  ],
  "trust_recent": [
@@ -2462,16 +2379,16 @@
   }
  ],
  "enriched": true,
- "enriched_at": "2027-01-02 11:52",
+ "enriched_at": "2027-01-02 18:54",
  "enriched_by": "claude-haiku-5-5",
  "enrich_usage": {
-  "calls": 4,
-  "in": 24732,
-  "out": 1248,
+  "calls": 3,
+  "in": 33282,
+  "out": 2142,
   "refusal": 0,
   "fail": 0,
   "model": "claude-haiku-5-5",
-  "items": 2,
-  "cost_usd": 0.0031
+  "items": 3,
+  "cost_usd": 0.0044
  }
 }
